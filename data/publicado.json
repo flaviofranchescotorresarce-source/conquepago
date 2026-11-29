@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T13:59",
+ "actualizado": "2026-11-29T14:21",
  "filas": [
   [
    "Rappi",
@@ -5380,6 +5380,22 @@
    }
   ],
   [
+   "Coney Park",
+   "Cuponatic",
+   "precio",
+   39.9,
+   60.0,
+   "",
+   "",
+   "3358 Vendidos",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "ciudad": "Lima"
+   }
+  ],
+  [
    "Cineplanet",
    "Cuponatic",
    "precio",
@@ -5428,14 +5444,46 @@
    }
   ],
   [
-   "El Salto del Fraile",
+   "Limpieza Facial Profunda con Extracción en Blunt Spa",
    "Cuponatic",
    "precio",
-   19.9,
+   39.0,
    119.0,
    "",
    "",
+   "Blunt Spa",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "ciudad": "Lima"
+   }
+  ],
+  [
    "Ronda Chozera para 02: 1 Cebiche + Arroz con mariscos y Más",
+   "Cuponatic",
+   "precio",
+   19.9,
+   85.0,
+   "",
+   "",
+   "La Choza Naútica Breña",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "3D/2N para 2 Vichayito-Habitación Vista a Piscina + Desayuno",
+   "Cuponatic",
+   "precio",
+   179.0,
+   500.0,
+   "",
+   "",
+   "El Refugio de Vichayito",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
@@ -5451,7 +5499,7 @@
    40.0,
    "",
    "",
-   "2520 Vendidos",
+   "2525 Vendidos",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
@@ -5543,7 +5591,7 @@
    "Licencia Permanente de Microsoft Office Professional 2021",
    "Cuponatic",
    "precio",
-   20.0,
+   49.9,
    100.0,
    "",
    "",
@@ -5604,14 +5652,30 @@
    }
   ],
   [
-   "Vacilandia Park: Full Day para niños, adultos o pack familia",
+   "Coney Park",
    "Cuponidad",
    "precio",
-   19.9,
-   35.0,
+   59.9,
+   150.0,
    "",
    "",
-   "Vacilandia Park: Full Day para niños, adultos o pack familiar, incluye alimentación.",
+   "Coney Park: Paga 59.90 soles y juega por 150. Lunes a Domingo ¡Cupón movil!",
+   "Coney Park: Paga 59.90 soles y juega por 150. Lunes a Domingo ¡Cupón movil!",
+   "Cuponidad",
+   {
+    "conf": "of",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Buffet Almuerzo o Cena: Comida criolla, marina e internacion",
+   "Cuponidad",
+   "precio",
+   54.9,
+   92.0,
+   "",
+   "",
+   "Buffet Almuerzo o Cena: Comida criolla, marina e internacional",
    "Compra el cupón en Cuponidad",
    "Cuponidad",
    {
@@ -5636,15 +5700,15 @@
    }
   ],
   [
-   "Perulandia Full Day + Piscinas + S/. 35 de Vale de Consumo  ",
+   "Vacilandia Park: Full Day para niños, adultos o pack familia",
    "Cuponidad",
    "precio",
+   19.9,
    35.0,
-   69.9,
    "",
    "",
-   "ENTRETENIMIENTO",
-   "S/59.90 por Full day en Perulandia: entrada + vale de consumo de 35  soles + Perusaurus de lunes a domingo y feriados",
+   "Vacilandia Park: Full Day para niños, adultos o pack familiar, incluye alimentación.",
+   "Compra el cupón en Cuponidad",
    "Cuponidad",
    {
     "conf": "of",
@@ -5668,15 +5732,31 @@
    }
   ],
   [
-   "Coney Park",
+   "Rally Kart: 10, 16 ó 30 vueltas en sus locales de Jockey Pla",
    "Cuponidad",
    "precio",
-   59.9,
-   150.0,
+   14.9,
+   50.0,
    "",
    "",
-   "Coney Park: Paga 59.90 soles y juega por 150. Lunes a Domingo ¡Cupón movil!",
-   "Coney Park: Paga 59.90 soles y juega por 150. Lunes a Domingo ¡Cupón movil!",
+   "Rally Kart: 10, 16 ó 30 vueltas en sus locales de Jockey Plaza, Open Plaza La Marina,   Bellavista, Mall Plaza Comas",
+   "Compra el cupón en Cuponidad",
+   "Cuponidad",
+   {
+    "conf": "of",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Perulandia Full Day + Piscinas + S/. 35 de Vale de Consumo  ",
+   "Cuponidad",
+   "precio",
+   35.0,
+   69.9,
+   "",
+   "",
+   "ENTRETENIMIENTO",
+   "S/59.90 por Full day en Perulandia: entrada + vale de consumo de 35  soles + Perusaurus de lunes a domingo y feriados",
    "Cuponidad",
    {
     "conf": "of",
@@ -5700,38 +5780,6 @@
    }
   ],
   [
-   "Buffet Almuerzo o Cena: Comida criolla, marina e internacion",
-   "Cuponidad",
-   "precio",
-   54.9,
-   92.0,
-   "",
-   "",
-   "Buffet Almuerzo o Cena: Comida criolla, marina e internacional",
-   "Compra el cupón en Cuponidad",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Rally Kart: 10, 16 ó 30 vueltas en sus locales de Jockey Pla",
-   "Cuponidad",
-   "precio",
-   14.9,
-   50.0,
-   "",
-   "",
-   "Rally Kart: 10, 16 ó 30 vueltas en sus locales de Jockey Plaza, Open Plaza La Marina,   Bellavista, Mall Plaza Comas",
-   "Compra el cupón en Cuponidad",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
-  [
    "Cineplanet",
    "Cuponidad",
    "precio",
@@ -5740,7 +5788,7 @@
    "",
    "",
    "breña, cercado de lima, comas, independencia, jesus maria, la molina, la victoria, lince, los olivos, miraflores, san borja, san isidro, san",
-   "Cineplanet: 2 Entradas 2D + 2 Bebidas Grandes + Pop corn gigante. Lunes a Domingo · Cinemark: 2 Entradas + 2 gaseosas + cancha grande o mediana según elijas (validación ONLINE o fí",
+   "Cineplanet: 2 Entradas 2D + 2 Bebidas Grandes + Pop corn gigante. Lunes a Domingo · Cinemark: Entrada 2D - opción a combo (Validación ONLINE o mostrando tu celular)",
    "Cuponidad",
    {
     "conf": "of",
@@ -5756,18 +5804,11 @@
    "2026-11-17",
    "2026-11-20",
    "Buffet Tea Time Navideño a partir del 20 de Noviembre: Solo los viernes. Panes, Jugos, frutas, huevos, fiambres y más",
-   "Buffet Tea Time Navideño a partir del 20 de Noviembre: Solo los viernes. Panes, Jugos, frutas, huevos, fiambres y más · Buffet Tea Time Navideño: a partir del 17 de Noviembre para ",
+   "Buffet Tea Time Navideño a partir del 20 de Noviembre: Solo los viernes. Panes, Jugos, frutas, huevos, fiambres y más · Buffet Tea Time Navideño a partir del 19 de Noviembre de Lun",
    "Cuponidad",
    {
     "conf": "of",
-    "ciudad": "Lima",
-    "dias": [
-     1,
-     2,
-     3,
-     4,
-     5
-    ]
+    "ciudad": "Lima"
    }
   ],
   [
@@ -5776,86 +5817,6 @@
    "precio",
    37.9,
    89.9,
-   "",
-   "",
-   "Buffet Almuerzo Criollo Marino: Casa Andina Premium Golf Los Incas en el restaurante Alma Bar",
-   "Buffet Almuerzo Criollo en 4 Sedes de Lunes a Domingo",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Full Day en Huampani:  Piscina, granja, juegos, restaurantes",
-   "Cuponidad",
-   "precio",
-   16.9,
-   44.9,
-   "",
-   "",
-   "La Fogata de Cieneguilla: Full Day de lunes a domingo para niño o adulto + vale de consumo",
-   "La Fogata de Cieneguilla: Full Day de lunes a domingo para niño o adulto + vale de consumo",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Infinity Park Arequipa: entrada para niño o adulto al parque",
-   "Cuponidad",
-   "precio",
-   12.9,
-   35.9,
-   "",
-   "",
-   "JUMP SPOT KIDS: Full Diversión por 30 o 60 minutos Jockey Plaza, Mall Plaza Comas, Mall Plaza Arequipa",
-   "Mr. Joy : Juega por 150 minutos (2:30 hrs). Válido en sus 3 locales. Lunes a Domingo.",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "ciudad": "AQP"
-   }
-  ],
-  [
-   "Fun Jungle: Full Day o 60 minutos según elijas en los Inflab",
-   "Cuponidad",
-   "precio",
-   19.9,
-   44.9,
-   "",
-   "",
-   "Fun Jungle: Full Day o 60 minutos según elijas en los Inflables en El Defby  y Parque de la Amistad",
-   "120 minutos de Juegos en Futbol Fest X 2026 en Megaplaza de lunes a domingo y feriados · Yakupark Paracas: 45 o 90 minutos de Diversión según elijas. Lunes a Domingo",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "RF Karting La Victoria: Sesiones para niños o adultos según ",
-   "Cuponidad",
-   "precio",
-   14.9,
-   39.9,
-   "",
-   "",
-   "Rally Kart: 10, 16 ó 30 vueltas en sus locales de Jockey Plaza, Open Plaza La Marina,   Bellavista, Mall Plaza Comas",
-   "Fórmula Kart:  Sesiones para niños y adultos. Lunes a domingo",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "La Bistecca",
-   "Cuponidad",
-   "precio",
-   37.9,
-   85.9,
    "",
    "",
    "jesus maria, san borja, san isidro, san martin de porres, san miguel, santiago de surco",
@@ -5867,7 +5828,87 @@
    }
   ],
   [
-   "Isushi",
+   "Rancho Aventura Park: Pulsera para juegos con opción a Pisci",
+   "Cuponidad",
+   "precio",
+   19.9,
+   70.9,
+   "",
+   "",
+   "Vacilandia Park: Full Day para niños, adultos o pack familiar, incluye alimentación.",
+   "Toboganes de Santa Ana: Ingreso con opción a almuerzo. Lunes a Domingo. Chosica",
+   "Cuponidad",
+   {
+    "conf": "of",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Infinity Park Arequipa: entrada para niño o adulto al parque",
+   "Cuponidad",
+   "precio",
+   17.9,
+   69.9,
+   "",
+   "",
+   "JUMP SPOT KIDS: Full Diversión por 30 o 60 minutos Jockey Plaza, Mall Plaza Comas, Mall Plaza Arequipa",
+   "Mr. Joy : Juega por 150 minutos (2:30 hrs). Válido en sus 3 locales. Lunes a Domingo. · 120 minutos de Juegos en Futbol Fest X 2026 en Megaplaza de lunes a domingo y feriados",
+   "Cuponidad",
+   {
+    "conf": "of",
+    "ciudad": "AQP"
+   }
+  ],
+  [
+   "Flying Squirrel:  Full Day, 60 o 120 minutos según elijas en",
+   "Cuponidad",
+   "precio",
+   21.9,
+   44.9,
+   "",
+   "",
+   "Fun Jungle: Full Day o 60 minutos según elijas en los Inflables en El Defby  y Parque de la Amistad",
+   "Yakupark Paracas: 45 o 90 minutos de Diversión según elijas. Lunes a Domingo",
+   "Cuponidad",
+   {
+    "conf": "of",
+    "ciudad": "AQP"
+   }
+  ],
+  [
+   "RF Karting La Victoria: Sesiones para niños o adultos según ",
+   "Cuponidad",
+   "precio",
+   14.9,
+   22.9,
+   "",
+   "",
+   "Rally Kart: 10, 16 ó 30 vueltas en sus locales de Jockey Plaza, Open Plaza La Marina,   Bellavista, Mall Plaza Comas",
+   "Fórmula Kart:  Sesiones para niños y adultos. Lunes a domingo · Rally Kart:  5, 8 o 15 vueltas según elijas. Válido en sus 5 locales",
+   "Cuponidad",
+   {
+    "conf": "of",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Kasamama",
+   "Cuponidad",
+   "precio",
+   29.9,
+   76.9,
+   "",
+   "",
+   "Buffet Almuerzo:  Criollo, carnes, postres y más en todas las sedes",
+   "Buffet Almuerzo Criollo en 4 Sedes de Lunes a Domingo",
+   "Cuponidad",
+   {
+    "conf": "of",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Dragon Rolls",
    "Cuponidad",
    "precio",
    29.9,
@@ -5883,14 +5924,14 @@
    }
   ],
   [
-   "El Grinch en Navidad: Obra Teatral  8, 13, 26, 27 de Diciemb",
+   "La Navidad Mágica de Blanca Nieves: Obra Teatral  28, 29 de ",
    "Cuponidad",
    "precio",
    14.9,
-   0,
-   "",
+   34.9,
+   "2026-11-21",
    "2026-12-27",
-   "El Grinch en Navidad: Obra Teatral  8, 13, 26, 27 de Diciembre Jazz Zone Miraflores",
+   "Papá no él: Comedia Navideña 20, 21, 27 Y 28  de noviembre, 04, 05, 11, 12, 18 y 19 de Diciembre en Capital Restobar, Barranco",
    "Compra el cupón en Cuponidad",
    "Cuponidad",
    {
@@ -5899,46 +5940,14 @@
    }
   ],
   [
-   "Los amitos de Santa: Obra Teatral el 28 de Noviembre en el J",
+   "Mr. Sushi",
    "Cuponidad",
    "precio",
-   14.9,
-   0,
-   "",
-   "2026-11-28",
-   "Los amitos de Santa: Obra Teatral el 28 de Noviembre en el Jazz Zone de Miraflores",
-   "Compra el cupón en Cuponidad",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Un cuento de Navidad: Obra Teatral  19, 20 y 27 de Diciembre",
-   "Cuponidad",
-   "precio",
-   14.9,
-   0,
-   "",
-   "2026-12-27",
-   "Un cuento de Navidad: Obra Teatral  19, 20 y 27 de Diciembre Jazz Zone Miraflores",
-   "Compra el cupón en Cuponidad",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "D Mare Sushi",
-   "Cuponidad",
-   "precio",
-   19.9,
+   85.9,
    0,
    "",
    "",
-   "MAKIS: 10 cortes de makis + 1 porción de alitas + gaseosa personal",
+   "50 makis a elección + 12 alitas . Consumo en el local o recojo.",
    "Compra el cupón en Cuponidad",
    "Cuponidad",
    {
@@ -5947,14 +5956,14 @@
    }
   ],
   [
-   "D Mare Sushi",
+   "Mr. Sushi",
    "Cuponidad",
    "precio",
-   37.0,
+   29.9,
    0,
    "",
    "",
-   "MAKIS: 40 cortes de makis + 4 fish fingers, deliciosos sabores a elección",
+   "20 makis + 1 bebida de 300 ml. Sabores a elección para consumo o recojo",
    "Compra el cupón en Cuponidad",
    "Cuponidad",
    {
@@ -5963,14 +5972,14 @@
    }
   ],
   [
-   "D Mare Sushi",
+   "Dragon Rolls",
    "Cuponidad",
    "precio",
-   27.0,
+   9.9,
    0,
    "",
    "",
-   "MAKIS: 30 Cortes de Makis + Gaseosa de 500 ml, deliciosos sabores a elección",
+   "MAKIS: Tabla de 12 Makis + bebida personal. Sabores a elección",
    "Compra el cupón en Cuponidad",
    "Cuponidad",
    {
@@ -5979,14 +5988,30 @@
    }
   ],
   [
-   "D Mare Sushi",
+   "Dragon Rolls",
    "Cuponidad",
    "precio",
-   55.0,
+   39.9,
    0,
    "",
    "",
-   "MAKIS: 60 cortes de makis + 2 gaseosas de 500 ml ¡Deliciosos sabores a elección",
+   "60 Makis (5 Sabores a elección) Válido solo para Recojo",
+   "60 Makis (5 Sabores a elección) Válido solo para Recojo",
+   "Cuponidad",
+   {
+    "conf": "of",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Mr. Sushi",
+   "Cuponidad",
+   "precio",
+   39.9,
+   0,
+   "",
+   "",
+   "Para 2:  30 makis + 2 gaseosas. Sabores a elección (consumo o recojo)",
    "Compra el cupón en Cuponidad",
    "Cuponidad",
    {
@@ -5995,15 +6020,31 @@
    }
   ],
   [
-   "Examen Médico para Brevete de Auto o Moto: Licencia nuevo, r",
+   "Dragon Rolls",
+   "Cuponidad",
+   "precio",
+   32.9,
+   0,
+   "",
+   "",
+   "MAKIS: 36 Makis+ yakimeshi +  bebidas en Dragon Rolls - Santiago de Surco",
+   "Delivery",
+   "Cuponidad",
+   {
+    "conf": "of",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Examen médico para brevete COMAS para AUTO o MOTO",
    "Cuponidad",
    "precio",
    89.9,
-   110.0,
+   149.0,
    "",
    "",
-   "Examen Médico para Brevete de Auto o Moto: Licencia nuevo, revalidar, recategorizar",
-   "Examen Médico para Brevete de Auto o Moto: Licencia nuevo, revalidar, recategorizar",
+   "Examen Medico para brevete SAN JUAN DE MIRAFLORES para AUTO o MOTO",
+   "Compra el cupón en Cuponidad",
    "Cuponidad",
    {
     "conf": "of",
@@ -6011,15 +6052,15 @@
    }
   ],
   [
-   "Excelencia Pollos",
+   "Villa Chicken",
    "Cuponidad",
    "precio",
-   16.9,
-   78.9,
+   49.9,
+   114.9,
    "",
    "",
-   "1/4 de Pollo a la brasa + papas fritas + ensalada + cremas + gaseosa en local a elección para consumo en el local o recojo con Excelencia Po",
-   "Delivery",
+   "cercado de lima, independencia, jesus maria, la molina, lince, los olivos, magdalena del mar, miraflores, pueblo libre, san borja, san juan ",
+   "POLLO A LA LEÑA: 1 pollo + papas fritas + 1 lt. de bebida para CONSUMO EN SALON · Delivery",
    "Cuponidad",
    {
     "conf": "of",
@@ -6030,7 +6071,7 @@
    "El Salto del Fraile",
    "Cuponidad",
    "precio",
-   89.9,
+   99.0,
    199.0,
    "",
    "",
@@ -6043,7 +6084,7 @@
    }
   ],
   [
-   "Undercoating + lavado de chasis para auto o camioneta de 2 o",
+   "Lavado básico para autos y camionetas de 2 o 3 filas. Válido",
    "Cuponidad",
    "precio",
    29.0,
@@ -6059,14 +6100,14 @@
    }
   ],
   [
-   "Vacilandia Park: Full Day para niños, adultos o pack familia",
+   "La Fogata de Cieneguilla: Full Day de lunes a domingo para n",
    "Cuponidad",
    "precio",
-   16.9,
-   170.0,
+   19.9,
+   219.0,
    "",
    "",
-   "La Fogata de Cieneguilla: Full Day de lunes a domingo para niño o adulto + vale de consumo",
+   "Una noche para 2 adultos + 1 niño en día de semana o fin de semana en Rustica Hotel Pachacamac",
    "La Fogata de Cieneguilla: Full Day de lunes a domingo para niño o adulto + vale de consumo",
    "Cuponidad",
    {
@@ -6075,15 +6116,15 @@
    }
   ],
   [
-   "Mechas balayage o iluminación cepillado y más",
+   "Depilación brasilera completa para damas.",
    "Cuponidad",
    "precio",
-   14.9,
+   19.9,
    299.9,
    "",
    "",
-   "¡Adiós horquillas! Tratamiento Split Ender + mascarilla + trat. bruma y más.",
-   "bonet´s salon spa · salón spa gina",
+   "Lipoescultura sin cirugía en 6 visitas, incluye: hidrolipoclasia, ultracavitación y más.",
+   "Compra el cupón en Cuponidad",
    "Cuponidad",
    {
     "conf": "of",
@@ -7921,57 +7962,20 @@
    }
   ]
  ],
- "relampago": [
-  {
-   "f": "2026-11-27",
-   "t": "Mercado Libre",
-   "o": "#mercadolibre",
-   "p": 0,
-   "r": 0,
-   "n": "O F E R T A · ❗️ · ✔️ · Obtén 20 soles de descuento en zapatillas con el código · ZAPATILLASBF. · Para un mínimo de compra de 104 soles y aplica para · TODOS los usuarios · . Y si pagas con YAPE obtie",
-   "u": "https://t.me/concuponperu/19410"
-  },
-  {
-   "f": "2026-11-27",
-   "t": "Falabella",
-   "o": "#falabella",
-   "p": 1.0,
-   "r": 0,
-   "n": "O F E R T A · ❗️ · RXC_ANTH UVM ANTIPIGM FL T15ml a · sólo S/ 1.00 · ‼️ · Stock depende de cada tienda. Comenta donde encuentras stock · 🌐 · AQUÍ ESTÁ EL LINK · ! · 🔥 · Visto en · @concuponperu · ⚠️ ·",
-   "u": "https://t.me/concuponperu/19411"
-  },
-  {
-   "f": "2026-11-27",
-   "t": "Falabella",
-   "o": "#falabella",
-   "p": 799.0,
-   "r": 0,
-   "n": "O F E R T A · ❗️ · Juego De Sala De Terraza Parma 2-1-1 Cuerpos Con Mesa De Centro a · sólo S/ 799.00 · ‼️ · Stock depende de cada tienda. Comenta donde encuentras stock · 🌐 · AQUÍ ESTÁ EL LINK · ! · ",
-   "u": "https://t.me/concuponperu/19412"
-  },
-  {
-   "f": "2026-11-27",
-   "t": "Platanitos",
-   "o": "#platanitos",
-   "p": 0,
-   "r": 0,
-   "n": "O F E R T A · ❗️ · ✔️ · Hasta 50% de descuento en productos seleccionados Adidas y descuento adicional utilizando el cupón · AD40 · Más info: · ‼️ · Stock depende de cada tienda. El cupón aplica · par",
-   "u": "https://t.me/concuponperu/19413"
-  }
- ],
+ "relampago": [],
  "ver": {
-  "Plin Interbank": "2026-11-28",
-  "Tarjeta Caja Arequipa": "2026-11-28",
-  "Cuponatic": "2026-11-28",
-  "Cuponidad": "2026-11-28",
-  "Web/app de la marca": "2026-11-28",
-  "Tarjeta Cencosud": "2026-11-28"
+  "Plin Interbank": "2026-11-29",
+  "Tarjeta Caja Arequipa": "2026-11-29",
+  "Cuponatic": "2026-11-29",
+  "Cuponidad": "2026-11-29",
+  "Web/app de la marca": "2026-11-29",
+  "Tarjeta Cencosud": "2026-11-29"
  },
  "estado": {
   "interbank": {
    "ok": true,
    "filas": 212,
-   "leido": "2026-11-28T13:58",
+   "leido": "2026-11-29T14:20",
    "error": "",
    "historial": [
     212,
@@ -7983,29 +7987,29 @@
   },
   "telegram": {
    "ok": true,
-   "filas": 4,
-   "leido": "2026-11-28T13:58",
+   "filas": 0,
+   "leido": "2026-11-29T14:20",
    "error": "",
    "historial": [
-    8,
     7,
     3,
     0,
-    4
+    4,
+    0
    ]
   },
   "bbva": {
    "ok": false,
    "filas": 0,
    "leido": "",
-   "intento": "2026-11-28T13:58",
+   "intento": "2026-11-29T14:20",
    "error": "No se pudo descargar https://www.bbva.pe/content/dam/public-web/peru/documents/personas/catalogo-promociones/Catalogo-provincias.pdf: 403 Client Error: Forbidden for url: https://www.bbva.pe/content/dam/public-web/peru/documents/personas/catalogo-promociones/Catalogo-provincias.pdf",
    "historial": []
   },
   "caja_arequipa": {
    "ok": true,
    "filas": 9,
-   "leido": "2026-11-28T13:58",
+   "leido": "2026-11-29T14:20",
    "error": "",
    "historial": [
     9,
@@ -8017,34 +8021,34 @@
   },
   "cuponatic": {
    "ok": true,
-   "filas": 13,
-   "leido": "2026-11-28T13:58",
+   "filas": 16,
+   "leido": "2026-11-29T14:20",
    "error": "",
    "historial": [
-    17,
     12,
     15,
     13,
-    13
+    13,
+    16
    ]
   },
   "cuponidad": {
    "ok": true,
    "filas": 31,
-   "leido": "2026-11-28T13:58",
+   "leido": "2026-11-29T14:20",
    "error": "",
    "historial": [
-    30,
     37,
     29,
     28,
+    31,
     31
    ]
   },
   "papajohns": {
    "ok": true,
    "filas": 4,
-   "leido": "2026-11-28T13:58",
+   "leido": "2026-11-29T14:20",
    "error": "",
    "historial": [
     4,
@@ -8058,7 +8062,7 @@
    "ok": false,
    "filas": 2,
    "leido": "2026-10-23T12:35",
-   "intento": "2026-11-28T13:58",
+   "intento": "2026-11-29T14:20",
    "error": "solo 1 filas (mínimo 2)",
    "historial": [
     1,
@@ -8071,11 +8075,11 @@
   "cencosud": {
    "ok": true,
    "filas": 109,
-   "leido": "2026-11-28T13:58",
+   "leido": "2026-11-29T14:20",
    "error": "",
    "historial": [
     107,
-    107,
+    109,
     109,
     109,
     109
@@ -8085,7 +8089,7 @@
    "ok": false,
    "filas": 1,
    "leido": "2026-10-21T10:58",
-   "intento": "2026-11-28T13:58",
+   "intento": "2026-11-29T14:20",
    "error": "No se pudo descargar https://www.starperu.com/es/promociones/marca/diners_club: 403 Client Error: Forbidden for url: https://www.starperu.com/es/promociones/marca/diners_club",
    "historial": []
   }
