@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T14:21",
+ "actualizado": "2026-11-30T19:08",
  "filas": [
   [
    "Rappi",
@@ -5236,22 +5236,6 @@
    }
   ],
   [
-   "Fulana",
-   "Tarjeta Caja Arequipa",
-   "porcentaje",
-   20,
-   0,
-   "",
-   "",
-   "Entretenimiento",
-   "Pagando con tarjeta de débito VISA de Caja Arequipa",
-   "Tarjeta Caja Arequipa",
-   {
-    "conf": "of",
-    "ciudad": "AQP"
-   }
-  ],
-  [
    "logo-negro-espacio-200",
    "Tarjeta Caja Arequipa",
    "porcentaje",
@@ -5300,6 +5284,22 @@
    }
   ],
   [
+   "Fulana",
+   "Tarjeta Caja Arequipa",
+   "porcentaje",
+   20,
+   0,
+   "",
+   "",
+   "Entretenimiento",
+   "Pagando con tarjeta de débito VISA de Caja Arequipa",
+   "Tarjeta Caja Arequipa",
+   {
+    "conf": "of",
+    "ciudad": "AQP"
+   }
+  ],
+  [
    "Alfa",
    "Tarjeta Caja Arequipa",
    "porcentaje",
@@ -5324,6 +5324,22 @@
    "",
    "",
    "Entretenimiento",
+   "Pagando con tarjeta de débito VISA de Caja Arequipa",
+   "Tarjeta Caja Arequipa",
+   {
+    "conf": "of",
+    "ciudad": "AQP"
+   }
+  ],
+  [
+   "Barra 420",
+   "Tarjeta Caja Arequipa",
+   "porcentaje",
+   20,
+   0,
+   "",
+   "",
+   "Restaurantes",
    "Pagando con tarjeta de débito VISA de Caja Arequipa",
    "Tarjeta Caja Arequipa",
    {
@@ -5364,31 +5380,15 @@
    }
   ],
   [
-   "Barra 420",
-   "Tarjeta Caja Arequipa",
-   "porcentaje",
-   20,
+   "Barra Libre de Pastas de Lunes a Domingo - Surco y Barranco",
+   "Cuponatic",
+   "precio",
+   36.9,
    0,
    "",
    "",
-   "Restaurantes",
-   "Pagando con tarjeta de débito VISA de Caja Arequipa",
-   "Tarjeta Caja Arequipa",
-   {
-    "conf": "of",
-    "ciudad": "AQP"
-   }
-  ],
-  [
-   "Coney Park",
-   "Cuponatic",
-   "precio",
-   39.9,
-   60.0,
-   "",
-   "",
-   "3358 Vendidos",
-   "Compra el cupón en Cuponatic",
+   "¡Mejor precio!",
+   "Barra Libre de Pastas de Lunes a Domingo - Surco y Barranco",
    "Cuponatic",
    {
     "conf": "of",
@@ -5428,30 +5428,14 @@
    }
   ],
   [
-   "Set de 6 Ollas Professional Max XL  ¡Cocina a lo Grande!",
+   "Coney Park",
    "Cuponatic",
    "precio",
-   159.0,
-   270.0,
+   39.9,
+   60.0,
    "",
    "",
-   "1 Vendidos",
-   "Set de 6 Ollas Professional Max XL  ¡Cocina a lo Grande!",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Limpieza Facial Profunda con Extracción en Blunt Spa",
-   "Cuponatic",
-   "precio",
-   39.0,
-   119.0,
-   "",
-   "",
-   "Blunt Spa",
+   "3358 Vendidos",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
@@ -5460,30 +5444,14 @@
    }
   ],
   [
-   "Ronda Chozera para 02: 1 Cebiche + Arroz con mariscos y Más",
+   "El Salto del Fraile",
    "Cuponatic",
    "precio",
    19.9,
-   85.0,
+   66.0,
    "",
    "",
-   "La Choza Naútica Breña",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
-  [
    "3D/2N para 2 Vichayito-Habitación Vista a Piscina + Desayuno",
-   "Cuponatic",
-   "precio",
-   179.0,
-   500.0,
-   "",
-   "",
-   "El Refugio de Vichayito",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
@@ -5499,7 +5467,7 @@
    40.0,
    "",
    "",
-   "2525 Vendidos",
+   "2532 Vendidos",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
@@ -5508,14 +5476,14 @@
    }
   ],
   [
-   "Isushi",
+   "Salta 60, 90, 120 Minutos o Full Day de L - D en 3 Locales",
    "Cuponatic",
    "precio",
-   54.9,
-   66.0,
+   21.9,
+   26.0,
    "",
    "",
-   "Barra de Libre de Makis + Alitas + Bebida Ilimitada",
+   "Flying Squirrel",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
@@ -5524,14 +5492,14 @@
    }
   ],
   [
-   "2x1 Day Spa + Facial en Relax Vital Wellness",
+   "Masaje Relajante o Descontracturante + Reflexología",
    "Cuponatic",
-   "2x1",
-   0,
-   0,
+   "precio",
+   39.0,
+   130.0,
    "",
    "",
-   "Relax Vital Wellness",
+   "Inspira Thai Spa",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
@@ -5572,14 +5540,14 @@
    }
   ],
   [
-   "Manicure con Efecto Aurora + Vino y Collarín Relax",
+   "Noche para 2 hasta 9 Personas + Desayuno en Oxapampa",
    "Cuponatic",
    "precio",
-   29.9,
-   129.0,
+   169.0,
+   250.0,
    "",
    "",
-   "Wine Spa Centro",
+   "Cabañas El Pinar de Oxapampa",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
@@ -5588,14 +5556,14 @@
    }
   ],
   [
-   "Licencia Permanente de Microsoft Office Professional 2021",
+   "Tour Baquíjano Nocturno: Individual o Dúo ¡No Vayas Solo!",
    "Cuponatic",
    "precio",
-   49.9,
-   100.0,
+   35.0,
+   76.9,
    "",
    "",
-   "A&G Technology",
+   "Tour Nocturno Baquijano",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
@@ -5652,15 +5620,15 @@
    }
   ],
   [
-   "Coney Park",
+   "Perulandia Full Day + Piscinas + S/. 35 de Vale de Consumo  ",
    "Cuponidad",
    "precio",
-   59.9,
-   150.0,
+   35.0,
+   69.9,
    "",
    "",
-   "Coney Park: Paga 59.90 soles y juega por 150. Lunes a Domingo ¡Cupón movil!",
-   "Coney Park: Paga 59.90 soles y juega por 150. Lunes a Domingo ¡Cupón movil!",
+   "ENTRETENIMIENTO",
+   "S/59.90 por Full day en Perulandia: entrada + vale de consumo de 35  soles + Perusaurus de lunes a domingo y feriados",
    "Cuponidad",
    {
     "conf": "of",
@@ -5668,30 +5636,14 @@
    }
   ],
   [
-   "Buffet Almuerzo o Cena: Comida criolla, marina e internacion",
+   "Rally Kart: 10, 16 ó 30 vueltas en sus locales de Jockey Pla",
    "Cuponidad",
    "precio",
-   54.9,
-   92.0,
+   14.9,
+   50.0,
    "",
    "",
-   "Buffet Almuerzo o Cena: Comida criolla, marina e internacional",
-   "Compra el cupón en Cuponidad",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "La Bistecca",
-   "Cuponidad",
-   "precio",
-   85.9,
-   97.9,
-   "",
-   "",
-   "Buffet Almuerzo o Cena + Postres + Bebida. Aplica en sus 6 locales.",
+   "Rally Kart: 10, 16 ó 30 vueltas en sus locales de Jockey Plaza, Open Plaza La Marina,   Bellavista, Mall Plaza Comas",
    "Compra el cupón en Cuponidad",
    "Cuponidad",
    {
@@ -5716,6 +5668,38 @@
    }
   ],
   [
+   "Coney Park",
+   "Cuponidad",
+   "precio",
+   28.9,
+   69.0,
+   "",
+   "",
+   "Coney Park - Coney Active: Juega por 1 hora. Lima y Provincias. Cupón movil",
+   "Compra el cupón en Cuponidad",
+   "Cuponidad",
+   {
+    "conf": "of",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Buffet Almuerzo o Cena: Comida criolla, marina e internacion",
+   "Cuponidad",
+   "precio",
+   54.9,
+   92.0,
+   "",
+   "",
+   "Buffet Almuerzo o Cena: Comida criolla, marina e internacional",
+   "Compra el cupón en Cuponidad",
+   "Cuponidad",
+   {
+    "conf": "of",
+    "ciudad": "Lima"
+   }
+  ],
+  [
    "Sesión de 6 minutos en el Circuito Explanada Olguín Jockey P",
    "Cuponidad",
    "precio",
@@ -5732,15 +5716,15 @@
    }
   ],
   [
-   "Rally Kart: 10, 16 ó 30 vueltas en sus locales de Jockey Pla",
+   "Cineplanet",
    "Cuponidad",
    "precio",
-   14.9,
-   50.0,
+   47.9,
+   104.0,
    "",
    "",
-   "Rally Kart: 10, 16 ó 30 vueltas en sus locales de Jockey Plaza, Open Plaza La Marina,   Bellavista, Mall Plaza Comas",
-   "Compra el cupón en Cuponidad",
+   "Cineplanet: 2 Entradas 2D + 2 Bebidas Grandes + Pop corn gigante. Lunes a Domingo",
+   "Cineplanet: 2 Entradas 2D + 2 Bebidas Grandes + Pop corn gigante. Lunes a Domingo · Cineplanet: S/ 47.90 por 2 entradas 2D + Pop corn gigante  + 2 bebidas grandes. Válido a nivel n",
    "Cuponidad",
    {
     "conf": "of",
@@ -5748,30 +5732,14 @@
    }
   ],
   [
-   "Perulandia Full Day + Piscinas + S/. 35 de Vale de Consumo  ",
+   "La Bistecca",
    "Cuponidad",
    "precio",
-   35.0,
-   69.9,
+   85.9,
+   97.9,
    "",
    "",
-   "ENTRETENIMIENTO",
-   "S/59.90 por Full day en Perulandia: entrada + vale de consumo de 35  soles + Perusaurus de lunes a domingo y feriados",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Buffet Tea Time Navideño &quot;Sunset &amp; Magic&quot; en P",
-   "Cuponidad",
-   "precio",
-   83.9,
-   90.0,
-   "",
-   "",
-   "Buffet Tea Time Navideño &quot;Sunset &amp; Magic&quot; en Piso 21 , Miraflores",
+   "Buffet Almuerzo o Cena + Postres + Bebida. Aplica en sus 6 locales.",
    "Compra el cupón en Cuponidad",
    "Cuponidad",
    {
@@ -5788,7 +5756,7 @@
    "",
    "",
    "breña, cercado de lima, comas, independencia, jesus maria, la molina, la victoria, lince, los olivos, miraflores, san borja, san isidro, san",
-   "Cineplanet: 2 Entradas 2D + 2 Bebidas Grandes + Pop corn gigante. Lunes a Domingo · Cinemark: Entrada 2D - opción a combo (Validación ONLINE o mostrando tu celular)",
+   "Cineplanet: 2 Entradas 2D + 2 Bebidas Grandes + Pop corn gigante. Lunes a Domingo · Cinemark: 2 Entradas + 2 gaseosas + cancha grande o mediana según elijas (validación ONLINE o fí",
    "Cuponidad",
    {
     "conf": "of",
@@ -5815,12 +5783,12 @@
    "La Bistecca",
    "Cuponidad",
    "precio",
-   37.9,
+   43.9,
    89.9,
    "",
    "",
-   "jesus maria, san borja, san isidro, san martin de porres, san miguel, santiago de surco",
-   "Buffet Almuerzo Criollo en 4 Sedes de Lunes a Domingo",
+   "Buffet Almuerzo Criollo Marino: Casa Andina Premium Golf Los Incas en el restaurante Alma Bar",
+   "Compra el cupón en Cuponidad",
    "Cuponidad",
    {
     "conf": "of",
@@ -5828,14 +5796,14 @@
    }
   ],
   [
-   "Rancho Aventura Park: Pulsera para juegos con opción a Pisci",
+   "Rancho Aventura Park: Pulsera para juegos . Pachacamac",
    "Cuponidad",
    "precio",
    19.9,
    70.9,
    "",
    "",
-   "Vacilandia Park: Full Day para niños, adultos o pack familiar, incluye alimentación.",
+   "Toboganes de Santa Ana: Ingreso con opción a almuerzo. Lunes a Domingo. Chosica",
    "Toboganes de Santa Ana: Ingreso con opción a almuerzo. Lunes a Domingo. Chosica",
    "Cuponidad",
    {
@@ -5844,15 +5812,15 @@
    }
   ],
   [
-   "Infinity Park Arequipa: entrada para niño o adulto al parque",
+   "Small Place Miraflores: 01 Hora Niño + Adulto. Cupón movil.",
    "Cuponidad",
    "precio",
-   17.9,
-   69.9,
+   12.9,
+   35.9,
    "",
    "",
    "JUMP SPOT KIDS: Full Diversión por 30 o 60 minutos Jockey Plaza, Mall Plaza Comas, Mall Plaza Arequipa",
-   "Mr. Joy : Juega por 150 minutos (2:30 hrs). Válido en sus 3 locales. Lunes a Domingo. · 120 minutos de Juegos en Futbol Fest X 2026 en Megaplaza de lunes a domingo y feriados",
+   "120 minutos de Juegos en Futbol Fest X 2026 en Megaplaza de lunes a domingo y feriados",
    "Cuponidad",
    {
     "conf": "of",
@@ -5860,15 +5828,15 @@
    }
   ],
   [
-   "Flying Squirrel:  Full Day, 60 o 120 minutos según elijas en",
+   "Infinity Park Arequipa: entrada para niño o adulto al parque",
    "Cuponidad",
    "precio",
-   21.9,
-   44.9,
+   19.9,
+   28.9,
    "",
    "",
    "Fun Jungle: Full Day o 60 minutos según elijas en los Inflables en El Defby  y Parque de la Amistad",
-   "Yakupark Paracas: 45 o 90 minutos de Diversión según elijas. Lunes a Domingo",
+   "120 minutos de Juegos en Futbol Fest X 2026 en Megaplaza de lunes a domingo y feriados",
    "Cuponidad",
    {
     "conf": "of",
@@ -5876,15 +5844,15 @@
    }
   ],
   [
-   "RF Karting La Victoria: Sesiones para niños o adultos según ",
+   "Kartódromo RF Karting de Asia: Entrada para niños o adultos ",
    "Cuponidad",
    "precio",
    14.9,
-   22.9,
+   39.9,
    "",
    "",
    "Rally Kart: 10, 16 ó 30 vueltas en sus locales de Jockey Plaza, Open Plaza La Marina,   Bellavista, Mall Plaza Comas",
-   "Fórmula Kart:  Sesiones para niños y adultos. Lunes a domingo · Rally Kart:  5, 8 o 15 vueltas según elijas. Válido en sus 5 locales",
+   "Compra el cupón en Cuponidad",
    "Cuponidad",
    {
     "conf": "of",
@@ -5892,15 +5860,15 @@
    }
   ],
   [
-   "Kasamama",
+   "Buffet Criollo - Marino: Casa Andina Premium Miraflores en R",
    "Cuponidad",
    "precio",
-   29.9,
-   76.9,
+   26.9,
+   74.9,
    "",
    "",
-   "Buffet Almuerzo:  Criollo, carnes, postres y más en todas las sedes",
-   "Buffet Almuerzo Criollo en 4 Sedes de Lunes a Domingo",
+   "Barra Libre Comida Mexicana, Pizzas, Makis, Hamburguesas + bebida ilimitada. 4 restaurantes",
+   "Buffet Almuerzo: Entradas + Ensaladas + Fondos + Postres de Lunes a Domingo",
    "Cuponidad",
    {
     "conf": "of",
@@ -5924,7 +5892,7 @@
    }
   ],
   [
-   "La Navidad Mágica de Blanca Nieves: Obra Teatral  28, 29 de ",
+   "Extraña Pareja:  06 de Diciembre  en el teatro Jazz Zone - M",
    "Cuponidad",
    "precio",
    14.9,
@@ -5940,14 +5908,14 @@
    }
   ],
   [
-   "Mr. Sushi",
+   "D Mare Sushi",
    "Cuponidad",
    "precio",
-   85.9,
+   19.9,
    0,
    "",
    "",
-   "50 makis a elección + 12 alitas . Consumo en el local o recojo.",
+   "MAKIS: 10 cortes de makis + 1 porción de alitas + gaseosa personal",
    "Compra el cupón en Cuponidad",
    "Cuponidad",
    {
@@ -5956,14 +5924,14 @@
    }
   ],
   [
-   "Mr. Sushi",
+   "D Mare Sushi",
    "Cuponidad",
    "precio",
-   29.9,
+   55.0,
    0,
    "",
    "",
-   "20 makis + 1 bebida de 300 ml. Sabores a elección para consumo o recojo",
+   "MAKIS: 60 cortes de makis + 2 gaseosas de 500 ml ¡Deliciosos sabores a elección",
    "Compra el cupón en Cuponidad",
    "Cuponidad",
    {
@@ -5972,14 +5940,14 @@
    }
   ],
   [
-   "Dragon Rolls",
+   "D Mare Sushi",
    "Cuponidad",
    "precio",
-   9.9,
+   37.0,
    0,
    "",
    "",
-   "MAKIS: Tabla de 12 Makis + bebida personal. Sabores a elección",
+   "MAKIS: 40 cortes de makis + 4 fish fingers, deliciosos sabores a elección",
    "Compra el cupón en Cuponidad",
    "Cuponidad",
    {
@@ -5988,30 +5956,14 @@
    }
   ],
   [
-   "Dragon Rolls",
+   "D Mare Sushi",
    "Cuponidad",
    "precio",
-   39.9,
+   27.0,
    0,
    "",
    "",
-   "60 Makis (5 Sabores a elección) Válido solo para Recojo",
-   "60 Makis (5 Sabores a elección) Válido solo para Recojo",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Mr. Sushi",
-   "Cuponidad",
-   "precio",
-   39.9,
-   0,
-   "",
-   "",
-   "Para 2:  30 makis + 2 gaseosas. Sabores a elección (consumo o recojo)",
+   "MAKIS: 30 Cortes de Makis + Gaseosa de 500 ml, deliciosos sabores a elección",
    "Compra el cupón en Cuponidad",
    "Cuponidad",
    {
@@ -6020,15 +5972,15 @@
    }
   ],
   [
-   "Dragon Rolls",
+   "Examen Medico para brevete SAN JUAN DE MIRAFLORES para AUTO ",
    "Cuponidad",
    "precio",
-   32.9,
-   0,
+   99.0,
+   120.0,
    "",
    "",
-   "MAKIS: 36 Makis+ yakimeshi +  bebidas en Dragon Rolls - Santiago de Surco",
-   "Delivery",
+   "Examen Médico para Brevete de Auto o Moto: Licencia nuevo, revalidar, recategorizar",
+   "Examen Médico para Brevete de Auto o Moto: Licencia nuevo, revalidar, recategorizar",
    "Cuponidad",
    {
     "conf": "of",
@@ -6036,31 +5988,15 @@
    }
   ],
   [
-   "Examen médico para brevete COMAS para AUTO o MOTO",
-   "Cuponidad",
-   "precio",
-   89.9,
-   149.0,
-   "",
-   "",
-   "Examen Medico para brevete SAN JUAN DE MIRAFLORES para AUTO o MOTO",
-   "Compra el cupón en Cuponidad",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Villa Chicken",
+   "Do Santos",
    "Cuponidad",
    "precio",
    49.9,
    114.9,
    "",
    "",
-   "cercado de lima, independencia, jesus maria, la molina, lince, los olivos, magdalena del mar, miraflores, pueblo libre, san borja, san juan ",
-   "POLLO A LA LEÑA: 1 pollo + papas fritas + 1 lt. de bebida para CONSUMO EN SALON · Delivery",
+   "Parilla para 2: Churrasco, Chuleta, Pollo a la leña, Mollejas, Anticucho, Chorizo, Botella de vino y más",
+   "POLLO A LA BRASA: 1 Pollo  a la brasa entero + papas fritas + ensalada (SOLO RECOJO) · Pollo a la brasa + papas fritas + ensalada + gaseosa para CONSUMO o  RECOJO.  Lunes a Domingo",
    "Cuponidad",
    {
     "conf": "of",
@@ -6075,7 +6011,7 @@
    199.0,
    "",
    "",
-   "Parrilla para 2:  Baby beef, pollo, chorizo, anticucho, etc frente al mar",
+   "Parilla para 2: Churrasco, Chuleta, Pollo a la leña, Mollejas, Anticucho, Chorizo, Botella de vino y más",
    "Compra el cupón en Cuponidad",
    "Cuponidad",
    {
@@ -6084,15 +6020,15 @@
    }
   ],
   [
-   "Lavado básico para autos y camionetas de 2 o 3 filas. Válido",
+   "Lavado de salón profesional: Lavado de asientos, techo, carr",
    "Cuponidad",
    "precio",
-   29.0,
-   128.0,
+   149.0,
+   0,
    "",
    "",
-   "Lavado Deluxe para auto o camioneta de 2 filas de asientos en Gabriel Carwash de Cercado",
-   "Lavado básico para autos y camionetas de 2 o 3 filas. Válido en 4 locales",
+   "Lavado de salón profesional: Lavado de asientos, techo, carrocería y más",
+   "Lavado de salón profesional: Lavado de asientos, techo, carrocería y más",
    "Cuponidad",
    {
     "conf": "of",
@@ -6100,15 +6036,47 @@
    }
   ],
   [
-   "La Fogata de Cieneguilla: Full Day de lunes a domingo para n",
+   "Pulido de faros para auto o camioneta",
+   "Cuponidad",
+   "precio",
+   59.9,
+   0,
+   "",
+   "",
+   "los negocios carwash",
+   "Compra el cupón en Cuponidad",
+   "Cuponidad",
+   {
+    "conf": "of",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Lavado VIP pata auto o camioneta + Lavado de motor + Encerad",
+   "Cuponidad",
+   "precio",
+   39.9,
+   0,
+   "",
+   "",
+   "Lavado VIP pata auto o camioneta + Lavado de motor + Encerado",
+   "Compra el cupón en Cuponidad",
+   "Cuponidad",
+   {
+    "conf": "of",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Suite o Suite temática + hidromasaje + espumante o vino + de",
    "Cuponidad",
    "precio",
    19.9,
    219.0,
    "",
    "",
-   "Una noche para 2 adultos + 1 niño en día de semana o fin de semana en Rustica Hotel Pachacamac",
-   "La Fogata de Cieneguilla: Full Day de lunes a domingo para niño o adulto + vale de consumo",
+   "1 Noche en habitación matrimonial + desayuno buffet con opción a jacuzzi en Hotel Limaq",
+   "Compra el cupón en Cuponidad",
    "Cuponidad",
    {
     "conf": "of",
@@ -6124,7 +6092,7 @@
    "",
    "",
    "Lipoescultura sin cirugía en 6 visitas, incluye: hidrolipoclasia, ultracavitación y más.",
-   "Compra el cupón en Cuponidad",
+   "bonet´s salon spa · salón spa gina",
    "Cuponidad",
    {
     "conf": "of",
@@ -6135,11 +6103,11 @@
    "Papa Johns",
    "Web/app de la marca",
    "precio",
-   3.0,
-   113.7,
+   6.0,
+   55.8,
    "",
    "",
-   "2 Grandes Clasicas Seleccionada (Pepperoni, Mozzarella y Vegetariana) + 3 Palitos a la parmesana + Gaseosa 1L",
+   "1 pizza grande clásica mas gaseosa de 1LT con 3 rolls de pepperoni",
    "Promo de la web y app de Papa Johns",
    "Web/app de la marca",
    {
@@ -6151,7 +6119,7 @@
    "Papa Johns",
    "Web/app de la marca",
    "precio",
-   75.9,
+   79.9,
    183.6,
    "",
    "",
@@ -6260,93 +6228,6 @@
    }
   ],
   [
-   "Wong",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   60,
-   0,
-   "",
-   "",
-   "en Deco Navidad KREA",
-   "Pide el descuento en caja con tu Tarjeta Cencosud",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Wong",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   10,
-   0,
-   "",
-   "",
-   "En Panetones Donofrio seleccionados",
-   "Pide el descuento en caja con tu Tarjeta Cencosud",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Wong",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   10,
-   0,
-   "",
-   "",
-   "Máx 3 promociones por semana. No válido para leches maternizadas.",
-   "Miércoles · Máx 3 promociones por semana. No válido para leches maternizadas.",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of",
-    "max": 3,
-    "dias": [
-     3
-    ]
-   }
-  ],
-  [
-   "Wong",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   10,
-   0,
-   "",
-   "",
-   "Máx 3 promociones por semana. Incluye salsas congeladas.",
-   "Martes · Máx 3 promociones por semana. Incluye salsas congeladas.",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of",
-    "max": 3,
-    "dias": [
-     2
-    ]
-   }
-  ],
-  [
-   "Wong",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   10,
-   0,
-   "",
-   "",
-   "Máx 3 und/kg/packs por semana. No válido para concesionarios.",
-   "Lunes · Máx 3 und/kg/packs por semana. No válido para concesionarios.",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of",
-    "max": 3,
-    "dias": [
-     1
-    ]
-   }
-  ],
-  [
    "La Cabrera",
    "Tarjeta Cencosud",
    "porcentaje",
@@ -6419,26 +6300,6 @@
    "Tarjeta Cencosud",
    {
     "conf": "of"
-   }
-  ],
-  [
-   "Wong",
-   "Tarjeta Cencosud",
-   "monto",
-   60.0,
-   0,
-   "",
-   "",
-   "Sábados y Domingos",
-   "Sábados y Domingos · En vinos, espumantes, licores y destilados por compras desde S/199.9 en toda la tienda. No aplica a cervezas. Máximo S/60 de descuento por semana.",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of",
-    "dias": [
-     0,
-     6
-    ],
-    "min": 199.9
    }
   ],
   [
@@ -6523,36 +6384,6 @@
    }
   ],
   [
-   "Rutina Café",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   50,
-   0,
-   "",
-   "",
-   "En la carta. Válido de lunes a domingo.",
-   "En la carta. Válido de lunes a domingo.",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Kion Peruvian Chinese",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   50,
-   0,
-   "",
-   "",
-   "En la carta. Válido de lunes a domingo.",
-   "En la carta. Válido de lunes a domingo.",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of"
-   }
-  ],
-  [
    "Terminal Pesquero",
    "Tarjeta Cencosud",
    "porcentaje",
@@ -6592,144 +6423,6 @@
    "",
    "Válido en todos los parques Happyland a nivel nacional.",
    "Válido en todos los parques Happyland a nivel nacional.",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Metro",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   10,
-   0,
-   "",
-   "",
-   "Metro Almácen",
-   "Domingo 10% de dscto adicional",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of",
-    "dias": [
-     0
-    ]
-   }
-  ],
-  [
-   "Metro",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   10,
-   0,
-   "",
-   "",
-   "En alimentos para mascotas",
-   "Sábado 10% de dscto adicional",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of",
-    "dias": [
-     6
-    ]
-   }
-  ],
-  [
-   "Metro",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   10,
-   0,
-   "",
-   "",
-   "En aguas y gaseosas",
-   "Viernes 10% de dscto adicional",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of",
-    "dias": [
-     5
-    ]
-   }
-  ],
-  [
-   "Metro",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   5,
-   0,
-   "",
-   "",
-   "Metro Almácen",
-   "Pide el descuento en caja con tu Tarjeta Cencosud",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Metro",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   5,
-   0,
-   "",
-   "",
-   "No válido para leches maternizadas",
-   "Miércoles 5% de dscto adicional en leches · No válido para leches maternizadas",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of",
-    "dias": [
-     3
-    ]
-   }
-  ],
-  [
-   "Metro",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   10,
-   0,
-   "",
-   "",
-   "En abarrotes de nuestras marcas propias",
-   "Martes 10% de dscto adicional",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of",
-    "dias": [
-     2
-    ]
-   }
-  ],
-  [
-   "Metro",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   10,
-   0,
-   "",
-   "",
-   "En aceites comestibles",
-   "Lunes 10% de dscto adicional",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of",
-    "dias": [
-     1
-    ]
-   }
-  ],
-  [
-   "Baliq",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   10,
-   0,
-   "",
-   "",
-   "En joyas de oro 18K.",
-   "Pide el descuento en caja con tu Tarjeta Cencosud",
    "Tarjeta Cencosud",
    {
     "conf": "of"
@@ -6796,21 +6489,6 @@
    }
   ],
   [
-   "La Piccolina",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   45,
-   0,
-   "",
-   "",
-   "En platos de la carta principal. Válido de lunes a domingo.",
-   "En platos de la carta principal. Válido de lunes a domingo.",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of"
-   }
-  ],
-  [
    "Mikaela",
    "Tarjeta Cencosud",
    "porcentaje",
@@ -6871,39 +6549,6 @@
    }
   ],
   [
-   "PedidosYa",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   15,
-   0,
-   "",
-   "",
-   "Todos los lunes en supermercados",
-   "Todos los lunes en supermercados",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of",
-    "dias": [
-     1
-    ]
-   }
-  ],
-  [
-   "Wong",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   25,
-   0,
-   "",
-   "",
-   "En Wong Bistró pagando con Tarjeta Cencosud",
-   "Pide el descuento en caja con tu Tarjeta Cencosud",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of"
-   }
-  ],
-  [
    "Sorprende Lima",
    "Tarjeta Cencosud",
    "porcentaje",
@@ -6931,70 +6576,6 @@
    "Tarjeta Cencosud",
    {
     "conf": "of"
-   }
-  ],
-  [
-   "Burger King",
-   "Tarjeta Cencosud",
-   "precio",
-   22.9,
-   0,
-   "",
-   "",
-   "2 whopper Jr, 2 papas regulares, 2 gaseosas regulares y 4 Nuggets",
-   "Pide el descuento en caja con tu Tarjeta Cencosud",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Wanta",
-   "Tarjeta Cencosud",
-   "precio",
-   19.9,
-   0,
-   "",
-   "",
-   "Combo personal: 1 Mostro (Casero o Apanado)",
-   "Pide el descuento en caja con tu Tarjeta Cencosud",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Wanta",
-   "Tarjeta Cencosud",
-   "precio",
-   38.9,
-   0,
-   "",
-   "",
-   "Combo para dos: 2 Mostro (Casero o Apanado)",
-   "Pide el descuento en caja con tu Tarjeta Cencosud",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Wong",
-   "Tarjeta Cencosud",
-   "monto",
-   100.0,
-   0,
-   "",
-   "",
-   "Te devolvemos",
-   "Todos los martes por compras desde S/500 en Wong con Tarjeta Cencosud.",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of",
-    "dias": [
-     2
-    ],
-    "min": 500.0
    }
   ],
   [
@@ -7073,177 +6654,6 @@
    }
   ],
   [
-   "Burger King",
-   "Tarjeta Cencosud",
-   "precio",
-   15.9,
-   0,
-   "",
-   "",
-   "1 Whopper Cheese Jr, 1 Papa Jr y 4 Nuggets",
-   "Pide el descuento en caja con tu Tarjeta Cencosud",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "KFC",
-   "Tarjeta Cencosud",
-   "precio",
-   12.9,
-   0,
-   "",
-   "",
-   "2 Piezas de pollo + 2 Nuggets + 1 Papa regular + 1 Ensalada o puré regular",
-   "Pide el descuento en caja con tu Tarjeta Cencosud",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "PedidosYa",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   15,
-   0,
-   "",
-   "",
-   "Todos los jueves en restaurantes",
-   "Todos los jueves en restaurantes",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of",
-    "dias": [
-     4
-    ]
-   }
-  ],
-  [
-   "Primax",
-   "Tarjeta Cencosud",
-   "monto",
-   1.5,
-   0,
-   "",
-   "",
-   "Por galón I Regístrate en la web:",
-   "Primax · https://convenios.primax.com",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Metro",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   10,
-   0,
-   "",
-   "",
-   "En fideos, salsas y aderezos con tu Tarjeta Cencosud",
-   "Jueves",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of",
-    "dias": [
-     4
-    ]
-   }
-  ],
-  [
-   "Metro",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   10,
-   0,
-   "",
-   "",
-   "En frutas con tu Tarjeta Cencosud",
-   "Miércoles",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of",
-    "dias": [
-     3
-    ]
-   }
-  ],
-  [
-   "Metro",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   10,
-   0,
-   "",
-   "",
-   "En aceites comestibles con tu Tarjeta Cencosud",
-   "Martes",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of",
-    "dias": [
-     2
-    ]
-   }
-  ],
-  [
-   "Metro",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   10,
-   0,
-   "",
-   "",
-   "En verduras con tu Tarjeta Cencosud",
-   "Lunes",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of",
-    "dias": [
-     1
-    ]
-   }
-  ],
-  [
-   "Wong",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   10,
-   0,
-   "",
-   "",
-   "En salchichas y chorizos con tu Tarjeta Cencosud",
-   "Viernes",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of",
-    "dias": [
-     5
-    ]
-   }
-  ],
-  [
-   "Wong",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   20,
-   0,
-   "",
-   "",
-   "En cortes de carnes de res con tu Tarjeta Cencosud",
-   "Jueves",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of",
-    "dias": [
-     4
-    ]
-   }
-  ],
-  [
    "Otto Grill",
    "Tarjeta Cencosud",
    "precio",
@@ -7267,21 +6677,6 @@
    "",
    "",
    "En la carta.",
-   "Pide el descuento en caja con tu Tarjeta Cencosud",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "KFC",
-   "Tarjeta Cencosud",
-   "precio",
-   62.9,
-   0,
-   "",
-   "",
-   "10 piezas de pollo y 1 complemento familiar",
    "Pide el descuento en caja con tu Tarjeta Cencosud",
    "Tarjeta Cencosud",
    {
@@ -7327,36 +6722,6 @@
    "",
    "",
    "En la carta.",
-   "Pide el descuento en caja con tu Tarjeta Cencosud",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Pizza Hut",
-   "Tarjeta Cencosud",
-   "precio",
-   10.9,
-   0,
-   "",
-   "",
-   "1 pizza mediana (americana o pepperoni) + 1 gaseosa regular.",
-   "Pide el descuento en caja con tu Tarjeta Cencosud",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Pizza Hut",
-   "Tarjeta Cencosud",
-   "precio",
-   29.9,
-   0,
-   "",
-   "",
-   "1 Pizza Grande (Americana, Pepperoni, Hawaina), 4 panes al ajo",
    "Pide el descuento en caja con tu Tarjeta Cencosud",
    "Tarjeta Cencosud",
    {
@@ -7469,21 +6834,6 @@
    }
   ],
   [
-   "Granja Azul",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   50,
-   0,
-   "",
-   "",
-   "En la carta. Válido de lunes a domingo.",
-   "En la carta. Válido de lunes a domingo.",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of"
-   }
-  ],
-  [
    "Villa Chicken",
    "Tarjeta Cencosud",
    "precio",
@@ -7508,21 +6858,6 @@
    "",
    "1/4 pollo a la leña + papas fritas regulares + 1 vaso de chicha a S/24.90",
    "Pide el descuento en caja con tu Tarjeta Cencosud",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Baco & Vaca",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   50,
-   0,
-   "",
-   "",
-   "En la carta. Válido de lunes a domingo.",
-   "En la carta. Válido de lunes a domingo.",
    "Tarjeta Cencosud",
    {
     "conf": "of"
@@ -7634,21 +6969,6 @@
    }
   ],
   [
-   "Bubba",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   20,
-   0,
-   "",
-   "",
-   "En tiendas físicas.",
-   "Pide el descuento en caja con tu Tarjeta Cencosud",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of"
-   }
-  ],
-  [
    "Bata",
    "Tarjeta Cencosud",
    "porcentaje",
@@ -7676,37 +6996,6 @@
    "Tarjeta Cencosud",
    {
     "conf": "of"
-   }
-  ],
-  [
-   "Mercado Libre",
-   "Tarjeta Cencosud",
-   "monto",
-   80.0,
-   0,
-   "",
-   "",
-   "En GTA VI en Mercado Libre",
-   "Pide el descuento en caja con tu Tarjeta Cencosud",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Mercado Libre",
-   "Tarjeta Cencosud",
-   "monto",
-   100.0,
-   0,
-   "",
-   "",
-   "www.mercadolibre.com.pe",
-   "Pide el descuento en caja con tu Tarjeta Cencosud",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of",
-    "min": 1299.0
    }
   ],
   [
@@ -7748,21 +7037,6 @@
    "",
    "",
    "En la tienda online. Código: BTSCENCOSUD.",
-   "Pide el descuento en caja con tu Tarjeta Cencosud",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Topitop",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   20,
-   0,
-   "",
-   "",
-   "desct. Adicional.",
    "Pide el descuento en caja con tu Tarjeta Cencosud",
    "Tarjeta Cencosud",
    {
@@ -7823,36 +7097,6 @@
    "",
    "",
    "En peluquería y spa.",
-   "Pide el descuento en caja con tu Tarjeta Cencosud",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Boticas y Salud",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   30,
-   0,
-   "",
-   "",
-   "En la web.",
-   "Pide el descuento en caja con tu Tarjeta Cencosud",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Boticas y Salud",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   30,
-   0,
-   "",
-   "",
-   "En las tiendas físicas y call center.",
    "Pide el descuento en caja con tu Tarjeta Cencosud",
    "Tarjeta Cencosud",
    {
@@ -7931,21 +7175,6 @@
    }
   ],
   [
-   "Cabify",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   40,
-   0,
-   "",
-   "",
-   "OFF en Cabify todos los dias l Código: CENCO1126",
-   "Pide el descuento en caja con tu Tarjeta Cencosud",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of"
-   }
-  ],
-  [
    "Star Perú",
    "Diners Club",
    "porcentaje",
@@ -7962,20 +7191,57 @@
    }
   ]
  ],
- "relampago": [],
+ "relampago": [
+  {
+   "f": "2026-11-30",
+   "t": "Tambo",
+   "o": "Promoción disponible en TIENDA",
+   "p": 0,
+   "r": 0,
+   "n": "O F E R T A · ❗️ · #tambo · ✔️ · Más info: · ‼️ · No requiere cupón, solo en base al stock de cada local. Máximo 3 promos por cliente · 🌐 · Locales, web y app TAMBO · 🔥 · Visto en · @concuponperu · ⚠️",
+   "u": "https://t.me/concuponperu/19414"
+  },
+  {
+   "f": "2026-11-30",
+   "t": "Falabella",
+   "o": "#falabella",
+   "p": 499.0,
+   "r": 0,
+   "n": "O F E R T A · ❗️ · ✔️ · Amazon Kindle Paperwhite 16gb Raspbe a · sólo S/ 499.00 · ‼️ · Stock depende de cada tienda. Comenta donde encuentras stock · 🌐 · AQUÍ ESTÁ EL LINK · ! · 🔥 · Visto en · @concup",
+   "u": "https://t.me/concuponperu/19415"
+  },
+  {
+   "f": "2026-11-30",
+   "t": "Ripley",
+   "o": "CELULAR MOTOROLA G04S 128GB 4GB RAM 16MP 6.6\" NEGRO a",
+   "p": 189.99,
+   "r": 0,
+   "n": "O F E R T A · ❗️ · #ripley · ✔️ · sólo S/ 189.99 · ‼️ · Stock depende de cada tienda. Comenta donde encuentras stock · 🌐 · AQUÍ ESTÁ EL LINK · ! · 🔥 · Visto en · @concuponperu · ⚠️ · Válido hasta agot",
+   "u": "https://t.me/concuponperu/19416"
+  },
+  {
+   "f": "2026-11-30",
+   "t": "Falabella",
+   "o": "#falabella",
+   "p": 0,
+   "r": 0,
+   "n": "O F E R T A · ❗️ · ✔️ · Hasta 80% de descuento en productos seleccionados · ‼️ · Stock depende de cada tienda. · 🌐 · AQUÍ ESTÁ EL LINK · ! · 🔥 · Visto en · @concuponperu · ⚠️ · Válido hasta agotar sto",
+   "u": "https://t.me/concuponperu/19417"
+  }
+ ],
  "ver": {
-  "Plin Interbank": "2026-11-29",
-  "Tarjeta Caja Arequipa": "2026-11-29",
-  "Cuponatic": "2026-11-29",
-  "Cuponidad": "2026-11-29",
-  "Web/app de la marca": "2026-11-29",
-  "Tarjeta Cencosud": "2026-11-29"
+  "Plin Interbank": "2026-11-30",
+  "Tarjeta Caja Arequipa": "2026-11-30",
+  "Cuponatic": "2026-11-30",
+  "Cuponidad": "2026-11-30",
+  "Web/app de la marca": "2026-11-30",
+  "Tarjeta Cencosud": "2026-11-30"
  },
  "estado": {
   "interbank": {
    "ok": true,
    "filas": 212,
-   "leido": "2026-11-29T14:20",
+   "leido": "2026-11-30T19:07",
    "error": "",
    "historial": [
     212,
@@ -7987,29 +7253,29 @@
   },
   "telegram": {
    "ok": true,
-   "filas": 0,
-   "leido": "2026-11-29T14:20",
+   "filas": 4,
+   "leido": "2026-11-30T19:07",
    "error": "",
    "historial": [
-    7,
     3,
     0,
     4,
-    0
+    0,
+    4
    ]
   },
   "bbva": {
    "ok": false,
    "filas": 0,
    "leido": "",
-   "intento": "2026-11-29T14:20",
+   "intento": "2026-11-30T19:07",
    "error": "No se pudo descargar https://www.bbva.pe/content/dam/public-web/peru/documents/personas/catalogo-promociones/Catalogo-provincias.pdf: 403 Client Error: Forbidden for url: https://www.bbva.pe/content/dam/public-web/peru/documents/personas/catalogo-promociones/Catalogo-provincias.pdf",
    "historial": []
   },
   "caja_arequipa": {
    "ok": true,
    "filas": 9,
-   "leido": "2026-11-29T14:20",
+   "leido": "2026-11-30T19:07",
    "error": "",
    "historial": [
     9,
@@ -8021,26 +7287,26 @@
   },
   "cuponatic": {
    "ok": true,
-   "filas": 16,
-   "leido": "2026-11-29T14:20",
+   "filas": 14,
+   "leido": "2026-11-30T19:07",
    "error": "",
    "historial": [
-    12,
     15,
     13,
     13,
-    16
+    16,
+    14
    ]
   },
   "cuponidad": {
    "ok": true,
    "filas": 31,
-   "leido": "2026-11-29T14:20",
+   "leido": "2026-11-30T19:07",
    "error": "",
    "historial": [
-    37,
     29,
     28,
+    31,
     31,
     31
    ]
@@ -8048,7 +7314,7 @@
   "papajohns": {
    "ok": true,
    "filas": 4,
-   "leido": "2026-11-29T14:20",
+   "leido": "2026-11-30T19:07",
    "error": "",
    "historial": [
     4,
@@ -8062,7 +7328,7 @@
    "ok": false,
    "filas": 2,
    "leido": "2026-10-23T12:35",
-   "intento": "2026-11-29T14:20",
+   "intento": "2026-11-30T19:07",
    "error": "solo 1 filas (mínimo 2)",
    "historial": [
     1,
@@ -8074,22 +7340,22 @@
   },
   "cencosud": {
    "ok": true,
-   "filas": 109,
-   "leido": "2026-11-29T14:20",
+   "filas": 64,
+   "leido": "2026-11-30T19:07",
    "error": "",
    "historial": [
-    107,
     109,
     109,
     109,
-    109
+    109,
+    64
    ]
   },
   "starperu": {
    "ok": false,
    "filas": 1,
    "leido": "2026-10-21T10:58",
-   "intento": "2026-11-29T14:20",
+   "intento": "2026-11-30T19:07",
    "error": "No se pudo descargar https://www.starperu.com/es/promociones/marca/diners_club: 403 Client Error: Forbidden for url: https://www.starperu.com/es/promociones/marca/diners_club",
    "historial": []
   }

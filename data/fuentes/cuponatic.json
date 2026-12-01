@@ -1,17 +1,17 @@
 {
  "id": "cuponatic",
- "leido": "2026-11-29T14:20",
+ "leido": "2026-11-30T19:07",
  "filas": [
   [
-   "Coney Park",
+   "Barra Libre de Pastas de Lunes a Domingo - Surco y Barranco",
    "Cuponatic",
    "precio",
-   39.9,
-   60.0,
+   36.9,
+   0,
    "",
    "",
-   "3358 Vendidos",
-   "Compra el cupón en Cuponatic",
+   "¡Mejor precio!",
+   "Barra Libre de Pastas de Lunes a Domingo - Surco y Barranco",
    "Cuponatic",
    {
     "conf": "of",
@@ -51,30 +51,14 @@
    }
   ],
   [
-   "Set de 6 Ollas Professional Max XL  ¡Cocina a lo Grande!",
+   "Coney Park",
    "Cuponatic",
    "precio",
-   159.0,
-   270.0,
+   39.9,
+   60.0,
    "",
    "",
-   "1 Vendidos",
-   "Set de 6 Ollas Professional Max XL  ¡Cocina a lo Grande!",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Limpieza Facial Profunda con Extracción en Blunt Spa",
-   "Cuponatic",
-   "precio",
-   39.0,
-   119.0,
-   "",
-   "",
-   "Blunt Spa",
+   "3358 Vendidos",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
@@ -83,30 +67,14 @@
    }
   ],
   [
-   "Ronda Chozera para 02: 1 Cebiche + Arroz con mariscos y Más",
+   "El Salto del Fraile",
    "Cuponatic",
    "precio",
    19.9,
-   85.0,
+   66.0,
    "",
    "",
-   "La Choza Naútica Breña",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
-  [
    "3D/2N para 2 Vichayito-Habitación Vista a Piscina + Desayuno",
-   "Cuponatic",
-   "precio",
-   179.0,
-   500.0,
-   "",
-   "",
-   "El Refugio de Vichayito",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
@@ -122,7 +90,7 @@
    40.0,
    "",
    "",
-   "2525 Vendidos",
+   "2532 Vendidos",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
@@ -131,14 +99,14 @@
    }
   ],
   [
-   "Isushi",
+   "Salta 60, 90, 120 Minutos o Full Day de L - D en 3 Locales",
    "Cuponatic",
    "precio",
-   54.9,
-   66.0,
+   21.9,
+   26.0,
    "",
    "",
-   "Barra de Libre de Makis + Alitas + Bebida Ilimitada",
+   "Flying Squirrel",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
@@ -147,14 +115,14 @@
    }
   ],
   [
-   "2x1 Day Spa + Facial en Relax Vital Wellness",
+   "Masaje Relajante o Descontracturante + Reflexología",
    "Cuponatic",
-   "2x1",
-   0,
-   0,
+   "precio",
+   39.0,
+   130.0,
    "",
    "",
-   "Relax Vital Wellness",
+   "Inspira Thai Spa",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
@@ -195,14 +163,14 @@
    }
   ],
   [
-   "Manicure con Efecto Aurora + Vino y Collarín Relax",
+   "Noche para 2 hasta 9 Personas + Desayuno en Oxapampa",
    "Cuponatic",
    "precio",
-   29.9,
-   129.0,
+   169.0,
+   250.0,
    "",
    "",
-   "Wine Spa Centro",
+   "Cabañas El Pinar de Oxapampa",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
@@ -211,14 +179,14 @@
    }
   ],
   [
-   "Licencia Permanente de Microsoft Office Professional 2021",
+   "Tour Baquíjano Nocturno: Individual o Dúo ¡No Vayas Solo!",
    "Cuponatic",
    "precio",
-   49.9,
-   100.0,
+   35.0,
+   76.9,
    "",
    "",
-   "A&G Technology",
+   "Tour Nocturno Baquijano",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {

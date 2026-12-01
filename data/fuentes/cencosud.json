@@ -1,6 +1,6 @@
 {
  "id": "cencosud",
- "leido": "2026-11-29T14:20",
+ "leido": "2026-11-30T19:07",
  "filas": [
   [
    "Wong",
@@ -32,93 +32,6 @@
    {
     "conf": "of",
     "max": 3
-   }
-  ],
-  [
-   "Wong",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   60,
-   0,
-   "",
-   "",
-   "en Deco Navidad KREA",
-   "Pide el descuento en caja con tu Tarjeta Cencosud",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Wong",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   10,
-   0,
-   "",
-   "",
-   "En Panetones Donofrio seleccionados",
-   "Pide el descuento en caja con tu Tarjeta Cencosud",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Wong",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   10,
-   0,
-   "",
-   "",
-   "Máx 3 promociones por semana. No válido para leches maternizadas.",
-   "Miércoles · Máx 3 promociones por semana. No válido para leches maternizadas.",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of",
-    "max": 3,
-    "dias": [
-     3
-    ]
-   }
-  ],
-  [
-   "Wong",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   10,
-   0,
-   "",
-   "",
-   "Máx 3 promociones por semana. Incluye salsas congeladas.",
-   "Martes · Máx 3 promociones por semana. Incluye salsas congeladas.",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of",
-    "max": 3,
-    "dias": [
-     2
-    ]
-   }
-  ],
-  [
-   "Wong",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   10,
-   0,
-   "",
-   "",
-   "Máx 3 und/kg/packs por semana. No válido para concesionarios.",
-   "Lunes · Máx 3 und/kg/packs por semana. No válido para concesionarios.",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of",
-    "max": 3,
-    "dias": [
-     1
-    ]
    }
   ],
   [
@@ -194,26 +107,6 @@
    "Tarjeta Cencosud",
    {
     "conf": "of"
-   }
-  ],
-  [
-   "Wong",
-   "Tarjeta Cencosud",
-   "monto",
-   60.0,
-   0,
-   "",
-   "",
-   "Sábados y Domingos",
-   "Sábados y Domingos · En vinos, espumantes, licores y destilados por compras desde S/199.9 en toda la tienda. No aplica a cervezas. Máximo S/60 de descuento por semana.",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of",
-    "dias": [
-     0,
-     6
-    ],
-    "min": 199.9
    }
   ],
   [
@@ -298,36 +191,6 @@
    }
   ],
   [
-   "Rutina Café",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   50,
-   0,
-   "",
-   "",
-   "En la carta. Válido de lunes a domingo.",
-   "En la carta. Válido de lunes a domingo.",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Kion Peruvian Chinese",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   50,
-   0,
-   "",
-   "",
-   "En la carta. Válido de lunes a domingo.",
-   "En la carta. Válido de lunes a domingo.",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of"
-   }
-  ],
-  [
    "Terminal Pesquero",
    "Tarjeta Cencosud",
    "porcentaje",
@@ -367,144 +230,6 @@
    "",
    "Válido en todos los parques Happyland a nivel nacional.",
    "Válido en todos los parques Happyland a nivel nacional.",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Metro",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   10,
-   0,
-   "",
-   "",
-   "Metro Almácen",
-   "Domingo 10% de dscto adicional",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of",
-    "dias": [
-     0
-    ]
-   }
-  ],
-  [
-   "Metro",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   10,
-   0,
-   "",
-   "",
-   "En alimentos para mascotas",
-   "Sábado 10% de dscto adicional",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of",
-    "dias": [
-     6
-    ]
-   }
-  ],
-  [
-   "Metro",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   10,
-   0,
-   "",
-   "",
-   "En aguas y gaseosas",
-   "Viernes 10% de dscto adicional",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of",
-    "dias": [
-     5
-    ]
-   }
-  ],
-  [
-   "Metro",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   5,
-   0,
-   "",
-   "",
-   "Metro Almácen",
-   "Pide el descuento en caja con tu Tarjeta Cencosud",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Metro",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   5,
-   0,
-   "",
-   "",
-   "No válido para leches maternizadas",
-   "Miércoles 5% de dscto adicional en leches · No válido para leches maternizadas",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of",
-    "dias": [
-     3
-    ]
-   }
-  ],
-  [
-   "Metro",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   10,
-   0,
-   "",
-   "",
-   "En abarrotes de nuestras marcas propias",
-   "Martes 10% de dscto adicional",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of",
-    "dias": [
-     2
-    ]
-   }
-  ],
-  [
-   "Metro",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   10,
-   0,
-   "",
-   "",
-   "En aceites comestibles",
-   "Lunes 10% de dscto adicional",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of",
-    "dias": [
-     1
-    ]
-   }
-  ],
-  [
-   "Baliq",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   10,
-   0,
-   "",
-   "",
-   "En joyas de oro 18K.",
-   "Pide el descuento en caja con tu Tarjeta Cencosud",
    "Tarjeta Cencosud",
    {
     "conf": "of"
@@ -571,21 +296,6 @@
    }
   ],
   [
-   "La Piccolina",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   45,
-   0,
-   "",
-   "",
-   "En platos de la carta principal. Válido de lunes a domingo.",
-   "En platos de la carta principal. Válido de lunes a domingo.",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of"
-   }
-  ],
-  [
    "Mikaela",
    "Tarjeta Cencosud",
    "porcentaje",
@@ -646,39 +356,6 @@
    }
   ],
   [
-   "PedidosYa",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   15,
-   0,
-   "",
-   "",
-   "Todos los lunes en supermercados",
-   "Todos los lunes en supermercados",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of",
-    "dias": [
-     1
-    ]
-   }
-  ],
-  [
-   "Wong",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   25,
-   0,
-   "",
-   "",
-   "En Wong Bistró pagando con Tarjeta Cencosud",
-   "Pide el descuento en caja con tu Tarjeta Cencosud",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of"
-   }
-  ],
-  [
    "Sorprende Lima",
    "Tarjeta Cencosud",
    "porcentaje",
@@ -706,70 +383,6 @@
    "Tarjeta Cencosud",
    {
     "conf": "of"
-   }
-  ],
-  [
-   "Burger King",
-   "Tarjeta Cencosud",
-   "precio",
-   22.9,
-   0,
-   "",
-   "",
-   "2 whopper Jr, 2 papas regulares, 2 gaseosas regulares y 4 Nuggets",
-   "Pide el descuento en caja con tu Tarjeta Cencosud",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Wanta",
-   "Tarjeta Cencosud",
-   "precio",
-   19.9,
-   0,
-   "",
-   "",
-   "Combo personal: 1 Mostro (Casero o Apanado)",
-   "Pide el descuento en caja con tu Tarjeta Cencosud",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Wanta",
-   "Tarjeta Cencosud",
-   "precio",
-   38.9,
-   0,
-   "",
-   "",
-   "Combo para dos: 2 Mostro (Casero o Apanado)",
-   "Pide el descuento en caja con tu Tarjeta Cencosud",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Wong",
-   "Tarjeta Cencosud",
-   "monto",
-   100.0,
-   0,
-   "",
-   "",
-   "Te devolvemos",
-   "Todos los martes por compras desde S/500 en Wong con Tarjeta Cencosud.",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of",
-    "dias": [
-     2
-    ],
-    "min": 500.0
    }
   ],
   [
@@ -848,177 +461,6 @@
    }
   ],
   [
-   "Burger King",
-   "Tarjeta Cencosud",
-   "precio",
-   15.9,
-   0,
-   "",
-   "",
-   "1 Whopper Cheese Jr, 1 Papa Jr y 4 Nuggets",
-   "Pide el descuento en caja con tu Tarjeta Cencosud",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "KFC",
-   "Tarjeta Cencosud",
-   "precio",
-   12.9,
-   0,
-   "",
-   "",
-   "2 Piezas de pollo + 2 Nuggets + 1 Papa regular + 1 Ensalada o puré regular",
-   "Pide el descuento en caja con tu Tarjeta Cencosud",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "PedidosYa",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   15,
-   0,
-   "",
-   "",
-   "Todos los jueves en restaurantes",
-   "Todos los jueves en restaurantes",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of",
-    "dias": [
-     4
-    ]
-   }
-  ],
-  [
-   "Primax",
-   "Tarjeta Cencosud",
-   "monto",
-   1.5,
-   0,
-   "",
-   "",
-   "Por galón I Regístrate en la web:",
-   "Primax · https://convenios.primax.com",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Metro",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   10,
-   0,
-   "",
-   "",
-   "En fideos, salsas y aderezos con tu Tarjeta Cencosud",
-   "Jueves",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of",
-    "dias": [
-     4
-    ]
-   }
-  ],
-  [
-   "Metro",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   10,
-   0,
-   "",
-   "",
-   "En frutas con tu Tarjeta Cencosud",
-   "Miércoles",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of",
-    "dias": [
-     3
-    ]
-   }
-  ],
-  [
-   "Metro",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   10,
-   0,
-   "",
-   "",
-   "En aceites comestibles con tu Tarjeta Cencosud",
-   "Martes",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of",
-    "dias": [
-     2
-    ]
-   }
-  ],
-  [
-   "Metro",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   10,
-   0,
-   "",
-   "",
-   "En verduras con tu Tarjeta Cencosud",
-   "Lunes",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of",
-    "dias": [
-     1
-    ]
-   }
-  ],
-  [
-   "Wong",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   10,
-   0,
-   "",
-   "",
-   "En salchichas y chorizos con tu Tarjeta Cencosud",
-   "Viernes",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of",
-    "dias": [
-     5
-    ]
-   }
-  ],
-  [
-   "Wong",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   20,
-   0,
-   "",
-   "",
-   "En cortes de carnes de res con tu Tarjeta Cencosud",
-   "Jueves",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of",
-    "dias": [
-     4
-    ]
-   }
-  ],
-  [
    "Otto Grill",
    "Tarjeta Cencosud",
    "precio",
@@ -1042,21 +484,6 @@
    "",
    "",
    "En la carta.",
-   "Pide el descuento en caja con tu Tarjeta Cencosud",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "KFC",
-   "Tarjeta Cencosud",
-   "precio",
-   62.9,
-   0,
-   "",
-   "",
-   "10 piezas de pollo y 1 complemento familiar",
    "Pide el descuento en caja con tu Tarjeta Cencosud",
    "Tarjeta Cencosud",
    {
@@ -1102,36 +529,6 @@
    "",
    "",
    "En la carta.",
-   "Pide el descuento en caja con tu Tarjeta Cencosud",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Pizza Hut",
-   "Tarjeta Cencosud",
-   "precio",
-   10.9,
-   0,
-   "",
-   "",
-   "1 pizza mediana (americana o pepperoni) + 1 gaseosa regular.",
-   "Pide el descuento en caja con tu Tarjeta Cencosud",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Pizza Hut",
-   "Tarjeta Cencosud",
-   "precio",
-   29.9,
-   0,
-   "",
-   "",
-   "1 Pizza Grande (Americana, Pepperoni, Hawaina), 4 panes al ajo",
    "Pide el descuento en caja con tu Tarjeta Cencosud",
    "Tarjeta Cencosud",
    {
@@ -1244,21 +641,6 @@
    }
   ],
   [
-   "Granja Azul",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   50,
-   0,
-   "",
-   "",
-   "En la carta. Válido de lunes a domingo.",
-   "En la carta. Válido de lunes a domingo.",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of"
-   }
-  ],
-  [
    "Villa Chicken",
    "Tarjeta Cencosud",
    "precio",
@@ -1283,21 +665,6 @@
    "",
    "1/4 pollo a la leña + papas fritas regulares + 1 vaso de chicha a S/24.90",
    "Pide el descuento en caja con tu Tarjeta Cencosud",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Baco & Vaca",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   50,
-   0,
-   "",
-   "",
-   "En la carta. Válido de lunes a domingo.",
-   "En la carta. Válido de lunes a domingo.",
    "Tarjeta Cencosud",
    {
     "conf": "of"
@@ -1409,21 +776,6 @@
    }
   ],
   [
-   "Bubba",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   20,
-   0,
-   "",
-   "",
-   "En tiendas físicas.",
-   "Pide el descuento en caja con tu Tarjeta Cencosud",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of"
-   }
-  ],
-  [
    "Bata",
    "Tarjeta Cencosud",
    "porcentaje",
@@ -1451,37 +803,6 @@
    "Tarjeta Cencosud",
    {
     "conf": "of"
-   }
-  ],
-  [
-   "Mercado Libre",
-   "Tarjeta Cencosud",
-   "monto",
-   80.0,
-   0,
-   "",
-   "",
-   "En GTA VI en Mercado Libre",
-   "Pide el descuento en caja con tu Tarjeta Cencosud",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Mercado Libre",
-   "Tarjeta Cencosud",
-   "monto",
-   100.0,
-   0,
-   "",
-   "",
-   "www.mercadolibre.com.pe",
-   "Pide el descuento en caja con tu Tarjeta Cencosud",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of",
-    "min": 1299.0
    }
   ],
   [
@@ -1523,21 +844,6 @@
    "",
    "",
    "En la tienda online. Código: BTSCENCOSUD.",
-   "Pide el descuento en caja con tu Tarjeta Cencosud",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Topitop",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   20,
-   0,
-   "",
-   "",
-   "desct. Adicional.",
    "Pide el descuento en caja con tu Tarjeta Cencosud",
    "Tarjeta Cencosud",
    {
@@ -1598,36 +904,6 @@
    "",
    "",
    "En peluquería y spa.",
-   "Pide el descuento en caja con tu Tarjeta Cencosud",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Boticas y Salud",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   30,
-   0,
-   "",
-   "",
-   "En la web.",
-   "Pide el descuento en caja con tu Tarjeta Cencosud",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Boticas y Salud",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   30,
-   0,
-   "",
-   "",
-   "En las tiendas físicas y call center.",
    "Pide el descuento en caja con tu Tarjeta Cencosud",
    "Tarjeta Cencosud",
    {
@@ -1700,21 +976,6 @@
    "",
    "En marcas seleccionadas. Válido en tiendas físicas y web.",
    "En marcas seleccionadas. Válido en tiendas físicas y web.",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Cabify",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   40,
-   0,
-   "",
-   "",
-   "OFF en Cabify todos los dias l Código: CENCO1126",
-   "Pide el descuento en caja con tu Tarjeta Cencosud",
    "Tarjeta Cencosud",
    {
     "conf": "of"
