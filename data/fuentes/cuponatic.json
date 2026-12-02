@@ -1,17 +1,17 @@
 {
  "id": "cuponatic",
- "leido": "2026-11-30T19:07",
+ "leido": "2026-12-02T04:04",
  "filas": [
   [
-   "Barra Libre de Pastas de Lunes a Domingo - Surco y Barranco",
+   "Revisión Técnica para Auto ó Camioneta Categoría M1",
    "Cuponatic",
    "precio",
-   36.9,
-   0,
+   69.0,
+   130.0,
    "",
    "",
-   "¡Mejor precio!",
-   "Barra Libre de Pastas de Lunes a Domingo - Surco y Barranco",
+   "REVISIONES TÉCNICAS ABC - ATE",
+   "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
     "conf": "of",
@@ -67,30 +67,14 @@
    }
   ],
   [
-   "El Salto del Fraile",
+   "Isushi",
    "Cuponatic",
    "precio",
-   19.9,
+   54.9,
    66.0,
    "",
    "",
-   "3D/2N para 2 Vichayito-Habitación Vista a Piscina + Desayuno",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Elige cuánto saltar: 30, 45 o 60 min en Supernova",
-   "Cuponatic",
-   "precio",
-   25.0,
-   40.0,
-   "",
-   "",
-   "2532 Vendidos",
+   "Barra de Libre de Makis + Alitas + Bebida Ilimitada",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
@@ -115,14 +99,30 @@
    }
   ],
   [
-   "Masaje Relajante o Descontracturante + Reflexología",
+   "Elige cuánto saltar: 30, 45 o 60 min en Supernova",
    "Cuponatic",
    "precio",
-   39.0,
-   130.0,
+   25.0,
+   40.0,
    "",
    "",
-   "Inspira Thai Spa",
+   "2537 Vendidos",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "TODAS LAS SEDES - Juega 30 o 60 Minutos en JUMP SPOT",
+   "Cuponatic",
+   "precio",
+   19.9,
+   35.0,
+   "",
+   "",
+   "Ronda Chozera para 02: 1 Cebiche + Arroz con mariscos y Más",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
@@ -147,14 +147,30 @@
    }
   ],
   [
-   "TODAS LAS SEDES - Juega 30 o 60 Minutos en JUMP SPOT",
+   "Barra Libre de Pastas de Lunes a Domingo - Surco y Barranco",
    "Cuponatic",
    "precio",
-   19.9,
-   35.0,
+   36.9,
+   0,
    "",
    "",
-   "Jump Spot Perú",
+   "¡Mejor precio!",
+   "Barra Libre de Pastas de Lunes a Domingo - Surco y Barranco",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "02 Potes de Helado GRIDO de ½ kg c/u",
+   "Cuponatic",
+   "precio",
+   25.0,
+   35.8,
+   "",
+   "",
+   "Grido Helados",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
@@ -163,30 +179,14 @@
    }
   ],
   [
-   "Noche para 2 hasta 9 Personas + Desayuno en Oxapampa",
+   "¡Cuerpo de Infarto! 10 Sesiones de Carboxiterapia",
    "Cuponatic",
    "precio",
-   169.0,
-   250.0,
+   64.9,
+   1200.0,
    "",
    "",
-   "Cabañas El Pinar de Oxapampa",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Tour Baquíjano Nocturno: Individual o Dúo ¡No Vayas Solo!",
-   "Cuponatic",
-   "precio",
-   35.0,
-   76.9,
-   "",
-   "",
-   "Tour Nocturno Baquijano",
+   "A&C estética integral y spa",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {

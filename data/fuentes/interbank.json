@@ -1,35 +1,17 @@
 {
  "id": "interbank",
- "leido": "2026-11-30T19:07",
+ "leido": "2026-12-02T04:04",
  "filas": [
   [
    "Tambo",
    "Plin Interbank",
    "precio",
-   8.9,
-   16.6,
+   6.9,
+   13.9,
    "",
-   "2026-11-30",
-   "2 Triples (Jamón, pollo y queso o Pollo, durazno y queso) + 2 Gaseosas de 300 ml a S/8.90 (precio regular S/16.60).",
-   "Vigente hasta agotar stock. · Válido indicando el código: IBK1ANOV26.",
-   "Plin Interbank",
-   {
-    "conf": "of",
-    "dias": [
-     2
-    ]
-   }
-  ],
-  [
-   "Tambo",
-   "Plin Interbank",
-   "precio",
-   21.9,
-   57.98,
-   "",
-   "2026-11-30",
-   "1 Six Pack de Cerveza Pilsen de 355 ml a S/21.90 (precio regular S/57.98).",
-   "Vigente hasta agotar stock. · Válido indicando el código: IBK1BNOV26.",
+   "2026-12-31",
+   "1 Panetón Tradicional La Vita Panettiere de 800 g a S/6.90 (precio regular S/13.90).",
+   "Vigente hasta agotar stock. · Válido indicando el código: IBK1ADIC26.",
    "Plin Interbank",
    {
     "conf": "of"
@@ -39,12 +21,57 @@
    "Tambo",
    "Plin Interbank",
    "precio",
-   8.9,
-   17.98,
+   22.9,
+   32.99,
    "",
-   "2026-11-30",
-   "2 Papas Lay’s Ondas Picantes, Artesanas Sal Marina o Alitas BBQ de 130/135 g a S/8.90 (precio regular S/17.98).",
-   "Válido con el código: PLIN1ANOV26. · Con opción de agregar 1 Inca Kola o Coca-Cola Regular de 1 L por S/2.90. · Válido con el código: PLIN1BNOV26. · Vigente hasta agotar stock.",
+   "2026-12-31",
+   "1 Panetón D’Onofrio en bolsa de 880 g a S/22.90 (precio regular S/32.99).",
+   "Vigente hasta agotar stock. · Válido indicando el código: PLIN1ADIC26.",
+   "Plin Interbank",
+   {
+    "conf": "of"
+   }
+  ],
+  [
+   "Tambo",
+   "Plin Interbank",
+   "precio",
+   15.9,
+   25.99,
+   "",
+   "2026-12-31",
+   "1 Panetón D’Onofrio Chocotón en bolsa de 450 g a S/15.90 (precio regular S/25.99).",
+   "Vigente hasta agotar stock. · Válido indicando el código: PLIN1BDIC26.",
+   "Plin Interbank",
+   {
+    "conf": "of"
+   }
+  ],
+  [
+   "Tambo",
+   "Plin Interbank",
+   "precio",
+   10.9,
+   19.99,
+   "",
+   "2026-12-31",
+   "1 Vino Tabernero Semi Seco Malbec, Borgoña o Rosé de 750 ml a S/10.90 (precio regular S/19.99).",
+   "Vigente hasta agotar stock. · Válido indicando el código: PLIN1CDIC26.",
+   "Plin Interbank",
+   {
+    "conf": "of"
+   }
+  ],
+  [
+   "OXXO",
+   "Plin Interbank",
+   "precio",
+   3.0,
+   4.4,
+   "2026-12-03",
+   "2027-01-06",
+   "2 Aguas con Gas Cielo Saborizada de 600 ml a S/3.00 (precio regular S/4.40).",
+   "Pagando con QR Plin en el local",
    "Plin Interbank",
    {
     "conf": "of"
@@ -56,121 +83,13 @@
    "precio",
    5.5,
    7.8,
-   "2026-11-05",
-   "2026-12-02",
+   "2026-12-03",
+   "2027-01-06",
    "2 Gaseosas Pepsi de 1 L a S/5.50 (precio regular S/7.80).",
-   "Vigente hasta agotar stock.",
+   "Pagando con QR Plin en el local",
    "Plin Interbank",
    {
     "conf": "of"
-   }
-  ],
-  [
-   "OXXO",
-   "Plin Interbank",
-   "precio",
-   8.9,
-   15.0,
-   "2026-11-05",
-   "2026-12-02",
-   "2 Smirnoff Ice lata de 355 ml, sabores variados, a S/8.90 (precio regular S/15.00).",
-   "Vigente hasta agotar stock.",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "OXXO",
-   "Plin Interbank",
-   "precio",
-   18.5,
-   26.5,
-   "2026-11-05",
-   "2026-12-02",
-   "Six Pack de Cerveza Pilsen Regular o Pilsen Fresh botella de 305 ml a S/18.50 (precio regular S/26.50).",
-   "Vigente hasta agotar stock.",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "OXXO",
-   "Plin Interbank",
-   "precio",
-   9.9,
-   11.97,
-   "2026-11-05",
-   "2026-12-02",
-   "3 Empanadas Clásicas a S/9.90 (precio regular S/11.97).",
-   "Vigente hasta agotar stock.",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "OXXO",
-   "Plin Interbank",
-   "precio",
-   9.9,
-   15.99,
-   "2026-11-05",
-   "2026-12-02",
-   "1 Helado Peziduri de 900 ml, sabores variados, a S/9.90 (precio regular S/15.99).",
-   "Vigente hasta agotar stock.",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "OXXO",
-   "Plin Interbank",
-   "precio",
-   24.9,
-   28.9,
-   "2026-11-05",
-   "2026-12-02",
-   "1 Panetón Gloria en bolsa de 900 g a S/24.90 (precio regular S/28.90).",
-   "Vigente hasta agotar stock.",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "OXXO",
-   "Plin Interbank",
-   "precio",
-   30.5,
-   0,
-   "2026-11-05",
-   "2026-12-02",
-   "Six Pack de Cerveza Pilsen Regular o Pilsen Fresh lata de 473 ml a S/30.50.",
-   "Vigente hasta agotar stock.",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "KFC",
-   "Plin Interbank",
-   "precio",
-   7.9,
-   26.14,
-   "",
-   "2026-11-30",
-   "6 Nuggets + 1 Papa Regular + 1 Gaseosa Regular a S/7.90 (precio regular S/26.14).",
-   "Vigente hasta agotar stock.",
-   "Plin Interbank",
-   {
-    "conf": "of",
-    "dias": [
-     4
-    ]
    }
   ],
   [
@@ -240,7 +159,7 @@
    2.5,
    0,
    "",
-   "2026-11-30",
+   "2026-12-31",
    "S/2.50 de descuento por cada galón de Gasolina Regular y Premium.",
    "Vigente hasta agotar stock.",
    "Plin Interbank",
@@ -258,7 +177,7 @@
    2.0,
    0,
    "",
-   "2026-11-30",
+   "2026-12-31",
    "S/2.00 de descuento por cada galón de Gasolina Regular y Premium.",
    "Vigente hasta agotar stock.",
    "Plin Interbank",
@@ -298,21 +217,6 @@
    "2026-09-01",
    "2026-12-31",
    "S/2.50 de descuento por cada galón de Gasolina Premium.",
-   "Vigente hasta agotar stock.",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Papa Johns",
-   "Plin Interbank",
-   "precio",
-   14.9,
-   27.9,
-   "2026-10-01",
-   "2026-12-31",
-   "1 Pizza Grande Americana o Pepperoni a S/14.90 (precio regular S/27.90).",
    "Vigente hasta agotar stock.",
    "Plin Interbank",
    {
@@ -398,21 +302,6 @@
    "Dunkin",
    "Plin Interbank",
    "precio",
-   9.9,
-   16.5,
-   "2026-10-01",
-   "2026-12-31",
-   "3 Donuts Clásicas a S/9.90 (precio regular S/16.50), con opción de agregar 1 Refresher Pitahaya por S/8.90.",
-   "Vigente hasta agotar stock.",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Dunkin",
-   "Plin Interbank",
-   "precio",
    14.9,
    44.9,
    "2026-10-01",
@@ -470,14 +359,44 @@
    }
   ],
   [
+   "Tai Loy",
+   "Plin Interbank",
+   "porcentaje",
+   20,
+   0,
+   "",
+   "2026-12-10",
+   "20% de descuento adicional en la categoría Juguetes.",
+   "Vigente hasta agotar stock.",
+   "Plin Interbank",
+   {
+    "conf": "of"
+   }
+  ],
+  [
    "Cinnabon",
    "Plin Interbank",
    "precio",
    19.9,
    28.0,
    "",
-   "2026-11-30",
+   "2026-12-31",
    "1 Pack de 12 BonBites a S/19.90 (precio regular S/28.00).",
+   "Vigente hasta agotar stock.",
+   "Plin Interbank",
+   {
+    "conf": "of"
+   }
+  ],
+  [
+   "Repshop",
+   "Plin Interbank",
+   "precio",
+   17.9,
+   19.9,
+   "",
+   "2026-12-31",
+   "1 Panetón Repsol en lata de 800 g a S/17.90 (precio regular S/19.90).",
    "Vigente hasta agotar stock.",
    "Plin Interbank",
    {
@@ -538,66 +457,6 @@
    "2026-10-01",
    "2027-01-31",
    "2 Pinkberry Small con Toppings a S/21.90 (precio regular S/27.80).",
-   "Vigente hasta agotar stock.",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Roky’s",
-   "Plin Interbank",
-   "precio",
-   16.9,
-   24.9,
-   "",
-   "2026-11-30",
-   "1/4 de Pollo + Papas Fritas + 1 Gaseosa de 500 ml a S/16.90 (precio regular S/24.90).",
-   "Vigente hasta agotar stock.",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Roky’s",
-   "Plin Interbank",
-   "precio",
-   18.9,
-   27.9,
-   "",
-   "2026-11-30",
-   "1/4 de Pollo + Arroz Oriental Personal + Papas Fritas + 1 Gaseosa de 500 ml a S/18.90 (precio regular S/27.90).",
-   "Vigente hasta agotar stock.",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Roky’s",
-   "Plin Interbank",
-   "precio",
-   29.9,
-   54.9,
-   "",
-   "2026-11-30",
-   "1/2 Pollo + Papas Fritas + 2 Gaseosas de 500 ml a S/29.90 (precio regular S/54.90).",
-   "Vigente hasta agotar stock.",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Roky’s",
-   "Plin Interbank",
-   "precio",
-   49.9,
-   78.9,
-   "",
-   "2026-11-30",
-   "1 Pollo + Papas Familiares + 1 Gaseosa de 1.5 L a S/49.90 (precio regular S/78.90).",
    "Vigente hasta agotar stock.",
    "Plin Interbank",
    {
@@ -724,14 +583,14 @@
    }
   ],
   [
-   "Subway",
+   "Popeyes",
    "Plin Interbank",
    "precio",
-   5.9,
-   17.9,
-   "2026-09-01",
-   "2026-11-30",
-   "1 Ají de Pollo de 15 cm a S/5.90 (precio regular S/17.90).",
+   29.9,
+   60.5,
+   "",
+   "2026-12-30",
+   "6 piezas de pollo + Papa Cajún Familiar + 3 gaseosas Jr. a S/29.90 (precio regular S/60.50).",
    "Vigente hasta agotar stock.",
    "Plin Interbank",
    {
@@ -742,11 +601,11 @@
    "Subway",
    "Plin Interbank",
    "precio",
-   16.9,
-   22.4,
-   "2026-09-01",
-   "2026-11-30",
-   "1 Sub Lechón de 15 cm + Bebida a S/16.90 (precio regular S/22.40).",
+   5.9,
+   17.9,
+   "",
+   "2026-12-31",
+   "1 Sub Ají de Pollo de 15 cm a S/5.90 (precio regular S/17.90).",
    "Vigente hasta agotar stock.",
    "Plin Interbank",
    {
@@ -804,8 +663,8 @@
    "precio",
    14.9,
    23.9,
-   "2026-11-01",
-   "2026-11-30",
+   "",
+   "2026-12-31",
    "1/4 de Pollo + Papas Fritas a S/14.90 (precio regular S/23.90).",
    "Vigente hasta agotar stock.",
    "Plin Interbank",
@@ -819,8 +678,8 @@
    "precio",
    32.9,
    42.9,
-   "2026-10-01",
-   "2026-11-30",
+   "",
+   "2026-12-31",
    "1/2 Pollo + Papas Fritas a S/32.90 (precio regular S/42.90).",
    "Vigente hasta agotar stock.",
    "Plin Interbank",
@@ -834,9 +693,24 @@
    "precio",
    62.9,
    72.9,
-   "2026-10-01",
-   "2026-11-30",
+   "",
+   "2026-12-31",
    "1 Pollo + Papas Fritas a S/62.90 (precio regular S/72.90).",
+   "Vigente hasta agotar stock.",
+   "Plin Interbank",
+   {
+    "conf": "of"
+   }
+  ],
+  [
+   "Norky’s",
+   "Plin Interbank",
+   "precio",
+   82.9,
+   95.9,
+   "",
+   "2026-12-31",
+   "1 pollo + papas + chaufa + 6 tequeños a S/82.90 (precio regular S/95.90).",
    "Vigente hasta agotar stock.",
    "Plin Interbank",
    {
@@ -894,8 +768,8 @@
    "precio",
    25.0,
    34.0,
-   "2026-11-02",
-   "2026-11-30",
+   "",
+   "2026-12-31",
    "2 Crepes de manjar con fresas a S/25.00 (precio regular S/34.00).",
    "Vigente hasta agotar stock.",
    "Plin Interbank",
@@ -1939,21 +1813,6 @@
    }
   ],
   [
-   "Roky’s",
-   "Plin Interbank",
-   "precio",
-   64.9,
-   73.8,
-   "",
-   "2026-05-31",
-   "1 Pollo + papas + arroz oriental familiar a S/64.90 (precio regular S/73.80)",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
    "Bembos",
    "Plin Interbank",
    "precio",
@@ -2938,15 +2797,32 @@
    }
   ],
   [
+   "Repshop",
+   "Plin Interbank",
+   "precio",
+   17.9,
+   19.9,
+   "",
+   "2026-12-31",
+   "Promoción 1: Promoción válida del 01 al 31 de diciembre de 2026 o hasta agotar stock promocional; lo que ocurra primero.",
+   "Panetón Repsol Lata 800g a S/17.90 (precio regular S/19.90). · Promoción exclusiva pagando con PLIN, escaneando el código QR en los POS físicos. · El precio promocional con PLIN no",
+   "Plin Interbank",
+   {
+    "conf": "of",
+    "stock": 20000,
+    "max": 1
+   }
+  ],
+  [
    "Beso Francés",
    "Plin Interbank",
    "precio",
    25.0,
    34.0,
    "",
-   "2026-11-30",
-   "Promoción 1: Promoción válida del 02 al 30 de noviembre de 2026 o hasta agotar stock promocional; lo que ocurra primero. 2 Crepes de manjar ",
-   "Promoción exclusiva pagando con PLIN, escaneando el código QR en los POS físicos. · El horario de tiendas a disposición del establecimiento. · La caja para llevar tiene un costo ad",
+   "2026-12-31",
+   "Promoción 1: Promoción válida del 01 al 31 de diciembre de 2026 o hasta agotar stock promocional; lo que ocurra primero. 2 Crepes de manjar ",
+   "Promoción exclusiva pagando con PLIN, escaneando el código QR en los POS físicos. · El precio promocional con PLIN no aplica para delivery ni pick up, ni pedidos por aplicativos (P",
    "Plin Interbank",
    {
     "conf": "of",
