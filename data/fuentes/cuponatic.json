@@ -1,21 +1,28 @@
 {
  "id": "cuponatic",
- "leido": "2026-12-02T04:04",
+ "leido": "2026-12-03T08:32",
  "filas": [
   [
-   "Revisión Técnica para Auto ó Camioneta Categoría M1",
+   "Buffet Almuerzo o Cena de Lunes a Viernes en Buffet Mágico",
    "Cuponatic",
    "precio",
-   69.0,
-   130.0,
+   17.9,
+   29.9,
    "",
    "",
-   "REVISIONES TÉCNICAS ABC - ATE",
-   "Compra el cupón en Cuponatic",
+   "Buffet Mágico",
+   "Buffet Almuerzo o Cena de Lunes a Viernes en Buffet Mágico",
    "Cuponatic",
    {
     "conf": "of",
-    "ciudad": "Lima"
+    "ciudad": "Lima",
+    "dias": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
    }
   ],
   [
@@ -67,22 +74,6 @@
    }
   ],
   [
-   "Isushi",
-   "Cuponatic",
-   "precio",
-   54.9,
-   66.0,
-   "",
-   "",
-   "Barra de Libre de Makis + Alitas + Bebida Ilimitada",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
-  [
    "Salta 60, 90, 120 Minutos o Full Day de L - D en 3 Locales",
    "Cuponatic",
    "precio",
@@ -99,14 +90,30 @@
    }
   ],
   [
-   "Elige cuánto saltar: 30, 45 o 60 min en Supernova",
+   "Revisión Técnica para Auto ó Camioneta Categoría M1",
    "Cuponatic",
    "precio",
-   25.0,
-   40.0,
+   69.0,
+   130.0,
    "",
    "",
-   "2537 Vendidos",
+   "REVISIONES TÉCNICAS ABC - ATE",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Hora de Spa + Facial en Murukas Spa en HOTEL LOS DELFINES!",
+   "Cuponatic",
+   "precio",
+   119.9,
+   470.0,
+   "",
+   "",
+   "367 Vendidos",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
@@ -122,7 +129,55 @@
    35.0,
    "",
    "",
-   "Ronda Chozera para 02: 1 Cebiche + Arroz con mariscos y Más",
+   "Jump Spot Perú",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Coney Park",
+   "Cuponatic",
+   "precio",
+   59.9,
+   130.0,
+   "",
+   "",
+   "3196 Vendidos",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Aplicación de Toxina Botulínica con la Dra. Katherine Durand",
+   "Cuponatic",
+   "precio",
+   199.9,
+   450.0,
+   "",
+   "",
+   "Centro Estetico Katherin Duran",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Rodizio",
+   "Cuponatic",
+   "precio",
+   89.9,
+   94.9,
+   "",
+   "",
+   "Buffet de Carnes ILIMITADAS + Salad Bar - RODIZIO",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
@@ -147,30 +202,14 @@
    }
   ],
   [
-   "Barra Libre de Pastas de Lunes a Domingo - Surco y Barranco",
+   "36 Makis Tradic y Especial + 2 Mega Cocteles",
    "Cuponatic",
    "precio",
-   36.9,
-   0,
+   67.9,
+   95.0,
    "",
    "",
-   "¡Mejor precio!",
-   "Barra Libre de Pastas de Lunes a Domingo - Surco y Barranco",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "02 Potes de Helado GRIDO de ½ kg c/u",
-   "Cuponatic",
-   "precio",
-   25.0,
-   35.8,
-   "",
-   "",
-   "Grido Helados",
+   "Hana Amazon - Nikkei",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
@@ -179,14 +218,30 @@
    }
   ],
   [
-   "¡Cuerpo de Infarto! 10 Sesiones de Carboxiterapia",
+   "Full Pass Membresía Anual en Netzun",
    "Cuponatic",
    "precio",
-   64.9,
-   1200.0,
+   49.9,
+   99.0,
    "",
    "",
-   "A&C estética integral y spa",
+   "619 Vendidos",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Oshi",
+   "Cuponatic",
+   "precio",
+   9.9,
+   0,
+   "",
+   "",
+   "10 Cortes de Makis Consumo en local en OSHI",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
