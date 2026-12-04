@@ -1,28 +1,21 @@
 {
  "id": "cuponatic",
- "leido": "2026-12-03T08:32",
+ "leido": "2026-12-04T14:44",
  "filas": [
   [
-   "Buffet Almuerzo o Cena de Lunes a Viernes en Buffet Mágico",
+   "Salta 60, 90, 120 Minutos o Full Day de L - D en 3 Locales",
    "Cuponatic",
    "precio",
-   17.9,
-   29.9,
+   21.9,
+   26.0,
    "",
    "",
-   "Buffet Mágico",
-   "Buffet Almuerzo o Cena de Lunes a Viernes en Buffet Mágico",
+   "Flying Squirrel",
+   "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
     "conf": "of",
-    "ciudad": "Lima",
-    "dias": [
-     1,
-     2,
-     3,
-     4,
-     5
-    ]
+    "ciudad": "Lima"
    }
   ],
   [
@@ -34,22 +27,6 @@
    "",
    "",
    "Cineplanet: 2 Entradas+ Pop Corn Gigante + 2 Bebidas Grandes",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "La Bistecca",
-   "Cuponatic",
-   "precio",
-   85.9,
-   103.9,
-   "",
-   "",
-   "LA BISTECCA Almuerzo o Cena Buffet + Bebida - 4 Locales",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
@@ -74,14 +51,14 @@
    }
   ],
   [
-   "Salta 60, 90, 120 Minutos o Full Day de L - D en 3 Locales",
+   "Elige cuánto saltar: 30, 45 o 60 min en Supernova",
    "Cuponatic",
    "precio",
-   21.9,
-   26.0,
+   25.0,
+   40.0,
    "",
    "",
-   "Flying Squirrel",
+   "2555 Vendidos",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
@@ -90,14 +67,14 @@
    }
   ],
   [
-   "Revisión Técnica para Auto ó Camioneta Categoría M1",
+   "Juegos + Piscina – Rancho Aventura Park – CIENEGUILLA",
    "Cuponatic",
    "precio",
-   69.0,
-   130.0,
+   41.9,
+   0,
    "",
    "",
-   "REVISIONES TÉCNICAS ABC - ATE",
+   "¡Mejor precio!",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
@@ -145,23 +122,7 @@
    130.0,
    "",
    "",
-   "3196 Vendidos",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Aplicación de Toxina Botulínica con la Dra. Katherine Durand",
-   "Cuponatic",
-   "precio",
-   199.9,
-   450.0,
-   "",
-   "",
-   "Centro Estetico Katherin Duran",
+   "3204 Vendidos",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
@@ -202,14 +163,14 @@
    }
   ],
   [
-   "36 Makis Tradic y Especial + 2 Mega Cocteles",
+   "Isushi",
    "Cuponatic",
    "precio",
-   67.9,
-   95.0,
+   54.9,
+   66.0,
    "",
    "",
-   "Hana Amazon - Nikkei",
+   "Barra de Libre de Makis + Alitas + Bebida Ilimitada",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
@@ -218,14 +179,14 @@
    }
   ],
   [
-   "Full Pass Membresía Anual en Netzun",
+   "Noche para 2 hasta 9 Personas + Desayuno en Oxapampa",
    "Cuponatic",
    "precio",
-   49.9,
-   99.0,
+   215.0,
+   250.0,
    "",
    "",
-   "619 Vendidos",
+   "Cabañas El Pinar de Oxapampa",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
@@ -234,14 +195,14 @@
    }
   ],
   [
-   "Oshi",
+   "Depilación IPL- 28 Sesiones en 4 Zonas a Elección",
    "Cuponatic",
    "precio",
-   9.9,
-   0,
+   89.9,
+   800.0,
    "",
    "",
-   "10 Cortes de Makis Consumo en local en OSHI",
+   "Stetik Laser Surco",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {

@@ -1,6 +1,6 @@
 {
  "id": "cencosud",
- "leido": "2026-12-03T08:32",
+ "leido": "2026-12-04T14:44",
  "filas": [
   [
    "El Rocoto",
@@ -123,6 +123,63 @@
    {
     "conf": "of",
     "max": 3
+   }
+  ],
+  [
+   "Wong",
+   "Tarjeta Cencosud",
+   "porcentaje",
+   10,
+   0,
+   "",
+   "",
+   "Máx 3 promociones por semana. No válido para leches maternizadas.",
+   "Miércoles · Máx 3 promociones por semana. No válido para leches maternizadas.",
+   "Tarjeta Cencosud",
+   {
+    "conf": "of",
+    "max": 3,
+    "dias": [
+     3
+    ]
+   }
+  ],
+  [
+   "Wong",
+   "Tarjeta Cencosud",
+   "porcentaje",
+   10,
+   0,
+   "",
+   "",
+   "Máx 3 promociones por semana. Incluye salsas congeladas.",
+   "Martes · Máx 3 promociones por semana. Incluye salsas congeladas.",
+   "Tarjeta Cencosud",
+   {
+    "conf": "of",
+    "max": 3,
+    "dias": [
+     2
+    ]
+   }
+  ],
+  [
+   "Wong",
+   "Tarjeta Cencosud",
+   "porcentaje",
+   10,
+   0,
+   "",
+   "",
+   "Máx 3 und/kg/packs por semana. No válido para concesionarios.",
+   "Lunes · Máx 3 und/kg/packs por semana. No válido para concesionarios.",
+   "Tarjeta Cencosud",
+   {
+    "conf": "of",
+    "max": 3,
+    "dias": [
+     1
+    ]
    }
   ],
   [
@@ -739,6 +796,132 @@
    "Tarjeta Cencosud",
    {
     "conf": "of"
+   }
+  ],
+  [
+   "Metro",
+   "Tarjeta Cencosud",
+   "porcentaje",
+   10,
+   0,
+   "",
+   "",
+   "En conservas de pescado con tu Tarjeta Cencosud",
+   "Viernes",
+   "Tarjeta Cencosud",
+   {
+    "conf": "of",
+    "dias": [
+     5
+    ]
+   }
+  ],
+  [
+   "Metro",
+   "Tarjeta Cencosud",
+   "porcentaje",
+   10,
+   0,
+   "",
+   "",
+   "En fideos, salsas y aderezos con tu Tarjeta Cencosud",
+   "Jueves",
+   "Tarjeta Cencosud",
+   {
+    "conf": "of",
+    "dias": [
+     4
+    ]
+   }
+  ],
+  [
+   "Metro",
+   "Tarjeta Cencosud",
+   "porcentaje",
+   10,
+   0,
+   "",
+   "",
+   "En frutas con tu Tarjeta Cencosud",
+   "Miércoles",
+   "Tarjeta Cencosud",
+   {
+    "conf": "of",
+    "dias": [
+     3
+    ]
+   }
+  ],
+  [
+   "Metro",
+   "Tarjeta Cencosud",
+   "porcentaje",
+   10,
+   0,
+   "",
+   "",
+   "En aceites comestibles con tu Tarjeta Cencosud",
+   "Martes",
+   "Tarjeta Cencosud",
+   {
+    "conf": "of",
+    "dias": [
+     2
+    ]
+   }
+  ],
+  [
+   "Metro",
+   "Tarjeta Cencosud",
+   "porcentaje",
+   10,
+   0,
+   "",
+   "",
+   "En verduras con tu Tarjeta Cencosud",
+   "Lunes",
+   "Tarjeta Cencosud",
+   {
+    "conf": "of",
+    "dias": [
+     1
+    ]
+   }
+  ],
+  [
+   "Wong",
+   "Tarjeta Cencosud",
+   "porcentaje",
+   10,
+   0,
+   "",
+   "",
+   "En salchichas y chorizos con tu Tarjeta Cencosud",
+   "Viernes",
+   "Tarjeta Cencosud",
+   {
+    "conf": "of",
+    "dias": [
+     5
+    ]
+   }
+  ],
+  [
+   "Wong",
+   "Tarjeta Cencosud",
+   "porcentaje",
+   20,
+   0,
+   "",
+   "",
+   "En cortes de carnes de res con tu Tarjeta Cencosud",
+   "Jueves",
+   "Tarjeta Cencosud",
+   {
+    "conf": "of",
+    "dias": [
+     4
+    ]
    }
   ],
   [
