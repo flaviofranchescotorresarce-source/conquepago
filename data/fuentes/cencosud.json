@@ -1,7 +1,193 @@
 {
  "id": "cencosud",
- "leido": "2026-12-04T14:44",
+ "leido": "2026-12-05T14:20",
  "filas": [
+  [
+   "Metro",
+   "Tarjeta Cencosud",
+   "precio",
+   69.9,
+   0,
+   "",
+   "",
+   "Cenas Navideñas",
+   "Pide el descuento en caja con tu Tarjeta Cencosud",
+   "Tarjeta Cencosud",
+   {
+    "conf": "of"
+   }
+  ],
+  [
+   "Metro",
+   "Tarjeta Cencosud",
+   "porcentaje",
+   20,
+   0,
+   "",
+   "",
+   "En metro, metro.pe y app metro",
+   "Pide el descuento en caja con tu Tarjeta Cencosud",
+   "Tarjeta Cencosud",
+   {
+    "conf": "of"
+   }
+  ],
+  [
+   "Metro",
+   "Tarjeta Cencosud",
+   "porcentaje",
+   20,
+   0,
+   "",
+   "",
+   "Panetones y chocolates para taza",
+   "Pide el descuento en caja con tu Tarjeta Cencosud",
+   "Tarjeta Cencosud",
+   {
+    "conf": "of"
+   }
+  ],
+  [
+   "Wong",
+   "Tarjeta Cencosud",
+   "precio",
+   190.0,
+   0,
+   "",
+   "",
+   "Cenas Navideñas",
+   "Pide el descuento en caja con tu Tarjeta Cencosud",
+   "Tarjeta Cencosud",
+   {
+    "conf": "of"
+   }
+  ],
+  [
+   "Wong",
+   "Tarjeta Cencosud",
+   "porcentaje",
+   20,
+   0,
+   "",
+   "",
+   "En wong, wong.pe y app wong",
+   "Pide el descuento en caja con tu Tarjeta Cencosud",
+   "Tarjeta Cencosud",
+   {
+    "conf": "of"
+   }
+  ],
+  [
+   "Wong",
+   "Tarjeta Cencosud",
+   "porcentaje",
+   20,
+   0,
+   "",
+   "",
+   "Panetones y chocolates para taza",
+   "Pide el descuento en caja con tu Tarjeta Cencosud",
+   "Tarjeta Cencosud",
+   {
+    "conf": "of"
+   }
+  ],
+  [
+   "Metro",
+   "Tarjeta Cencosud",
+   "monto",
+   60.0,
+   0,
+   "",
+   "",
+   "Sábados y Domingos",
+   "Sábados y Domingos · Por compras desde S/ 199.90 en toda la tienda. No aplica a cervezas. Máximo S/ 60 de descuento.",
+   "Tarjeta Cencosud",
+   {
+    "conf": "of",
+    "dias": [
+     0,
+     6
+    ],
+    "min": 199.9
+   }
+  ],
+  [
+   "Metro",
+   "Tarjeta Cencosud",
+   "porcentaje",
+   30,
+   0,
+   "",
+   "",
+   "Hasta",
+   "Pide el descuento en caja con tu Tarjeta Cencosud",
+   "Tarjeta Cencosud",
+   {
+    "conf": "of"
+   }
+  ],
+  [
+   "Metro",
+   "Tarjeta Cencosud",
+   "precio",
+   46.9,
+   0,
+   "",
+   "",
+   "Espumante Riccadona",
+   "Pide el descuento en caja con tu Tarjeta Cencosud",
+   "Tarjeta Cencosud",
+   {
+    "conf": "of",
+    "min": 169.9
+   }
+  ],
+  [
+   "Metro",
+   "Tarjeta Cencosud",
+   "porcentaje",
+   15,
+   0,
+   "",
+   "",
+   "de descuento adicionales",
+   "Pide el descuento en caja con tu Tarjeta Cencosud",
+   "Tarjeta Cencosud",
+   {
+    "conf": "of"
+   }
+  ],
+  [
+   "Cinemark",
+   "Tarjeta Cencosud",
+   "porcentaje",
+   15,
+   0,
+   "",
+   "",
+   "Exclusivo para Tarjetas Cencosud Visa",
+   "Pide el descuento en caja con tu Tarjeta Cencosud",
+   "Tarjeta Cencosud",
+   {
+    "conf": "of"
+   }
+  ],
+  [
+   "Cinemark",
+   "Tarjeta Cencosud",
+   "porcentaje",
+   40,
+   0,
+   "",
+   "",
+   "Exclusivo para Tarjetas Cencosud Visa",
+   "Pide el descuento en caja con tu Tarjeta Cencosud",
+   "Tarjeta Cencosud",
+   {
+    "conf": "of"
+   }
+  ],
   [
    "El Rocoto",
    "Tarjeta Cencosud",
