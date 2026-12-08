@@ -1,7 +1,23 @@
 {
  "id": "cuponatic",
- "leido": "2026-12-06T14:20",
+ "leido": "2026-12-07T19:33",
  "filas": [
+  [
+   "Salta 60, 90, 120 Minutos o Full Day de L - D en 3 Locales",
+   "Cuponatic",
+   "precio",
+   21.9,
+   26.0,
+   "",
+   "",
+   "Flying Squirrel",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "ciudad": "Lima"
+   }
+  ],
   [
    "Noche para 2 hasta 9 Personas + Desayuno en Oxapampa",
    "Cuponatic",
@@ -19,14 +35,46 @@
    }
   ],
   [
-   "Eliminación de Lunares o Puntos Rubí + Diagnostico",
+   "Coney Park",
    "Cuponatic",
    "precio",
-   19.9,
-   70.0,
+   39.9,
+   60.0,
    "",
    "",
-   "Corpo Lineal",
+   "3358 Vendidos",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Elige cuánto saltar: 30, 45 o 60 min en Supernova",
+   "Cuponatic",
+   "precio",
+   25.0,
+   40.0,
+   "",
+   "",
+   "Últimas unidades",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Juegos + Piscina – Rancho Aventura Park – CIENEGUILLA",
+   "Cuponatic",
+   "precio",
+   41.9,
+   0,
+   "",
+   "",
+   "¡Mejor precio!",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
@@ -51,14 +99,14 @@
    }
   ],
   [
-   "Desayuno Buffet Completo | Radisson RED Miraflores",
+   "TODAS LAS SEDES - Juega 30 o 60 Minutos en JUMP SPOT",
    "Cuponatic",
    "precio",
-   44.9,
-   69.0,
+   19.9,
+   35.0,
    "",
    "",
-   "Radisson RED Miraflores",
+   "Jump Spot Perú",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
@@ -67,46 +115,14 @@
    }
   ],
   [
-   "Full Day! Paseo en Yate, en Islas Palomino con Tours MyG",
+   "Coney Park",
    "Cuponatic",
    "precio",
-   115.0,
-   150.0,
-   "",
-   "",
-   "12 Vendidos",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Marruecos 8D/7N: 2Destinos,Hospedaje con Desayuno Incluido",
-   "Cuponatic",
-   "precio",
-   4522.0,
-   4760.0,
-   "",
-   "",
-   "AVENTURAS BEDUINAS",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Revisión Técnica para Auto ó Camioneta Categoría M1",
-   "Cuponatic",
-   "precio",
-   69.0,
+   59.9,
    130.0,
    "",
    "",
-   "REVISIONES TÉCNICAS ABC - ATE",
+   "3241 Vendidos",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
@@ -115,14 +131,14 @@
    }
   ],
   [
-   "Revisión Técnica para Auto o Camioneta en Av. Petit Thouars",
+   "Rodizio",
    "Cuponatic",
    "precio",
-   69.0,
-   140.0,
+   89.9,
+   94.9,
    "",
    "",
-   "REVISA PERU",
+   "Buffet de Carnes ILIMITADAS + Salad Bar - RODIZIO",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
@@ -131,14 +147,30 @@
    }
   ],
   [
-   "Para 2: Masaje Relajante + Reflexología + Copa Vino",
+   "Cinemark",
    "Cuponatic",
    "precio",
-   130.0,
-   200.0,
+   10.9,
+   27.8,
    "",
    "",
-   "Essenza Massage",
+   "¡Cinemark! Entrada 2D de Lunes a Domingo",
+   "¡Cinemark! Entrada 2D de Lunes a Domingo",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Isushi",
+   "Cuponatic",
+   "precio",
+   54.9,
+   66.0,
+   "",
+   "",
+   "Barra de Libre de Makis + Alitas + Bebida Ilimitada",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
@@ -147,63 +179,15 @@
    }
   ],
   [
-   "Cineplanet",
+   "Eliminación de Lunares o Puntos Rubí + Diagnostico",
    "Cuponatic",
    "precio",
-   47.9,
-   107.0,
+   19.9,
+   70.0,
    "",
    "",
-   "Cineplanet: 2 Entradas+ Pop Corn Gigante + 2 Bebidas Grandes",
+   "Corpo Lineal",
    "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Lifting de pestañas + planchado de cejas",
-   "Cuponatic",
-   "precio",
-   29.9,
-   190.0,
-   "",
-   "",
-   "Bless Esthetic Spa",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "3 Sesiones Full Carbox en Abdomen, Espalda, Brazos - Unisex",
-   "Cuponatic",
-   "precio",
-   29.9,
-   200.0,
-   "",
-   "",
-   "Wine Spa Centro",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Set de 6 Ollas Professional Max XL  ¡Cocina a lo Grande!",
-   "Cuponatic",
-   "precio",
-   159.0,
-   270.0,
-   "",
-   "",
-   "1 Vendidos",
-   "Set de 6 Ollas Professional Max XL  ¡Cocina a lo Grande!",
    "Cuponatic",
    {
     "conf": "of",
