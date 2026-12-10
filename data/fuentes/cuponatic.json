@@ -1,16 +1,16 @@
 {
  "id": "cuponatic",
- "leido": "2026-12-08T17:26",
+ "leido": "2026-12-09T20:32",
  "filas": [
   [
-   "Cineplanet",
+   "Mr Jump",
    "Cuponatic",
    "precio",
-   47.9,
-   107.0,
+   27.9,
+   55.0,
    "",
    "",
-   "Cineplanet: 2 Entradas+ Pop Corn Gigante + 2 Bebidas Grandes",
+   "Parque Inflable Más Grande de Lima - Entrada General Mr Jump",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
@@ -19,14 +19,14 @@
    }
   ],
   [
-   "¡Los de Ayer 80s/90s Revival! Revive los Mejores HITS",
+   "Buffet Marino, Oriental y Criollo en La Punta",
    "Cuponatic",
    "precio",
-   59.9,
-   65.0,
+   59.0,
+   64.0,
    "",
    "",
-   "Los de ayer 80s 90 revival",
+   "179 Vendidos",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
@@ -35,14 +35,14 @@
    }
   ],
   [
-   "Coney Park",
+   "Menú Choza: Entrada + Dúo de Fondo - Choza Náutica Breña",
    "Cuponatic",
    "precio",
    39.9,
-   60.0,
+   85.0,
    "",
    "",
-   "3358 Vendidos",
+   "La Choza Naútica Breña",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
@@ -51,15 +51,15 @@
    }
   ],
   [
-   "Barra Libre de Pastas de Lunes a Domingo - Surco y Barranco",
+   "Tour Baquíjano Nocturno: Individual o Dúo ¡No Vayas Solo!",
    "Cuponatic",
    "precio",
-   36.9,
-   0,
+   54.9,
+   76.9,
    "",
    "",
-   "¡Mejor precio!",
-   "Barra Libre de Pastas de Lunes a Domingo - Surco y Barranco",
+   "Tour Nocturno Baquijano",
+   "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
     "conf": "of",
@@ -75,54 +75,6 @@
    "",
    "",
    "Flying Squirrel",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Vive la Adrenalina -Sesión de 6 Minutos Circuito -Euro Karts",
-   "Cuponatic",
-   "precio",
-   24.9,
-   35.0,
-   "",
-   "",
-   "6851 Vendidos",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Revisión Técnica para Auto ó Camioneta Categoría M1",
-   "Cuponatic",
-   "precio",
-   69.0,
-   130.0,
-   "",
-   "",
-   "REVISIONES TÉCNICAS ABC - ATE",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Revisión Técnica para Auto o Camioneta en Av. Petit Thouars",
-   "Cuponatic",
-   "precio",
-   69.0,
-   140.0,
-   "",
-   "",
-   "102 Vendidos",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
@@ -147,6 +99,102 @@
    }
   ],
   [
+   "Juegos + Piscina – Rancho Aventura Park – CIENEGUILLA",
+   "Cuponatic",
+   "precio",
+   41.9,
+   0,
+   "",
+   "",
+   "¡Mejor precio!",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Noche para 2 hasta 9 Personas + Desayuno en Oxapampa",
+   "Cuponatic",
+   "precio",
+   215.0,
+   250.0,
+   "",
+   "",
+   "Cabañas El Pinar de Oxapampa",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "TODAS LAS SEDES - Juega 30 o 60 Minutos en JUMP SPOT",
+   "Cuponatic",
+   "precio",
+   19.9,
+   35.0,
+   "",
+   "",
+   "Jump Spot Perú",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Spa para 1 o 2 + Sauna a Vapor o Hidromasaje",
+   "Cuponatic",
+   "precio",
+   159.0,
+   300.0,
+   "",
+   "",
+   "Q Spa Wellness",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "¡Apunta y Dispara! Clases de Tiro en Safari Ranch",
+   "Cuponatic",
+   "precio",
+   59.9,
+   130.0,
+   "",
+   "",
+   "Safari Ranch - Clases de Tiro",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Rodizio",
+   "Cuponatic",
+   "precio",
+   89.9,
+   94.9,
+   "",
+   "",
+   "Buffet de Carnes ILIMITADAS + Salad Bar - RODIZIO",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "ciudad": "Lima"
+   }
+  ],
+  [
    "Cinemark",
    "Cuponatic",
    "precio",
@@ -163,14 +211,14 @@
    }
   ],
   [
-   "Sesión de Fotos Navideña Individual o Familiar",
+   "Isushi",
    "Cuponatic",
    "precio",
-   29.9,
-   120.0,
+   54.9,
+   66.0,
    "",
    "",
-   "Happy Kids Miraflores",
+   "Barra de Libre de Makis + Alitas + Bebida Ilimitada",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
@@ -179,14 +227,14 @@
    }
   ],
   [
-   "Hora de Spa + Facial en Murukas Spa en HOTEL LOS DELFINES!",
+   "Eliminación de Lunares o Puntos Rubí + Diagnostico",
    "Cuponatic",
    "precio",
-   139.9,
-   470.0,
+   19.9,
+   70.0,
    "",
    "",
-   "366 Vendidos",
+   "Corpo Lineal",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
@@ -195,62 +243,14 @@
    }
   ],
   [
-   "Coney Park",
+   "Manicure + Pedicure Con Opi en Bella Siluet - San Isidro",
    "Cuponatic",
    "precio",
-   59.9,
-   130.0,
+   47.9,
+   70.0,
    "",
    "",
-   "3243 Vendidos",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Set de 6 Ollas Professional Max XL  ¡Cocina a lo Grande!",
-   "Cuponatic",
-   "precio",
-   159.0,
-   270.0,
-   "",
-   "",
-   "1 Vendidos",
-   "Set de 6 Ollas Professional Max XL  ¡Cocina a lo Grande!",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Patinaje Sobre Hielo en Lima Bajo Cero de Lunes a Domingo",
-   "Cuponatic",
-   "precio",
-   39.9,
-   45.0,
-   "",
-   "",
-   "LIMA BAJO CERO",
-   "Patinaje Sobre Hielo en Lima Bajo Cero de Lunes a Domingo",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Black Friday - Sweet Spa para 1 o 2 Personas + Masajes",
-   "Cuponatic",
-   "precio",
-   79.0,
-   180.0,
-   "",
-   "",
-   "Revive Massage Perú",
+   "32 Vendidos",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {

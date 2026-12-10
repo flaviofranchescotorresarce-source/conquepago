@@ -1,6 +1,6 @@
 {
  "id": "papajohns",
- "leido": "2026-12-08T17:26",
+ "leido": "2026-12-09T20:32",
  "filas": [
   [
    "Papa Johns",
@@ -11,11 +11,14 @@
    "",
    "",
    "1 Familiar Clasica + 1 Familiar Signature/Especialidad + Cheesticks + Pack Salsa + Gaseosa 1.5L",
-   "Promo de la web y app de Papa Johns",
+   "Miercoles de Signature Familiar · Miercoles de Signature Grande",
    "Web/app de la marca",
    {
     "conf": "of",
-    "canal": "A"
+    "canal": "A",
+    "dias": [
+     3
+    ]
    }
   ],
   [
