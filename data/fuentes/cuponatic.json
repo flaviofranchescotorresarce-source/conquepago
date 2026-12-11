@@ -1,17 +1,17 @@
 {
  "id": "cuponatic",
- "leido": "2026-12-09T20:32",
+ "leido": "2026-12-10T23:27",
  "filas": [
   [
-   "Mr Jump",
+   "Rizado de Pestañas Permanentes + Manicure express",
    "Cuponatic",
    "precio",
-   27.9,
-   55.0,
+   11.9,
+   60.0,
    "",
    "",
-   "Parque Inflable Más Grande de Lima - Entrada General Mr Jump",
-   "Compra el cupón en Cuponatic",
+   "Vicky Salón & Spa",
+   "Vicky Salón & Spa",
    "Cuponatic",
    {
     "conf": "of",
@@ -19,30 +19,30 @@
    }
   ],
   [
-   "Buffet Marino, Oriental y Criollo en La Punta",
-   "Cuponatic",
-   "precio",
-   59.0,
-   64.0,
-   "",
-   "",
-   "179 Vendidos",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Menú Choza: Entrada + Dúo de Fondo - Choza Náutica Breña",
+   "Uñas Acrílicas Esculpidas Con OPI Hasta # 2 + 1 Arte En Uña",
    "Cuponatic",
    "precio",
    39.9,
-   85.0,
+   100.0,
    "",
    "",
-   "La Choza Naútica Breña",
+   "Pretty Woman Salon",
+   "Pretty Woman Salon",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "¡Pack Relajante! Masaje Relajante + Copa de Vino y Más",
+   "Cuponatic",
+   "precio",
+   49.9,
+   150.0,
+   "",
+   "",
+   "173 Vendidos",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
@@ -51,14 +51,14 @@
    }
   ],
   [
-   "Tour Baquíjano Nocturno: Individual o Dúo ¡No Vayas Solo!",
+   "Masaje relajante + Reflexología + Jacuzzi + Sauna",
    "Cuponatic",
    "precio",
-   54.9,
-   76.9,
+   67.0,
+   225.0,
    "",
    "",
-   "Tour Nocturno Baquijano",
+   "BIO ENERGY SPA",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
@@ -67,14 +67,110 @@
    }
   ],
   [
-   "Salta 60, 90, 120 Minutos o Full Day de L - D en 3 Locales",
+   "Limpieza Facial + Punta de Diamante + Fototerapia Led",
    "Cuponatic",
    "precio",
-   21.9,
-   26.0,
+   29.9,
+   150.0,
    "",
    "",
-   "Flying Squirrel",
+   "Bless Esthetic Spa",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "¡Renuevate! Día de SPA para 02 - THERAPY SPA",
+   "Cuponatic",
+   "precio",
+   99.0,
+   189.0,
+   "",
+   "",
+   "348 Vendidos",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Limpieza facial + Punta de diamante + Fototerapia led",
+   "Cuponatic",
+   "precio",
+   22.9,
+   290.0,
+   "",
+   "",
+   "Bless Esthetic Spa",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Láser CO2 Fraccionado 5 Lunares o Verrugas",
+   "Cuponatic",
+   "precio",
+   49.9,
+   100.0,
+   "",
+   "",
+   "Stetik Laser Surco",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "¡Revisión Técnica para Auto Particular!  Sede Callao",
+   "Cuponatic",
+   "precio",
+   49.99,
+   70.0,
+   "",
+   "",
+   "1114 Vendidos",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "45 o 90 Minutos de Diversión En Yakupark - PARACAS",
+   "Cuponatic",
+   "precio",
+   44.9,
+   50.0,
+   "",
+   "",
+   "Yakupark Adventure",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Cineplanet",
+   "Cuponatic",
+   "precio",
+   47.9,
+   107.0,
+   "",
+   "",
+   "Cineplanet: 2 Entradas+ Pop Corn Gigante + 2 Bebidas Grandes",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
@@ -99,102 +195,6 @@
    }
   ],
   [
-   "Juegos + Piscina – Rancho Aventura Park – CIENEGUILLA",
-   "Cuponatic",
-   "precio",
-   41.9,
-   0,
-   "",
-   "",
-   "¡Mejor precio!",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Noche para 2 hasta 9 Personas + Desayuno en Oxapampa",
-   "Cuponatic",
-   "precio",
-   215.0,
-   250.0,
-   "",
-   "",
-   "Cabañas El Pinar de Oxapampa",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "TODAS LAS SEDES - Juega 30 o 60 Minutos en JUMP SPOT",
-   "Cuponatic",
-   "precio",
-   19.9,
-   35.0,
-   "",
-   "",
-   "Jump Spot Perú",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Spa para 1 o 2 + Sauna a Vapor o Hidromasaje",
-   "Cuponatic",
-   "precio",
-   159.0,
-   300.0,
-   "",
-   "",
-   "Q Spa Wellness",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "¡Apunta y Dispara! Clases de Tiro en Safari Ranch",
-   "Cuponatic",
-   "precio",
-   59.9,
-   130.0,
-   "",
-   "",
-   "Safari Ranch - Clases de Tiro",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Rodizio",
-   "Cuponatic",
-   "precio",
-   89.9,
-   94.9,
-   "",
-   "",
-   "Buffet de Carnes ILIMITADAS + Salad Bar - RODIZIO",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
-  [
    "Cinemark",
    "Cuponatic",
    "precio",
@@ -211,14 +211,14 @@
    }
   ],
   [
-   "Isushi",
+   "Tour Nocturno en ¡Cementerio Presbístero Matías Maestro!",
    "Cuponatic",
    "precio",
-   54.9,
-   66.0,
+   35.9,
+   79.0,
    "",
    "",
-   "Barra de Libre de Makis + Alitas + Bebida Ilimitada",
+   "Friends Tour Perú EIRL",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
@@ -227,14 +227,14 @@
    }
   ],
   [
-   "Eliminación de Lunares o Puntos Rubí + Diagnostico",
+   "Lavado y Desinfección de Muebles a Domicilio",
    "Cuponatic",
    "precio",
-   19.9,
-   70.0,
+   35.9,
+   120.0,
    "",
    "",
-   "Corpo Lineal",
+   "Avalon Ecofriendly",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
@@ -243,14 +243,14 @@
    }
   ],
   [
-   "Manicure + Pedicure Con Opi en Bella Siluet - San Isidro",
+   "¡Tour a Islas Palomino + Nado con Lobos Marinos y Show!",
    "Cuponatic",
    "precio",
-   47.9,
-   70.0,
+   119.9,
+   160.0,
    "",
    "",
-   "32 Vendidos",
+   "237 Vendidos",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {

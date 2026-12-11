@@ -1,7 +1,58 @@
 {
  "id": "cencosud",
- "leido": "2026-12-09T20:32",
+ "leido": "2026-12-10T23:27",
  "filas": [
+  [
+   "Metro",
+   "Tarjeta Cencosud",
+   "porcentaje",
+   30,
+   0,
+   "",
+   "",
+   "Metro Almacén",
+   "Pide el descuento en caja con tu Tarjeta Cencosud",
+   "Tarjeta Cencosud",
+   {
+    "conf": "of"
+   }
+  ],
+  [
+   "Metro",
+   "Tarjeta Cencosud",
+   "porcentaje",
+   5,
+   0,
+   "",
+   "",
+   "En cervezas retornables. Máximo 6 und/pack/ cajas por semana.",
+   "De viernes a domingo · En cervezas retornables. Máximo 6 und/pack/ cajas por semana.",
+   "Tarjeta Cencosud",
+   {
+    "conf": "of",
+    "max": 6,
+    "dias": [
+     0,
+     5,
+     6
+    ]
+   }
+  ],
+  [
+   "Piso 21",
+   "Tarjeta Cencosud",
+   "porcentaje",
+   20,
+   0,
+   "",
+   "",
+   "En la carta. Válido de lunes a domingo.",
+   "En la carta. Válido de lunes a domingo.",
+   "Tarjeta Cencosud",
+   {
+    "conf": "of"
+   }
+  ],
   [
    "Metro",
    "Tarjeta Cencosud",

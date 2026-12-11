@@ -2,11 +2,11 @@
  "interbank": {
   "ok": true,
   "filas": 205,
-  "leido": "2026-12-09T20:32",
+  "leido": "2026-12-10T23:27",
   "error": "",
   "historial": [
    204,
-   204,
+   205,
    205,
    205,
    205
@@ -14,29 +14,29 @@
  },
  "telegram": {
   "ok": true,
-  "filas": 0,
-  "leido": "2026-12-09T20:32",
+  "filas": 1,
+  "leido": "2026-12-10T23:27",
   "error": "",
   "historial": [
-   0,
    1,
    4,
    3,
-   0
+   0,
+   1
   ]
  },
  "bbva": {
   "ok": false,
   "filas": 0,
   "leido": "",
-  "intento": "2026-12-09T20:32",
+  "intento": "2026-12-10T23:27",
   "error": "No se pudo descargar https://www.bbva.pe/content/dam/public-web/peru/documents/personas/catalogo-promociones/Catalogo-provincias.pdf: 403 Client Error: Forbidden for url: https://www.bbva.pe/content/dam/public-web/peru/documents/personas/catalogo-promociones/Catalogo-provincias.pdf",
   "historial": []
  },
  "caja_arequipa": {
   "ok": true,
   "filas": 9,
-  "leido": "2026-12-09T20:32",
+  "leido": "2026-12-10T23:27",
   "error": "",
   "historial": [
    9,
@@ -49,33 +49,33 @@
  "cuponatic": {
   "ok": true,
   "filas": 18,
-  "leido": "2026-12-09T20:32",
+  "leido": "2026-12-10T23:27",
   "error": "",
   "historial": [
    15,
-   15,
    14,
+   18,
    18,
    18
   ]
  },
  "cuponidad": {
   "ok": true,
-  "filas": 31,
-  "leido": "2026-12-09T20:32",
+  "filas": 33,
+  "leido": "2026-12-10T23:27",
   "error": "",
   "historial": [
-   32,
    34,
    30,
    32,
-   31
+   31,
+   33
   ]
  },
  "papajohns": {
   "ok": true,
   "filas": 4,
-  "leido": "2026-12-09T20:32",
+  "leido": "2026-12-10T23:27",
   "error": "",
   "historial": [
    4,
@@ -89,7 +89,7 @@
   "ok": false,
   "filas": 2,
   "leido": "2026-10-23T12:35",
-  "intento": "2026-12-09T20:32",
+  "intento": "2026-12-10T23:27",
   "error": "solo 1 filas (mínimo 2)",
   "historial": [
    1,
@@ -101,22 +101,22 @@
  },
  "cencosud": {
   "ok": true,
-  "filas": 109,
-  "leido": "2026-12-09T20:32",
+  "filas": 112,
+  "leido": "2026-12-10T23:27",
   "error": "",
   "historial": [
    115,
-   115,
    109,
    109,
-   109
+   109,
+   112
   ]
  },
  "starperu": {
   "ok": false,
   "filas": 1,
   "leido": "2026-10-21T10:58",
-  "intento": "2026-12-09T20:32",
+  "intento": "2026-12-10T23:27",
   "error": "No se pudo descargar https://www.starperu.com/es/promociones/marca/diners_club: 403 Client Error: Forbidden for url: https://www.starperu.com/es/promociones/marca/diners_club",
   "historial": []
  }

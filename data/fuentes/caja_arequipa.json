@@ -1,6 +1,6 @@
 {
  "id": "caja_arequipa",
- "leido": "2026-12-09T20:32",
+ "leido": "2026-12-10T23:27",
  "filas": [
   [
    "logo-negro-espacio-200",
@@ -99,6 +99,22 @@
    }
   ],
   [
+   "Posho",
+   "Tarjeta Caja Arequipa",
+   "porcentaje",
+   20,
+   0,
+   "",
+   "",
+   "Restaurantes",
+   "Pagando con tarjeta de débito VISA de Caja Arequipa",
+   "Tarjeta Caja Arequipa",
+   {
+    "conf": "of",
+    "ciudad": "AQP"
+   }
+  ],
+  [
    "Barra 420",
    "Tarjeta Caja Arequipa",
    "porcentaje",
@@ -116,22 +132,6 @@
   ],
   [
    "Di Mazza",
-   "Tarjeta Caja Arequipa",
-   "porcentaje",
-   20,
-   0,
-   "",
-   "",
-   "Restaurantes",
-   "Pagando con tarjeta de débito VISA de Caja Arequipa",
-   "Tarjeta Caja Arequipa",
-   {
-    "conf": "of",
-    "ciudad": "AQP"
-   }
-  ],
-  [
-   "Posho",
    "Tarjeta Caja Arequipa",
    "porcentaje",
    20,
