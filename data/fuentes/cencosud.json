@@ -1,6 +1,6 @@
 {
  "id": "cencosud",
- "leido": "2026-12-10T23:27",
+ "leido": "2026-12-11T23:17",
  "filas": [
   [
    "Metro",
@@ -48,6 +48,21 @@
    "",
    "En la carta. Válido de lunes a domingo.",
    "En la carta. Válido de lunes a domingo.",
+   "Tarjeta Cencosud",
+   {
+    "conf": "of"
+   }
+  ],
+  [
+   "Wong",
+   "Tarjeta Cencosud",
+   "precio",
+   190.0,
+   0,
+   "",
+   "",
+   "Pagando con tu Tarjeta Cencosud",
+   "Pide el descuento en caja con tu Tarjeta Cencosud",
    "Tarjeta Cencosud",
    {
     "conf": "of"
@@ -270,6 +285,21 @@
    {
     "conf": "of",
     "max": 3
+   }
+  ],
+  [
+   "Wong",
+   "Tarjeta Cencosud",
+   "porcentaje",
+   30,
+   0,
+   "",
+   "",
+   "Pagando con Tarjeta Cencosud",
+   "Pide el descuento en caja con tu Tarjeta Cencosud",
+   "Tarjeta Cencosud",
+   {
+    "conf": "of"
    }
   ],
   [
@@ -693,6 +723,22 @@
    "Tarjeta Cencosud",
    {
     "conf": "of"
+   }
+  ],
+  [
+   "Wong",
+   "Tarjeta Cencosud",
+   "precio",
+   46.9,
+   0,
+   "",
+   "",
+   "Espumante Riccadonna 750 ml por compras desde S/199.90 en toda la tienda.",
+   "Pide el descuento en caja con tu Tarjeta Cencosud",
+   "Tarjeta Cencosud",
+   {
+    "conf": "of",
+    "min": 199.9
    }
   ],
   [
@@ -1155,6 +1201,36 @@
    "",
    "",
    "En la carta.",
+   "Pide el descuento en caja con tu Tarjeta Cencosud",
+   "Tarjeta Cencosud",
+   {
+    "conf": "of"
+   }
+  ],
+  [
+   "Roky’s",
+   "Tarjeta Cencosud",
+   "precio",
+   64.9,
+   0,
+   "",
+   "",
+   "A",
+   "Pide el descuento en caja con tu Tarjeta Cencosud",
+   "Tarjeta Cencosud",
+   {
+    "conf": "of"
+   }
+  ],
+  [
+   "Roky’s",
+   "Tarjeta Cencosud",
+   "precio",
+   34.9,
+   0,
+   "",
+   "",
+   "A",
    "Pide el descuento en caja con tu Tarjeta Cencosud",
    "Tarjeta Cencosud",
    {

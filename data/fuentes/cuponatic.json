@@ -1,167 +1,7 @@
 {
  "id": "cuponatic",
- "leido": "2026-12-10T23:27",
+ "leido": "2026-12-11T23:17",
  "filas": [
-  [
-   "Rizado de Pestañas Permanentes + Manicure express",
-   "Cuponatic",
-   "precio",
-   11.9,
-   60.0,
-   "",
-   "",
-   "Vicky Salón & Spa",
-   "Vicky Salón & Spa",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Uñas Acrílicas Esculpidas Con OPI Hasta # 2 + 1 Arte En Uña",
-   "Cuponatic",
-   "precio",
-   39.9,
-   100.0,
-   "",
-   "",
-   "Pretty Woman Salon",
-   "Pretty Woman Salon",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "¡Pack Relajante! Masaje Relajante + Copa de Vino y Más",
-   "Cuponatic",
-   "precio",
-   49.9,
-   150.0,
-   "",
-   "",
-   "173 Vendidos",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Masaje relajante + Reflexología + Jacuzzi + Sauna",
-   "Cuponatic",
-   "precio",
-   67.0,
-   225.0,
-   "",
-   "",
-   "BIO ENERGY SPA",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Limpieza Facial + Punta de Diamante + Fototerapia Led",
-   "Cuponatic",
-   "precio",
-   29.9,
-   150.0,
-   "",
-   "",
-   "Bless Esthetic Spa",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "¡Renuevate! Día de SPA para 02 - THERAPY SPA",
-   "Cuponatic",
-   "precio",
-   99.0,
-   189.0,
-   "",
-   "",
-   "348 Vendidos",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Limpieza facial + Punta de diamante + Fototerapia led",
-   "Cuponatic",
-   "precio",
-   22.9,
-   290.0,
-   "",
-   "",
-   "Bless Esthetic Spa",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Láser CO2 Fraccionado 5 Lunares o Verrugas",
-   "Cuponatic",
-   "precio",
-   49.9,
-   100.0,
-   "",
-   "",
-   "Stetik Laser Surco",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "¡Revisión Técnica para Auto Particular!  Sede Callao",
-   "Cuponatic",
-   "precio",
-   49.99,
-   70.0,
-   "",
-   "",
-   "1114 Vendidos",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "45 o 90 Minutos de Diversión En Yakupark - PARACAS",
-   "Cuponatic",
-   "precio",
-   44.9,
-   50.0,
-   "",
-   "",
-   "Yakupark Adventure",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
   [
    "Cineplanet",
    "Cuponatic",
@@ -171,6 +11,134 @@
    "",
    "",
    "Cineplanet: 2 Entradas+ Pop Corn Gigante + 2 Bebidas Grandes",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "La Bistecca",
+   "Cuponatic",
+   "precio",
+   85.9,
+   103.9,
+   "",
+   "",
+   "LA BISTECCA Almuerzo o Cena Buffet + Bebida - 4 Locales",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Coney Park",
+   "Cuponatic",
+   "precio",
+   39.9,
+   60.0,
+   "",
+   "",
+   "3358 Vendidos",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "30 o 60 Minutos Full Diversión en Jump Spot KIDS - 3 Sedes",
+   "Cuponatic",
+   "precio",
+   19.9,
+   50.0,
+   "",
+   "",
+   "Jump Spot Perú",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "¡120 Minutos para Jugar y Divertirte en Fútbol Fest X!",
+   "Cuponatic",
+   "precio",
+   27.9,
+   35.0,
+   "",
+   "",
+   "FUTBOL FEST X",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Mr Jump",
+   "Cuponatic",
+   "precio",
+   27.9,
+   55.0,
+   "",
+   "",
+   "Parque Inflable Más Grande de Lima - Entrada General Mr Jump",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Ronda Chozera para 02: 1 Cebiche + Arroz con mariscos y Más",
+   "Cuponatic",
+   "precio",
+   27.9,
+   85.0,
+   "",
+   "",
+   "La Choza Naútica Breña",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Revisión Técnica para Auto ó Camioneta Categoría M1",
+   "Cuponatic",
+   "precio",
+   69.0,
+   130.0,
+   "",
+   "",
+   "REVISIONES TÉCNICAS ABC - ATE",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Salta 60, 90, 120 Minutos o Full Day de L - D en 3 Locales",
+   "Cuponatic",
+   "precio",
+   21.9,
+   26.0,
+   "",
+   "",
+   "Flying Squirrel",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
@@ -195,6 +163,38 @@
    }
   ],
   [
+   "Coney Park",
+   "Cuponatic",
+   "precio",
+   59.9,
+   130.0,
+   "",
+   "",
+   "3247 Vendidos",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Barra Libre de Pastas de Lunes a Domingo - Surco y Barranco",
+   "Cuponatic",
+   "precio",
+   36.9,
+   0,
+   "",
+   "",
+   "Últimas unidades",
+   "Barra Libre de Pastas de Lunes a Domingo - Surco y Barranco",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "ciudad": "Lima"
+   }
+  ],
+  [
    "Cinemark",
    "Cuponatic",
    "precio",
@@ -211,14 +211,30 @@
    }
   ],
   [
-   "Tour Nocturno en ¡Cementerio Presbístero Matías Maestro!",
+   "Patinaje Sobre Hielo en Lima Bajo Cero de Lunes a Domingo",
    "Cuponatic",
    "precio",
-   35.9,
-   79.0,
+   39.9,
+   45.0,
    "",
    "",
-   "Friends Tour Perú EIRL",
+   "LIMA BAJO CERO",
+   "Patinaje Sobre Hielo en Lima Bajo Cero de Lunes a Domingo",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Juegos + Piscina – Rancho Aventura Park – CIENEGUILLA",
+   "Cuponatic",
+   "precio",
+   41.9,
+   0,
+   "",
+   "",
+   "¡Mejor precio!",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
@@ -227,30 +243,14 @@
    }
   ],
   [
-   "Lavado y Desinfección de Muebles a Domicilio",
+   "Vive la Adrenalina -Sesión de 6 Minutos Circuito -Euro Karts",
    "Cuponatic",
    "precio",
-   35.9,
-   120.0,
+   24.9,
+   35.0,
    "",
    "",
-   "Avalon Ecofriendly",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "¡Tour a Islas Palomino + Nado con Lobos Marinos y Show!",
-   "Cuponatic",
-   "precio",
-   119.9,
-   160.0,
-   "",
-   "",
-   "237 Vendidos",
+   "6853 Vendidos",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
