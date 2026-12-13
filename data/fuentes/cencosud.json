@@ -1,6 +1,6 @@
 {
  "id": "cencosud",
- "leido": "2026-12-11T23:17",
+ "leido": "2026-12-12T21:59",
  "filas": [
   [
    "Metro",
@@ -588,6 +588,129 @@
    "Tarjeta Cencosud",
    {
     "conf": "of"
+   }
+  ],
+  [
+   "Metro",
+   "Tarjeta Cencosud",
+   "porcentaje",
+   10,
+   0,
+   "",
+   "",
+   "Metro Almácen",
+   "Domingo 10% de dscto adicional",
+   "Tarjeta Cencosud",
+   {
+    "conf": "of",
+    "dias": [
+     0
+    ]
+   }
+  ],
+  [
+   "Metro",
+   "Tarjeta Cencosud",
+   "porcentaje",
+   10,
+   0,
+   "",
+   "",
+   "En alimentos para mascotas",
+   "Sábado 10% de dscto adicional",
+   "Tarjeta Cencosud",
+   {
+    "conf": "of",
+    "dias": [
+     6
+    ]
+   }
+  ],
+  [
+   "Metro",
+   "Tarjeta Cencosud",
+   "porcentaje",
+   10,
+   0,
+   "",
+   "",
+   "En aguas y gaseosas",
+   "Viernes 10% de dscto adicional",
+   "Tarjeta Cencosud",
+   {
+    "conf": "of",
+    "dias": [
+     5
+    ]
+   }
+  ],
+  [
+   "Metro",
+   "Tarjeta Cencosud",
+   "porcentaje",
+   5,
+   0,
+   "",
+   "",
+   "Metro Almácen",
+   "Pide el descuento en caja con tu Tarjeta Cencosud",
+   "Tarjeta Cencosud",
+   {
+    "conf": "of"
+   }
+  ],
+  [
+   "Metro",
+   "Tarjeta Cencosud",
+   "porcentaje",
+   5,
+   0,
+   "",
+   "",
+   "No válido para leches maternizadas",
+   "Miércoles 5% de dscto adicional en leches · No válido para leches maternizadas",
+   "Tarjeta Cencosud",
+   {
+    "conf": "of",
+    "dias": [
+     3
+    ]
+   }
+  ],
+  [
+   "Metro",
+   "Tarjeta Cencosud",
+   "porcentaje",
+   10,
+   0,
+   "",
+   "",
+   "En abarrotes de nuestras marcas propias",
+   "Martes 10% de dscto adicional",
+   "Tarjeta Cencosud",
+   {
+    "conf": "of",
+    "dias": [
+     2
+    ]
+   }
+  ],
+  [
+   "Metro",
+   "Tarjeta Cencosud",
+   "porcentaje",
+   10,
+   0,
+   "",
+   "",
+   "En aceites comestibles",
+   "Lunes 10% de dscto adicional",
+   "Tarjeta Cencosud",
+   {
+    "conf": "of",
+    "dias": [
+     1
+    ]
    }
   ],
   [
