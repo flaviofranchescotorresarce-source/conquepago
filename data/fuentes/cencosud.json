@@ -1,6 +1,6 @@
 {
  "id": "cencosud",
- "leido": "2026-12-13T21:30",
+ "leido": "2026-12-15T03:43",
  "filas": [
   [
    "Metro",
@@ -1684,6 +1684,21 @@
    "",
    "",
    "En todas las tiendas físicas.",
+   "Pide el descuento en caja con tu Tarjeta Cencosud",
+   "Tarjeta Cencosud",
+   {
+    "conf": "of"
+   }
+  ],
+  [
+   "Mercado Libre",
+   "Tarjeta Cencosud",
+   "monto",
+   120.0,
+   0,
+   "",
+   "",
+   "de descuento adicional",
    "Pide el descuento en caja con tu Tarjeta Cencosud",
    "Tarjeta Cencosud",
    {
