@@ -1,16 +1,16 @@
 {
  "id": "cuponatic",
- "leido": "2026-12-16T15:19",
+ "leido": "2026-12-17T12:14",
  "filas": [
   [
-   "Cineplanet",
+   "Coney Park",
    "Cuponatic",
    "precio",
-   47.9,
-   107.0,
+   59.9,
+   130.0,
    "",
    "",
-   "Cineplanet: 2 Entradas+ Pop Corn Gigante + 2 Bebidas Grandes",
+   "Últimas unidades",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
@@ -115,14 +115,14 @@
    }
   ],
   [
-   "Coney Park",
+   "Cineplanet",
    "Cuponatic",
    "precio",
-   59.9,
-   130.0,
+   47.9,
+   107.0,
    "",
    "",
-   "3274 Vendidos",
+   "Cineplanet: 2 Entradas+ Pop Corn Gigante + 2 Bebidas Grandes",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
@@ -243,14 +243,14 @@
    }
   ],
   [
-   "Tour Baquíjano Nocturno: Individual o Dúo ¡No Vayas Solo!",
+   "BUFFET TEA TIME NAVIDEÑO en NAIA Hoteles Miraflores",
    "Cuponatic",
    "precio",
-   54.9,
-   76.9,
+   34.9,
+   40.0,
    "",
    "",
-   "Tour Nocturno Baquijano",
+   "NAIA hoteles",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
