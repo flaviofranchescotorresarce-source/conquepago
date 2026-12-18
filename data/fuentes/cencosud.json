@@ -1,7 +1,23 @@
 {
  "id": "cencosud",
- "leido": "2026-12-17T12:14",
+ "leido": "2026-12-18T11:48",
  "filas": [
+  [
+   "SuperPet",
+   "Tarjeta Cencosud",
+   "precio",
+   30.0,
+   0,
+   "",
+   "",
+   "S/ 30 de dsct. adicional en toda la tienda.",
+   "Pide el descuento en caja con tu Tarjeta Cencosud",
+   "Tarjeta Cencosud",
+   {
+    "conf": "of",
+    "min": 150.0
+   }
+  ],
   [
    "Metro",
    "Tarjeta Cencosud",
