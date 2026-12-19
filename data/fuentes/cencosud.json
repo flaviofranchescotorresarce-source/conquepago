@@ -1,6 +1,6 @@
 {
  "id": "cencosud",
- "leido": "2026-12-18T11:48",
+ "leido": "2026-12-19T10:56",
  "filas": [
   [
    "SuperPet",
@@ -1695,6 +1695,22 @@
    "Mercado Libre",
    "Tarjeta Cencosud",
    "monto",
+   30.0,
+   0,
+   "",
+   "",
+   "Por compras desde S/149 en categorías seleccionadas: Juguetes, Moda y Suplementos",
+   "Pide el descuento en caja con tu Tarjeta Cencosud",
+   "Tarjeta Cencosud",
+   {
+    "conf": "of",
+    "min": 149.0
+   }
+  ],
+  [
+   "Mercado Libre",
+   "Tarjeta Cencosud",
+   "monto",
    120.0,
    0,
    "",
@@ -1906,28 +1922,6 @@
     "dias": [
      5,
      6
-    ]
-   }
-  ],
-  [
-   "Hotel Las Dunas",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   25,
-   0,
-   "",
-   "",
-   "En la tarifa rack de alojamiento, de domingo a jueves. incluye desayuno buffet.",
-   "En la tarifa rack de alojamiento, de domingo a jueves. incluye desayuno buffet.",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of",
-    "dias": [
-     0,
-     1,
-     2,
-     3,
-     4
     ]
    }
   ],
