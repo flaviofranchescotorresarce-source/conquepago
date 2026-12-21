@@ -1,6 +1,6 @@
 {
  "id": "cuponatic",
- "leido": "2026-12-20T11:11",
+ "leido": "2026-12-21T15:16",
  "filas": [
   [
    "Cineplanet",
@@ -19,15 +19,15 @@
    }
   ],
   [
-   "Barra Libre de Pastas de Lunes a Domingo - Surco y Barranco",
+   "Granja Fundo San Vicente",
    "Cuponatic",
    "precio",
-   36.9,
-   0,
+   64.9,
+   79.0,
    "",
    "",
-   "Últimas unidades",
-   "Barra Libre de Pastas de Lunes a Domingo - Surco y Barranco",
+   "PISCINA + Full Day en Granja Interactiva Fundo San Vicente",
+   "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
     "conf": "of",
@@ -35,14 +35,14 @@
    }
   ],
   [
-   "Elige cuánto saltar: 30, 45 o 60 min en Supernova",
+   "Revisión Técnica para Auto o Camioneta en Av. Petit Thouars",
    "Cuponatic",
    "precio",
-   25.0,
-   40.0,
+   79.0,
+   140.0,
    "",
    "",
-   "2632 Vendidos",
+   "188 Vendidos",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
@@ -83,30 +83,14 @@
    }
   ],
   [
-   "2D/1N en Habitación Minisuite con Opción vista al mar PARA 2",
+   "Juegos + Piscina – Rancho Aventura Park – CIENEGUILLA",
    "Cuponatic",
    "precio",
-   99.9,
-   200.0,
-   "",
-   "",
-   "96 Vendidos",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "City Tour Cusco + Transporte + Guía + 04 Ruinas y Más",
-   "Cuponatic",
-   "precio",
-   23.9,
+   41.9,
    0,
    "",
    "",
-   "JASTHY`N TRAVEL TOURS",
+   "¡Mejor precio!",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
@@ -115,110 +99,30 @@
    }
   ],
   [
-   "Full Day Para 2: Paracas, Ica y Chincha con Tour y Traslados",
-   "Cuponatic",
-   "precio",
-   49.9,
-   99.0,
-   "",
-   "",
-   "Eco Experiencias Travel Tours",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Lima de Noche y Circuito Mágico del Agua - MIRABUS",
-   "Cuponatic",
-   "precio",
-   28.9,
-   50.0,
-   "",
-   "",
-   "59 Vendidos",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Hora de Spa + Facial en Murukas Spa en HOTEL LOS DELFINES!",
-   "Cuponatic",
-   "precio",
-   139.9,
-   470.0,
-   "",
-   "",
-   "366 Vendidos",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "FULL DAY en PARQUE ACUÁTICO con Toboganes en Ica",
-   "Cuponatic",
-   "precio",
-   34.9,
-   49.9,
-   "",
-   "",
-   "AQUATICA POOL PARK",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Limpieza Facial + Punta de Diamante + Fototerapia Led",
-   "Cuponatic",
-   "precio",
-   29.9,
-   150.0,
-   "",
-   "",
-   "Bless Esthetic Spa",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "1 a 7 Noches en Madera Labrada TARAPOTO para  2, 3, 4",
-   "Cuponatic",
-   "precio",
-   129.9,
-   300.0,
-   "",
-   "",
-   "madera labrada",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "2 Entradas + Bebidas a Espectáculo Folklore en La Candelaria",
+   "MAJESTIC AÑO NUEVO 2027 - BARRA LIBRE en Miraflores",
    "Cuponatic",
    "precio",
    69.9,
-   124.0,
+   120.0,
    "",
    "",
-   "1804 Vendidos",
+   "Round Trip",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "¡Papá Noel Quiere Hablar Contigo! Regala Magia esta Navidad",
+   "Cuponatic",
+   "precio",
+   64.9,
+   75.0,
+   "",
+   "",
+   "Colibrí Event Planners",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
@@ -243,6 +147,38 @@
    }
   ],
   [
+   "TODAS LAS SEDES - Juega 30 o 60 Minutos en JUMP SPOT",
+   "Cuponatic",
+   "precio",
+   19.9,
+   35.0,
+   "",
+   "",
+   "Jump Spot Perú",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "¡Renuevate! Día de SPA para 02 - THERAPY SPA",
+   "Cuponatic",
+   "precio",
+   99.0,
+   189.0,
+   "",
+   "",
+   "352 Vendidos",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "ciudad": "Lima"
+   }
+  ],
+  [
    "El Salto del Fraile",
    "Cuponatic",
    "precio",
@@ -251,6 +187,70 @@
    "",
    "",
    "Parrilla para 2: Baby Beef, Pollo, Chuletas y más + Vino",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "¡PIES SANOS Y HERMOSOS! Podología Integral + Láser y Masaje",
+   "Cuponatic",
+   "precio",
+   49.9,
+   79.0,
+   "",
+   "",
+   "PODOLOGÍA FOOTFISIO",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Entrada + Piscina + Plato de Fondo y Mas",
+   "Cuponatic",
+   "precio",
+   24.9,
+   39.9,
+   "",
+   "",
+   "CLUB CAMPESTRE CAMPO Y SOL",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Tour Baquíjano Nocturno: Individual o Dúo ¡No Vayas Solo!",
+   "Cuponatic",
+   "precio",
+   35.0,
+   76.9,
+   "",
+   "",
+   "Tour Nocturno Baquijano",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "¿Todo Listo Para el Sí? ¡Anillo de Compromiso!",
+   "Cuponatic",
+   "precio",
+   139.0,
+   500.0,
+   "",
+   "",
+   "Joyería Marca",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
