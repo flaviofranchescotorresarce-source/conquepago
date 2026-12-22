@@ -3,6 +3,7 @@ import json
 import re
 import time
 import unicodedata
+from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -31,25 +32,23 @@ def ahora_lima_iso():
     return datetime.now(LIMA).strftime('%Y-%m-%dT%H:%M')
 
 
-def bajar(url, nombre_debug, binario=False, intentos=3, params=None, minimo=0):
-    """Descarga y deja una copia en debug/. `minimo` = bytes que trae la página de verdad (menos es un aviso de error)."""
+def bajar(url, nombre_debug='', binario=False, intentos=3, params=None, minimo=0, datos=None):
+    """Descarga y, si se da un nombre, deja una copia en debug/. `minimo` = bytes que trae la página de verdad (menos es un
+    aviso de error); `datos` = lo que se manda cuando la web pide la lista por POST."""
     ultimo = None
     for i in range(intentos):
         try:
-            r = requests.get(url, headers=CABECERAS, params=params, timeout=40)
+            r = requests.request('POST' if datos else 'GET', url, headers=CABECERAS, params=params, json=datos, timeout=40)
             if r.status_code == 403:
                 raise Bloqueada(f'{urlsplit(url).netloc} no deja entrar a programas automáticos (403)')
             r.raise_for_status()
             if len(r.content) < minimo:
                 raise requests.RequestException(f'página incompleta ({len(r.content)} bytes)')
-            DEBUG.mkdir(exist_ok=True)
-            destino = DEBUG / nombre_debug
-            if binario:
-                destino.write_bytes(r.content)
-                return r.content
             r.encoding = r.encoding if r.encoding and r.encoding.lower() != 'iso-8859-1' else 'utf-8'
-            destino.write_text(r.text, encoding='utf-8')
-            return r.text
+            if nombre_debug:
+                DEBUG.mkdir(exist_ok=True)
+                (DEBUG / nombre_debug).write_bytes(r.content if binario else r.text.encode('utf-8'))
+            return r.content if binario else r.text
         except requests.RequestException as e:
             ultimo = e
             time.sleep(3 * (i + 1))
@@ -114,6 +113,10 @@ def fechas(texto, ref=None):
         out.append(f)
     if not out:  # «todos los jueves de octubre del 2026», «hasta abril de 2027»: vale hasta fin de ese mes
         out = [_fin_de_mes(int(a), MESES[m]) for m, a in re.findall(r'\b' + MES + r'\s+(?:de\s+|del\s+)?(20\d\d)\b', texto)]
+    if not out:  # «hasta fines de setiembre», sin año: el más cercano a hoy
+        for m in re.findall(r'\bhasta\s+(?:fin(?:es|ales)?\s+de\s+)?' + MES + r'\b', texto):
+            f = _fin_de_mes(ref.year, MESES[m])
+            out.append(f if f >= ref - timedelta(days=180) else _fin_de_mes(ref.year + 1, MESES[m]))
     return sorted(set(out))
 
 
@@ -255,15 +258,15 @@ COMIDA = [
     ('Helados', r'helad\w+|gelato'), ('Sándwich', r'sandwich\w*|sanguch\w*'),
     ('Criolla', r'crioll\w+|cevich\w*|picanteria|marin[oa]s?|pesquero|puerto'), ('Restobar', r'bar|cocteles|piqueos|rooftop|cervec\w+'),
     ('Tienda', r'vinos?|licor\w*|cervezas?|espumantes?|supermercados?|huevos|detergente|canast\w+|viniteca|tottus|sixpack|chifles'),
-    ('Varios', r'carta|platos?|restaurantes?|bebidas?|comidas?|almuerzos?|cenas?|menus?|entradas? gratis')]
+    ('Varios', r'carta|gourmet|platos?|restaurantes?|bebidas?|comidas?|almuerzos?|cenas?|menus?|entradas? gratis')]
 OTRAS = [
-    ('Cine', r'cine\w*|entradas? 2d'), ('Transporte', r'cabify|uber|taxi\w*|indrive|rentcars|alquiler de autos?'),
+    ('Cine', r'cine\w*|entradas? 2d'), ('Transporte', r'cabify|uber|taxi\w*|indrive|rentcars|hertz|alquiler de (?:autos?|vehiculos?)'),
     ('Combustible', r'gasolina|gasohol|galon|glp|primax|repsol|balon'),
     ('Auto', r'brevete|\w*car ?wash|llantas|\w*baterias?|revision(?:es)? tecnicas?|gruas?|manejo|motors|mantenimiento|autos?|'
              r'camionetas?|faros|motos'),
     ('Mascotas', r'mascotas?|veterinari\w+|\w*pets?|perros?|groomers|spaw'),
     ('Educación', r'cursos?|diplomados?|english|ingles|escuela|isil'),
-    ('Vuelos', r'vuelos?|aerolineas?|airlines?|aereos?|aeropuerto|latam|jetsmart|star peru|maletas?|duty free|aelia'),
+    ('Vuelos', r'vuelos?(?! en para)|aerolineas?|airlines?|aereos?|aeropuerto|latam|jetsmart|star peru|maletas?|duty free|aelia'),
     ('Buses', r'pasajes?|red ?bus|oltursa|cruz del sur|movil bus|transportes via'), ('Seguro de viaje', r'assist card|viajero'),
     ('Paquetes y tours', r'travel|tours?|viajes la peruana|traslados|yate|sandboard|tubulares|machu ?picchu|despegar|'
                          r'agencia de viajes?|big ?box'),
@@ -271,7 +274,7 @@ OTRAS = [
                   r'noche (?:para|romantica|de)|hotel(?:es)? .*\bdescuento'),
     ('Belleza y bienestar', r'spa|peluqueria|barb\w+|manicure|pedicure|cejas|pestanas|depil\w+|masajes?|botox|podolog\w+|lipo\w*|'
                             r'papada|estilistas?|facial\w*|estetic\w+|laser|gimnasio|gym|fit|world light|beauty|aramis ?kids'),
-    ('Piel y belleza', r'\w*perfum\w*|maquillaje|derm\w+|cosmetic\w*|bath body|victorias? secret|probela'),
+    ('Piel y belleza', r'\w*perfum(?:es?|ist|eri)\w*|maquillaje|derm\w+|cosmetic\w*|bath body|victorias? secret|probela'),
     ('Botica y medicinas', r'farmacias?|boticas?|vacunas?|\w*laboratorio|\w*clinicas?|medic\w+|\w*optic[oa]s?|lunas|lentes|monturas|'
                            r'odontolog\w+|dental|oidos|salud'),
     ('Shows y circo', r'circo|conciertos?|teatr\w+|show|fiesta|ano nuevo|villa navidena|folklore|papa noel'),
@@ -281,18 +284,20 @@ OTRAS = [
     ('Joyas y accesorios', r'joy(?:as?|eria)|anillos?|carteras|bolsos|relojes'), ('Calzado', r'calzado|zapat\w+|shoes|hush puppies|bata'),
     ('Deportivo', r'deportiv\w+|athletic|triathlon|adidas|nike|run'),
     ('Ropa y vestuario', r'ropa|vestidos?|prendas?|moda|textil|jeans|polos'),
-    ('Hogar y regalos', r'flores|florer\w+|rosas|rosatel|tulipanes|regalos?|hogar|muebles|electro\w*|ceramico|cassinelli|jugue\w+|toy|'
+    ('Hogar y regalos', r'flores|florer\w+|rosas|rosatel|tulipanes|regalos?|hogar|muebles|alfombras?|colchon\w*|electro\w*|ceramico|cassinelli|jugue\w+|toy|'
                         r'refrigeradoras?|celular\w*|botellas|tintas')]
 # lo que dice la propia fuente sirve cuando el nombre no alcanza
 PISTAS = {'restaurantes': 'Varios', 'entretenimiento': 'Parques y juegos', 'viajes': 'Paquetes y tours', 'salud': 'Botica y medicinas',
-          'bienestar': 'Belleza y bienestar', 'cuidado personal': 'Belleza y bienestar', 'moda': 'Ropa y vestuario',
-          'moda y calzado': 'Ropa y vestuario', 'hogar y servicios': 'Hogar y regalos', 'shopping': 'Compras'}
-CAT_VIAJES = {'Vuelos', 'Buses', 'Seguro de viaje', 'Paquetes y tours', 'Hospedaje'}
+          'bienestar': 'Belleza y bienestar', 'belleza': 'Belleza y bienestar', 'cuidado personal': 'Belleza y bienestar',
+          'moda': 'Ropa y vestuario', 'moda y calzado': 'Ropa y vestuario', 'hogar y servicios': 'Hogar y regalos',
+          'shopping': 'Compras', 'productos': 'Compras'}
+UN_DIA = ('Tours de un día', r'(?:full|half) ?day|medio dia')
+CAT_VIAJES = {'Vuelos', 'Buses', 'Seguro de viaje', 'Paquetes y tours', 'Tours de un día', 'Hospedaje'}
 
 
 def categoria(texto, pista=''):
     t, pista = norm(texto), norm(pista)
-    tabla = COMIDA if pista == 'restaurantes' else [x for x in OTRAS if x[0] in CAT_VIAJES] if pista == 'viajes' else OTRAS + COMIDA
+    tabla = {'restaurantes': COMIDA, 'viajes': [UN_DIA] + [x for x in OTRAS if x[0] in CAT_VIAJES]}.get(pista, OTRAS + COMIDA)
     return next((c for c, x in tabla if re.search(rf'\b(?:{x})\b', t)), PISTAS.get(pista, 'Otros'))
 
 
@@ -389,3 +394,36 @@ def leer_json(ruta, defecto=None):
         return json.loads(ruta.read_text(encoding='utf-8'))
     except FileNotFoundError:
         return defecto
+
+
+DIAS_FICHA, DIAS_FICHA_VENCIDA = 30, 3
+
+
+def fichas_guardadas(archivo, claves, leer, vence, hilos=1):
+    """{clave: ficha} de las ofertas que tienen su detalle en otra página. Se guardan en data/ para abrir solo las nuevas.
+
+    Una ficha se vuelve a leer al mes, o a los 3 días si dice que la oferta ya venció: muchas se renuevan ahí mismo."""
+    ruta, hoy = DATA / archivo, hoy_lima()
+    antes = leer_json(ruta, {})
+    fichas = {c: antes[c] for c in claves if c in antes}
+
+    def toca(clave):
+        if clave not in fichas:
+            return True
+        vencida = '' < vence(fichas[clave]) < hoy.isoformat()
+        return (hoy - date.fromisoformat(fichas[clave]['leida'])).days >= (DIAS_FICHA_VENCIDA if vencida else DIAS_FICHA)
+
+    def abrir(clave):
+        try:
+            fichas[clave] = {'leida': hoy.isoformat(), **leer(clave)}
+        except Bloqueada:
+            raise
+        except RuntimeError as e:  # si una no abre, queda la que había o se deja para la próxima lectura
+            print(f'  ficha sin leer: {e}')
+
+    try:
+        with ThreadPoolExecutor(hilos) as grupo:
+            list(grupo.map(abrir, [c for c in claves if toca(c)]))
+    finally:
+        guardar_json(ruta, dict(sorted(fichas.items())))
+    return fichas

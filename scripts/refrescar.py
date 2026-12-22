@@ -3,6 +3,7 @@
 Uso: python scripts/refrescar.py            (todas)
      python scripts/refrescar.py interbank  (solo algunas, p. ej. desde la PC)
 """
+import json
 import re
 import sys
 from collections import Counter
@@ -29,7 +30,8 @@ def motivo(f, hoy):
 def limpiar(filas):
     """(filas que sirven, {motivo: cuántas quedaron fuera})."""
     hoy, vistas, salida, fuera = hoy_lima().isoformat(), set(), [], Counter()
-    for f in filas:
+    # varias webs barajan su lista en cada visita: ordenada, el repositorio solo registra lo que de verdad cambió
+    for f in sorted(filas, key=lambda f: json.dumps(f, ensure_ascii=False)):
         clave = (f[0], f[1], f[2], f[3], f[7])
         por = 'repetida' if clave in vistas else motivo(f, hoy)
         vistas.add(clave)

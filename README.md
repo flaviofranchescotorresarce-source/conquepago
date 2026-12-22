@@ -19,10 +19,11 @@ Varias veces al día, GitHub Actions lee las páginas oficiales, copia los preci
 | Banco Falabella | Todos sus beneficios, con ciudad, días y fechas |
 | Tarjeta Cencosud | Lista de promos, y de su API la vigencia, el código y las ciudades |
 | Caja Arequipa | Todas las páginas del programa de beneficios; la vigencia sale de la ficha de cada comercio |
-| Diners Club (Modo Travel) | Hoteles, aerolíneas y agencias, con la vigencia de cada ficha |
+| Diners Club (Modo Travel) | Hoteles, aerolíneas y agencias de todas las ciudades, con la vigencia de cada ficha |
 | JetSMART y SKY | La tarifa más baja de cada ruta desde Arequipa, Lima y Cusco, y los días en que se consigue |
-| Y tú qué planes (PROMPERÚ) | Paquetes de agencias a todas las regiones |
-| Cuponidad y Cuponatic | Cupones de la portada; de Cuponidad, también los de viajes |
+| Y tú qué planes (PROMPERÚ) | Paquetes, hoteles y tours de un día en todas las regiones; la agencia, la vigencia y el enlace salen de la ficha de cada oferta |
+| Cuponidad | Todos los cupones de sus siete categorías (la portada solo muestra algunos, y al azar) |
+| Cuponatic | Los cupones de la portada |
 | Papa Johns y NutriPoint | Las promos de su tienda web |
 | Telegram @concuponperu | Ofertas relámpago de hoy y ayer |
 | BBVA | **Bloquea a los programas automáticos.** Quedan los datos puestos a mano |
@@ -37,11 +38,11 @@ LATAM y Star Perú también bloquean a los programas automáticos: sus filas se 
 | `data/fuentes/*.json` | Lo último bueno que leyó cada script |
 | `data/estado.json` | Qué fuente respondió, cuál falló y cuántas filas quedaron fuera |
 | `data/locales.json` | Marcas que el catálogo ya conoce. Si agregas una, ponla también en `LOCALES` de `web/index.html` |
-| `data/fichas_caja.json` | Fichas de Caja Arequipa ya leídas: cada una se vuelve a pedir a los 30 días |
+| `data/fichas_*.json` | Fichas ya leídas de Caja Arequipa y de Y tú qué planes. Cada una se vuelve a abrir al mes, o a los 3 días si dice que ya venció, porque muchas se renuevan |
 | `data/logos_bbva.json` | Tabla logo → marca para el PDF de BBVA |
 | `scripts/comun.py` | Cómo se entiende un texto: precios, topes, fechas, días, ciudad y categoría |
 | `scripts/fuentes.py` | Un lector por fuente |
-| `scripts/viajes.py` | Los lectores de vuelos, paquetes y Diners |
+| `scripts/viajes.py` | Los lectores de vuelos, paquetes, tours y Diners |
 | `scripts/refrescar.py` | Corre los lectores y guarda solo lo que pasa los controles |
 | `scripts/build.py` | Une todo y aplica el freno de seguridad |
 | `scripts/reporte.py` | Escribe el reporte diario |
@@ -82,4 +83,4 @@ El push vuelve a publicar la página con esos datos. Puede que también bloquee 
 py -m unittest discover -s tests
 ```
 
-Si subes el cambio a otra rama, el workflow «Probar lectores» lo prueba contra las webs reales sin publicar nada.
+Si subes el cambio a otra rama, el workflow «Probar lectores» lo prueba contra las webs reales sin publicar nada. Sale en rojo si alguna falla (las que bloquean a los programas, como BBVA, no cuentan).

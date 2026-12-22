@@ -1,6 +1,7 @@
 """Casos reales que alguna vez se leyeron mal. Correr: python -m unittest discover -s tests"""
 import json
 import sys
+import tempfile
 import unittest
 from datetime import date
 from pathlib import Path
@@ -23,9 +24,9 @@ class Lectores(unittest.TestCase):
             self.addCleanup(parche.stop)
 
     def leer(self, lector, paginas, *args):
-        """Corre un lector con páginas de mentira: gana la primera cuya clave aparece en la dirección."""
-        def bajar(url, *_, **__):
-            return next(html for clave, html in paginas.items() if clave in url)
+        """Corre un lector con páginas de mentira: gana la primera cuya clave aparece en la dirección o en lo que se le manda."""
+        def bajar(url, *_, datos=None, **__):
+            return next(html for clave, html in paginas.items() if clave in f'{url} {json.dumps(datos)}')
         with mock.patch.object(fuentes, 'bajar', bajar), mock.patch.object(viajes, 'bajar', bajar):
             return lector(*args)
 
@@ -55,6 +56,7 @@ class Lectores(unittest.TestCase):
                  'Del 01 de enero al 31 de diciembre 2026': ('2026-01-01', '2026-12-31'),
                  'desde el 01/10/2026 al 31/10/2026. Inicio de vigencia hasta 31/03/2027': ('2026-10-01', '2026-10-31'),
                  'será hasta abril de 2027': ('', '2027-04-30'),
+                 'La fecha de vigencia es hasta fines de setiembre': ('', '2026-09-30'),
                  'a partir del 17 de Noviembre': ('2026-11-17', '')}
         for texto, esperado in casos.items():
             self.assertEqual(comun.vigencia(texto), esperado, texto)
@@ -65,6 +67,13 @@ class Lectores(unittest.TestCase):
                  'Sábado 10% de dscto': [6]}
         for texto, esperado in casos.items():
             self.assertEqual(comun.dias_validos(texto), esperado, texto)
+
+    def test_categorias(self):
+        casos = {('Kunturfly: Vuelo en Parapente + Video', 'entretenimiento'): 'Parques y juegos',
+                 ('Lavado, desinfección y perfumado de alfombra', ''): 'Hogar y regalos', ('Miércoles Gourmet', ''): 'Varios',
+                 ('Full day Paracas: tour y traslados', 'viajes'): 'Tours de un día', ('Hertz: 15% en alquiler de vehículos', ''): 'Transporte'}
+        for (texto, pista), esperado in casos.items():
+            self.assertEqual(comun.categoria(texto, pista), esperado, texto)
 
     # ── fuentes ──
     def test_interbank_solo_la_pestana_vigente(self):
@@ -87,19 +96,23 @@ class Lectores(unittest.TestCase):
         f, = self.leer(fuentes.leer_papajohns, {'': html})
         self.assertEqual((f[3], f[4], f[10]['url']), (29.9, 55.8, 'https://pj/duo'))
 
-    def test_cuponidad_no_mezcla_cupones(self):
+    def test_cuponidad_lee_las_categorias_sin_mezclar_cupones(self):
         def cupon(i, comercio, titulo, lugar, precio):
             return (f'<div class="container__thumbnail"><a href="/{i}"><h3 class="thumbnail__provider">{comercio}</h3>'
                     f'<h2 class="thumbnail__title">{titulo}</h2><h3 class="thumbnail__place">{lugar}</h3>'
                     f'<div class="cd2-offer__amount">S/ {precio}</div></a></div>')
-        portada = ('<section>' + cupon('a', 'cineplanet', 'Cineplanet: 2 Entradas', 'breña', '47.90')
+        tour = cupon('e', 'condor', 'Full Day Paracas', 'paracas', '129.00')
+        paginas = {'viajes-3': cupon('d', 'tambo ii hotel campestre', 'Cieneguilla: Habitación Matrimonial', 'cieneguilla', '169.00') + tour,
+                   'entretenimiento-7': '<section>' + cupon('a', 'cineplanet', 'Cineplanet: 2 Entradas', 'breña', '47.90')
                    + cupon('b', 'cinemark', 'Cinemark: Entrada 2D', 'varias sedes', '10.90')
-                   + cupon('c', 'infinity park', 'Infinity Park Arequipa', 'arequipa', '27.00') + '</section>')
-        viaje = cupon('d', 'tambo ii hotel campestre', 'Cieneguilla: Habitación Matrimonial', 'cieneguilla', '169.00')
-        filas = self.leer(fuentes.leer_cuponidad, {'viajes-3': viaje, 'cuponidad.pe/': portada})
-        self.assertEqual([(f[0], f[3], f[10].get('ciudad', ''), f[10].get('dest', '')) for f in filas],
-                         [('Cineplanet', 47.9, 'Lima', ''), ('Cinemark', 10.9, '', ''), ('Infinity Park', 27, 'AQP', ''),
-                          ('Tambo II Hotel Campestre', 169, '', 'Lima')])
+                   + cupon('c', 'infinity park', 'Infinity Park Arequipa', 'arequipa', '27.00') + '</section>',
+                   'servicios-1': tour, '-': '',  # el mismo cupón en dos categorías cuenta una vez, con el rubro de la primera
+                   'cuponidad.pe/': '<div class="container__featured_home"><a href="/a"><p class="featured_home__price_original">S/ 80</p></a></div>'}
+        filas = self.leer(fuentes.leer_cuponidad, paginas)
+        self.assertEqual([(f[0], f[3], f[4], f[10].get('ciudad', ''), f[10].get('dest', '')) for f in filas],
+                         [('Tambo II Hotel Campestre', 169, 0, '', 'Lima'), ('Condor', 129, 0, '', 'Ica'), ('Cineplanet', 47.9, 80, 'Lima', ''),
+                          ('Cinemark', 10.9, 0, '', ''), ('Infinity Park', 27, 0, 'AQP', '')])
+        self.assertEqual([f[10].get('cat') for f in filas[:2]], ['Hospedaje', 'Tours de un día'])
 
     def test_cencosud_marca_vigencia_y_ciudad(self):
         lista = ('<div class="promo-item"><a class="link" data-item="7" href="https://cenco/vinos"></a>'
@@ -149,20 +162,86 @@ class Lectores(unittest.TestCase):
         self.assertEqual((santiago[3], santiago[10]['dest']), (1119, 'Extranjero'))
 
     def test_diners_manda_la_fecha_de_la_ficha(self):
-        lista = '<a href="https://d/modotravel/star-peru">40% Star Perú</a>'
+        lista = '<a href="https://d/modotravel/star-peru">40% Star Perú</a><a href="https://d/modotravel/ciudad/ica">Ica</a>'
+        hotel = ('<div class="bannerDetail__content"><h5>Hotel Viñas</h5><div class="bannerDetail__content--item">25% de descuento</div></div>'
+                 '<div class="termsDetail__wrapper">Condiciones Válido hasta el 28 de diciembre de 2026.</div>')
         ficha = ('<div class="bannerDetail__content"><h5>Star Perú</h5><div class="bannerDetail__content--item">40% de descuento con el cupón '
                  '"D40"</div></div><div class="termsDetail__wrapper"><h4>Condiciones</h4>Compras del 01 de mayo al 31 de julio de 2026.</div>')
-        filas = self.leer(viajes.leer_diners, {'star-peru': ficha, 'modotravel': lista})
+        filas = self.leer(viajes.leer_diners, {'star-peru': ficha, 'hotel-vinas': hotel, 'modotravel/ciudad/ica':
+                                               '<a href="https://d/modotravel/hotel-vinas">Viñas</a>', 'modotravel': lista})
         self.assertEqual((filas[0][3], filas[0][6], filas[0][10]['como']), (40, '2026-07-31', 'Usa el código D40'))
-        self.assertEqual(refrescar.limpiar(filas), ([], {'vencida': 1}))
+        self.assertEqual((filas[1][0], filas[1][3], filas[1][10]['dest']), ('Hotel Viñas', 25, 'Ica'))  # solo salía en el filtro de Ica
+        self.assertEqual(refrescar.limpiar(filas), (filas[1:], {'vencida': 1}))
+
+    def test_paquetes_hasta_cuando_valen(self):
+        casos = {'Válido todo el año 2026 y 2027.Tarifa no aplica en temporada alta (Semana Santa, Fiestas Patrias)': '2027-12-31',
+                 'Mínimo 02 personas. Tarifas válidas hasta el 30/06/2026\nNo aplica para feriados': '2026-06-30',
+                 'Vigentes de enero a diciembre del año 2025, en temporada regular.': '2025-12-31',
+                 'Valido todo el 2026 hasta marzo del 2027, incluye IGV': '2027-03-31',
+                 'La promoción no aplica para feriados de semana santa, navidad y 28 de julio.': '',
+                 'Tarifa no válida para la Fiesta del Raymillacta del 01 al 10 de junio': '',
+                 'No válido en feriados, válido hasta el 26 de Diciembre del 2026': '2026-12-26',
+                 'Oferta vigente durante todo el año': ''}
+        for texto, esperado in casos.items():
+            self.assertEqual(viajes._vence_ytqp(texto), esperado, texto)
+
+    def test_paquetes_junta_las_tres_pestanas_con_su_ficha(self):
+        def tarjeta(i, destino, titulo, dura, precio, campana='Oferta regular'):
+            return (f'<div class="divCard"><span class="spanOferta">{campana}</span><p class="pDestino">{destino}</p><h3>{titulo}</h3>'
+                    f'<p class="pDuracion">{dura}</p><p class="pPrecio">S/ {precio}</p><p class="pAntes">Antes S/ 1400</p>'
+                    f'<a onclick="mostrarDetalleOferta({i}); return false;">Ver</a></div>')
+
+        def ficha(i, terminos):
+            return json.dumps({'Url': f'oferta-{i}', 'Html': '<p class="pAgencia"><strong>Empresa:</strong> <span>QUECHUA TOURS</span></p>'
+                               '<div class="divAcordeon"><a class="btnAcordeon">Términos y Condiciones</a><div class="divAcordeonBody">'
+                               f'<ul><li>{"</li><li>".join(terminos)}</li></ul></div></div>'})
+        paginas = {'"TipoOferta": 1': json.dumps({'Html': tarjeta(1, 'Cusco', 'MACHU PICCHU EN TREN', '03 Días / 02 Noches', 1199)
+                                                  + tarjeta(2, 'Ayacucho', 'Pascua', '02 Días / 01 Noche', 500, 'Semana Santa')}),
+                   '"TipoOferta": 2': json.dumps({'Html': tarjeta(3, 'Callao', 'Hotel Tartar', '01 Noche', 200)}),
+                   '"TipoOferta": 3': json.dumps({'Html': tarjeta(4, 'Puno', 'Islas Uros', 'Full Day (Día completo)', 25)}),
+                   '"Id": 1': ficha(1, ['Precio por persona', 'Mínimo de personas para aplicar la oferta: 2', 'Válido hasta el 31/12/26']),
+                   '"Id": 2': ficha(2, ['Sujeto a disponibilidad']), '"Id": 3': ficha(3, ['No aplica para feriados nacionales']),
+                   '"Id": 4': ficha(4, ['No hay mínimo de personas. Válido hasta el 31 de julio del 2026'])}
+        with tempfile.TemporaryDirectory() as carpeta, mock.patch.object(comun, 'DATA', Path(carpeta)):
+            filas = self.leer(viajes.leer_ytqp, paginas)
+        machu, hotel, uros = filas  # Semana Santa ya pasó y no dice hasta cuándo vale: no entra
+        self.assertEqual(machu[:9], ['Cusco', 'Promo del local', 'precio', 1199, 1400, '', '2026-12-31',
+                                     'Machu Picchu en Tren · 3 días / 2 noches', 'La ofrece Quechua Tours · mínimo 2 personas · precio por persona'])
+        self.assertEqual((machu[10]['url'], machu[10]['cat']), ('https://www.ytuqueplanes.com/ofertas/oferta-1', 'Paquetes y tours'))
+        self.assertEqual((hotel[7], hotel[10]['dest'], hotel[10]['cat']), ('Hotel Tartar · 1 noche', 'Lima', 'Hospedaje'))
+        self.assertIn('no vale en feriados', hotel[8])
+        self.assertEqual((uros[7], uros[10]['cat']), ('Islas Uros · día completo', 'Tours de un día'))
+        self.assertNotIn('mínimo', uros[8])
+        self.assertEqual(refrescar.limpiar(filas)[1], {'vencida': 1})
 
     # ── controles ──
+    def test_fichas_se_abren_solo_cuando_toca(self):
+        guardadas = {'nueva': None, 'vigente': ('2026-12-10', '2026-12-31'), 'vencida ayer': ('2026-12-10', '2026-12-21'),
+                     'vencida y recién leída': ('2026-12-21', '2026-12-20'), 'de hace un mes': ('2026-11-22', ''), 'no abre': ('2026-11-01', ''),
+                     'ya no está en la web': ('2026-12-10', '')}
+        abiertas = []
+
+        def abrir(clave):
+            abiertas.append(clave)
+            if clave == 'no abre':
+                raise RuntimeError('caída')
+            return {'vence': '2027-01-31'}
+        with tempfile.TemporaryDirectory() as carpeta, mock.patch.object(comun, 'DATA', Path(carpeta)), mock.patch('builtins.print'):
+            comun.guardar_json(Path(carpeta) / 'f.json', {k: {'leida': v[0], 'vence': v[1]} for k, v in guardadas.items() if v})
+            fichas = comun.fichas_guardadas('f.json', list(guardadas)[:-1], abrir, lambda f: f['vence'])
+            self.assertEqual(comun.leer_json(Path(carpeta) / 'f.json'), fichas)
+        self.assertEqual(abiertas, ['nueva', 'vencida ayer', 'de hace un mes', 'no abre'])
+        self.assertEqual((fichas['vencida ayer']['vence'], fichas['no abre']['leida']), ('2027-01-31', '2026-11-01'))
+        self.assertNotIn('ya no está en la web', fichas)
+
     def test_limpiar_deja_fuera_lo_que_no_puede_ser(self):
         buena = comun.fila('Bembos', 'Yape', 'Yape', 'Combo royal', 'precio', 12.9, 27.7)
         filas = [buena, list(buena), comun.fila('Papa Johns', 'x', 'x', 'Dúo de pizzas', 'precio', 6, 55.8),
                  comun.fila('logo-negro-espacio-200', 'x', 'x', 'Alquiler', 'porcentaje', 20)]
         self.assertEqual(refrescar.limpiar(filas),
                          ([buena], {'repetida': 1, 'precio imposible': 1, 'sin nombre o detalle claro': 1}))
+        otra = comun.fila('KFC', 'Yape', 'Yape', 'Dúo de alitas', 'precio', 9.9)
+        self.assertEqual(refrescar.limpiar([otra, buena]), ([buena, otra], {}))  # siempre en el mismo orden
 
 
 if __name__ == '__main__':

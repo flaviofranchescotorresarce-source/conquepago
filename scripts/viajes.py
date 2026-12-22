@@ -1,13 +1,12 @@
-"""Ofertas de viajes: vuelos (JetSMART y SKY), paquetes (Y tú qué planes) y hoteles y pasajes con Diners Club."""
+"""Ofertas de viajes: vuelos (JetSMART y SKY), paquetes, hoteles y tours (Y tú qué planes) y beneficios de Diners Club."""
 import json
 import re
 from datetime import date
-from urllib.parse import quote
 
 from bs4 import BeautifulSoup
 
-from comun import (CODIGO, RANGO, a_fila, bajar, casar_local, categoria, codigo_de, fila, hoy_lima, limpio, locales_conocidos, num,
-                   precios, regiones_en, vigencia)
+from comun import (CODIGO, RANGO, a_fila, bajar, bonito, casar_local, categoria, codigo_de, fechas, fichas_guardadas, fila, hoy_lima,
+                   limpio, locales_conocidos, num, precios, regiones_en, vigencia)
 
 # ── Vuelos: las dos aerolíneas publican sus tarifas más bajas por ruta con el mismo sistema ──
 AEROLINEAS = {
@@ -66,49 +65,107 @@ def leer_aerolinea(nombre):
     return filas
 
 
-# ── Paquetes: el portal de turismo interno de PROMPERÚ ──
-# las ofertas de una fiesta que ya pasó siguen en la web: solo valen cerca de esa fecha
+# ── Paquetes, hoteles y tours: el portal de turismo interno de PROMPERÚ ──
+YTQP = 'https://www.ytuqueplanes.com'
+TIPOS_YTQP = {1: 'Paquetes y tours', 2: 'Hospedaje', 3: 'Tours de un día'}  # sus tres pestañas
+# las ofertas de una fiesta que ya pasó siguen en la web: si no dicen hasta cuándo valen, solo sirven cerca de esa fecha
 EPOCA = {'Semana Santa': (3, 4), 'Fiesta de San Juan': (6,), 'Fiestas Patrias': (7,), 'Fin de Año': (12, 1)}
+DURACION = {'full day (día completo)': 'día completo', 'half day (mitad de día)': 'medio día'}
+DICE_VIGENCIA = re.compile(r'v[aá]lid|vigen|vencim|hasta|aplica|viajar', re.I)
+EXCEPCION = re.compile(r'\b(?:no\s+(?:es\s+|son\s+)?(?:aplican?|v[aá]lid)|excepto|salvo|a\s+excepci[oó]n)', re.I)
+_GENTE = r'(?:pers+on\w*|pasajeros|participantes|pax|adultos|cupos)'
+MIN_PERSONAS = re.compile(rf'm[ií]nim[oa]\s+de\s+{_GENTE}[^.\d]{{0,30}}0?(\d{{1,2}})\b|m[ií]nim[oa][^.\d]{{0,25}}0?(\d{{1,2}})\)?\s*{_GENTE}|'
+                          rf'(?:a\s+partir\s+de|desde)\s+0?(\d{{1,2}})\s*{_GENTE}|\b0?(\d{{1,2}})\s*{_GENTE}\s+(?:como\s+)?m[ií]nimo', re.I)
+SIN_FERIADOS = re.compile(r'\bno\s+(?:es\s+)?(?:aplican?|v[aá]lid[oa]s?|incluye)\b[^.\n]{0,40}\b(?:feriado|festiv)', re.I)
+
+
+def _vence_ytqp(texto):
+    """Hasta cuándo vale, según las frases que lo dicen («Válido hasta el 31/12/26», «vigente todo el 2026»). Lo que viene
+    después de «no aplica…» o «excepto…» son fechas en que NO vale, no el cierre."""
+    cierres = ['']
+    for frase in re.split(r'\n|(?<=[a-zñáéíóú\d)])[.;]\s*|,\s*(?=v[aá]lid|vigen)', texto):
+        frase = EXCEPCION.split(frase)[0]
+        if DICE_VIGENCIA.search(frase):
+            anios = re.findall(r'\b20\d\d\b', frase)
+            cierres.append(vigencia(frase)[1] if fechas(frase) else f'{max(anios)}-12-31' if anios else '')
+    return max(cierres)
+
+
+def _ficha_ytqp(numero):
+    d = json.loads(bajar(f'{YTQP}/api/detalle/oferta', datos={'Id': int(numero)}))
+    soup = BeautifulSoup(d['Html'] or '', 'html.parser')
+    terminos = next((a for a in soup.select('.divAcordeon') if limpio(a.select_one('.btnAcordeon')).startswith('Términos')), None)
+    return {'url': f"{YTQP}/ofertas/{d['Url']}", 'agencia': limpio(soup.select_one('.pAgencia span')),
+            'texto': terminos.select_one('.divAcordeonBody').get_text('\n', strip=True) if terminos else ''}
+
+
+def _nota_ytqp(ficha, vence):
+    texto, minimo = ficha['texto'], MIN_PERSONAS.search(ficha['texto'])
+    personas = int(next(filter(None, minimo.groups()))) if minimo else 0
+    return ' · '.join(filter(None, [
+        f"La ofrece {bonito(ficha['agencia']) or 'una agencia'}", f'mínimo {personas} personas' if personas > 1 else '',
+        'precio por persona' if re.search('por persona', texto, re.I) else 'pregunta si el precio es por persona',
+        'no vale en feriados' if SIN_FERIADOS.search(texto) else '', '' if vence else 'no dice hasta cuándo vale: confirma antes de pagar']))
 
 
 def leer_ytqp():
-    url = 'https://www.ytuqueplanes.com/ofertas'
-    soup = BeautifulSoup(bajar(url, 'ytuqueplanes.html'), 'html.parser')
+    tarjetas = {}
+    for tipo, cat in TIPOS_YTQP.items():
+        # la página abre con los paquetes; los hoteles y los tours los pide aparte, al tocar cada pestaña
+        html = json.loads(bajar(f'{YTQP}/api/filtrar/oferta', f'ytuqueplanes{tipo}.json', datos={
+            'TipoOferta': tipo, 'ProvinciaId': '', 'Duracion': '', 'Categoria': '', 'Orden': ''}))['Html'] or ''
+        lista = {re.search(r'mostrarDetalleOferta\((\d+)', str(t))[1]: (cat, t) for t in BeautifulSoup(html, 'html.parser').select('.divCard')}
+        if not lista:
+            raise RuntimeError(f'la lista de {cat.lower()} vino vacía: probablemente cambió la página')
+        tarjetas.update(lista)
+    fichas = fichas_guardadas('fichas_ytuqueplanes.json', list(tarjetas), _ficha_ytqp, lambda f: _vence_ytqp(f['texto']), hilos=5)
     mes, filas = hoy_lima().month, []
-    for t in soup.select('.divCard'):
+    for numero, (cat, t) in tarjetas.items():
         campana, destino, titulo, duracion, precio, antes = (
             limpio(t.select_one(x)) for x in ('.spanOferta', '.pDestino', 'h3', '.pDuracion', '.pPrecio', '.pAntes'))
         p, r = precios(precio), precios(antes)
-        if not (p and titulo and destino) or mes not in EPOCA.get(campana, (mes,)):
+        if numero not in fichas or not (p and titulo and destino):
+            continue
+        vence = _vence_ytqp(fichas[numero]['texto'])
+        if not vence and mes not in EPOCA.get(campana, (mes,)):
             continue
         duracion = re.sub(r'\b0(\d)', r'\1', duracion.lower())
-        filas.append(fila(destino, 'Promo del local', 'Y tú qué planes', f'{titulo} · {duracion}', 'precio', p[0], r[0] if r else 0,
-                          nota='Paquete de una agencia publicado por PROMPERÚ · confirma con ella las fechas, qué incluye y si es por persona',
-                          cat='Paquetes y tours', dest=destino, canal='WEB', url=f'{url}#:~:text={quote(titulo)}'))
+        filas.append(fila(destino, 'Promo del local', 'Y tú qué planes', f'{bonito(titulo)} · {DURACION.get(duracion, duracion)}', 'precio',
+                          p[0], r[0] if r else 0, vence=vence, nota=_nota_ytqp(fichas[numero], vence), cat=cat, canal='WEB',
+                          dest=next(iter(regiones_en(destino)), destino),  # el Callao cuenta como Lima
+                          url=fichas[numero]['url']))
     return filas
 
 
 # ── Diners Club: hoteles, aerolíneas y agencias. La lista también muestra beneficios vencidos: manda la fecha de cada ficha ──
 def leer_diners():
-    sitio, enlaces = 'https://establecimientos.dinersclub.pe/modotravel', {}
-    for pagina in ('', '/categoria/viajes', '/ciudad/arequipa'):
-        soup = BeautifulSoup(bajar(sitio + pagina, f'diners{pagina.replace("/", "_")}.html'), 'html.parser')
+    sitio = 'https://establecimientos.dinersclub.pe/modotravel'
+    listas = {sitio: BeautifulSoup(bajar(sitio, 'diners.html'), 'html.parser')}
+    # la portada no muestra todo: el resto está en sus filtros por rubro y por ciudad
+    for a in listas[sitio].find_all('a', href=re.compile(r'/modotravel/(?:categoria|ciudad)/')):
+        if a['href'] not in listas:
+            listas[a['href']] = BeautifulSoup(bajar(a['href'], f"diners_{a['href'].rsplit('/', 1)[-1]}.html"), 'html.parser')
+    enlaces = {}
+    for lista, soup in listas.items():
+        region = regiones_en(lista.rsplit('/', 1)[-1]) if '/ciudad/' in lista and 'provincias' not in lista else []
         for a in soup.find_all('a', href=re.compile(r'/modotravel/(?!categoria|ciudad)[\w-]+$')):
-            enlaces[a['href']] = None
+            enlaces[a['href']] = enlaces.get(a['href']) or ''.join(region)
     filas, conocidos = [], locales_conocidos()
-    for url in enlaces:
+    for url, region in enlaces.items():
         ficha = BeautifulSoup(bajar(url, f'diners_{url.rsplit("/", 1)[-1]}.html'), 'html.parser')
         nombre, oferta = limpio(ficha.select_one('.bannerDetail__content h5')), limpio(ficha.select_one('.bannerDetail__content--item'))
         legal = limpio(ficha.select_one('.termsDetail__wrapper')).removeprefix('Condiciones').strip(' *')
-        if not nombre or not oferta:
+        if not nombre or not oferta or 'membres' in nombre.lower():
             continue
         local = casar_local(nombre, conocidos)
-        cat = 'Hospedaje' if re.search('hotel|resort', nombre, re.I) else categoria(f'{nombre} {oferta} {legal[:200]}', 'viajes')
-        desde, vence = vigencia(legal)
+        cat = ('Hospedaje' if re.search('hotel|resort', nombre, re.I) else 'Transporte' if 'alquiler de veh' in oferta.lower()
+               else categoria(f'{nombre} {oferta} {legal[:200]}', 'viajes'))
         lugares = regiones_en(f'{nombre} {legal}') if cat == 'Hospedaje' else []
+        desde, vence = vigencia(legal)
         codigos = list(dict.fromkeys(filter(None, [codigo_de(legal), *re.findall(r'["“”]([A-Z][A-Z0-9]{2,})["“”]', oferta)])))
         f = a_fila(oferta, local=local or nombre, medio='Diners Club', programa='Diners Club', detalle=oferta.replace('*', ''),
-                   desde=desde, vence=vence, cat=cat, canal='WEB', url=url, dest=lugares[0] if len(lugares) == 1 else '',
+                   desde=desde, vence=vence, cat=cat, canal='WEB', url=url,
+                   dest=(region or (lugares[0] if len(lugares) == 1 else '')) if cat == 'Hospedaje' else '',
                    nota=' '.join(f for f in re.split(r'(?<=\.)\s+', legal) if not RANGO.search(f)),  # la vigencia ya va aparte
                    como=f"Usa el código {' o '.join(codigos)}" if codigos else '')
         if f:

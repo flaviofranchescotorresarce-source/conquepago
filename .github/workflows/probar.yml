@@ -23,7 +23,13 @@ jobs:
         run: python -m unittest discover -s tests
       - name: Leer las webs reales
         run: python scripts/refrescar.py
+      - name: Que ninguna haya fallado
+        run: |
+          python3 -c "
+          import json, sys
+          fallas = [k for k, v in json.load(open('data/estado.json')).items() if not v['ok'] and not v.get('bloqueada')]
+          sys.exit('No se pudo leer: ' + ', '.join(fallas) if fallas else 0)"
       - name: Armar la página y el reporte
         run: |
           python scripts/build.py
-          python scripts/reporte.py | head -c 15000
+          GITHUB_EVENT_NAME=workflow_dispatch python scripts/reporte.py | head -c 15000

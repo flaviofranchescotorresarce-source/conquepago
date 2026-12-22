@@ -1,14 +1,14 @@
 """Una entrada por fuente: qué lee, qué filas del catálogo reemplaza y cuántas necesita para darse por buena."""
 import json
 import re
-from datetime import date, datetime
+from datetime import datetime
 from time import sleep
 
 from bs4 import BeautifulSoup
 
-from comun import (CAT_VIAJES, DATA, DEBUG, LIMA, NUM_DIA, Bloqueada, a_fila, bajar, bonito, casar_local, categoria,
-                   ciudad_de, codigo_de, dias_validos, fechas, fila, guardar_json, hoy_lima, leer_json, leer_oferta,
-                   limites_de, limpio, locales_conocidos, norm, num, precios, recortar, regiones_en, vigencia)
+from comun import (CAT_VIAJES, DATA, DEBUG, LIMA, NUM_DIA, a_fila, bajar, bonito, casar_local, categoria, ciudad_de, codigo_de,
+                   dias_validos, fechas, fichas_guardadas, fila, hoy_lima, leer_json, leer_oferta, limites_de, limpio,
+                   locales_conocidos, norm, num, precios, recortar, regiones_en, vigencia)
 from viajes import leer_aerolinea, leer_diners, leer_ytqp
 
 DISPARADOR = re.compile(r'S/\.?\s*\d|\d{1,2}\s*%|2\s*x\s*1', re.I)
@@ -302,33 +302,16 @@ def leer_telegram():
 
 
 # ── Caja Arequipa: la lista viene en varias páginas y la vigencia solo está en la ficha de cada comercio ──
-FICHAS_CAJA = DATA / 'fichas_caja.json'
-DIAS_FICHA = 30  # cada cuánto se vuelve a leer una ficha ya guardada
 RELLENO_CAJA = re.compile(r'periodo de vigencia|no son acumulables|para hacer uso de los descuentos', re.I)
 
 
-def _fichas_caja(urls):
-    """{url: texto de la ficha}. Se guardan en data/ para pedir solo las nuevas: el sitio corta si se le pide de corrido."""
-    guardadas, hoy = leer_json(FICHAS_CAJA, {}), hoy_lima()
-    guardadas = {u: guardadas[u] for u in urls if u in guardadas}
-    for url in urls:
-        if url in guardadas and (hoy - date.fromisoformat(guardadas[url]['leida'])).days < DIAS_FICHA:
-            continue
-        try:
-            soup = BeautifulSoup(bajar(url, 'caja_ficha.html', minimo=20000), 'html.parser')
-        except Bloqueada:
-            raise
-        except RuntimeError as e:  # si una ficha no abre, su beneficio se deja para la próxima lectura
-            print(f'  ficha sin leer: {e}')
-            continue
-        for t in soup(['script', 'style', 'header', 'footer', 'nav']):
-            t.decompose()
-        texto = '\n'.join(l.strip() for l in soup.get_text('\n').split('\n') if l.strip())
-        texto = re.split(r'\nRestricciones e información adicional', texto.partition('\nDescripción\n')[2])[0]
-        guardadas[url] = {'leida': hoy.isoformat(), 'texto': texto}
-        guardar_json(FICHAS_CAJA, guardadas)
-        sleep(1)
-    return guardadas
+def _ficha_caja(url):
+    soup = BeautifulSoup(bajar(url, 'caja_ficha.html', minimo=20000), 'html.parser')
+    for t in soup(['script', 'style', 'header', 'footer', 'nav']):
+        t.decompose()
+    texto = '\n'.join(l.strip() for l in soup.get_text('\n').split('\n') if l.strip())
+    sleep(1)  # el sitio corta si se le pide de corrido
+    return {'texto': re.split(r'\nRestricciones e información adicional', texto.partition('\nDescripción\n')[2])[0]}
 
 
 def leer_caja():
@@ -342,7 +325,8 @@ def leer_caja():
             enlace, datos = it.select_one('.uc_post_title a'), [limpio(d) for d in it.select('.ue-grid-item-meta-data')]
             if enlace and len(datos) == 2:
                 lista[enlace['href']] = (limpio(enlace), *datos)
-    fichas, filas = _fichas_caja(list(lista)), []
+    fichas = fichas_guardadas('fichas_caja.json', list(lista), _ficha_caja, lambda f: vigencia(f['texto'].partition('\nLocales\n')[0])[1])
+    filas = []
     for url, (nombre, rubro, dscto) in lista.items():
         if url not in fichas:
             continue
@@ -483,9 +467,9 @@ def _ciudad_cupon(local, texto):
     return ciudad_de(regiones_en(texto)) or locales_conocidos().get(local, 'Lima')
 
 
-def _fila_cupon(programa, comercio, titulo, lugar, precio, regular, url, dias=(), nota='', viaje=False):
-    local, cat = reconocer(comercio, titulo, 'viajes' if viaje else '')
-    viaje = viaje or cat in CAT_VIAJES
+def _fila_cupon(programa, comercio, titulo, lugar, precio, regular, url, dias=(), nota='', pista=''):
+    local, cat = reconocer(comercio, titulo, pista)
+    viaje = pista == 'viajes' or cat in CAT_VIAJES
     destino = next(iter(regiones_en(f'{titulo} {lugar}')), '') if viaje else ''
     desde, vence = vigencia(titulo)
     return fila(local, programa, programa, titulo, 'precio', precio, regular, desde, vence, nota or f'Compra el cupón en {programa}',
@@ -493,28 +477,33 @@ def _fila_cupon(programa, comercio, titulo, lugar, precio, regular, url, dias=()
                 ciudad='' if viaje else _ciudad_cupon(local, f'{titulo} {lugar} {url.rsplit("/", 1)[-1].replace("-", " ")}'))
 
 
+# la portada solo muestra una parte: la lista completa está repartida en estas categorías
+CATEGORIAS_CUPONIDAD = {'viajes-3': 'viajes', 'restaurantes-5': 'restaurantes', 'entretenimiento-7': 'entretenimiento',
+                        'belleza-4': 'belleza', 'salud-6': 'salud', 'productos-2': 'productos', 'servicios-1': ''}
+DIA_CUPONIDAD = {'lun': 1, 'mar': 2, 'mie': 3, 'jue': 4, 'vie': 5, 'sab': 6, 'dom': 0}
+
+
 def leer_cuponidad():
     sitio, filas = 'https://cuponidad.pe', {}
     portada = BeautifulSoup(bajar(f'{sitio}/', 'cuponidad.html'), 'html.parser')
-    viajes = BeautifulSoup(bajar(f'{sitio}/viajes-3', 'cuponidad_viajes.html'), 'html.parser')
     # solo el carrusel de la portada dice el precio normal
     normales = {a['href']: num(limpio(a.select_one('.featured_home__price_original')).strip('S/ ') or '0')
                 for a in portada.select('.container__featured_home a[href]')}
-    de_viajes = {a['href'] for a in viajes.select('.container__thumbnail > a[href]')}
-    for t in portada.select('.container__thumbnail') + viajes.select('.container__thumbnail'):
-        enlace, precio = t.find('a', href=True), precios(limpio(t.select_one('.cd2-offer__amount')))
-        if not enlace or not precio:
-            continue
-        cuando = t.select_one('.cd2-offer__days')
-        marcados = {NUM_DIA[{'lun': 'lunes', 'mar': 'martes', 'mie': 'miercoles', 'jue': 'jueves', 'vie': 'viernes', 'sab': 'sabado',
-                             'dom': 'domingo'}[norm(limpio(d))]] for d in t.select('.cd2-offer__day.is-on')
-                    if 'cd2-offer__day--holiday' not in d['class']}
-        sin_feriados = cuando is not None and 'no feriados' in cuando.get('title', '').lower()
-        href = enlace['href']
-        filas[href] = _fila_cupon('Cuponidad', limpio(t.select_one('.thumbnail__provider')), limpio(t.select_one('.thumbnail__title')),
-                                  limpio(t.select_one('.thumbnail__place')), precio[0], normales.get(href, 0), sitio + href,
-                                  marcados if len(marcados) < 7 else (),
-                                  'Compra el cupón en Cuponidad' + (' · no vale en feriados' if sin_feriados else ''), href in de_viajes)
+    for categoria_web, pista in CATEGORIAS_CUPONIDAD.items():
+        soup = BeautifulSoup(bajar(f'{sitio}/{categoria_web}', f'cuponidad_{categoria_web}.html'), 'html.parser')
+        for t in soup.select('.container__thumbnail'):
+            enlace, precio = t.find('a', href=True), precios(limpio(t.select_one('.cd2-offer__amount')))
+            if not enlace or not precio or enlace['href'] in filas:
+                continue
+            cuando = t.select_one('.cd2-offer__days')
+            marcados = {DIA_CUPONIDAD[norm(limpio(d))] for d in t.select('.cd2-offer__day.is-on')
+                        if 'cd2-offer__day--holiday' not in d['class']}
+            sin_feriados = cuando is not None and 'no feriados' in cuando.get('title', '').lower()
+            href = enlace['href']
+            filas[href] = _fila_cupon('Cuponidad', limpio(t.select_one('.thumbnail__provider')), limpio(t.select_one('.thumbnail__title')),
+                                      limpio(t.select_one('.thumbnail__place')), precio[0], normales.get(href, 0), sitio + href,
+                                      marcados if len(marcados) < 7 else (),
+                                      'Compra el cupón en Cuponidad' + (' · no vale en feriados' if sin_feriados else ''), pista)
     return list(filas.values())
 
 
@@ -575,7 +564,7 @@ FUENTES = [
      'propias': es(programa={'Tarjeta CMR Falabella', 'Cuenta sueldo Falabella'}, menos={'Falabella'})},
     {'id': 'cencosud', 'leer': leer_cencosud, 'minimo': 40, 'propias': es(programa={'Tarjeta Cencosud'}), 'ver': ['Tarjeta Cencosud']},
     {'id': 'cuponatic', 'leer': leer_cuponatic, 'minimo': 5, 'propias': es(programa={'Cuponatic'}), 'ver': ['Cuponatic']},
-    {'id': 'cuponidad', 'leer': leer_cuponidad, 'minimo': 40, 'propias': es(programa={'Cuponidad'}), 'ver': ['Cuponidad']},
+    {'id': 'cuponidad', 'leer': leer_cuponidad, 'minimo': 100, 'propias': es(programa={'Cuponidad'}), 'ver': ['Cuponidad']},
     {'id': 'papajohns', 'leer': leer_papajohns, 'minimo': 5, 'propias': es('Papa Johns', {'Web/app de la marca'}),
      'ver': ['Web/app de la marca']},
     {'id': 'nutripoint', 'leer': leer_nutripoint, 'minimo': 3, 'propias': es('NutriPoint', {'Promo del local'}), 'ver': []},
@@ -584,7 +573,7 @@ FUENTES = [
      'propias': es('JetSMART', {'Promo del local', 'JetSMART'}), 'ver': ['JetSMART']},
     {'id': 'sky', 'leer': lambda: leer_aerolinea('SKY Airline'), 'minimo': 8,
      'propias': es('SKY Airline', {'Promo del local', 'SKY Airline'}), 'ver': ['SKY Airline']},
-    {'id': 'ytuqueplanes', 'leer': leer_ytqp, 'minimo': 50, 'propias': es(programa={'Y tú qué planes'}), 'ver': ['Y tú qué planes']},
+    {'id': 'ytuqueplanes', 'leer': leer_ytqp, 'minimo': 80, 'propias': es(programa={'Y tú qué planes'}), 'ver': ['Y tú qué planes']},
     {'id': 'diners', 'leer': leer_diners, 'minimo': 3, 'ver': ['Diners Club'],
      'propias': lambda r: r[9] == 'Diners Club' and (r[0] in VUELOS or r[10].get('cat') in CAT_VIAJES)},
 ]

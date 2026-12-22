@@ -5,6 +5,7 @@ from datetime import date, timedelta
 from comun import DATA, RAIZ, guardar_json, hoy_lima, leer_json
 
 VUELOS = ('JetSMART', 'SKY Airline')
+SIN_AVISO = (*VUELOS, 'Y tú qué planes')  # tarifas de temporada: «vencen» todas juntas a fin de año y taparían las promos
 
 
 def clave(r):
@@ -58,7 +59,7 @@ def main():
     entraron = [b[k] for k in b if k not in a]
     salieron = [a[k] for k in a if k not in b]
     cambiaron = [(a[k], b[k]) for k in b if k in a and (a[k][3], a[k][4]) != (b[k][3], b[k][4])]
-    vencen = sorted((r for r in nuevo['filas'] if r[6] and r[9] not in VUELOS and hoy <= date.fromisoformat(r[6]) <= en3),
+    vencen = sorted((r for r in nuevo['filas'] if r[6] and r[9] not in SIN_AVISO and hoy <= date.fromisoformat(r[6]) <= en3),
                     key=lambda r: r[6])
     relampago = [r for r in nuevo['relampago'] if r['f'] >= (hoy - timedelta(days=1)).isoformat()]
 
