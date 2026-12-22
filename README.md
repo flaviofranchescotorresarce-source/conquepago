@@ -1,50 +1,85 @@
 # ¿Con qué pago? — promos que se actualizan solas, gratis
 
-Cada mañana a las 6:17 (hora de Perú), GitHub Actions lee las páginas oficiales, copia los precios tal como aparecen (sin IA) y publica la página en GitHub Pages. Todo gratis porque el repositorio es público.
+Varias veces al día, GitHub Actions lee las páginas oficiales, copia los precios tal como aparecen (sin IA) y publica la página en GitHub Pages. Todo gratis porque el repositorio es público.
 
 ## Puesta en marcha (una sola vez)
 
 1. **Pages:** Settings → Pages → Source: **GitHub Actions**.
 2. **Primera corrida:** pestaña Actions → «Refrescar promos» → **Run workflow**.
 3. La página queda en `https://<tu-usuario>.github.io/conquepago/`.
-4. **Reporte diario:** se crea un issue llamado «Reporte diario de promos» y cada mañana llega ahí un comentario con lo nuevo, lo que cambió de precio, lo que salió y lo que vence en 3 días. GitHub te lo manda por correo.
+4. **Reporte diario:** se crea un issue llamado «Reporte diario de promos» y cada mañana llega ahí un comentario con lo nuevo, los vuelos más baratos, lo que cambió de precio, lo que salió y lo que vence en 3 días. GitHub te lo manda por correo.
+
+**¿A qué hora se actualiza?** Hay seis horarios al día, porque GitHub atrasa las tareas programadas (con un solo horario llegaban unas 7 horas tarde). Si dos caen juntos, el segundo no hace nada. El correo sale una vez por día, con la primera lectura.
+
+## Qué se lee solo
+
+| Fuente | Qué trae |
+|---|---|
+| Interbank (Plin) | Solo la pestaña de promos vigentes; las otras pestañas y los términos legales tienen campañas viejas |
+| Banco Falabella | Todos sus beneficios, con ciudad, días y fechas |
+| Tarjeta Cencosud | Lista de promos, y de su API la vigencia, el código y las ciudades |
+| Caja Arequipa | Todas las páginas del programa de beneficios; la vigencia sale de la ficha de cada comercio |
+| Diners Club (Modo Travel) | Hoteles, aerolíneas y agencias, con la vigencia de cada ficha |
+| JetSMART y SKY | La tarifa más baja de cada ruta desde Arequipa, Lima y Cusco, y los días en que se consigue |
+| Y tú qué planes (PROMPERÚ) | Paquetes de agencias a todas las regiones |
+| Cuponidad y Cuponatic | Cupones de la portada; de Cuponidad, también los de viajes |
+| Papa Johns y NutriPoint | Las promos de su tienda web |
+| Telegram @concuponperu | Ofertas relámpago de hoy y ayer |
+| BBVA | **Bloquea a los programas automáticos.** Quedan los datos puestos a mano |
+
+LATAM y Star Perú también bloquean a los programas automáticos: sus filas se editan a mano en `data/base.json`.
 
 ## Qué hace cada archivo
 
 | Archivo | Para qué |
 |---|---|
-| `data/base.json` | Catálogo base. Las promos sin script (Yape, BCP, Scotiabank, Falabella, operadores…) se editan a mano aquí |
+| `data/base.json` | Catálogo base. Las promos sin script (Yape, BCP, Scotiabank, operadores…) se editan a mano aquí |
 | `data/fuentes/*.json` | Lo último bueno que leyó cada script |
-| `data/estado.json` | Qué fuente respondió y cuál falló |
+| `data/estado.json` | Qué fuente respondió, cuál falló y cuántas filas quedaron fuera |
+| `data/locales.json` | Marcas que el catálogo ya conoce. Si agregas una, ponla también en `LOCALES` de `web/index.html` |
+| `data/fichas_caja.json` | Fichas de Caja Arequipa ya leídas: cada una se vuelve a pedir a los 30 días |
 | `data/logos_bbva.json` | Tabla logo → marca para el PDF de BBVA |
+| `scripts/comun.py` | Cómo se entiende un texto: precios, topes, fechas, días, ciudad y categoría |
 | `scripts/fuentes.py` | Un lector por fuente |
+| `scripts/viajes.py` | Los lectores de vuelos, paquetes y Diners |
 | `scripts/refrescar.py` | Corre los lectores y guarda solo lo que pasa los controles |
 | `scripts/build.py` | Une todo y aplica el freno de seguridad |
+| `scripts/reporte.py` | Escribe el reporte diario |
+| `tests/` | Casos que alguna vez se leyeron mal, para que no vuelvan |
 | `web/index.html` | La página |
 
 ## Controles de precisión
 
-- Una fuente se guarda solo si trae su mínimo de filas, no cae a menos de la mitad de lo que tenía y, en Interbank, al menos la mitad de las filas corresponden a locales conocidos.
-- Excepción: si 3 de las últimas 5 lecturas traen una cantidad parecida (menos de 30 % de diferencia), esa pasa a ser la normal aunque sea menos de la mitad. Así una lectura inflada no congela la fuente para siempre.
+- No se publica ninguna fila vencida, repetida, con una rebaja imposible (más de 88 %) o sin un nombre claro.
+- Una fuente se guarda solo si trae su mínimo de filas, no cae a menos de la mitad de lo que seguía vigente y, en Interbank, al menos la mitad de las filas corresponden a locales conocidos.
+- Excepción: si 3 de los últimos 5 días traen una cantidad parecida (menos de 30 % de diferencia), esa pasa a ser la normal aunque sea menos de la mitad. Así una lectura inflada no congela la fuente para siempre.
 - Si una fuente falla, se mantienen sus datos anteriores y el reporte lo dice.
 - Si el catálogo quedaría con menos de 210 promos, no se publica nada y el workflow falla (GitHub te manda un correo).
 
+**Precios de vuelos.** JetSMART los publica sin tasas ni impuestos y SKY no aclara si los incluye: sirven para saber cuándo y a dónde sale barato, no como precio final.
+
 ## Tareas de mantenimiento
 
-**Etiquetar logos de BBVA (unos minutos al mes).** En la corrida de Actions, descarga el archivo «paginas-descargadas» y abre `logos/`. Cada imagen se llama como su huella. Agrega a `data/logos_bbva.json` una línea por marca:
+**Si una web bloquea a GitHub (BBVA).** Corre esa fuente desde tu PC y súbela:
+
+```powershell
+py -m pip install -r requirements.txt
+py scripts/refrescar.py bbva
+git add data; git commit -m "BBVA desde la PC"; git push
+```
+
+El push vuelve a publicar la página con esos datos. Puede que también bloquee a tu PC: en ese caso, edita sus filas a mano en `data/base.json`.
+
+**Etiquetar logos de BBVA (unos minutos al mes).** Si la lectura desde tu PC funciona, las imágenes quedan en `debug/logos/`. Cada una se llama como su huella. Agrega a `data/logos_bbva.json` una línea por marca:
 
 ```json
 {"8f3c1e0a9b2d4c6e-c81e2a": "Bembos"}
 ```
 
-**Si una web cambió y su lector falla.** El reporte dice cuál. En «paginas-descargadas» está la página tal como llegó, para ajustar su lector en `scripts/fuentes.py`.
-
-**Si una web bloquea a GitHub.** Corre esa fuente desde tu PC y súbela:
+**Si una web cambió y su lector falla.** El reporte dice cuál. En la corrida de Actions, el archivo «paginas-descargadas» trae la página tal como llegó, para ajustar su lector. Antes de subir el cambio:
 
 ```powershell
-py -m pip install -r requirements.txt
-py scripts/refrescar.py interbank
-git add data; git commit -m "Interbank desde la PC"; git push
+py -m unittest discover -s tests
 ```
 
-El push vuelve a publicar la página con esos datos.
+Si subes el cambio a otra rama, el workflow «Probar lectores» lo prueba contra las webs reales sin publicar nada.

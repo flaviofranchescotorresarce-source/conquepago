@@ -1,0 +1,29 @@
+name: Probar lectores
+
+# En cualquier rama que no sea la principal: corre las pruebas y lee las webs reales desde GitHub, sin guardar ni publicar nada.
+on:
+  push:
+    branches-ignore: [main, mainbkb]
+    paths: ['scripts/**', 'tests/**', 'requirements.txt', '.github/workflows/probar.yml']
+
+permissions:
+  contents: read
+
+jobs:
+  probar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Casos conocidos
+        run: python -m unittest discover -s tests
+      - name: Leer las webs reales
+        run: python scripts/refrescar.py
+      - name: Armar la página y el reporte
+        run: |
+          python scripts/build.py
+          python scripts/reporte.py | head -c 15000
