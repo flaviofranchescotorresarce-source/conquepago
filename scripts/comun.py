@@ -219,19 +219,24 @@ LUGARES = {
     'Amazonas': 'amazonas|chachapoyas|kuelap|gocta', 'Áncash': 'ancash|huaraz|casma|chimbote|huascaran',
     'Apurímac': 'apurimac|abancay', 'Ayacucho': 'ayacucho|huamanga',
     'Arequipa': 'arequipa|colca|mollendo|camana|cayma|yanahuara|cerro colorado|umacollo|lambramani|jlb|paucarpata|porongoche',
-    'Cajamarca': 'cajamarca|jaen', 'Cusco': 'cusco|cuzco|machu ?picchu|valle sagrado|ollantaytambo|urubamba',
+    'Cajamarca': 'cajamarca|jaen',
+    'Cusco': 'cusco|cuzco|machu ?picchu(?! limeno)|valle sal?grado|ollantaytambo|urubamba|(?:7|siete) colores|humantay|chinchero|'
+             'pisac|waqrapukara|choquequirao',
     'Huancavelica': 'huancavelica', 'Huánuco': 'huanuco|tingo maria',
-    'Ica': 'ica|paracas|huacachina|chincha|nasca|nazca|ballestas', 'Junín': 'junin|huancayo|satipo|chanchamayo|jauja|tarma',
+    'Ica': 'ica|paracas|huacachina|chincha|nasca|nazca|ballestas|canon de los perdidos', 'Junín': 'junin|huancayo|satipo|chanchamayo|jauja|tarma',
     'La Libertad': 'la libertad|trujillo|huanchaco', 'Lambayeque': 'lambayeque|chiclayo',
     'Lima': 'lima|limeno|callao|miraflores|san isidro|san borja|san miguel|san luis|san juan de lurigancho|san martin de porres|'
             'barranco|surco|surquillo|lince|la molina|los olivos|jesus maria|magdalena|pueblo libre|brena|comas|ate|rimac|santa anita|'
             'puente piedra|huachipa|villa el salvador|chorrillos|chosica|chaclacayo|cieneguilla|lurin|pachacamac|lunahuana|chancay|'
-            'huaral|canta|azpitia|asia|palomino',
+            'huaral|canta|azpitia|asia|palomino|pueblo de colores|churin|huancaya|vichaycocha|san mateo de otao|pucusana|matias maestro|'
+            'baquijano',
     'Loreto': 'loreto|iquitos', 'Madre de Dios': 'madre de dios|puerto maldonado|tambopata', 'Moquegua': 'moquegua|ilo',
     'Pasco': 'pasco|oxapampa|pozuzo|villa rica', 'Piura': 'piura|mancora|talara|vichayito', 'Puno': 'puno|juliaca|titicaca',
     'San Martín': 'san martin(?! de porres)|tarapoto|moyobamba', 'Tacna': 'tacna', 'Tumbes': 'tumbes|punta sal|zorritos',
     'Ucayali': 'ucayali|pucallpa'}
 _LUGARES = {region: re.compile(rf'\b(?:{x})\b') for region, x in LUGARES.items()}
+EXTRANJERO = re.compile(r'\b(?:dubai|turquia|marruecos|egipto|kenia|tailandia|europa|cartagena|san andres|punta cana|rivi?era maya|'
+                        r'cancun|mexico|colombia|ecuador|bolivia|brasil|argentina|chile|panama|cuba|aruba|miami|orlando)\b')
 CODIGO = {'Lima': 'Lima', 'Callao': 'Lima', 'Arequipa': 'AQP', 'Cusco': 'Cusco'}
 
 
@@ -240,6 +245,11 @@ def regiones_en(texto):
     t = norm(texto)
     veces = {region: len(x.findall(t)) for region, x in _LUGARES.items()}
     return sorted((r for r in veces if veces[r]), key=lambda r: -veces[r])
+
+
+def destino_de(texto):
+    """A dónde lleva un viaje: una región del Perú, «Extranjero», o «» si no lo dice."""
+    return next(iter(regiones_en(texto)), 'Extranjero' if EXTRANJERO.search(norm(texto)) else '')
 
 
 def ciudad_de(regiones):
@@ -252,10 +262,10 @@ def ciudad_de(regiones):
 COMIDA = [
     ('Sushi', r'makis?|sushi|nikkei|ramen|poke ?bowl'), ('Buffet', r'buffets?|barra libre'), ('Pizza', r'pizz\w+|focacceria'),
     ('Chifa', r'chifa|wantan\w*|chaufa|chijaukay'), ('Hamburguesa', r'hamburguesas?|burgers?'),
-    ('Pollo a la brasa', r'pollos?|polleria|brasa'),
+    ('Pollo a la brasa', r'pollos?|polleria|brasa'), ('Pollo frito', r'alitas?|nuggets|broaster'),
     ('Carnes y parrilla', r'parr?illas?|carnes?|carniv\w+|steak\w*|asador|costill\w+|anticuchos?|grill|bife'),
     ('Café y dulces', r'cafe\w*|coffee|donuts?|churros?|\w*reposteria|pasteleria|choco\w+|crepes?|boba|panetones?|tortas?'),
-    ('Helados', r'helad\w+|gelato'), ('Sándwich', r'sandwich\w*|sanguch\w*'),
+    ('Helados', r'helad(?:os?|er\w+)|gelato|barquillos?'), ('Sándwich', r'sandwich\w*|sanguch\w*'),
     ('Criolla', r'crioll\w+|cevich\w*|picanteria|marin[oa]s?|pesquero|puerto'), ('Restobar', r'bar|cocteles|piqueos|rooftop|cervec\w+'),
     ('Tienda', r'vinos?|licor\w*|cervezas?|espumantes?|supermercados?|huevos|detergente|canast\w+|viniteca|tottus|sixpack|chifles'),
     ('Varios', r'carta|gourmet|platos?|restaurantes?|bebidas?|comidas?|almuerzos?|cenas?|menus?|entradas? gratis')]
@@ -266,7 +276,7 @@ OTRAS = [
              r'camionetas?|faros|motos'),
     ('Mascotas', r'mascotas?|veterinari\w+|\w*pets?|perros?|groomers|spaw'),
     ('Educación', r'cursos?|diplomados?|english|ingles|escuela|isil'),
-    ('Vuelos', r'vuelos?(?! en para)|aerolineas?|airlines?|aereos?|aeropuerto|latam|jetsmart|star peru|maletas?|duty free|aelia'),
+    ('Vuelos', r'vuelos?(?! en para| interno)|aerolineas?|airlines?|aereos?|aeropuerto|latam|jetsmart|star peru|maletas?|duty free|aelia'),
     ('Buses', r'pasajes?|red ?bus|oltursa|cruz del sur|movil bus|transportes via'), ('Seguro de viaje', r'assist card|viajero'),
     ('Paquetes y tours', r'travel|tours?|viajes la peruana|traslados|yate|sandboard|tubulares|machu ?picchu|despegar|'
                          r'agencia de viajes?|big ?box'),
@@ -284,8 +294,8 @@ OTRAS = [
     ('Joyas y accesorios', r'joy(?:as?|eria)|anillos?|carteras|bolsos|relojes'), ('Calzado', r'calzado|zapat\w+|shoes|hush puppies|bata'),
     ('Deportivo', r'deportiv\w+|athletic|triathlon|adidas|nike|run'),
     ('Ropa y vestuario', r'ropa|vestidos?|prendas?|moda|textil|jeans|polos'),
-    ('Hogar y regalos', r'flores|florer\w+|rosas|rosatel|tulipanes|regalos?|hogar|muebles|alfombras?|colchon\w*|electro\w*|ceramico|cassinelli|jugue\w+|toy|'
-                        r'refrigeradoras?|celular\w*|botellas|tintas')]
+    ('Hogar y regalos', r'flores|florer\w+|rosas|rosatel|tulipanes|regalos?|hogar|muebles|alfombras?|colchon\w*|electro\w*|'
+                        r'ceramico|cassinelli|jugue\w+|toy|refrigeradoras?|celular\w*|botellas|tintas')]
 # lo que dice la propia fuente sirve cuando el nombre no alcanza
 PISTAS = {'restaurantes': 'Varios', 'entretenimiento': 'Parques y juegos', 'viajes': 'Paquetes y tours', 'salud': 'Botica y medicinas',
           'bienestar': 'Belleza y bienestar', 'belleza': 'Belleza y bienestar', 'cuidado personal': 'Belleza y bienestar',

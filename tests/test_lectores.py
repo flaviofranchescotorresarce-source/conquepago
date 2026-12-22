@@ -114,6 +114,27 @@ class Lectores(unittest.TestCase):
                           ('Cinemark', 10.9, 0, '', ''), ('Infinity Park', 27, 0, 'AQP', '')])
         self.assertEqual([f[10].get('cat') for f in filas[:2]], ['Hospedaje', 'Tours de un día'])
 
+    def test_cuponatic_junta_categorias_y_portada(self):
+        def cupon(i, empresa, titulo, precio, antes, termina, lugares=(), estado='disponible', desde=False):
+            return {'id_descuento': i, 'nombre_empresa': empresa, 'titulo': titulo, 'valor_oferta_plano': precio, 'valor_original': antes,
+                    'fecha_termino': f'{termina} 23:59:00', 'estado_venta': estado, 'mostrar_label_desde': desde, 'url_desktop': f'https://c/{i}',
+                    'direcciones': [f'-12.1,-77.0,{x}' for x in lugares]}
+        tour = cupon('1', 'Cuponatic', 'Full Day Montaña 7 Colores + Desayuno', '109.90', None, '2031-12-31')
+        paginas = {'viajes-y-turismo': json.dumps([tour, cupon('2', 'Aventuras', '¡Vive Dubái en 6 días! Hotel 4★', '4522.00', 'S/ 4,760.00', '2027-05-04'),
+                                                   cupon('3', 'X', 'Tour a Paracas', '50.00', None, '2031-12-31', estado='agotado')]),
+                   'gastronomia': json.dumps([cupon('4', 'RODIZIO', 'Buffet de Carnes', '89.90', 'S/ 94.90', '2027-03-31', ['Los Olivos'], desde=True)]),
+                   'entretenimiento': json.dumps([tour]),  # el mismo cupón en dos categorías cuenta una vez
+                   'www.cuponatic': ''.join(f'<article class="prod_track" data-id="{i}" data-brand="{m}" data-nombre="{t}" data-price="69.00">'
+                                            f'<a href="https://c/{i}"></a><span class="antes">S/ 130.00</span></article>'
+                                            for i, m, t in (('4', 'Rodizio', 'Buffet'), ('5', 'ABC', 'Revisión Técnica para Auto')))}
+        siete, dubai, buffet, auto = self.leer(fuentes.leer_cuponatic, paginas)
+        self.assertEqual((siete[0], siete[3], siete[4], siete[6], siete[10]['dest'], siete[10]['cat']),
+                         ('Cusco', 109.9, 0, '', 'Cusco', 'Tours de un día'))  # 2031 es «sin fecha de cierre»
+        self.assertEqual((dubai[3], dubai[4], dubai[6], dubai[10]['dest']), (4522, 4760, '2027-05-04', 'Extranjero'))
+        self.assertEqual((buffet[0], buffet[3], buffet[4], buffet[6], buffet[10]['ciudad']), ('Rodizio', 89.9, 94.9, '2027-03-31', 'Lima'))
+        self.assertIn('según la opción', buffet[8])
+        self.assertEqual((auto[0], auto[3], auto[4], auto[10]['cat']), ('ABC', 69, 130, 'Auto'))
+
     def test_cencosud_marca_vigencia_y_ciudad(self):
         lista = ('<div class="promo-item"><a class="link" data-item="7" href="https://cenco/vinos"></a>'
                  '<img alt="CAJA-WEB-METRO-wong-licores.jpg"><div class="desc"><label>Wong</label>'

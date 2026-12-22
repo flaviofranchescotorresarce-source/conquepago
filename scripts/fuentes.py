@@ -1,13 +1,13 @@
 """Una entrada por fuente: qué lee, qué filas del catálogo reemplaza y cuántas necesita para darse por buena."""
 import json
 import re
-from datetime import datetime
+from datetime import datetime, timedelta
 from time import sleep
 
 from bs4 import BeautifulSoup
 
 from comun import (CAT_VIAJES, DATA, DEBUG, LIMA, NUM_DIA, a_fila, bajar, bonito, casar_local, categoria, ciudad_de, codigo_de,
-                   dias_validos, fechas, fichas_guardadas, fila, hoy_lima, leer_json, leer_oferta, limites_de, limpio,
+                   destino_de, dias_validos, fechas, fichas_guardadas, fila, hoy_lima, leer_json, leer_oferta, limites_de, limpio,
                    locales_conocidos, norm, num, precios, recortar, regiones_en, vigencia)
 from viajes import leer_aerolinea, leer_diners, leer_ytqp
 
@@ -470,7 +470,7 @@ def _ciudad_cupon(local, texto):
 def _fila_cupon(programa, comercio, titulo, lugar, precio, regular, url, dias=(), nota='', pista=''):
     local, cat = reconocer(comercio, titulo, pista)
     viaje = pista == 'viajes' or cat in CAT_VIAJES
-    destino = next(iter(regiones_en(f'{titulo} {lugar}')), '') if viaje else ''
+    destino = destino_de(f'{titulo} {lugar}') if viaje else ''
     desde, vence = vigencia(titulo)
     return fila(local, programa, programa, titulo, 'precio', precio, regular, desde, vence, nota or f'Compra el cupón en {programa}',
                 cat=cat, dest=destino, dias=sorted(dias), url=url,
@@ -507,11 +507,44 @@ def leer_cuponidad():
     return list(filas.values())
 
 
+# Cuponatic llena sus categorías desde este servicio. Belleza, salud, servicios y productos quedan fuera a propósito: casi la
+# mitad anuncia rebajas de más de 60 % sobre un precio «normal» difícil de creer (una limpieza dental, de S/980 a S/25.90)
+SERVICIO_CUPONATIC = 'https://pe-api.cuponatic-latam.com/api2/cdn/descuentos/menu'
+CATEGORIAS_CUPONATIC = {'viajes-y-turismo': 'viajes', 'gastronomia': 'restaurantes', 'entretenimiento': 'entretenimiento'}
+
+
+def _de_cuponatic(c, pista):
+    titulo, comercio = ' '.join(c['titulo'].split()), ' '.join((c['nombre_empresa'] or '').split())
+    lugares = ' '.join(d.rsplit(',', 1)[-1] for d in c.get('direcciones') or [])
+    if norm(comercio) in ('', 'cuponatic'):  # los tours los vende Cuponatic: la marca o el destino están en el título
+        comercio = casar_local(titulo, locales_conocidos()) or destino_de(titulo) or 'Cuponatic'
+    f = _fila_cupon('Cuponatic', comercio, titulo, lugares, float(c['valor_oferta_plano']), (precios(c['valor_original'] or '') or [0])[0],
+                    c['url_desktop'], dias_validos(titulo),
+                    'Compra el cupón en Cuponatic' + (' · el precio cambia según la opción que elijas' if c['mostrar_label_desde'] else ''), pista)
+    cierre = c['fecha_termino'][:10]
+    f[6] = f[6] or (cierre if cierre <= (hoy_lima() + timedelta(days=365)).isoformat() else '')  # muchos ponen 2031: es «sin fecha»
+    return f
+
+
 def leer_cuponatic():
+    filas = {}
+    for menu, pista in CATEGORIAS_CUPONATIC.items():
+        for pagina in range(1, 10):
+            lote = json.loads(bajar(f'{SERVICIO_CUPONATIC}/{menu}', f'cuponatic_{menu}{pagina}.json',
+                                    params={'ciudad': 'Lima', 'v': 22, 'page': pagina}))
+            for c in lote:
+                if c['estado_venta'] == 'disponible' and c['id_descuento'] not in filas:
+                    filas[c['id_descuento']] = _de_cuponatic(c, pista)
+            if len(lote) < 100:
+                break
+    # la portada destaca además algunos de las otras categorías
     soup = BeautifulSoup(bajar('https://www.cuponatic.com.pe/', 'cuponatic.html'), 'html.parser')
-    return [_fila_cupon('Cuponatic', t['data-brand'] or t['data-nombre'], t['data-nombre'], t.get('data-coordenadas', ''),
-                        float(t['data-price']), (precios(limpio(t.select_one('.antes'))) or [0])[0], t.find('a', href=True)['href'])
-            for t in soup.select('article.prod_track[data-price]')]
+    for t in soup.select('article.prod_track[data-price]'):
+        if t['data-id'] not in filas:
+            filas[t['data-id']] = _fila_cupon(
+                'Cuponatic', t['data-brand'] or t['data-nombre'], t['data-nombre'], t.get('data-coordenadas', ''), float(t['data-price']),
+                (precios(limpio(t.select_one('.antes'))) or [0])[0], t.find('a', href=True)['href'])
+    return list(filas.values())
 
 
 # ── Tiendas con su propia lista de promos ──
@@ -563,7 +596,7 @@ FUENTES = [
      # las de la tienda Falabella siguen a mano: el banco no las publica en su lista
      'propias': es(programa={'Tarjeta CMR Falabella', 'Cuenta sueldo Falabella'}, menos={'Falabella'})},
     {'id': 'cencosud', 'leer': leer_cencosud, 'minimo': 40, 'propias': es(programa={'Tarjeta Cencosud'}), 'ver': ['Tarjeta Cencosud']},
-    {'id': 'cuponatic', 'leer': leer_cuponatic, 'minimo': 5, 'propias': es(programa={'Cuponatic'}), 'ver': ['Cuponatic']},
+    {'id': 'cuponatic', 'leer': leer_cuponatic, 'minimo': 60, 'propias': es(programa={'Cuponatic'}), 'ver': ['Cuponatic']},
     {'id': 'cuponidad', 'leer': leer_cuponidad, 'minimo': 100, 'propias': es(programa={'Cuponidad'}), 'ver': ['Cuponidad']},
     {'id': 'papajohns', 'leer': leer_papajohns, 'minimo': 5, 'propias': es('Papa Johns', {'Web/app de la marca'}),
      'ver': ['Web/app de la marca']},

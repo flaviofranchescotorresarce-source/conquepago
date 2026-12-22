@@ -23,7 +23,7 @@ Varias veces al día, GitHub Actions lee las páginas oficiales, copia los preci
 | JetSMART y SKY | La tarifa más baja de cada ruta desde Arequipa, Lima y Cusco, y los días en que se consigue |
 | Y tú qué planes (PROMPERÚ) | Paquetes, hoteles y tours de un día en todas las regiones; la agencia, la vigencia y el enlace salen de la ficha de cada oferta |
 | Cuponidad | Todos los cupones de sus siete categorías (la portada solo muestra algunos, y al azar) |
-| Cuponatic | Los cupones de la portada |
+| Cuponatic | Viajes, gastronomía, entretenimiento y los destacados de la portada. Belleza, salud, servicios y productos quedan fuera: casi la mitad anuncia rebajas sobre precios «normales» difíciles de creer (una limpieza dental de S/980 a S/25.90) |
 | Papa Johns y NutriPoint | Las promos de su tienda web |
 | Telegram @concuponperu | Ofertas relámpago de hoy y ayer |
 | BBVA | **Bloquea a los programas automáticos.** Quedan los datos puestos a mano |
