@@ -1,5 +1,5 @@
 <!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1"><style>:root{color-scheme:light}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}</style></head><body>
-<title>¿Con qué pago? · Promos de comida, cine, salud, ropa y vuelos</title>
+<title>¿Con qué pago? · Promos de comida, cine, salud, ropa y viajes</title>
 <style>
 /* Identidad: recibo térmico. Tinta sobre papel de caja, ocre de sello, verde de "pagado".
    Todo el color pasa por tokens para que el tema oscuro sea el mismo recibo bajo otra luz. */
@@ -91,6 +91,14 @@ body[data-vista="explorar"] .solo-expl{display:flex}
 .rel small{font-size:10px;color:var(--tenue);width:100%;padding-left:82px}
 @media(max-width:430px){.rel small{padding-left:0}}
 
+/* ── Vuelos: una fila por ruta, con las dos aerolíneas para comparar ── */
+.vuelo{display:flex;align-items:baseline;gap:4px 10px;flex-wrap:wrap;font-size:12.5px;padding:7px 0;border-top:1px dashed var(--linea)}
+.vuelo b{font-family:var(--display);font-size:11.5px;text-transform:uppercase;flex:1 1 150px}
+.vuelo button{font:inherit;color:inherit;background:none;border:1px solid var(--linea);border-radius:var(--r);padding:5px 8px;cursor:pointer;text-align:left}
+.vuelo button:hover{border-color:var(--oro)}
+.vuelo em{font-style:normal;font-family:var(--mono);font-weight:600;font-size:14px}
+@media(max-width:430px){.vuelo b{flex-basis:100%}}
+
 /* ── Explorar: rejilla tipo catálogo ── */
 .expl-zona{padding:16px 0 0}
 .resumen{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:12px;font-size:11.5px;color:var(--tenue)}
@@ -108,6 +116,8 @@ body[data-vista="explorar"] .solo-expl{display:flex}
 .pc-precio{display:flex;align-items:baseline;gap:7px;flex-wrap:wrap}
 .pc-precio b{font-family:var(--mono);font-size:19px;font-weight:600}
 .pc-precio s{font-size:12px;color:var(--tenue)}
+.pc-precio b.texto{font-family:var(--body);font-size:13px}
+.aprox{font-size:12px;color:var(--tenue);font-family:var(--body);font-weight:400}
 .pc-pie{display:flex;gap:6px;flex-wrap:wrap;align-items:center;font-size:10px;color:var(--tenue);letter-spacing:.03em;border-top:1px dashed var(--linea);padding-top:7px}
 .pc.no-mio{opacity:.62}
 .pc.no-mio::after{content:'no tienes este medio';position:absolute;top:0;right:0;background:var(--gris);color:var(--tenue);font-size:8.5px;letter-spacing:.08em;text-transform:uppercase;padding:2px 6px;border-bottom-left-radius:4px}
@@ -169,6 +179,8 @@ h2{font-family:var(--display);font-size:12px;letter-spacing:.14em;text-transform
 .btn:disabled{opacity:.5;cursor:wait}
 .btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .lista{list-style:none;max-height:340px;overflow:auto}
+summary{cursor:pointer;font-size:12.5px;color:var(--verde);padding:6px 0}
+.mas{grid-column:1/-1;justify-self:center}
 .item{display:flex;gap:10px;align-items:flex-start;padding:11px 0;border-bottom:1px solid var(--gris2)}
 .item:last-child{border:none}
 .item .txt{flex:1;min-width:0}
@@ -235,7 +247,7 @@ dl.datos dd:last-of-type,dl.datos dt:last-of-type{border-bottom:none}
     <div class="top">
       <div>
         <h1>¿Con qué<br><em>pago?</em></h1>
-        <div class="sub" id="subHead">Comida · Cine · Salud · Ropa · Vuelos — bancos, Yape, Sip, Plin, delivery, operadores y cuponeras</div>
+        <div class="sub" id="subHead">Comida · Cine · Salud · Ropa · Viajes — bancos, Yape, Sip, Plin, delivery, operadores, cuponeras y aerolíneas</div>
       </div>
       <div class="hbtns">
         <button class="hbtn" id="btnMet">Mis medios</button>
@@ -243,6 +255,7 @@ dl.datos dd:last-of-type,dl.datos dt:last-of-type{border-bottom:none}
     </div>
     <div class="tabs" role="tablist">
       <button class="tab" role="tab" data-vista="explorar" aria-selected="true">Explorar</button>
+      <button class="tab" role="tab" data-vista="viajes" aria-selected="false">Viajes</button>
       <button class="tab" role="tab" data-vista="local" aria-selected="false">Por local</button>
       <button class="tab" role="tab" data-vista="banco" aria-selected="false">Por programa</button>
     </div>
@@ -256,7 +269,7 @@ dl.datos dd:last-of-type,dl.datos dt:last-of-type{border-bottom:none}
     <div class="campos">
       <div class="campo ancho solo-expl" style="display:none">
         <label for="busca">Buscar local, plato o plan</label>
-        <input id="busca" type="search" placeholder="pizza, pollo, cine, Bembos…" autocomplete="off">
+        <input id="busca" type="search" placeholder="pizza, cine, Bembos, Cusco…" autocomplete="off">
       </div>
       <div class="campo">
         <label for="monto">Gasto S/ (para promos de %)</label>
@@ -275,7 +288,7 @@ dl.datos dd:last-of-type,dl.datos dt:last-of-type{border-bottom:none}
         </select>
       </div>
       <div class="campo">
-        <label for="ciudad">Ciudad</label>
+        <label for="ciudad" id="labCiudad">Ciudad</label>
         <select id="ciudad"></select>
         <label style="display:flex;gap:6px;align-items:center;text-transform:none;letter-spacing:0;font-size:11.5px;font-weight:400;color:var(--tinta);margin-top:2px">
           <input type="checkbox" id="soloLocal" style="width:auto"> Solo lo de esta ciudad
@@ -307,6 +320,10 @@ dl.datos dd:last-of-type,dl.datos dt:last-of-type{border-bottom:none}
         <label>Qué estás buscando</label>
         <div class="chips" id="rubros"></div>
       </div>
+      <div class="campo ancho" id="campoDestino" style="display:none">
+        <label for="destino">A dónde quieres ir</label>
+        <select id="destino"></select>
+      </div>
       <div class="campo ancho">
         <label>Categoría</label>
         <div class="chips" id="cats"></div>
@@ -321,7 +338,8 @@ dl.datos dd:last-of-type,dl.datos dt:last-of-type{border-bottom:none}
 
 <div class="wrap expl-zona" id="zonaExplorar">
   <div id="zonaRelampago"></div>
-  <div class="dias-zona">
+  <div id="zonaVuelos"></div>
+  <div class="dias-zona" id="zonaDias">
     <div class="dias-lab">Promos que solo existen un día <i id="diasNota"></i></div>
     <div class="dias-strip" id="diasStrip"></div>
   </div>
@@ -343,7 +361,7 @@ dl.datos dd:last-of-type,dl.datos dt:last-of-type{border-bottom:none}
 <div class="wrap">
   <h2>Frescura de las fuentes</h2>
   <div class="card" id="fuentesBox"></div>
-  <p class="hint" style="padding:0 2px" id="datosHint">Cada mañana (6:17 a. m., hora de Perú) un script gratuito lee las páginas oficiales y copia los precios tal como aparecen. Las fuentes sin script se mantienen a mano en <b>data/base.json</b>.</p>
+  <p class="hint" style="padding:0 2px" id="datosHint">Varias veces al día un script gratuito lee las páginas oficiales y copia los precios tal como aparecen. Las fuentes sin script se mantienen a mano en <b>data/base.json</b>.</p>
 
   <h2>Cuándo vuela barato</h2>
   <div class="card" id="tempBox"></div>
@@ -355,7 +373,7 @@ dl.datos dd:last-of-type,dl.datos dt:last-of-type{border-bottom:none}
 
   <h2>Catálogo (<span id="nPromos">0</span> promos)</h2>
   <div class="card">
-    <div id="listaPromos"></div>
+    <details id="detCatalogo"><summary>Ver y editar todo el catálogo</summary><div id="listaPromos"></div></details>
     <div class="btns">
       <button class="btn" id="btnNueva">Agregar a mano</button>
       <button class="btn sec mini" id="btnExport">Exportar</button>
@@ -427,24 +445,26 @@ const MEDIOS=['Yape','Billetera Sip','Plin BBVA','Plin Interbank','Plin Scotiaba
  'Web/app de la marca','App Falabella','Promo del local','Cuponidad','Cuponatic','Código promocional'];
 /* Un descuento de comida no siempre sale de un banco: también de la app de delivery,
    del club del operador, de una suscripción o de la propia marca. TIPOS agrupa esas vías. */
-const TIPOS=['Banco','Billetera','App de delivery','Operador','Suscripción','Cuponera','Tienda','Marca'];
+const TIPOS=['Banco','Billetera','App de delivery','Operador','Suscripción','Cuponera','Tienda','Marca','Aerolínea','Agencia de viajes'];
 const PLIN=['Plin BBVA','Plin Interbank','Plin Scotiabank'];
 const CATS=['Hamburguesa','Pizza','Pollo frito','Pollo a la brasa','Chifa','Sushi','Sándwich','Carnes y parrilla',
  'Criolla','Gourmet','Restobar','Café y dulces','Helados','Saludable','Buffet','Delivery','Tienda','Varios',
  'Cine','Parques y juegos','Shows y circo','Paseos',
  'Botica y medicinas','Proteínas y creatina','Vitaminas','Piel y belleza','Belleza y bienestar',
  'Ropa y vestuario','Calzado','Joyas y accesorios','Deportivo',
- 'Vuelos','Combustible','Transporte','Hospedaje'];
+ 'Vuelos','Paquetes y tours','Hospedaje','Buses','Seguro de viaje',
+ 'Compras','Transporte','Combustible','Auto','Hogar y regalos','Mascotas','Educación','Otros'];
 /* Rubro: la app empezó siendo solo comida, ahora también hay planes, salud y ropa.
    Se separan para que el filtro de categorías no mezcle pollo a la brasa con creatina. */
-const RUBROS=['Comida','Entretenimiento','Salud','Ropa','Viajes y servicios'];
+const RUBROS=['Comida','Entretenimiento','Salud','Ropa','Viajes','Compras y servicios'];
 const CATS_ENT=['Cine','Parques y juegos','Shows y circo','Paseos'];
 const CATS_SALUD=['Botica y medicinas','Proteínas y creatina','Vitaminas','Piel y belleza','Belleza y bienestar'];
 const CATS_ROPA=['Ropa y vestuario','Calzado','Joyas y accesorios','Deportivo'];
-const CATS_SERV=['Vuelos','Combustible','Transporte','Hospedaje'];
+const CATS_VIAJE=['Vuelos','Paquetes y tours','Hospedaje','Buses','Seguro de viaje'];
+const CATS_SERV=['Compras','Transporte','Combustible','Auto','Hogar y regalos','Mascotas','Educación','Otros',''];
 const rubroDeCat=c=>CATS_ENT.includes(c)?'Entretenimiento'
   :CATS_SALUD.includes(c)?'Salud':CATS_ROPA.includes(c)?'Ropa'
-  :CATS_SERV.includes(c)?'Viajes y servicios':'Comida';
+  :CATS_VIAJE.includes(c)?'Viajes':CATS_SERV.includes(c)?'Compras y servicios':'Comida';
 
 /* Calendario de tarifa aérea: no es una promo, es cuándo conviene comprar.
    Clasificado por precio de pasaje, no por clima ni por afluencia turística. */
@@ -458,7 +478,7 @@ const TIPS_VIAJE=[
  'Vuelos con escala, horarios de madrugada y aeropuertos alternativos bajan bastante el precio final.'
 ];
 const CIUDADES=[['','Todo el Perú'],['Lima','Lima'],['AQP','Arequipa'],['Cusco','Cusco'],['Otras','Otras ciudades']];
-const CANALES=[['S','Salón y llevar'],['D','Solo delivery'],['A','Salón, llevar y delivery'],['APP','En la app / web']];
+const CANALES=[['S','Salón y llevar'],['D','Solo delivery'],['A','Salón, llevar y delivery'],['APP','En la app / web'],['WEB','Por internet']];
 const K_PROMOS='promos:catalogo:v10',K_MET='config:medios',K_LOC='config:ubicacion',K_VER='config:verificado',K_DATOS='config:datos';
 
 const PROGRAMAS={
@@ -497,6 +517,9 @@ const PROGRAMAS={
  'Tarjeta Cencosud':{nom:'Tarjeta Cencosud',tipo:'Banco',url:'https://www.tarjetacencosud.pe/promotion/boticas-y-salud/',via:'Tarjeta Cencosud · pide el descuento en caja',ver:'2026-07-29'},
  'Tarjeta Única':{nom:'Tarjeta Única',tipo:'Banco',url:'https://www.picodi.com/pe/topitop',via:'Tarjeta de crédito Única, la de Topitop',ver:'2026-07-29'},
  'App Falabella':{nom:'App Falabella',tipo:'Marca',url:'https://www.falabella.com.pe/falabella-pe/collection/descuentos-cmr',via:'Descuento exclusivo comprando desde la app Falabella',ver:'2026-07-29'},
+ 'JetSMART':{nom:'JetSMART',tipo:'Aerolínea',url:'https://jetsmart.com/ofertas/es-pe/vuelos-nacionales-peru',via:'Compra en jetsmart.com',ver:'2026-12-22'},
+ 'SKY Airline':{nom:'SKY Airline',tipo:'Aerolínea',url:'https://www.skyairline.com/flights/es-pe/vuelos-desde-peru',via:'Compra en skyairline.com',ver:'2026-12-22'},
+ 'Y tú qué planes':{nom:'Y tú qué planes',tipo:'Agencia de viajes',url:'https://www.ytuqueplanes.com/ofertas',via:'Portal oficial de PROMPERÚ: abre la oferta y escríbele a la agencia',ver:'2026-12-22'},
  'Código promocional':{nom:'Código promocional',tipo:'Cuponera',url:'https://www.cuponesperu.com.pe/tienda/falabella-peru/',via:'Pega el código al pagar — los publican cuentas como @concupon',ver:'2026-07-29'}
 };
 
@@ -628,9 +651,9 @@ const LOCALES={
  'Renusa':{cat:'Varios',sedes:[]},
  'Repsol':{cat:'Combustible',sedes:[]},
  'Ava':{cat:'Combustible',sedes:[]},
- 'Oltursa':{cat:'Transporte',sedes:[]},
+ 'Oltursa':{cat:'Buses',sedes:[]},
  'Taxi 365':{cat:'Transporte',sedes:[]},
- 'Movil Bus':{cat:'Transporte',sedes:[]},
+ 'Movil Bus':{cat:'Buses',sedes:[]},
  'Panorama Garden Inn':{cat:'Hospedaje',sedes:[]},
  'Tiendas del grupo Intercorp':{cat:'Varios',sedes:[]},
  'LATAM':{cat:'Vuelos',sedes:[]},
@@ -650,9 +673,26 @@ const LOCALES={
  'Circo Mundo de Dinosaurios':{cat:'Shows y circo',sedes:[]},
  'Lima Gas':{cat:'Combustible',sedes:[]},
  'Metro':{cat:'Tienda',sedes:[]},
- 'Viajes con BBVA':{cat:'Transporte',sedes:[]},
+ 'Viajes con BBVA':{cat:'Buses',sedes:[]},
  'Hoteles con BBVA':{cat:'Hospedaje',sedes:[]},
- 'Restaurantes BBVA Arequipa':{cat:'Varios',sedes:[]}
+ 'Restaurantes BBVA Arequipa':{cat:'Varios',sedes:[]},
+ /* Marcas que publican varios programas a la vez: con nombre fijo se comparan en «Por local» */
+ 'Wong':{cat:'Tienda',sedes:[]},
+ 'Tottus':{cat:'Tienda',sedes:[]},
+ 'Repshop':{cat:'Tienda',sedes:[]},
+ 'Wanta':{cat:'Chifa',sedes:[]},
+ 'Cinépolis':{cat:'Cine',sedes:[]},
+ 'Jump Spot':{cat:'Parques y juegos',sedes:[]},
+ 'Cabify':{cat:'Transporte',sedes:[]},
+ 'Uber':{cat:'Transporte',sedes:[]},
+ 'InDrive':{cat:'Transporte',sedes:[]},
+ 'Primax':{cat:'Combustible',sedes:[]},
+ 'Mercado Libre':{cat:'Compras',sedes:[]},
+ 'Coolbox':{cat:'Compras',sedes:[]},
+ 'SuperPet':{cat:'Mascotas',sedes:[]},
+ 'redBus':{cat:'Buses',sedes:[]},
+ 'Cruz del Sur':{cat:'Buses',sedes:[]},
+ 'Aerolíneas':{cat:'Vuelos',sedes:[]}
 };
 
 const ZONAS=[['Cayma',-16.376,-71.550],['Yanahuara',-16.389,-71.545],['Cercado',-16.399,-71.537],
@@ -660,12 +700,15 @@ const ZONAS=[['Cayma',-16.376,-71.550],['Yanahuara',-16.389,-71.545],['Cercado',
  ['Miraflores',-16.390,-71.520],['Sachaca',-16.425,-71.565],['Socabaya',-16.462,-71.531]];
 
 /* [local, medios, tipo, valor, regular, desde, vence, detalle, nota, banco, extra]
-   extra: {dias,canal,tope,min,ciudad,stock,max,hora,como,conf}
+   extra: {dias,canal,tope,min,ciudad,stock,max,hora,como,conf,cat,url,dest,mon}
+   ciudad: '' = todo el Perú · 'AQP' · 'Lima' · o varias juntas 'AQP,Lima'. En vuelos es de dónde sales; dest, a dónde vas
+   mon: 'USD' si el precio está en dólares
    conf: 'of' = leída de la web oficial del banco · 'rep' = reportada en prensa/portales, confírmala */
 const M_PLIN='PLIN', OF={conf:'of'}, REP={conf:'rep'};
 const x=(a,b)=>Object.assign({},a,b);
-/* Los datos vienen de promos.json, que arma cada mañana el workflow de GitHub Actions */
-let RAW=[],ACTUALIZADO='',ESTADO={};
+/* Los datos vienen de promos.json, que arma varias veces al día el workflow de GitHub Actions.
+   TC: soles por dólar, sale de las propias tarifas de JetSMART. */
+let RAW=[],ACTUALIZADO='',ESTADO={},LEIDAS={},TC=3.5;
 
 function expandir(r){
   const e=r[10]||{};
@@ -673,7 +716,7 @@ function expandir(r){
   /* cat sale del local, salvo que la promo la pise: una botica vende vitaminas, cremas y proteína */
   return {local:r[0],cat:e.cat||LOCALES[r[0]]?.cat||'',mets,tipo:r[2],valor:r[3],regular:r[4],
     desde:r[5],vence:r[6],detalle:r[7],nota:r[8],banco:r[9],
-    url:PROGRAMAS[r[9]]?.url||'',dias:e.dias||[],canal:e.canal||'S',
+    url:e.url||PROGRAMAS[r[9]]?.url||'',dest:e.dest||'',mon:e.mon||'',dias:e.dias||[],canal:e.canal||'S',
     /* la ciudad puede venir del local (un restaurante limeño lo es en toda promo) */
     tope:e.tope||0,min:e.min||0,ciudad:e.ciudad||LOCALES[r[0]]?.ciudad||'',stock:e.stock||0,max:e.max||0,
     hora:e.hora||'',como:e.como||PROGRAMAS[r[9]]?.via||'',conf:e.conf||'rep'};
@@ -683,9 +726,19 @@ const SEED=()=>RAW.map(expandir);
 let promos=[],medios=[...MEDIOS],catFiltro='',tipoFiltro='',rubroFiltro='',editId=null,ubic=null,vista='explorar',texto='';
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const esc=s=>String(s??'').replace(/[<>&"]/g,c=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;'}[c]));
-const fmt=n=>'S/ '+(+n).toFixed(2);
-const canalTxt=c=>(CANALES.find(k=>k[0]===c)||CANALES[0])[1];
-const ciudadTxt=c=>(CIUDADES.find(k=>k[0]===c)||CIUDADES[0])[1];
+const fmt=(n,mon)=>(mon==='USD'?'US$ ':'S/ ')+(+n).toFixed(2);
+const enSoles=p=>p.mon==='USD'?p.valor*TC:p.valor;
+const aprox=p=>p.mon==='USD'?` <span class="aprox">≈ S/ ${Math.round(enSoles(p))}</span>`:'';
+/* «variable» leído de una web es un beneficio sin precio (algo gratis, cuotas); a mano, algo que rota cada campaña */
+const sinPrecio=p=>p.conf==='of'?'ver condiciones':'según campaña';
+/* «Salón y llevar» solo dice algo de la comida: en un hotel o una peluquería se calla */
+const canalTxt=p=>p.canal==='S'&&rubroDeCat(catDe(p))!=='Comida'?'':(CANALES.find(k=>k[0]===p.canal)||CANALES[0])[1];
+/* las tarifas de avión traen en la nota los días en que se consiguen */
+const esTarifa=p=>catDe(p)==='Vuelos'&&p.detalle.includes('→');
+const cuandoVuela=p=>p.nota.split(' · ')[0];
+const ciudadTxt=c=>{const v=(c||'').split(',').map(x=>(CIUDADES.find(k=>k[0]===x)||CIUDADES[0])[1]);
+  return v.length>1?v.slice(0,-1).join(', ')+' y '+v[v.length-1].replace('Otras','otras'):v[0];};
+const valeEn=(p,c)=>!p.ciudad||p.ciudad.split(',').includes(c);
 /* reloj real del dispositivo: la vigencia se recalcula sola cada vez que abres la página */
 const hoy=()=>{const d=new Date();d.setHours(12,0,0,0);return d;};
 const iso=d=>d.toISOString().slice(0,10);
@@ -722,7 +775,8 @@ function sedeCercana(n){const l=LOCALES[n];if(!ubic||!l||!l.sedes.length)return 
 
 /* ── cálculo ── */
 function metricas(p,ctx){
-  const m=ctx.monto;let pagas=null,ahorro=0,pct=null;
+  /* con compra mínima, la cuenta se hace sobre ese mínimo: gastando menos no hay descuento */
+  const m=p.tipo==='precio'?ctx.monto:Math.max(ctx.monto,p.min||0);let pagas=null,ahorro=0,pct=null;
   if(p.tipo==='precio'){pagas=p.valor;ahorro=p.regular>0?p.regular-p.valor:0;pct=p.regular>0?(p.regular-p.valor)/p.regular*100:null;}
   else if(p.tipo==='porcentaje'){let d=m*p.valor/100;if(p.tope>0)d=Math.min(d,p.tope);d=Math.min(d,m);pagas=m-d;ahorro=d;pct=p.valor;}
   /* En un descuento fijo el % depende de cuánto gastes, así que no se muestra:
@@ -730,21 +784,22 @@ function metricas(p,ctx){
   else if(p.tipo==='monto'){const d=Math.min(p.valor,m);pagas=m-d;ahorro=d;pct=null;}
   else if(p.tipo==='2x1'){pagas=m/2;ahorro=m/2;pct=50;}
   else if(p.tipo==='cashback'){let c=m*p.valor/100;if(p.tope>0)c=Math.min(c,p.tope);pagas=m;ahorro=c;pct=p.valor;}
-  return {pagas,ahorro,pct};
+  return {pagas,ahorro,pct,gasto:m};
 }
 function evalPromo(p,ctx){
   const raz=[],est=estado(p);
   if(p.dias&&p.dias.length&&!p.dias.includes(ctx.dia)) raz.push('No los '+DIAS[ctx.dia]);
-  if(p.ciudad&&ctx.ciudad&&p.ciudad!==ctx.ciudad) raz.push('Solo '+ciudadTxt(p.ciudad));
-  if(p.tipo==='porcentaje'&&p.min&&ctx.monto<p.min) raz.push('Mínimo '+fmt(p.min));
+  if(ctx.ciudad&&!valeEn(p,ctx.ciudad)) raz.push('Solo '+ciudadTxt(p.ciudad));
+  if(p.tipo!=='precio'&&p.min&&ctx.monto<p.min) raz.push('Mínimo '+fmt(p.min));
   if(est==='vencida') raz.push('Venció el '+p.vence);
   if(est==='proxima') raz.push('Empieza el '+p.desde);
   const mio=p.mets.some(m=>medios.includes(m));
   const mt=metricas(p,ctx),ok=raz.length===0;
-  return {p,aplica:ok,mio,raz,pagas:mt.pagas,ahorro:ok?mt.ahorro:0,pct:mt.pct,est};
+  return {p,aplica:ok,mio,raz,pagas:mt.pagas,gasto:mt.gasto,ahorro:ok?mt.ahorro:0,pct:mt.pct,est};
 }
 const progNom=p=>PROGRAMAS[p.banco]?.nom||p.banco;
-const medLabel=p=>{const mios=p.mets.filter(m=>medios.includes(m));
+const medLabel=p=>{if(p.mets.join()==='Promo del local'&&PROGRAMAS[p.banco]?.url)return progNom(p);
+  const mios=p.mets.filter(m=>medios.includes(m));
   const l=(mios.length?mios:p.mets);
   return l.length===3&&PLIN.every(v=>l.includes(v))?'Plin':l.join(' / ');};
 
@@ -762,8 +817,7 @@ function tipoDe(p){return PROGRAMAS[p.banco]?.tipo||'Banco';}
    «Solo lo de esta ciudad» quedan únicamente las que son exclusivas de aquí. */
 function pasaCiudad(p,ciudad,solo){
   if(!ciudad) return !solo;
-  if(p.ciudad&&p.ciudad!==ciudad) return false;
-  return solo?p.ciudad===ciudad:true;
+  return valeEn(p,ciudad)&&(!solo||p.ciudad===ciudad);
 }
 function baseFiltrada(){
   const t=texto.trim().toLowerCase();
@@ -771,12 +825,14 @@ function baseFiltrada(){
   return promos.filter(p=>filtroEstado(p)&&(!catFiltro||catDe(p)===catFiltro)
     &&(!tipoFiltro||tipoDe(p)===tipoFiltro)
     &&(!rubroFiltro||rubroDeCat(catDe(p))===rubroFiltro)
+    &&(rubroFiltro!=='Viajes'||!$('#destino').value||p.dest===$('#destino').value)
     &&pasaCiudad(p,ciudad,solo)
-    &&(!t||(p.local+' '+p.detalle+' '+catDe(p)+' '+progNom(p)+' '+tipoDe(p)).toLowerCase().includes(t)));
+    &&(!t||(p.local+' '+p.detalle+' '+catDe(p)+' '+p.dest+' '+progNom(p)+' '+tipoDe(p)).toLowerCase().includes(t)));
 }
-/* Los chips de categoría se rearman según el rubro para no mostrar 22 opciones de golpe. */
+/* Los chips de categoría se rearman según el rubro para no mostrar 36 opciones de golpe.
+   Con «Todo» no salen las de viajes ni las de servicios: aparecen al elegir su rubro. */
 function pintarCats(){
-  const visibles=rubroFiltro?CATS.filter(c=>rubroDeCat(c)===rubroFiltro):CATS;
+  const visibles=CATS.filter(c=>rubroFiltro?rubroDeCat(c)===rubroFiltro:!CATS_VIAJE.concat(CATS_SERV).includes(c));
   if(catFiltro&&!visibles.includes(catFiltro))catFiltro='';
   chips($('#cats'),['Todas',...visibles],(i,t)=>(i===0?catFiltro==='':catFiltro===t),i=>{
     catFiltro=i===0?'':visibles[i-1];
@@ -790,11 +846,15 @@ function tags(p,e){
   if(e==='vencida')t.push(['venc','venció']);
   else if(e==='porconfirmar')t.push(['pronto','por confirmar']);
   else if(e==='proxima')t.push(['ok','aún no empieza']);
+  else if(esTarifa(p)){}
   else if(r!=null&&r<=3)t.push(['urg',r<=0?'último día':quedan(r)]);
   else if(r!=null&&r<=10)t.push(['pronto',quedan(r)]);
   if(p.dias&&p.dias.length)t.push(['dia',p.dias.length===5&&p.dias.every(d=>LUNVIE.includes(d))?'lun a vie':'solo '+p.dias.map(d=>DIAS[d]).join(', ')]);
   if(p.hora)t.push(['dia',p.hora.toLowerCase()]);
-  if(p.ciudad)t.push(['geo','solo '+ciudadTxt(p.ciudad)]);
+  const vuelo=catDe(p)==='Vuelos';
+  if(p.ciudad&&!(vuelo&&p.ciudad==='Otras'))t.push(['geo',(vuelo?'sale de ':'solo ')+ciudadTxt(p.ciudad)]);
+  if(p.dest&&!vuelo&&p.dest!==p.local)t.push(['geo','en '+p.dest]);
+  if(p.min>0)t.push(['rep','mínimo '+fmt(p.min)]);
   if(p.canal==='APP')t.push(['geo','en la app']);
   /* Si no viene de un banco, decilo: cambia por completo lo que necesitas tener. */
   const tp=tipoDe(p);
@@ -818,8 +878,28 @@ function pintarRelampago(){
       const hoyEs=diasEntre(new Date(r.f+'T12:00:00'),h)===0;
       return `<div class="rel"><b>${esc(r.t)}</b><span>${r.u?`<a href="${esc(r.u)}" target="_blank" rel="noopener" style="color:inherit">${esc(r.o)}</a>`:esc(r.o)}</span>
         <em>${r.p>0?fmt(r.p):'—'}</em>
-        <span class="tag ${hoyEs?'urg':'rep'}" style="flex:0">${hoyEs?'hoy':'ayer'}</span>
+        <span class="tag ${hoyEs?'urg':'rep'}" style="flex:0;min-width:0">${hoyEs?'hoy':'ayer'}</span>
         ${r.n?`<small>${esc(r.n)}</small>`:''}</div>`;}).join('')}</div></div>`;
+}
+
+/* ── Vuelos ──
+   Una fila por ruta con la tarifa más baja de cada aerolínea. SKY publica en dólares y JetSMART en soles: se ordena
+   en soles. No se marca un ganador: JetSMART avisa que su precio es sin impuestos y SKY no dice si los incluye. */
+const MAX_RUTAS=8;
+function pintarVuelos(base,ctx){
+  const rutas={};
+  base.filter(p=>p.tipo==='precio'&&catDe(p)==='Vuelos'&&estado(p)==='vigente'&&p.detalle.includes('→')).forEach(p=>{
+    (rutas[p.detalle]=rutas[p.detalle]||[]).push(p);});
+  const filas=Object.entries(rutas).map(([ruta,ps])=>[ruta,ps.sort((a,b)=>enSoles(a)-enSoles(b))])
+    .sort((a,b)=>enSoles(a[1][0])-enSoles(b[1][0]));
+  if(!filas.length){$('#zonaVuelos').innerHTML='';return;}
+  $('#zonaVuelos').innerHTML=`<div class="relampago">
+    <div class="relampago-h"><b>Pasajes más baratos</b>
+      <i>${ctx.ciudad?'saliendo de '+esc(ciudadTxt(ctx.ciudad)):'desde todo el Perú'} · toca un precio para ver en qué fechas se consigue</i></div>
+    ${filas.slice(0,MAX_RUTAS).map(([ruta,ps])=>`<div class="vuelo"><b>${esc(ruta.replace(' · solo ida',''))}</b>${ps.map(p=>
+      `<button data-ficha="${promos.indexOf(p)}">${esc(p.local.replace(' Airline',''))} <em>${fmt(p.valor,p.mon)}</em>${aprox(p)}</button>`).join('')}</div>`).join('')}
+    <p class="hint">JetSMART publica sin tasas ni impuestos y SKY no aclara si los incluye: compara el total antes de pagar.
+      ${filas.length>MAX_RUTAS?`Hay ${filas.length-MAX_RUTAS} rutas más: elige a dónde quieres ir para verlas.`:''}</p></div>`;
 }
 
 /* ── Tira de días ──
@@ -846,7 +926,7 @@ function pintarDias(base,ctx){
       <b>${DIAS[d]}</b><em>—</em><span>nada exclusivo</span></button>`;
     const p=mejor.p,pct=mejor.pct==null?null:Math.round(mejor.pct);
     /* prefiere el % porque compara mejor entre rubros; si no hay precio regular, cae al precio */
-    const cifra=pct!=null?pct+'% OFF':(p.tipo==='precio'?fmt(p.valor):'promo');
+    const cifra=pct!=null?pct+'% OFF':(p.tipo==='precio'?fmt(p.valor,p.mon):'promo');
     const pos=puesto.get(d);
     return `<button class="dia-c ${cls}" aria-pressed="${sel}" data-dia="${d}"
       title="${esc(p.local)} · ${esc(p.detalle)}">
@@ -869,12 +949,12 @@ function vistaExplorar(base,ctx){
     if(orden==='ahorro')return e.ahorro;
     /* «más barato» compara productos con precio fijo. Un % o un monto sobre un gasto
        hipotético no es el precio de nada, así que van después y sin encabezar. */
-    if(orden==='precio')return e.p.tipo==='precio'?-e.p.valor:-9e9;
+    if(orden==='precio')return e.p.tipo==='precio'?-enSoles(e.p):-9e9;
     if(orden==='vence'){const r=restan(e.p);return r==null?-9e9:-r;}
     return 0;
   };
-  /* con una ciudad elegida, lo que es exclusivo de ahí sube antes que lo nacional */
-  const local=e=>ctx.ciudad&&e.p.ciudad===ctx.ciudad?1:0;
+  /* con una ciudad elegida, lo que es exclusivo de ahí sube antes que lo nacional (en Viajes no: esos vuelos ya van arriba) */
+  const local=e=>ctx.ciudad&&e.p.ciudad===ctx.ciudad&&!enViajes()?1:0;
   evs.sort((a,b)=>(b.mio?1:0)-(a.mio?1:0)||(b.aplica?1:0)-(a.aplica?1:0)||local(b)-local(a)||
     (orden==='local'?a.p.local.localeCompare(b.p.local):val(b)-val(a)));
 
@@ -888,39 +968,45 @@ function vistaExplorar(base,ctx){
     `<span style="margin-left:auto">toca una tarjeta para ver el detalle completo</span>`;
 
   if(!evs.length)return '<div class="vacio" style="grid-column:1/-1">Nada con estos filtros.<br>Prueba «Todas» en Mostrar o limpia la búsqueda.</div>';
-  return evs.map(e=>{
+  const faltan=evs.length-limite;
+  return evs.slice(0,limite).map(e=>{
     const p=e.p,pct=e.pct==null?null:Math.round(e.pct);
     const esMonto=p.tipo==='monto';
     const clsOff=esMonto?(p.valor>=30?'':'tibio'):pct==null?'plano':(pct>=40?'':(pct>=20?'tibio':'plano'));
-    const off=p.tipo==='variable'?'ROTA':esMonto?('−S/'+p.valor):(pct!=null?pct+'% OFF':'PROMO');
-    const precio=p.tipo==='variable'?'<b>según campaña</b>':
-      (p.tipo==='precio'?`<b>${fmt(p.valor)}</b>${p.regular>0?`<s>${fmt(p.regular)}</s>`:''}`
-        :`<b>${fmt(e.pagas)}</b><s>${fmt(ctx.monto)}</s>`);
-    const pie=[canalTxt(p.canal)].concat(p.stock?['stock '+p.stock.toLocaleString('es-PE')]:[],p.max?['máx '+p.max+'/día']:[]);
+    const off=p.tipo==='variable'?(p.conf==='of'?'BENEFICIO':'ROTA'):esMonto?('−S/'+p.valor):(pct!=null?pct+'% OFF':catDe(p)==='Vuelos'?'DESDE':'PROMO');
+    const precio=p.tipo==='variable'?`<b class="texto">${sinPrecio(p)}</b>`:
+      (p.tipo==='precio'?`<b>${fmt(p.valor,p.mon)}</b>${aprox(p)}${p.regular>0?`<s>${fmt(p.regular,p.mon)}</s>`:''}`
+        :`<b>${fmt(e.pagas)}</b><s>${fmt(e.gasto)}</s>`);
+    const pie=[canalTxt(p),p.stock?'stock '+p.stock.toLocaleString('es-PE'):'',p.max?'máx '+p.max+'/día':''].filter(Boolean);
     return `<button class="pc ${e.mio?'':'no-mio'}" data-ficha="${promos.indexOf(p)}">
       <div class="pc-top"><span class="pc-off ${clsOff}">${off}</span><span class="pc-banco">${esc(progNom(p))}</span></div>
       <div class="pc-loc">${esc(p.local)}</div>
-      <div class="pc-det">${esc(p.detalle)}</div>
+      <div class="pc-det">${esc(p.detalle)}${esTarifa(p)?' · '+esc(cuandoVuela(p).toLowerCase()):''}</div>
       <div class="pc-precio">${precio}</div>
       <div class="pc-pie">${tagsHtml(p,e.est)}<span>${esc(pie.join(' · '))}</span></div>
     </button>`;
-  }).join('');
+  }).join('')+(faltan>0?`<button class="btn sec mas" id="btnMas">Ver ${Math.min(faltan,PAGINA)} más (quedan ${faltan})</button>`:'');
 }
 
 /* ── vista POR LOCAL ── */
+const FILAS_GRUPO=12;
+const plegar=filas=>filas.length<=FILAS_GRUPO?filas.join(''):filas.slice(0,FILAS_GRUPO).join('')+
+  `<details><summary>Ver ${filas.length-FILAS_GRUPO} más</summary><div class="ops">${filas.slice(FILAS_GRUPO).join('')}</div></details>`;
 function filaOp(e,esGanadora,mostrarLocal){
   const p=e.p,i=promos.indexOf(p);
   const nom=mostrarLocal?`<b>${esc(p.local)}</b> · `:'';
   if(!e.aplica) return `<div class="op off"><span class="med">${esc(medLabel(p))}</span><span class="det">${nom}${esc(p.detalle)}</span><span class="pre">${e.raz.map(esc).join(' · ')}</span></div>`;
-  if(p.tipo==='variable') return `<button class="op" data-ficha="${i}"><span class="med">${esc(medLabel(p))}</span><span class="det">${nom}${esc(p.detalle)} ${tagsHtml(p,e.est)}</span><span class="pre">según campaña</span></button>`;
+  if(p.tipo==='variable') return `<button class="op" data-ficha="${i}"><span class="med">${esc(medLabel(p))}</span><span class="det">${nom}${esc(p.detalle)} ${tagsHtml(p,e.est)}</span><span class="pre">${sinPrecio(p)}</span></button>`;
   const det=p.tipo==='porcentaje'?`${nom}${p.valor}% · ${esc(p.detalle)}${p.tope>0?' · tope '+fmt(p.tope):''}`:`${nom}${esc(p.detalle)}`;
   return `<button class="op ${esGanadora?'win':''} ${e.mio?'':'off'}" data-ficha="${i}"><span class="med">${esc(medLabel(p))}</span>
     <span class="det">${det} ${tagsHtml(p,e.est)}</span>
-    ${p.regular>0?`<span class="reg">${fmt(p.regular)}</span>`:''}
-    <span class="pre">${fmt(e.pagas)}</span></button>`;
+    ${p.regular>0?`<span class="reg">${fmt(p.regular,p.mon)}</span>`:''}
+    <span class="pre">${fmt(e.pagas,p.mon)}</span></button>`;
 }
 function vistaLocal(base,ctx){
   const g={};
+  /* un paquete a Cusco no compite con una pizza: los viajes solo entran aquí si se elige ese rubro */
+  if(!rubroFiltro)base=base.filter(p=>rubroDeCat(catDe(p))!=='Viajes');
   base.forEach(p=>(g[p.local]=g[p.local]||[]).push(evalPromo(p,ctx)));
   const grupos=Object.entries(g).map(([n,evs])=>{
     const ok=evs.filter(e=>e.aplica&&e.mio&&e.pagas!=null).sort((a,b)=>b.ahorro-a.ahorro);
@@ -931,8 +1017,8 @@ function vistaLocal(base,ctx){
   return grupos.map((gr,i)=>{
     const bancosAqui=[...new Set(gr.evs.filter(e=>e.aplica).map(e=>progNom(e.p)))];
     const dt=isFinite(gr.dist)?` · ≈${gr.dist.toFixed(1)} km · ${esc(gr.sede)}`:'';
-    const filas=gr.evs.sort((a,b)=>(b.aplica?1:0)-(a.aplica?1:0)||b.ahorro-a.ahorro)
-      .map(e=>filaOp(e,e===gr.mejor,false)).join('');
+    const filas=plegar(gr.evs.sort((a,b)=>(b.aplica?1:0)-(a.aplica?1:0)||b.ahorro-a.ahorro)
+      .map(e=>filaOp(e,e===gr.mejor,false)));
     const notas=[...new Set(gr.evs.filter(e=>e.aplica&&e.p.nota).map(e=>e.p.nota))].slice(0,2).map(esc).join(' · ');
     return `<div class="grupo ${i===0&&gr.mejor?'gana':''}">
       <div class="g-top"><span class="pos">${i+1}</span>
@@ -944,6 +1030,7 @@ function vistaLocal(base,ctx){
 }
 
 /* ── vista POR BANCO ── */
+const deViaje=p=>['Aerolínea','Agencia de viajes'].includes(tipoDe(p))?1:0;
 function vistaBanco(base,ctx){
   const porLocal={};
   base.forEach(p=>{(porLocal[p.local]=porLocal[p.local]||new Set()).add(progNom(p));});
@@ -955,10 +1042,11 @@ function vistaBanco(base,ctx){
     const b=evs.find(e=>PROGRAMAS[e.p.banco]);
     return {n,evs,ok,max:ok[0]?.ahorro||0,excl,locales:new Set(evs.map(e=>e.p.local)).size,
       url:b?PROGRAMAS[b.p.banco].url:'',via:b?PROGRAMAS[b.p.banco].via:''};
-  }).sort((a,b)=>b.evs.length-a.evs.length);
+  /* primero con qué pagar; aerolíneas y agencias, al final */
+  }).sort((a,b)=>deViaje(a.evs[0].p)-deViaje(b.evs[0].p)||b.evs.length-a.evs.length);
   return grupos.map((gr,i)=>{
-    const filas=gr.evs.sort((a,b)=>(b.aplica?1:0)-(a.aplica?1:0)||b.ahorro-a.ahorro)
-      .map(e=>filaOp(e,e===gr.ok[0],true)).join('');
+    const filas=plegar(gr.evs.sort((a,b)=>(b.aplica?1:0)-(a.aplica?1:0)||b.ahorro-a.ahorro)
+      .map(e=>filaOp(e,e===gr.ok[0],true)));
     const nom=gr.url?`<a href="${gr.url}" target="_blank" rel="noopener">${esc(gr.n)} ↗</a>`:esc(gr.n);
     return `<div class="grupo ${i===0?'gana':''}">
       <div class="g-top"><span class="pos">${i+1}</span>
@@ -971,12 +1059,31 @@ function vistaBanco(base,ctx){
 }
 
 /* ── render ── */
-function render(){
+const PAGINA=60;
+let limite=PAGINA;
+const enViajes=()=>vista==='explorar'&&rubroFiltro==='Viajes';
+function pintarDestinos(){
+  const veces={};
+  promos.forEach(p=>{if(p.dest&&estado(p)==='vigente')veces[p.dest]=(veces[p.dest]||0)+1;});
+  const elegido=$('#destino').value;
+  $('#destino').innerHTML='<option value="">A cualquier parte</option>'+Object.keys(veces).sort((a,b)=>(a==='Extranjero')-(b==='Extranjero')||a.localeCompare(b))
+    .map(d=>`<option value="${esc(d)}"${d===elegido?' selected':''}>${esc(d)} (${veces[d]})</option>`).join('');
+}
+function render(mas){
+  if(mas!==true)limite=PAGINA;
+  const v=enViajes();
+  $$('.tab').forEach(t=>t.setAttribute('aria-selected',t.dataset.vista===(v?'viajes':vista)));
+  $('#campoDestino').style.display=v?'flex':'none';
+  $('#labCiudad').textContent=v?'Sales de':'Ciudad';
   const ctx={monto:parseFloat($('#monto').value)||0,dia:+$('#dia').value,ciudad:$('#ciudad').value};
   const base=baseFiltrada();
   $('#zonaExplorar').style.display=vista==='explorar'?'':'none';
   $('#zonaTicket').style.display=vista==='explorar'?'none':'';
-  if(vista==='explorar'){pintarRelampago();pintarDias(base,ctx);$('#rejilla').innerHTML=vistaExplorar(base,ctx);return;}
+  if(vista==='explorar'){
+    $('#zonaRelampago').style.display=$('#zonaDias').style.display=v?'none':'';
+    if(v)pintarVuelos(base,ctx);else{$('#zonaVuelos').innerHTML='';pintarRelampago();pintarDias(base,ctx);}
+    $('#rejilla').innerHTML=vistaExplorar(base,ctx);return;
+  }
   $('#ticketMeta').textContent=`${fmt(ctx.monto)} · ${DIAS[ctx.dia]} · ${ciudadTxt(ctx.ciudad)}${ubic&&vista==='local'?' · '+ubic.label:''}`;
   $('#ticketT').textContent=vista==='local'?'Versus por local':'Qué ofrece cada programa';
   const cont=$('#resultados');
@@ -990,8 +1097,8 @@ function abrirFicha(i){
   const ctx={monto:parseFloat($('#monto').value)||0,dia:+$('#dia').value,ciudad:$('#ciudad').value};
   const e=evalPromo(p,ctx),r=restan(p),pct=e.pct==null?null:Math.round(e.pct);
   const fila=(k,v)=>v?`<dt>${k}</dt><dd>${v}</dd>`:'';
-  const precio=p.tipo==='variable'?'<span class="p">según campaña</span>'
-    :`<span class="p">${fmt(e.pagas)}</span>${p.tipo==='precio'&&p.regular>0?`<span class="r">${fmt(p.regular)}</span>`:''}`;
+  const precio=p.tipo==='variable'?`<span class="p" style="font-size:20px">${sinPrecio(p)}</span>`
+    :`<span class="p">${fmt(e.pagas,p.mon)}</span>${aprox(p)}${p.tipo==='precio'&&p.regular>0?`<span class="r">${fmt(p.regular,p.mon)}</span>`:''}`;
   $('#fichaBody').innerHTML=`
    <div class="ficha-hero">
      <div class="ficha-loc">${esc(p.local)}</div>
@@ -1002,24 +1109,25 @@ function abrirFicha(i){
        ${e.mio?'':'<span class="tag venc">no marcaste este medio</span>'}</div>
    </div>
    <div class="dlg-b"><dl class="datos">
-     ${fila('Necesitas tener',esc(p.mets.join(' · ')))}
+     ${fila('Necesitas tener',p.mets.join()==='Promo del local'?'Nada especial: paga como quieras':esc(p.mets.join(' · ')))}
      ${fila('Programa',esc(progNom(p)))}
      ${fila('De dónde sale',esc(tipoDe(p)))}
      ${fila('Cómo se canjea',esc(p.como))}
-     ${fila('Canal',esc(canalTxt(p.canal)))}
-     ${fila('Días',p.dias.length?p.dias.map(d=>DIAS[d]).join(', '):'Todos los días')}
+     ${fila('Canal',esc(canalTxt(p)))}
+     ${fila('Días',esTarifa(p)?esc(cuandoVuela(p)):p.dias.length?p.dias.map(d=>DIAS[d]).join(', '):'Todos los días')}
      ${fila('Horario',esc(p.hora))}
-     ${fila('Dónde',ciudadTxt(p.ciudad))}
-     ${fila('Vigencia',(p.desde||'—')+' → '+(p.vence||'sin fecha de cierre'))}
-     ${fila('Tiempo restante',r==null?'':(r<0?'venció hace '+Math.abs(r)+' días':r+' días'))}
-     ${fila('Precio regular',p.regular>0?fmt(p.regular):'')}
+     ${fila(catDe(p)==='Vuelos'&&p.ciudad?'Sale de':'Dónde',ciudadTxt(p.ciudad))}
+     ${fila('Destino',esc(p.dest))}
+     ${fila('Vigencia',esTarifa(p)?'Puede cambiar en cualquier momento: se vuelve a leer varias veces al día':(p.desde||'—')+' → '+(p.vence||'sin fecha de cierre'))}
+     ${fila('Tiempo restante',r==null||esTarifa(p)?'':(r<0?'venció hace '+Math.abs(r)+' días':r+' días'))}
+     ${fila('Precio regular',p.regular>0?fmt(p.regular,p.mon):'')}
      ${fila('Tope de descuento',p.tope>0?fmt(p.tope):'')}
      ${fila('Consumo mínimo',p.min>0?fmt(p.min):'')}
      ${fila('Máximo por usuario',p.max>0?p.max+' al día':'')}
      ${fila('Stock de campaña',p.stock>0?p.stock.toLocaleString('es-PE')+' unidades':'')}
-     ${fila('Restricciones',esc(p.nota))}
+     ${fila('Restricciones',esc(esTarifa(p)?p.nota.split(' · ').slice(1).join(' · '):p.nota))}
      ${fila('Confianza del dato',p.conf==='of'?'Leída de la fuente oficial':'Reportada por portales de promos — confírmala antes de pedir')}
-     ${fila('Fuente',p.url?`<a href="${p.url}" target="_blank" rel="noopener" style="color:var(--verde)">Abrir la fuente oficial ↗</a>`:'')}
+     ${fila('Fuente',p.url?`<a href="${p.url}" target="_blank" rel="noopener" style="color:var(--verde)">Abrir la oferta en su web ↗</a>`:'')}
    </dl>
    <div class="btns"><button class="btn sec mini" data-editar="${i}">Editar esta promo</button></div></div>`;
   $('#dlgFicha').showModal();
@@ -1028,16 +1136,16 @@ function abrirFicha(i){
 /* ── frescura de fuentes ── */
 function renderFuentes(){
   const vistos={},h=hoy();
-  Object.values(PROGRAMAS).forEach(b=>{
+  Object.entries(PROGRAMAS).forEach(([id,b])=>{
     if(!b.url)return;
     const k=b.nom;
-    if(!vistos[k]||b.ver>vistos[k].ver)vistos[k]={...b};
+    if(!vistos[k]||b.ver>vistos[k].ver)vistos[k]={...b,auto:LEIDAS[id]>=b.ver};
   });
   const filas=Object.values(vistos).map(b=>{
     const d=diasEntre(new Date(b.ver+'T12:00:00'),h);
     const cls=d<=7?'v':(d<=21?'a':'r');
     const txt=d<=0?'verificado hoy':(d===1?'verificado ayer':'verificado hace '+d+' días');
-    return `<div class="fuente"><div><div class="fn"><span class="punto ${cls}"></span>${esc(b.nom)} <span class="tag rep">${esc(b.tipo)}</span></div>
+    return `<div class="fuente"><div><div class="fn"><span class="punto ${cls}"></span>${esc(b.nom)} <span class="tag rep">${esc(b.tipo)}</span>${b.auto?' <span class="tag ok">se lee sola</span>':''}</div>
       <div class="fv">${txt} · ${esc(b.via)}</div></div>
       <a href="${b.url}" target="_blank" rel="noopener">Revisar ↗</a></div>`;
   }).join('');
@@ -1063,7 +1171,7 @@ function renderAviso(){
   const antig=diasEntre(new Date(vers[0]+'T12:00:00'),h);
   $('#avisoTxt').innerHTML=`<b>${vig.length} promos vigentes hoy, ${h.getDate()} de ${h.toLocaleDateString('es-PE',{month:'long'}).toLowerCase()}.</b> `+
     (prontas?`${prontas} vencen esta semana. `:'')+
-    `La vigencia se recalcula sola con la fecha de tu equipo y los precios se leen solos cada mañana: `+
+    `La vigencia se recalcula sola con la fecha de tu equipo y los precios se leen solos varias veces al día: `+
     (antig<=0?`todas las fuentes se revisaron hoy.`
       :antig<=7?`la fuente más antigua se revisó hace ${antig} día${antig===1?'':'s'}.`
       :`la fuente más antigua tiene ${antig} días — conviene actualizar.`)+
@@ -1072,7 +1180,7 @@ function renderAviso(){
 
 /* ── catálogo ── */
 function tipoTxt(p){
-  if(p.tipo==='precio')return `${esc(p.detalle||'combo')} a ${fmt(p.valor)}`;
+  if(p.tipo==='precio')return `${esc(p.detalle||'combo')} a ${fmt(p.valor,p.mon)}`;
   if(p.tipo==='porcentaje')return `${p.valor}% dscto${p.tope>0?' (tope '+p.tope+')':''}`;
   if(p.tipo==='monto')return `− ${fmt(p.valor)}`;
   if(p.tipo==='cashback')return `${p.valor}% cashback`;
@@ -1081,6 +1189,8 @@ function tipoTxt(p){
 }
 function renderLista(){
   $('#nPromos').textContent=promos.length;
+  pintarDestinos();
+  if(!$('#detCatalogo').open)return;  /* son más de mil filas: se arman recién al abrir la lista */
   const c=$('#listaPromos');
   if(!promos.length){c.innerHTML='<div class="vacio" style="padding:16px">Catálogo vacío.</div>';return;}
   const ord=promos.map((p,i)=>({p,i})).sort((a,b)=>a.p.local.localeCompare(b.p.local));
@@ -1105,14 +1215,18 @@ $('#btnGeo').onclick=()=>{
     ()=>{$('#geoEst').textContent='Sin permiso de GPS — elige tu zona.';},{timeout:8000,maximumAge:300000});
 };
 $('#zona').onchange=ev=>{const z=ZONAS[ev.target.value];if(z)setUbic({lat:z[1],lng:z[2],label:z[0]});};
+function marcarRubro(){$$('#rubros .chip').forEach((b,j)=>b.setAttribute('aria-pressed',(j===0?'':RUBROS[j-1])===rubroFiltro));pintarCats();}
 $$('.tab').forEach(t=>t.onclick=()=>{
-  vista=t.dataset.vista;document.body.dataset.vista=vista;
-  $$('.tab').forEach(o=>o.setAttribute('aria-selected',o===t));
+  /* «Viajes» es Explorar con ese rubro puesto: al salir de la pestaña, el rubro se quita */
+  const v=t.dataset.vista,quitar=enViajes()||(v==='explorar'&&rubroFiltro==='Viajes');
+  vista=v==='viajes'?'explorar':v;document.body.dataset.vista=vista;
+  if(v==='viajes'||quitar){rubroFiltro=v==='viajes'?'Viajes':'';catFiltro='';marcarRubro();}
   $$('.solo-expl').forEach(el=>el.style.display=vista==='explorar'?'flex':'none');
   $$('.solo-local').forEach(el=>el.style.display=vista==='local'?'flex':'none');
   render();
 });
 document.addEventListener('click',ev=>{
+  if(ev.target.id==='btnMas'){limite+=PAGINA;render(true);return;}
   const dd=ev.target.closest('[data-dia]');
   if(dd){$('#dia').value=dd.dataset.dia;render();return;}
   const f=ev.target.closest('[data-ficha]');if(f){abrirFicha(+f.dataset.ficha);return;}
@@ -1125,7 +1239,7 @@ async function cargarDatos(){
     const r=await fetch('promos.json',{cache:'no-cache'});
     if(!r.ok)throw new Error(r.status);
     const d=await r.json();
-    RAW=d.filas||[];RELAMPAGO=d.relampago||[];ACTUALIZADO=d.actualizado||'';ESTADO=d.estado||{};
+    RAW=d.filas||[];RELAMPAGO=d.relampago||[];ACTUALIZADO=d.actualizado||'';ESTADO=d.estado||{};LEIDAS=d.ver||{};TC=d.tc||TC;
     for(const [k,v] of Object.entries(d.ver||{}))if(PROGRAMAS[k]&&v>PROGRAMAS[k].ver)PROGRAMAS[k].ver=v;
   }catch(e){console.warn('No se pudo leer promos.json',e);}
 }
@@ -1149,9 +1263,7 @@ async function init(){
   medios=Array.isArray(gm)?gm:[...MEDIOS];
   if(gu){ubic=gu;$('#geoEst').textContent='Usando: '+gu.label;}
   chips($('#rubros'),['Todo',...RUBROS],(i,t)=>(i===0?rubroFiltro==='':rubroFiltro===t),i=>{
-    rubroFiltro=i===0?'':RUBROS[i-1];
-    $$('#rubros .chip').forEach((b,j)=>b.setAttribute('aria-pressed',j===i));
-    pintarCats();render();});
+    rubroFiltro=i===0?'':RUBROS[i-1];marcarRubro();render();});
   pintarCats();
   chips($('#tipos'),['De todas partes',...TIPOS],(i,t)=>(i===0?tipoFiltro==='':tipoFiltro===t),i=>{
     tipoFiltro=i===0?'':TIPOS[i-1];$$('#tipos .chip').forEach((b,j)=>b.setAttribute('aria-pressed',j===i));render();});
@@ -1160,13 +1272,14 @@ async function init(){
     b.setAttribute('aria-pressed',medios.includes(m));guardar(K_MET,medios);render();});
   chips($('#pMets'),MEDIOS,()=>false,(i,b)=>b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true'));
   chips($('#pDias'),DIAS,()=>false,(i,b)=>b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true'));
-  ['#monto','#dia','#ciudad','#orden','#ordenE','#estado','#soloLocal'].forEach(s=>$(s).addEventListener('input',render));
+  ['#monto','#dia','#ciudad','#orden','#ordenE','#estado','#soloLocal','#destino'].forEach(s=>$(s).addEventListener('input',()=>render()));
+  $('#detCatalogo').addEventListener('toggle',renderLista);
   $('#busca').addEventListener('input',ev=>{texto=ev.target.value;render();});
   $$('.solo-expl').forEach(el=>el.style.display='flex');
   if(ACTUALIZADO){const fallas=Object.entries(ESTADO).filter(([k,v])=>!v.ok).map(([k])=>k);
     $('#datosHint').insertAdjacentHTML('beforeend',` Última lectura: <b>${esc(ACTUALIZADO.slice(0,16).replace('T',' '))}</b>`+
       (fallas.length?` · sin actualizar hoy: ${esc(fallas.join(', '))} (se muestran sus datos anteriores).`:' · todas las fuentes respondieron.'));}
-  renderFuentes();renderAviso();render();renderLista();
+  renderFuentes();renderAviso();renderLista();render();
 }
 
 $$('[data-cerrar]').forEach(b=>b.onclick=()=>b.closest('dialog').close());
