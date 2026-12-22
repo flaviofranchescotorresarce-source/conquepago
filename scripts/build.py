@@ -4,6 +4,7 @@ Freno de seguridad: si el catálogo queda con menos de MINIMO filas, termina con
 """
 import shutil
 import sys
+from statistics import median
 
 from comun import DATA, RAIZ, ahora_lima_iso, guardar_json, leer_json
 from fuentes import FUENTES
@@ -14,7 +15,8 @@ SITIO = RAIZ / '_site'
 
 def armar():
     base = leer_json(DATA / 'base.json')['filas']
-    estado = leer_json(DATA / 'estado.json', {})
+    guardado = leer_json(DATA / 'estado.json', {})
+    estado = {f['id']: guardado[f['id']] for f in FUENTES if f['id'] in guardado}
     leidas = {f['id']: leer_json(DATA / 'fuentes' / f'{f["id"]}.json') for f in FUENTES}
     activas = [f for f in FUENTES if leidas[f['id']] and not f.get('relampago')]
 
@@ -31,7 +33,10 @@ def armar():
     for f in activas:
         for programa in f['ver']:
             ver[programa] = leidas[f['id']]['leido'][:10]
-    return {'actualizado': ahora_lima_iso(), 'filas': filas, 'relampago': relampago, 'ver': ver, 'estado': estado}
+    # soles por dólar según las propias tarifas de JetSMART, que publica cada precio en las dos monedas
+    cambio = [r[10]['tc'] for r in filas if r[10].get('tc')]
+    return {'actualizado': ahora_lima_iso(), 'filas': filas, 'relampago': relampago, 'ver': ver, 'estado': estado,
+            'tc': round(median(cambio), 2) if cambio else 0}
 
 
 def main():
