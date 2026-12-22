@@ -57,7 +57,7 @@ LATAM y Star Perú también bloquean a los programas automáticos: sus filas se 
 - Si una fuente falla, se mantienen sus datos anteriores y el reporte lo dice.
 - Si el catálogo quedaría con menos de 210 promos, no se publica nada y el workflow falla (GitHub te manda un correo).
 
-**Precios de vuelos.** JetSMART los publica sin tasas ni impuestos y SKY no aclara si los incluye: sirven para saber cuándo y a dónde sale barato, no como precio final.
+**Precios de vuelos.** Las dos aerolíneas renuevan sus listas como máximo una vez al día, aunque aquí se lean seis veces. Además, JetSMART los publica sin tasas ni impuestos y SKY no aclara si los incluye: sirven para saber cuándo y a dónde sale barato, no como precio final.
 
 ## Tareas de mantenimiento
 

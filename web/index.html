@@ -898,7 +898,8 @@ function pintarVuelos(base,ctx){
       <i>${ctx.ciudad?'saliendo de '+esc(ciudadTxt(ctx.ciudad)):'desde todo el Perú'} · toca un precio para ver en qué fechas se consigue</i></div>
     ${filas.slice(0,MAX_RUTAS).map(([ruta,ps])=>`<div class="vuelo"><b>${esc(ruta.replace(' · solo ida',''))}</b>${ps.map(p=>
       `<button data-ficha="${promos.indexOf(p)}">${esc(p.local.replace(' Airline',''))} <em>${fmt(p.valor,p.mon)}</em>${aprox(p)}</button>`).join('')}</div>`).join('')}
-    <p class="hint">JetSMART publica sin tasas ni impuestos y SKY no aclara si los incluye: compara el total antes de pagar.
+    <p class="hint">Son precios de referencia: las aerolíneas renuevan estas listas una vez al día. JetSMART publica sin tasas ni impuestos y SKY
+      no aclara si los incluye, así que compara el total antes de pagar.
       ${filas.length>MAX_RUTAS?`Hay ${filas.length-MAX_RUTAS} rutas más: elige a dónde quieres ir para verlas.`:''}</p></div>`;
 }
 
@@ -1120,7 +1121,7 @@ function abrirFicha(i){
      ${fila('Horario',esc(p.hora))}
      ${fila(catDe(p)==='Vuelos'&&p.ciudad?'Sale de':'Dónde',p.dest&&!p.ciudad?'':ciudadTxt(p.ciudad))}
      ${fila('Destino',esc(p.dest))}
-     ${fila('Vigencia',esTarifa(p)?'Puede cambiar en cualquier momento: se vuelve a leer varias veces al día':(p.desde||'—')+' → '+(p.vence||'sin fecha de cierre'))}
+     ${fila('Vigencia',esTarifa(p)?'La aerolínea renueva esta lista una vez al día: el precio al comprar puede ser otro':(p.desde||'—')+' → '+(p.vence||'sin fecha de cierre'))}
      ${fila('Tiempo restante',r==null||esTarifa(p)?'':(r<0?'venció hace '+Math.abs(r)+' días':r+' días'))}
      ${fila('Precio regular',p.regular>0?fmt(p.regular,p.mon):'')}
      ${fila('Tope de descuento',p.tope>0?fmt(p.tope):'')}
