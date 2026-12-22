@@ -1,37 +1,311 @@
 {
  "id": "nutripoint",
- "leido": "2026-10-23T12:35",
+ "leido": "2026-12-22T15:42",
  "filas": [
   [
    "NutriPoint",
    "Promo del local",
    "precio",
-   300.0,
-   0,
+   109.0,
+   142.8,
    "",
    "",
-   "🆓 ENVÍO GRATIS POR COMPRAS MAYORES A S/300",
-   "Precio de la tienda NutriPoint",
+   "Pack x12 amino energy + hidratación 355 ml - optimum nutrition",
+   "Precio de la tienda web de NutriPoint",
    "Promo del local",
    {
     "conf": "of",
-    "canal": "A"
+    "canal": "A",
+    "url": "https://www.nutripoint.com.pe/packx12-aminoenergy-hidratacion-355ml/p"
    }
   ],
   [
    "NutriPoint",
    "Promo del local",
    "precio",
-   14.0,
-   659.0,
+   135.0,
+   158.0,
    "",
    "",
-   "GOLD STANDARD WHEY 5 LB - OPTIMUM NUTRITION",
-   "Precio de la tienda NutriPoint",
+   "Pack melatonina 180 gomitas nutricost + tiras nasales wayra",
+   "Precio de la tienda web de NutriPoint",
    "Promo del local",
    {
     "conf": "of",
-    "canal": "A"
+    "canal": "A",
+    "url": "https://www.nutripoint.com.pe/pack-melatonina-gomitas-nutricost-tiras-nasales-wayra/p"
+   }
+  ],
+  [
+   "NutriPoint",
+   "Promo del local",
+   "precio",
+   159.0,
+   248.0,
+   "",
+   "",
+   "Pack lipo-6 black uc 60 caps + cla 180 caps - nutrex",
+   "Precio de la tienda web de NutriPoint",
+   "Promo del local",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.nutripoint.com.pe/pack-lipo6uc-60caps-cla-180caps/p"
+   }
+  ],
+  [
+   "NutriPoint",
+   "Promo del local",
+   "precio",
+   189.0,
+   249.0,
+   "",
+   "",
+   "Pack runners | creatina 500g dymatize + 4 geles honey stinger",
+   "Precio de la tienda web de NutriPoint",
+   "Promo del local",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.nutripoint.com.pe/creatina-500g-dymatize-geles-energeticos/p"
+   }
+  ],
+  [
+   "NutriPoint",
+   "Promo del local",
+   "precio",
+   199.0,
+   278.0,
+   "",
+   "",
+   "Pack creatina monohidratada 300g nutrex + omega 3 fish oil 180 caps - windmill",
+   "Precio de la tienda web de NutriPoint",
+   "Promo del local",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.nutripoint.com.pe/creatina-nutrex-300-omega3-180-windmill/p"
+   }
+  ],
+  [
+   "NutriPoint",
+   "Promo del local",
+   "precio",
+   199.0,
+   318.0,
+   "",
+   "",
+   "Pack duo lipo-6 intense ultra concentrate 60 capsulas - nutrex",
+   "Precio de la tienda web de NutriPoint",
+   "Promo del local",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.nutripoint.com.pe/pack-x2-lipo6-intense-ultra-concentrate-60caps/p"
+   }
+  ],
+  [
+   "NutriPoint",
+   "Promo del local",
+   "precio",
+   20.0,
+   23.8,
+   "",
+   "",
+   "Energia e hidratación | pack x2 amino energy + hidratación 355 ml on",
+   "Precio de la tienda web de NutriPoint",
+   "Promo del local",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.nutripoint.com.pe/pack-duo-amino-energy-355ml/p"
+   }
+  ],
+  [
+   "NutriPoint",
+   "Promo del local",
+   "precio",
+   20.0,
+   24.0,
+   "",
+   "",
+   "Pack duo gold standard protein shake - optimum nutrition",
+   "Precio de la tienda web de NutriPoint",
+   "Promo del local",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.nutripoint.com.pe/pack-duo-gold-standard-protein-shake-optimum-nutrition/p"
+   }
+  ],
+  [
+   "NutriPoint",
+   "Promo del local",
+   "precio",
+   259.0,
+   288.0,
+   "",
+   "",
+   "Rendimiento y energía | proteina 100% whey isolate 1.5lb + pre entreno hot blood 375g",
+   "Precio de la tienda web de NutriPoint",
+   "Promo del local",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.nutripoint.com.pe/whey-isolate-1-5lb-hot-blood-375g/p"
+   }
+  ],
+  [
+   "NutriPoint",
+   "Promo del local",
+   "precio",
+   265.0,
+   304.0,
+   "",
+   "",
+   "Pack carnivor mass 5.83lb + bebibles + shaker - musclemeds",
+   "Precio de la tienda web de NutriPoint",
+   "Promo del local",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.nutripoint.com.pe/pack-carnivor-mass-bebible-shaker/p"
+   }
+  ],
+  [
+   "NutriPoint",
+   "Promo del local",
+   "precio",
+   268.0,
+   418.0,
+   "",
+   "",
+   "Pack 2x creatina 500g - dymatize",
+   "Precio de la tienda web de NutriPoint",
+   "Promo del local",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.nutripoint.com.pe/pack-x2-creatina-creapure-monohidratada-500g-dymatize/p"
+   }
+  ],
+  [
+   "NutriPoint",
+   "Promo del local",
+   "precio",
+   309.0,
+   354.0,
+   "",
+   "",
+   "Pack carnivor beef 4.19lb + bebibles + shaker - musclemeds",
+   "Precio de la tienda web de NutriPoint",
+   "Promo del local",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.nutripoint.com.pe/pack-carnivor-beef-bebible-shaker/p"
+   }
+  ],
+  [
+   "NutriPoint",
+   "Promo del local",
+   "precio",
+   309.0,
+   388.0,
+   "",
+   "",
+   "Pack syntrax - goliath proteina gainer 12 lb + creatina 300g ultimate nutrition",
+   "Precio de la tienda web de NutriPoint",
+   "Promo del local",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.nutripoint.com.pe/pack-syntrax-goliath-12lb-creatina-300g-ultimate-nutrition/p"
+   }
+  ],
+  [
+   "NutriPoint",
+   "Promo del local",
+   "precio",
+   419.0,
+   518.0,
+   "",
+   "",
+   "Pack platinum hydrowhey turbo 3.61 lb + creatina 300g nutrex",
+   "Precio de la tienda web de NutriPoint",
+   "Promo del local",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.nutripoint.com.pe/pack-platinum-hydrowhey-3-61lb---creatina-nutrex-300g-|-masa-muscular/p"
+   }
+  ],
+  [
+   "NutriPoint",
+   "Promo del local",
+   "precio",
+   529.0,
+   608.0,
+   "",
+   "",
+   "Pack dymatize | iso 100 3lb + creatina creapure 300g + regalo",
+   "Precio de la tienda web de NutriPoint",
+   "Promo del local",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.nutripoint.com.pe/dymatize-iso100-3lb-creatina-regalo/p"
+   }
+  ],
+  [
+   "NutriPoint",
+   "Promo del local",
+   "precio",
+   529.0,
+   638.0,
+   "",
+   "",
+   "Pack gold standard whey 5lb + creatina 300g - optimum nutrition",
+   "Precio de la tienda web de NutriPoint",
+   "Promo del local",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.nutripoint.com.pe/pack-gold-standard-whey-5lb-creatina-300g-optimum-nutrition/p"
+   }
+  ],
+  [
+   "NutriPoint",
+   "Promo del local",
+   "precio",
+   599.0,
+   708.0,
+   "",
+   "",
+   "Pack gold standard isolate bliss 5lb + creatina 300g - optimum nutrition",
+   "Precio de la tienda web de NutriPoint",
+   "Promo del local",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.nutripoint.com.pe/pack-gold-isolate-5lb-creatina-300g-on/p"
+   }
+  ],
+  [
+   "NutriPoint",
+   "Promo del local",
+   "precio",
+   99.0,
+   127.0,
+   "",
+   "",
+   "Pack x3 - zinc gluconate 50 mg + b12 - 250 mcg+ d-3 - 25mcg - windmill",
+   "Precio de la tienda web de NutriPoint",
+   "Promo del local",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.nutripoint.com.pe/pack-x3-zinc-gluconate-50mg-b12-250mcg-d3-25mcg-windmill/p"
    }
   ]
  ]

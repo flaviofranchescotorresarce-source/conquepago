@@ -1,21 +1,489 @@
 {
  "id": "cuponatic",
- "leido": "2026-12-22T12:59",
+ "leido": "2026-12-22T15:42",
  "filas": [
   [
-   "Granja Fundo San Vicente",
+   "A Mar Cevichería",
    "Cuponatic",
    "precio",
-   64.9,
-   79.0,
+   19.9,
+   80.0,
    "",
    "",
-   "PISCINA + Full Day en Granja Interactiva Fundo San Vicente",
+   "20 o 30 Cortes de A MAKIS + Vaso Gaseosa A MAR CEVICHERIA",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Sushi",
+    "url": "https://www.cuponatic.com.pe/descuento/20-o-30-cortes-de-a-makis-vaso-gaseosa-a-mar-cevicheria?m=gastronomia&id_descuento=116683",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Aku Hotels",
+   "Cuponatic",
+   "precio",
+   379.0,
+   473.0,
+   "",
+   "",
+   "¡Noche Romántica para 02 en Aku Hotel 4 Estrellas!",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
     "conf": "of",
+    "cat": "Hospedaje",
+    "dest": "Lima",
+    "url": "https://www.cuponatic.com.pe/descuento/noche-romantica-para-02-en-aku-hotel-4-estrellas?m=viajes-y-turismo&id_descuento=99324"
+   }
+  ],
+  [
+   "Alamar Perú",
+   "Cuponatic",
+   "precio",
+   99.9,
+   145.0,
+   "",
+   "",
+   "3 Horas de Navegación en Velero + Paddle Board en el Callao",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Parques y juegos",
+    "url": "https://www.cuponatic.com.pe/descuento/3-horas-de-navegacion-en-velero-paddle-board-en-el-callao?m=entretenimiento&id_descuento=120407",
     "ciudad": "Lima"
+   }
+  ],
+  [
+   "Aloha Peru Paddle",
+   "Cuponatic",
+   "precio",
+   95.0,
+   0,
+   "",
+   "",
+   "Vive el Sunset en el Mar: 2 Horas de Paddle en Agua Dulce",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Parques y juegos",
+    "url": "https://www.cuponatic.com.pe/descuento/vive-el-sunset-en-el-mar-2-horas-de-paddle-en-agua-dulce?m=entretenimiento&id_descuento=119162",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Aquatica Pool Park",
+   "Cuponatic",
+   "precio",
+   34.9,
+   49.9,
+   "",
+   "",
+   "FULL DAY en PARQUE ACUÁTICO con Toboganes en Ica",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Parques y juegos",
+    "url": "https://www.cuponatic.com.pe/descuento/full-day-en-parque-acuatico-con-toboganes-en-ica?m=entretenimiento&id_descuento=113382",
+    "ciudad": "Otras"
+   }
+  ],
+  [
+   "Aremika Travel",
+   "Cuponatic",
+   "precio",
+   119.0,
+   250.0,
+   "",
+   "",
+   "Tour Laguna Humantay + Trasporte + Desayuno",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "dest": "Cusco",
+    "url": "https://www.cuponatic.com.pe/descuento/tour-laguna-humantay-trasporte-desayuno?m=viajes-y-turismo&id_descuento=109899"
+   }
+  ],
+  [
+   "Arequipa",
+   "Cuponatic",
+   "precio",
+   69.9,
+   150.0,
+   "",
+   "",
+   "Full Day AREQUIPA al Cañón del Colca + Desayuno + Guía y Más",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Tours de un día",
+    "dest": "Arequipa",
+    "url": "https://www.cuponatic.com.pe/descuento/full-day-arequipa-al-canon-del-colca-desayuno-guia-y-mas?m=viajes-y-turismo&id_descuento=120663"
+   }
+  ],
+  [
+   "Artrotheca",
+   "Cuponatic",
+   "precio",
+   16.99,
+   80.0,
+   "",
+   "2027-11-30",
+   "Artrotheca Exhibición Animales en Jockey Plaza",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Parques y juegos",
+    "url": "https://www.cuponatic.com.pe/descuento/artrotheca-exhibicion-animales-en-jockey-plaza?m=entretenimiento&id_descuento=119660",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Artrotheca",
+   "Cuponatic",
+   "precio",
+   29.99,
+   80.0,
+   "",
+   "2027-03-31",
+   "Super Artrotheca Animales Exóticos - General o Infantil",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Parques y juegos",
+    "url": "https://www.cuponatic.com.pe/descuento/super-artrotheca-animales-exoticos-general-o-infantil?m=entretenimiento&id_descuento=119661",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Aventura Extrema Peru",
+   "Cuponatic",
+   "precio",
+   229.9,
+   289.9,
+   "",
+   "",
+   "Vuelo en Paratrike sobre Miraflores + Video 360° en 4K",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Parques y juegos",
+    "url": "https://www.cuponatic.com.pe/descuento/vuelo-en-paratrike-sobre-miraflores-video-360-en-4k?m=entretenimiento&id_descuento=118867",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Aventuras Beduinas",
+   "Cuponatic",
+   "precio",
+   2048.0,
+   2275.0,
+   "",
+   "",
+   "¡Vive Dubái en 6 días! Hotel 4★, Safari y Cena en Crucero",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "dest": "Extranjero",
+    "url": "https://www.cuponatic.com.pe/descuento/vive-dubai-en-6-dias-hotel-4-safari-y-cena-en-crucero?m=viajes-y-turismo&id_descuento=120466"
+   }
+  ],
+  [
+   "Aventuras Beduinas",
+   "Cuponatic",
+   "precio",
+   2993.0,
+   3325.0,
+   "",
+   "",
+   "Turquía 8D/7N: 4 Destinos, Vuelo Interno y Paseo en Barco",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Hospedaje",
+    "dest": "Extranjero",
+    "url": "https://www.cuponatic.com.pe/descuento/turquia-8d-7n-4-destinos-vuelo-interno-y-paseo-en-barco?m=viajes-y-turismo&id_descuento=120469"
+   }
+  ],
+  [
+   "Aventuras Beduinas",
+   "Cuponatic",
+   "precio",
+   4522.0,
+   4760.0,
+   "",
+   "",
+   "Marruecos 8D/7N: 2Destinos,Hospedaje con Desayuno Incluido",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Hospedaje",
+    "dest": "Extranjero",
+    "url": "https://www.cuponatic.com.pe/descuento/marruecos-8d-7n-2destinos-hospedaje-con-desayuno-incluido?m=viajes-y-turismo&id_descuento=120470"
+   }
+  ],
+  [
+   "Aventuras Beduinas",
+   "Cuponatic",
+   "precio",
+   4655.0,
+   4900.0,
+   "",
+   "",
+   "¡Egipto 8D/7N! Pirámides de Guiza y Crucero por el Nilo",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Hospedaje",
+    "dest": "Extranjero",
+    "url": "https://www.cuponatic.com.pe/descuento/egipto-8d-7n-piramides-de-guiza-y-crucero-por-el-nilo?m=viajes-y-turismo&id_descuento=120467"
+   }
+  ],
+  [
+   "Aventuras Beduinas",
+   "Cuponatic",
+   "precio",
+   8505.0,
+   9450.0,
+   "",
+   "",
+   "¡Kenia 7D/6N! Safaris en Masái Mara y Encuentro con Jirafas",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Hospedaje",
+    "dest": "Extranjero",
+    "url": "https://www.cuponatic.com.pe/descuento/kenia-7d-6n-safaris-en-masai-mara-y-encuentro-con-jirafas?m=viajes-y-turismo&id_descuento=120468"
+   }
+  ],
+  [
+   "Bavaria Yacht",
+   "Cuponatic",
+   "precio",
+   114.9,
+   149.0,
+   "",
+   "",
+   "Desayuno Buffet en AltaMar en Yate + Paseo con Bavaria Yacht",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Buffet",
+    "url": "https://www.cuponatic.com.pe/descuento/desayuno-buffet-en-altamar-en-yate-paseo-con-bavaria-yacht?m=gastronomia&id_descuento=120670",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Big Cheese Pizza",
+   "Cuponatic",
+   "precio",
+   16.9,
+   38.9,
+   "",
+   "2027-08-26",
+   "Precio Black Friday - Pizza Cheesy American 30 cm, 6 Locales",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Pizza",
+    "url": "https://www.cuponatic.com.pe/descuento/precio-black-friday-pizza-cheesy-american-30-cm-6-locales?m=gastronomia&id_descuento=113120",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Big Poppa",
+   "Cuponatic",
+   "precio",
+   34.9,
+   45.0,
+   "",
+   "",
+   "10 Alitas + 1 Litro de Cerveza ¡SIN RESERVA!",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Pollo frito",
+    "url": "https://www.cuponatic.com.pe/descuento/10-alitas-1-litro-de-cerveza-sin-reserva?m=gastronomia&id_descuento=119542",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Brasas San Miguel",
+   "Cuponatic",
+   "precio",
+   28.5,
+   49.9,
+   "",
+   "",
+   "Barra libre de Pollo a la Brasa, Alitas, Hamburguesas y Más",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Buffet",
+    "url": "https://www.cuponatic.com.pe/descuento/barra-libre-de-pollo-a-la-brasa-alitas-hamburguesas-y-mas?m=gastronomia&id_descuento=117071",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Brasas San Miguel",
+   "Cuponatic",
+   "precio",
+   31.5,
+   49.9,
+   "",
+   "",
+   "Barra libre de Pollo a la Brasa, Alitas, Hamburguesas y Más",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Buffet",
+    "url": "https://www.cuponatic.com.pe/descuento/barra-libre-de-pollo-a-la-brasa-alitas-hamburguesas-y-mas?m=gastronomia&id_descuento=111741",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Buffet Internacional Mandarín",
+   "Cuponatic",
+   "precio",
+   54.9,
+   60.0,
+   "",
+   "",
+   "BUFFET INTERNACIONAL: Almuerzo ó Cena Bailable",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Buffet",
+    "url": "https://www.cuponatic.com.pe/descuento/buffet-internacional-almuerzo-o-cena-bailable?m=gastronomia&id_descuento=120251",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Cabañas El Pinar de Oxapampa",
+   "Cuponatic",
+   "precio",
+   220.0,
+   300.0,
+   "",
+   "",
+   "Noche para 2 + Desayuno + Jacuzzi en Oxapampa",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Hospedaje",
+    "dest": "Pasco",
+    "url": "https://www.cuponatic.com.pe/descuento/noche-para-2-desayuno-jacuzzi-en-oxapampa?m=viajes-y-turismo&id_descuento=119729"
+   }
+  ],
+  [
+   "Centolla Restaurant",
+   "Cuponatic",
+   "precio",
+   34.9,
+   45.0,
+   "",
+   "",
+   "Barra Libre de Makis 11 Sabores + Bebida a Elección",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Sushi",
+    "url": "https://www.cuponatic.com.pe/descuento/barra-libre-de-makis-11-sabores-bebida-a-eleccion?m=gastronomia&id_descuento=119621",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Ceviche entre kausas",
+   "Cuponatic",
+   "precio",
+   27.5,
+   79.0,
+   "",
+   "",
+   "Fuente para compartir con tu kausa – 2 personas",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Criolla",
+    "url": "https://www.cuponatic.com.pe/descuento/fuente-para-compartir-con-tu-kausa-2-personas?m=gastronomia&id_descuento=120612",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Chanchamayo Inn Hotel",
+   "Cuponatic",
+   "precio",
+   329.9,
+   500.0,
+   "",
+   "2027-03-31",
+   "Escapada a Chanchamayo 3D/2N para 2 con Tour y Desayunos",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "dest": "Junín",
+    "url": "https://www.cuponatic.com.pe/descuento/escapada-a-chanchamayo-3d-2n-para-2-con-tour-y-desayunos?m=viajes-y-turismo&id_descuento=117902"
+   }
+  ],
+  [
+   "Chifa Fusen",
+   "Cuponatic",
+   "precio",
+   40.0,
+   50.0,
+   "",
+   "",
+   "Almuerzo Buffet en Fusen + 01 Vaso de Chicha + Postres",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Buffet",
+    "url": "https://www.cuponatic.com.pe/descuento/almuerzo-buffet-en-fusen-01-vaso-de-chicha-postres?m=gastronomia&id_descuento=118748",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Cinemark",
+   "Cuponatic",
+   "precio",
+   10.9,
+   27.8,
+   "",
+   "2027-10-31",
+   "¡Cinemark! Entrada 2D de Lunes a Domingo",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "url": "https://www.cuponatic.com.pe/descuento/cinemark-entrada-2d-de-lunes-a-domingo?m=entretenimiento&id_descuento=120344"
    }
   ],
   [
@@ -25,28 +493,82 @@
    47.9,
    107.0,
    "",
-   "",
+   "2026-12-31",
    "Cineplanet: 2 Entradas+ Pop Corn Gigante + 2 Bebidas Grandes",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
     "conf": "of",
+    "url": "https://www.cuponatic.com.pe/descuento/cineplanet-2-entradas-pop-corn-gigante-2-bebidas-grandes?m=entretenimiento&id_descuento=120417"
+   }
+  ],
+  [
+   "Club Campestre Campo y Sol",
+   "Cuponatic",
+   "precio",
+   24.9,
+   39.9,
+   "",
+   "",
+   "Entrada + Piscina + Plato de Fondo y Mas",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Parques y juegos",
+    "url": "https://www.cuponatic.com.pe/descuento/entrada-piscina-plato-de-fondo-y-mas?m=entretenimiento&id_descuento=119734",
     "ciudad": "Lima"
    }
   ],
   [
-   "Revisión Técnica para Auto ó Camioneta Categoría M1",
+   "Club Resort la Fogata",
    "Cuponatic",
    "precio",
-   69.0,
-   130.0,
+   19.9,
+   0,
    "",
    "",
-   "REVISIONES TÉCNICAS ABC - ATE",
+   "Full Day de Lun a Vier - Niño o Adulto + Vale en La Fogata",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Parques y juegos",
+    "url": "https://www.cuponatic.com.pe/descuento/full-day-de-lun-a-vier-nino-o-adulto-vale-en-la-fogata?m=entretenimiento&id_descuento=118697",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Club Resort la Fogata",
+   "Cuponatic",
+   "precio",
+   240.0,
+   0,
+   "",
+   "",
+   "Alojamiento 1 o 2 noches + Desayunos + Piscina y Más",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Hospedaje",
+    "url": "https://www.cuponatic.com.pe/descuento/alojamiento-1-o-2-noches-desayunos-piscina-y-mas?m=entretenimiento&id_descuento=118700"
+   }
+  ],
+  [
+   "Coney Park",
+   "Cuponatic",
+   "precio",
+   39.9,
+   60.0,
+   "",
+   "",
+   "Paga S/ 39.90 y Juega 100.00 Coney Park - TODAS LAS SEDES",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
     "conf": "of",
+    "url": "https://www.cuponatic.com.pe/descuento/paga-s-39-90-y-juega-100-00-coney-park-todas-las-sedes?m=entretenimiento&id_descuento=120405",
     "ciudad": "Lima"
    }
   ],
@@ -57,125 +579,1038 @@
    59.9,
    130.0,
    "",
-   "",
-   "Últimas unidades",
+   "2026-12-31",
+   "Paga S/ 59.90 y Juega 150 en Coney Park TODAS LAS SEDES",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
     "conf": "of",
+    "url": "https://www.cuponatic.com.pe/descuento/paga-s-59-90-y-juega-150-en-coney-park-todas-las-sedes?m=entretenimiento&id_descuento=119401",
     "ciudad": "Lima"
    }
   ],
   [
-   "Entrada + PISCINAS con TOBOGANES + Opción a Almuerzo y Más",
+   "Cosmos Games S.R.L",
    "Cuponatic",
    "precio",
-   18.5,
-   0,
+   279.0,
+   850.0,
    "",
    "",
-   "Los Toboganes de Santa Ana",
-   "Compra el cupón en Cuponatic",
+   "Alquiler Karaoke + Piso LED + Letreros y Más",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
    "Cuponatic",
    {
     "conf": "of",
+    "cat": "Parques y juegos",
+    "url": "https://www.cuponatic.com.pe/descuento/alquiler-karaoke-piso-led-letreros-y-mas?m=entretenimiento&id_descuento=119463",
     "ciudad": "Lima"
    }
   ],
   [
-   "¡Ruta del Pisco en Ica! Tour con Degustación- 1 o 2 Personas",
+   "Cuponatic",
    "Cuponatic",
    "precio",
-   55.0,
-   80.0,
+   17.9,
+   29.9,
    "",
-   "",
-   "Ica Wasi Travel Agency",
-   "Compra el cupón en Cuponatic",
+   "2027-05-26",
+   "Buffet Almuerzo o Cena de Lunes a Viernes en Buffet Mágico",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
    "Cuponatic",
    {
     "conf": "of",
+    "cat": "Buffet",
+    "dias": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "url": "https://www.cuponatic.com.pe/descuento/buffet-almuerzo-o-cena-de-lunes-a-viernes-en-buffet-magico?m=gastronomia&id_descuento=120102",
     "ciudad": "Lima"
    }
   ],
   [
-   "MAJESTIC AÑO NUEVO 2027 - BARRA LIBRE en Miraflores",
    "Cuponatic",
-   "precio",
-   69.9,
-   120.0,
-   "",
-   "",
-   "Round Trip",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "¡Papá Noel Quiere Hablar Contigo! Regala Magia esta Navidad",
-   "Cuponatic",
-   "precio",
-   64.9,
-   75.0,
-   "",
-   "",
-   "Colibrí Event Planners",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Rústica Pachacamac: 1 Noche - 2 Adultos + 1 Niño + Desayuno",
-   "Cuponatic",
-   "precio",
-   189.0,
-   250.0,
-   "",
-   "",
-   "82 Vendidos",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "TODAS LAS SEDES - Juega 30 o 60 Minutos en JUMP SPOT",
    "Cuponatic",
    "precio",
    19.9,
-   35.0,
+   0,
    "",
    "",
-   "Jump Spot Perú",
-   "Compra el cupón en Cuponatic",
+   "Burger Classic 200gr + Papas + Bebida",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
    "Cuponatic",
    {
     "conf": "of",
+    "cat": "Hamburguesa",
+    "url": "https://www.cuponatic.com.pe/descuento/burger-classic-200gr-papas-bebida?m=gastronomia&id_descuento=96435",
     "ciudad": "Lima"
    }
   ],
   [
-   "¡Renuevate! Día de SPA para 02 - THERAPY SPA",
+   "Cuponatic",
    "Cuponatic",
    "precio",
-   99.0,
-   189.0,
+   200.0,
+   300.0,
    "",
    "",
-   "352 Vendidos",
+   "1 Noche de Hospedaje + Desayuno Americano + Piscinas y Más",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Hospedaje",
+    "url": "https://www.cuponatic.com.pe/descuento/1-noche-de-hospedaje-desayuno-americano-piscinas-y-mas?m=viajes-y-turismo&id_descuento=119850"
+   }
+  ],
+  [
+   "Cuponatic",
+   "Cuponatic",
+   "precio",
+   29.9,
+   70.0,
+   "",
+   "2027-07-14",
+   "1 Piqueo + 2 Cocteles a Elección en Rooftop 933 Aqua Hotel",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
     "conf": "of",
+    "cat": "Restobar",
+    "url": "https://www.cuponatic.com.pe/descuento/1-piqueo-2-cocteles-a-eleccion-en-rooftop-933-aqua-hotel?m=gastronomia&id_descuento=111621",
     "ciudad": "Lima"
+   }
+  ],
+  [
+   "Cuponatic",
+   "Cuponatic",
+   "precio",
+   300.0,
+   400.0,
+   "",
+   "",
+   "1 Noche Familiar Pet Friendly + Desayuno Americano + Juegos",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Hospedaje",
+    "url": "https://www.cuponatic.com.pe/descuento/1-noche-familiar-pet-friendly-desayuno-americano-juegos?m=viajes-y-turismo&id_descuento=119855"
+   }
+  ],
+  [
+   "Cuponatic",
+   "Cuponatic",
+   "precio",
+   39.9,
+   0,
+   "",
+   "",
+   "Almuerzo BUFFET: Makis, Comida Marina, Oriental y Más",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Sushi",
+    "url": "https://www.cuponatic.com.pe/descuento/almuerzo-buffet-makis-comida-marina-oriental-y-mas?m=gastronomia&id_descuento=119352",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Cuponatic",
+   "Cuponatic",
+   "precio",
+   390.0,
+   550.0,
+   "",
+   "",
+   "Suite Presidencial + Desayuno + Karaoke Privado y Más",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Hospedaje",
+    "url": "https://www.cuponatic.com.pe/descuento/suite-presidencial-desayuno-karaoke-privado-y-mas?m=viajes-y-turismo&id_descuento=119854"
+   }
+  ],
+  [
+   "Cuponatic",
+   "Cuponatic",
+   "precio",
+   40.9,
+   0,
+   "",
+   "2027-09-23",
+   "Almuerzo BUFFET: Makis, Comida Marina, Oriental y Más",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Sushi",
+    "url": "https://www.cuponatic.com.pe/descuento/almuerzo-buffet-makis-comida-marina-oriental-y-mas?m=gastronomia&id_descuento=120149",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Cuponatic",
+   "Cuponatic",
+   "precio",
+   44.9,
+   59.0,
+   "",
+   "",
+   "Full Day en Granja Interactiva Fundo San Vicente",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Parques y juegos",
+    "url": "https://www.cuponatic.com.pe/descuento/full-day-en-granja-interactiva-fundo-san-vicente?m=entretenimiento&id_descuento=120298",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Cuponatic",
+   "Cuponatic",
+   "precio",
+   64.9,
+   80.0,
+   "",
+   "",
+   "Desayuno Sorpresa Para Toda Ocasión + Globo y Más",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "url": "https://www.cuponatic.com.pe/descuento/desayuno-sorpresa-para-toda-ocasion-globo-y-mas?m=gastronomia&id_descuento=119916",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Cuponatic",
+   "Cuponatic",
+   "precio",
+   79.9,
+   120.0,
+   "",
+   "",
+   "Habitación Simple o Matrimonial con Vista al Mar por 4 Horas",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Hospedaje",
+    "url": "https://www.cuponatic.com.pe/descuento/habitacion-simple-o-matrimonial-con-vista-al-mar-por-4-horas?m=viajes-y-turismo&id_descuento=119844"
+   }
+  ],
+  [
+   "Cuponatic",
+   "Cuponatic",
+   "precio",
+   99.9,
+   200.0,
+   "",
+   "",
+   "2D/1N en Habitación Minisuite con Opción vista al mar PARA 2",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Hospedaje",
+    "url": "https://www.cuponatic.com.pe/descuento/2d-1n-en-habitacion-minisuite-con-opcion-vista-al-mar-para-2?m=viajes-y-turismo&id_descuento=98761"
+   }
+  ],
+  [
+   "Cusco",
+   "Cuponatic",
+   "precio",
+   105.0,
+   137.0,
+   "",
+   "",
+   "Laguna Humantay Cusco + Desayuno + Almuerzo",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "dest": "Cusco",
+    "url": "https://www.cuponatic.com.pe/descuento/laguna-humantay-cusco-desayuno-almuerzo?m=viajes-y-turismo&id_descuento=113659"
+   }
+  ],
+  [
+   "Cusco",
+   "Cuponatic",
+   "precio",
+   109.9,
+   159.0,
+   "",
+   "",
+   "Full Day Montaña 7 Colores + Desayuno + Almuerzo",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Tours de un día",
+    "dest": "Cusco",
+    "url": "https://www.cuponatic.com.pe/descuento/full-day-montana-7-colores-desayuno-almuerzo?m=viajes-y-turismo&id_descuento=109035"
+   }
+  ],
+  [
+   "Cusco",
+   "Cuponatic",
+   "precio",
+   129.0,
+   269.0,
+   "",
+   "",
+   "Aventura Cuatrimoto en Cusco Maras + Salineras",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "dest": "Cusco",
+    "url": "https://www.cuponatic.com.pe/descuento/aventura-cuatrimoto-en-cusco-maras-salineras?m=viajes-y-turismo&id_descuento=109027"
+   }
+  ],
+  [
+   "Cusco",
+   "Cuponatic",
+   "precio",
+   129.9,
+   200.0,
+   "",
+   "2026-12-25",
+   "Tour Valle Sagrado VIP + Transporte + Almuerzo.",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "dest": "Cusco",
+    "url": "https://www.cuponatic.com.pe/descuento/tour-valle-sagrado-vip-transporte-almuerzo?m=viajes-y-turismo&id_descuento=120639"
+   }
+  ],
+  [
+   "Cusco",
+   "Cuponatic",
+   "precio",
+   139.9,
+   200.0,
+   "",
+   "",
+   "Tour Valle Sagrado VIP + Transporte + Almuerzo.",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "dest": "Cusco",
+    "url": "https://www.cuponatic.com.pe/descuento/tour-valle-sagrado-vip-transporte-almuerzo?m=viajes-y-turismo&id_descuento=97073"
+   }
+  ],
+  [
+   "Cusco",
+   "Cuponatic",
+   "precio",
+   215.0,
+   500.0,
+   "",
+   "2027-10-19",
+   "¡Inolvidable!Full Day a Machu Picchu+Boleto de Ingreso y Más",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Tours de un día",
+    "dest": "Cusco",
+    "url": "https://www.cuponatic.com.pe/descuento/inolvidable-full-day-a-machu-picchu-boleto-de-ingreso-y-mas?m=viajes-y-turismo&id_descuento=106680"
+   }
+  ],
+  [
+   "Cusco",
+   "Cuponatic",
+   "precio",
+   23.9,
+   0,
+   "",
+   "2027-09-30",
+   "City Tour Cusco + Transporte + Guía + 04 Ruinas y Más",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "dest": "Cusco",
+    "url": "https://www.cuponatic.com.pe/descuento/city-tour-cusco-transporte-guia-04-ruinas-y-mas?m=viajes-y-turismo&id_descuento=102769"
+   }
+  ],
+  [
+   "Cusco",
+   "Cuponatic",
+   "precio",
+   299.0,
+   750.0,
+   "",
+   "",
+   "Para 2 ó 3: Suite 2D/1N + Desayuno - Rustica Cusco",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Hospedaje",
+    "dest": "Cusco",
+    "url": "https://www.cuponatic.com.pe/descuento/para-2-o-3-suite-2d-1n-desayuno-rustica-cusco?m=viajes-y-turismo&id_descuento=114320"
+   }
+  ],
+  [
+   "Cusco",
+   "Cuponatic",
+   "precio",
+   309.9,
+   0,
+   "",
+   "",
+   "Machupicchu By Car - Sin Fronteras Tours",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "dest": "Cusco",
+    "url": "https://www.cuponatic.com.pe/descuento/machupicchu-by-car-sin-fronteras-tours?m=viajes-y-turismo&id_descuento=118504"
+   }
+  ],
+  [
+   "Cusco",
+   "Cuponatic",
+   "precio",
+   439.9,
+   600.0,
+   "",
+   "2027-04-30",
+   "Machu Picchu Hospedaje 2D/1N + Almuerzo + Transporte",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "dest": "Cusco",
+    "url": "https://www.cuponatic.com.pe/descuento/machu-picchu-hospedaje-2d-1n-almuerzo-transporte?m=viajes-y-turismo&id_descuento=99714"
+   }
+  ],
+  [
+   "Cusco",
+   "Cuponatic",
+   "precio",
+   44.9,
+   120.0,
+   "",
+   "",
+   "Centro Arqueólogo Chinchero + Pozos De Sal + Transporte.",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "dest": "Cusco",
+    "url": "https://www.cuponatic.com.pe/descuento/centro-arqueologo-chinchero-pozos-de-sal-transporte?m=viajes-y-turismo&id_descuento=117794"
+   }
+  ],
+  [
+   "Cusco",
+   "Cuponatic",
+   "precio",
+   44.9,
+   150.0,
+   "",
+   "",
+   "Ruta del Valle Sur - Cusco + Transporte + Guia.",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "dest": "Cusco",
+    "url": "https://www.cuponatic.com.pe/descuento/ruta-del-valle-sur-cusco-transporte-guia?m=viajes-y-turismo&id_descuento=117793"
+   }
+  ],
+  [
+   "Cusco",
+   "Cuponatic",
+   "precio",
+   45.9,
+   0,
+   "",
+   "",
+   "Tour Místico Full Day Cusco",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Tours de un día",
+    "dest": "Cusco",
+    "url": "https://www.cuponatic.com.pe/descuento/tour-mistico-full-day-cusco?m=viajes-y-turismo&id_descuento=117567"
+   }
+  ],
+  [
+   "Cusco",
+   "Cuponatic",
+   "precio",
+   689.9,
+   0,
+   "",
+   "",
+   "Cusco + Montaña 7 Colores By Car Machupicchu 5 días 4noches",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "dest": "Cusco",
+    "url": "https://www.cuponatic.com.pe/descuento/cusco-montana-7-colores-by-car-machupicchu-5-dias-4noches?m=viajes-y-turismo&id_descuento=118503"
+   }
+  ],
+  [
+   "Cusco",
+   "Cuponatic",
+   "precio",
+   69.9,
+   79.0,
+   "",
+   "",
+   "Tour Valle Sagrado ¡4 Destinos en Cusco!",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "dest": "Cusco",
+    "url": "https://www.cuponatic.com.pe/descuento/tour-valle-sagrado-4-destinos-en-cusco?m=viajes-y-turismo&id_descuento=109042"
+   }
+  ],
+  [
+   "Cusco",
+   "Cuponatic",
+   "precio",
+   74.9,
+   120.0,
+   "",
+   "",
+   "¡Disfruta! Montaña 7 colores con Almuerzo Buffet",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "dest": "Cusco",
+    "url": "https://www.cuponatic.com.pe/descuento/disfruta-montana-7-colores-con-almuerzo-buffet?m=viajes-y-turismo&id_descuento=117897"
+   }
+  ],
+  [
+   "Cusco",
+   "Cuponatic",
+   "precio",
+   79.9,
+   0,
+   "",
+   "",
+   "Montaña 7 Colores Full Day + Desayuno+ Almuerzo Buffet y Más",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Tours de un día",
+    "dest": "Cusco",
+    "url": "https://www.cuponatic.com.pe/descuento/montana-7-colores-full-day-desayuno-almuerzo-buffet-y-mas?m=viajes-y-turismo&id_descuento=111833"
+   }
+  ],
+  [
+   "Cusco",
+   "Cuponatic",
+   "precio",
+   79.9,
+   0,
+   "",
+   "",
+   "Tour Laguna Humantay Full Day + Transporte + Guía y Más",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Tours de un día",
+    "dest": "Cusco",
+    "url": "https://www.cuponatic.com.pe/descuento/tour-laguna-humantay-full-day-transporte-guia-y-mas?m=viajes-y-turismo&id_descuento=111831"
+   }
+  ],
+  [
+   "Cusco",
+   "Cuponatic",
+   "precio",
+   79.9,
+   130.0,
+   "",
+   "",
+   "Valle Salgrado VIP 5 Lugares + Almuerzo Buffet",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "dest": "Cusco",
+    "url": "https://www.cuponatic.com.pe/descuento/valle-salgrado-vip-5-lugares-almuerzo-buffet?m=viajes-y-turismo&id_descuento=111835"
+   }
+  ],
+  [
+   "Cusco",
+   "Cuponatic",
+   "precio",
+   79.9,
+   160.0,
+   "",
+   "",
+   "Tour Valle Sagrado - Almuerzo Buffet + Transporte",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "dest": "Cusco",
+    "url": "https://www.cuponatic.com.pe/descuento/tour-valle-sagrado-almuerzo-buffet-transporte?m=viajes-y-turismo&id_descuento=117898"
+   }
+  ],
+  [
+   "Cusco",
+   "Cuponatic",
+   "precio",
+   89.0,
+   129.0,
+   "",
+   "",
+   "Cusco - Valle Sagrado 5 Lugares + Almuerzo Buffet",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "dest": "Cusco",
+    "url": "https://www.cuponatic.com.pe/descuento/cusco-valle-sagrado-5-lugares-almuerzo-buffet?m=viajes-y-turismo&id_descuento=120000"
+   }
+  ],
+  [
+   "Cusco",
+   "Cuponatic",
+   "precio",
+   89.9,
+   150.0,
+   "",
+   "",
+   "Valle Sagrado VIP + Almuerzo + Transporte + Guia - Urubamba",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "dest": "Cusco",
+    "url": "https://www.cuponatic.com.pe/descuento/valle-sagrado-vip-almuerzo-transporte-guia-urubamba?m=viajes-y-turismo&id_descuento=109814"
+   }
+  ],
+  [
+   "Cusco",
+   "Cuponatic",
+   "precio",
+   89.9,
+   170.0,
+   "",
+   "",
+   "Tour a Montaña de 7 colores + Transporte + Desayuno y MÁS",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "dest": "Cusco",
+    "url": "https://www.cuponatic.com.pe/descuento/tour-a-montana-de-7-colores-transporte-desayuno-y-mas?m=viajes-y-turismo&id_descuento=117796"
+   }
+  ],
+  [
+   "Cusco",
+   "Cuponatic",
+   "precio",
+   95.0,
+   124.0,
+   "",
+   "",
+   "Cusco – Montaña de Colores + Desayuno + Almuerzo",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "dest": "Cusco",
+    "url": "https://www.cuponatic.com.pe/descuento/cusco-montana-de-colores-desayuno-almuerzo?m=viajes-y-turismo&id_descuento=113658"
+   }
+  ],
+  [
+   "Cusco",
+   "Cuponatic",
+   "precio",
+   95.9,
+   160.0,
+   "",
+   "",
+   "Montaña 7 Colores + Desayuno + Almuerzo + Transporte + Guía.",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "dest": "Cusco",
+    "url": "https://www.cuponatic.com.pe/descuento/montana-7-colores-desayuno-almuerzo-transporte-guia?m=viajes-y-turismo&id_descuento=109300"
+   }
+  ],
+  [
+   "D Mare Sushi",
+   "Cuponatic",
+   "precio",
+   19.9,
+   29.9,
+   "",
+   "",
+   "10 Cortes de Makis + 1 Porción de Alitas + 1 Gaseosa",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "url": "https://www.cuponatic.com.pe/descuento/10-cortes-de-makis-1-porcion-de-alitas-1-gaseosa?m=gastronomia&id_descuento=114421",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "D Mare Sushi",
+   "Cuponatic",
+   "precio",
+   27.0,
+   35.0,
+   "",
+   "",
+   "30 Cortes de Makis + Gaseosa de 500 ml en D Mare Sushi",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "url": "https://www.cuponatic.com.pe/descuento/30-cortes-de-makis-gaseosa-de-500-ml-en-d-mare-sushi?m=gastronomia&id_descuento=114475",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "D Mare Sushi",
+   "Cuponatic",
+   "precio",
+   27.0,
+   37.0,
+   "",
+   "",
+   "40 Cortes de Makis + 4 Fish Fingers en D Mare Sushi",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "url": "https://www.cuponatic.com.pe/descuento/40-cortes-de-makis-4-fish-fingers-en-d-mare-sushi?m=gastronomia&id_descuento=114477",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "D Mare Sushi",
+   "Cuponatic",
+   "precio",
+   55.0,
+   70.0,
+   "",
+   "",
+   "60 Cortes de Makis + 2 Gaseosas en D Mare Sushi",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "url": "https://www.cuponatic.com.pe/descuento/60-cortes-de-makis-2-gaseosas-en-d-mare-sushi?m=gastronomia&id_descuento=120489",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "D' Uchis Sweets & Cakes",
+   "Cuponatic",
+   "precio",
+   79.9,
+   150.0,
+   "",
+   "",
+   "Bocaditos Dulces y Salados para Todo Tipo de Eventos",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "url": "https://www.cuponatic.com.pe/descuento/bocaditos-dulces-y-salados-para-todo-tipo-de-eventos?m=gastronomia&id_descuento=120341",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "D' Uchis Sweets & Cakes",
+   "Cuponatic",
+   "precio",
+   89.9,
+   120.0,
+   "",
+   "",
+   "Torta en Masa Elástica + Bocaditos y Más",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Café y dulces",
+    "url": "https://www.cuponatic.com.pe/descuento/torta-en-masa-elastica-bocaditos-y-mas?m=gastronomia&id_descuento=120486",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "DIVINO MAR - Restaurante Buffet",
+   "Cuponatic",
+   "precio",
+   59.0,
+   64.0,
+   "",
+   "",
+   "Buffet Marino, Oriental y Criollo en La Punta",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Buffet",
+    "url": "https://www.cuponatic.com.pe/descuento/buffet-marino-oriental-y-criollo-en-la-punta?m=gastronomia&id_descuento=120293",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Delivery Morning",
+   "Cuponatic",
+   "precio",
+   79.0,
+   85.0,
+   "",
+   "",
+   "Desayuno Deluxe: Taza Personalizada + Danlac + Jugo y Más",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "url": "https://www.cuponatic.com.pe/descuento/desayuno-deluxe-taza-personalizada-danlac-jugo-y-mas?m=gastronomia&id_descuento=119917",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Divino Mar Chorillos",
+   "Cuponatic",
+   "precio",
+   59.0,
+   0,
+   "",
+   "",
+   "Buffet Marino, Oriental y Criollo de Lunes a Domingo",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Buffet",
+    "url": "https://www.cuponatic.com.pe/descuento/buffet-marino-oriental-y-criollo-de-lunes-a-domingo?m=gastronomia&id_descuento=120249",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "D´Gios Pastelería",
+   "Cuponatic",
+   "precio",
+   45.0,
+   60.0,
+   "",
+   "",
+   "Sorprende con un Desayuno Personalizado para Toda Ocasión",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Café y dulces",
+    "url": "https://www.cuponatic.com.pe/descuento/sorprende-con-un-desayuno-personalizado-para-toda-ocasion?m=gastronomia&id_descuento=119562",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "D´Gios Pastelería",
+   "Cuponatic",
+   "precio",
+   59.9,
+   70.0,
+   "",
+   "",
+   "Desayuno Personalizado en Cajita Trupán + Globo",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Café y dulces",
+    "url": "https://www.cuponatic.com.pe/descuento/desayuno-personalizado-en-cajita-trupan-globo?m=gastronomia&id_descuento=117873",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Ecogranjita",
+   "Cuponatic",
+   "precio",
+   19.9,
+   30.0,
+   "",
+   "",
+   "ECOGRANJITA: Granjita Interactiva en Jockey Club",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Parques y juegos",
+    "url": "https://www.cuponatic.com.pe/descuento/ecogranjita-granjita-interactiva-en-jockey-club?m=entretenimiento&id_descuento=119689",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "El Asado Argentino",
+   "Cuponatic",
+   "precio",
+   109.9,
+   0,
+   "",
+   "",
+   "Buffets para 02 Carnes a la Parrilla+Buffet Criollo y Más",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Buffet",
+    "url": "https://www.cuponatic.com.pe/descuento/buffets-para-02-carnes-a-la-parrilla-buffet-criollo-y-mas?m=gastronomia&id_descuento=120425",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "El Asado Argentino",
+   "Cuponatic",
+   "precio",
+   29.9,
+   0,
+   "",
+   "",
+   "01 Buffet Ilimitado Criollo para 01 Persona",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Buffet",
+    "url": "https://www.cuponatic.com.pe/descuento/01-buffet-ilimitado-criollo-para-01-persona?m=gastronomia&id_descuento=118527",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "El Divan Restaurant",
+   "Cuponatic",
+   "precio",
+   32.9,
+   80.0,
+   "",
+   "",
+   "2 Lasagna ó 2 Spaguetti Huancaina + 2 Pan al Ajo + Bebidas",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "url": "https://www.cuponatic.com.pe/descuento/2-lasagna-o-2-spaguetti-huancaina-2-pan-al-ajo-bebidas?m=gastronomia&id_descuento=119302",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "El Gusto a la Leña",
+   "Cuponatic",
+   "precio",
+   54.9,
+   70.0,
+   "",
+   "",
+   "Pollo a la Leña + Papas + Ensalada + Cremas + 1 Gaseosa 1.5",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Pollo a la brasa",
+    "url": "https://www.cuponatic.com.pe/descuento/pollo-a-la-lena-papas-ensalada-cremas-1-gaseosa-1-5?m=gastronomia&id_descuento=111887",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "El Mexicano",
+   "Cuponatic",
+   "precio",
+   44.9,
+   59.9,
+   "",
+   "",
+   "¡BARRA LIBRE MEX! + Bebidas Ilimitadas Válido en 4 Locales",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Buffet",
+    "url": "https://www.cuponatic.com.pe/descuento/barra-libre-mex-bebidas-ilimitadas-valido-en-4-locales?m=gastronomia&id_descuento=118344",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "El Refugio de Vichayito",
+   "Cuponatic",
+   "precio",
+   199.0,
+   500.0,
+   "",
+   "",
+   "3D/2N para 2 Vichayito-Habitación Vista a Piscina + Desayuno",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Hospedaje",
+    "dest": "Piura",
+    "url": "https://www.cuponatic.com.pe/descuento/3d-2n-para-2-vichayito-habitacion-vista-a-piscina-desayuno?m=viajes-y-turismo&id_descuento=117913"
+   }
+  ],
+  [
+   "El Refugio de Vichayito",
+   "Cuponatic",
+   "precio",
+   749.9,
+   950.0,
+   "",
+   "",
+   "3D/2N para 2 Vichayito Hab Vista al Mar+Vista Ballenas y Más",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Hospedaje",
+    "dest": "Piura",
+    "url": "https://www.cuponatic.com.pe/descuento/3d-2n-para-2-vichayito-hab-vista-al-mar-vista-ballenas-y-mas?m=viajes-y-turismo&id_descuento=117912"
    }
   ],
   [
@@ -191,103 +1626,3290 @@
    "Cuponatic",
    {
     "conf": "of",
+    "url": "https://www.cuponatic.com.pe/descuento/parrilla-para-2-baby-beef-pollo-chuletas-y-mas-vino?m=gastronomia&id_descuento=118922",
     "ciudad": "Lima"
    }
   ],
   [
-   "Coney Park",
+   "El Salto del Fraile",
    "Cuponatic",
    "precio",
-   39.9,
-   60.0,
+   128.9,
+   210.0,
    "",
    "",
-   "3360 Vendidos",
+   "¡Salto del Fraile! Parrilla Marina para 2 + 2 Copas de Vino.",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
     "conf": "of",
+    "url": "https://www.cuponatic.com.pe/descuento/salto-del-fraile-parrilla-marina-para-2-2-copas-de-vino?m=gastronomia&id_descuento=118918",
     "ciudad": "Lima"
    }
   ],
   [
-   "Vive la Adrenalina -Sesión de 6 Minutos Circuito -Euro Karts",
+   "Encrypted",
+   "Cuponatic",
+   "precio",
+   99.0,
+   120.0,
+   "",
+   "",
+   "Escape Room - El Paciente 136: con Actores en Vivo y Más",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Parques y juegos",
+    "url": "https://www.cuponatic.com.pe/descuento/escape-room-el-paciente-136-con-actores-en-vivo-y-mas?m=entretenimiento&id_descuento=120321",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Encrypted",
+   "Cuponatic",
+   "precio",
+   99.0,
+   120.0,
+   "",
+   "",
+   "Escape Room - El Último Conjuro: 60 Minutos + Fotos y Más",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Parques y juegos",
+    "url": "https://www.cuponatic.com.pe/descuento/escape-room-el-ultimo-conjuro-60-minutos-fotos-y-mas?m=entretenimiento&id_descuento=120318",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Epiqus Hotel",
+   "Cuponatic",
+   "precio",
+   179.9,
+   300.0,
+   "",
+   "2026-12-25",
+   "1 Noche + Desayuno + Vino en Hotel Epiqus",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Hospedaje",
+    "dest": "Lima",
+    "url": "https://www.cuponatic.com.pe/descuento/1-noche-desayuno-vino-en-hotel-epiqus?m=viajes-y-turismo&id_descuento=120636"
+   }
+  ],
+  [
+   "Epiqus Hotel",
+   "Cuponatic",
+   "precio",
+   204.9,
+   300.0,
+   "",
+   "",
+   "01 Noche de Alojamiento + Desayuno + Vino y Más",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Hospedaje",
+    "dest": "Lima",
+    "url": "https://www.cuponatic.com.pe/descuento/01-noche-de-alojamiento-desayuno-vino-y-mas?m=viajes-y-turismo&id_descuento=115023"
+   }
+  ],
+  [
+   "Euro Karts",
    "Cuponatic",
    "precio",
    24.9,
    35.0,
    "",
    "",
-   "6854 Vendidos",
+   "Vive la Adrenalina -Sesión de 6 Minutos Circuito -Euro Karts",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
     "conf": "of",
+    "cat": "Parques y juegos",
+    "url": "https://www.cuponatic.com.pe/descuento/vive-la-adrenalina-sesion-de-6-minutos-circuito-euro-karts?m=entretenimiento&id_descuento=113585",
     "ciudad": "Lima"
    }
   ],
   [
-   "¿Todo Listo Para el Sí? ¡Anillo de Compromiso!",
+   "Extranjero",
+   "Cuponatic",
+   "precio",
+   669.0,
+   0,
+   "",
+   "2027-12-20",
+   "5D/4N en Grand Sirenis Cartagena - TODO INCLUIDO PARA 4",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Hospedaje",
+    "dest": "Extranjero",
+    "url": "https://www.cuponatic.com.pe/descuento/5d-4n-en-grand-sirenis-cartagena-todo-incluido-para-4?m=viajes-y-turismo&id_descuento=119914"
+   }
+  ],
+  [
+   "Extranjero",
+   "Cuponatic",
+   "precio",
+   669.0,
+   0,
+   "",
+   "2027-12-20",
+   "5D/4N en Grand Sirenis San Andres - TODO INCLUIDO PARA 4",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Hospedaje",
+    "dest": "Extranjero",
+    "url": "https://www.cuponatic.com.pe/descuento/5d-4n-en-grand-sirenis-san-andres-todo-incluido-para-4?m=viajes-y-turismo&id_descuento=119919"
+   }
+  ],
+  [
+   "Extranjero",
+   "Cuponatic",
+   "precio",
+   745.0,
+   0,
+   "",
+   "2027-12-20",
+   "Punta Cana 6D/5N en Grand Sirenis - TODO INCLUIDO PARA 4",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Hospedaje",
+    "dest": "Extranjero",
+    "url": "https://www.cuponatic.com.pe/descuento/punta-cana-6d-5n-en-grand-sirenis-todo-incluido-para-4?m=viajes-y-turismo&id_descuento=119908"
+   }
+  ],
+  [
+   "Extranjero",
+   "Cuponatic",
+   "precio",
+   745.0,
+   0,
+   "",
+   "2027-12-20",
+   "Rivera Maya 6D/5N en Grand Sirenis - TODO INCLUIDO PARA 4",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Hospedaje",
+    "dest": "Extranjero",
+    "url": "https://www.cuponatic.com.pe/descuento/rivera-maya-6d-5n-en-grand-sirenis-todo-incluido-para-4?m=viajes-y-turismo&id_descuento=119907"
+   }
+  ],
+  [
+   "Fly Universal",
+   "Cuponatic",
+   "precio",
+   189.0,
+   0,
+   "",
+   "",
+   "¡Vuela sobre la Costa Verde en Paratrike + Video Full HD!",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Parques y juegos",
+    "url": "https://www.cuponatic.com.pe/descuento/vuela-sobre-la-costa-verde-en-paratrike-video-full-hd?m=entretenimiento&id_descuento=120490",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Futbol Fest X",
+   "Cuponatic",
+   "precio",
+   27.9,
+   35.0,
+   "",
+   "",
+   "¡120 Minutos para Jugar y Divertirte en Fútbol Fest X!",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Parques y juegos",
+    "url": "https://www.cuponatic.com.pe/descuento/120-minutos-para-jugar-y-divertirte-en-futbol-fest-x?m=entretenimiento&id_descuento=120606",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Golden Mar Hotel",
+   "Cuponatic",
+   "precio",
+   149.9,
+   220.0,
+   "",
+   "",
+   "Habitación Matrimonial Deluxe Vista al Mar y Jacuzzi",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Hospedaje",
+    "dest": "Lima",
+    "url": "https://www.cuponatic.com.pe/descuento/habitacion-matrimonial-deluxe-vista-al-mar-y-jacuzzi?m=viajes-y-turismo&id_descuento=116570"
+   }
+  ],
+  [
+   "Gracia Restaurante & Copas / Antara Hotel",
+   "Cuponatic",
+   "precio",
+   126.0,
+   168.0,
+   "",
+   "",
+   "Menú Criollo Para 2: Entrada + Fondo + Postre",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Criolla",
+    "url": "https://www.cuponatic.com.pe/descuento/menu-criollo-para-2-entrada-fondo-postre?m=gastronomia&id_descuento=117905",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Gracia Restaurante & Copas / Antara Hotel",
+   "Cuponatic",
+   "precio",
+   25.0,
+   49.9,
+   "",
+   "2027-10-08",
+   "Desayuno Buffet en Gracia Restaurante ¡Variedad y Sabor!",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Buffet",
+    "url": "https://www.cuponatic.com.pe/descuento/desayuno-buffet-en-gracia-restaurante-variedad-y-sabor?m=gastronomia&id_descuento=115501",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Gracia Restaurante & Copas / Antara Hotel",
+   "Cuponatic",
+   "precio",
+   69.9,
+   92.0,
+   "",
+   "",
+   "Happy Hour con Pisco y Piqueos para 2 Personas",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Restobar",
+    "url": "https://www.cuponatic.com.pe/descuento/happy-hour-con-pisco-y-piqueos-para-2-personas?m=gastronomia&id_descuento=119034",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Granja Interactiva Fundo San Vicente",
+   "Cuponatic",
+   "precio",
+   64.9,
+   79.0,
+   "",
+   "",
+   "PISCINA + Full Day en Granja Interactiva Fundo San Vicente",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Parques y juegos",
+    "url": "https://www.cuponatic.com.pe/descuento/piscina-full-day-en-granja-interactiva-fundo-san-vicente?m=entretenimiento&id_descuento=120649",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Grido Helados Punta Hermosa",
+   "Cuponatic",
+   "precio",
+   16.0,
+   35.8,
+   "",
+   "",
+   "Grido Punta Hermosa: 2 Barquillos a Elección",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Helados",
+    "url": "https://www.cuponatic.com.pe/descuento/grido-punta-hermosa-2-barquillos-a-eleccion?m=gastronomia&id_descuento=119835",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Grido Helados Punta Hermosa",
+   "Cuponatic",
+   "precio",
+   23.5,
+   35.8,
+   "",
+   "",
+   "Grido Punta Hermosa: 2 Potes de 1/2 Kg a Elección",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Helados",
+    "url": "https://www.cuponatic.com.pe/descuento/grido-punta-hermosa-2-potes-de-1-2-kg-a-eleccion?m=gastronomia&id_descuento=119817",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Grido Helados San Borja",
+   "Cuponatic",
+   "precio",
+   25.0,
+   35.8,
+   "",
+   "2027-10-19",
+   "02 Potes de Helado GRIDO de ½ kg c/u",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Helados",
+    "url": "https://www.cuponatic.com.pe/descuento/02-potes-de-helado-grido-de-kg-c-u?m=gastronomia&id_descuento=119247",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Grido Helados San Borja",
+   "Cuponatic",
+   "precio",
+   30.9,
+   36.9,
+   "",
+   "",
+   "02 Potes de Helado GRIDO de 1 Litro c/u",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Helados",
+    "url": "https://www.cuponatic.com.pe/descuento/02-potes-de-helado-grido-de-1-litro-c-u?m=gastronomia&id_descuento=115689",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Grupo Cusiwasi",
+   "Cuponatic",
+   "precio",
+   79.9,
+   100.0,
+   "",
+   "",
+   "Estimulación Temprana al Aire Libre, Ven y Juega con Tu Bebé",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Parques y juegos",
+    "url": "https://www.cuponatic.com.pe/descuento/estimulacion-temprana-al-aire-libre-ven-y-juega-con-tu-bebe?m=entretenimiento&id_descuento=110804",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Hana Amazon - Nikkei",
+   "Cuponatic",
+   "precio",
+   67.9,
+   95.0,
+   "",
+   "",
+   "36 Makis Tradic y Especial + 2 Mega Cocteles",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Sushi",
+    "url": "https://www.cuponatic.com.pe/descuento/36-makis-tradic-y-especial-2-mega-cocteles?m=gastronomia&id_descuento=116369",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Hotel Candamo",
+   "Cuponatic",
+   "precio",
+   180.0,
+   300.0,
+   "",
+   "2026-12-31",
+   "Noche Romántica + Desayuno en Candamo Boutique Hotel 3*",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Hospedaje",
+    "dest": "Lima",
+    "url": "https://www.cuponatic.com.pe/descuento/noche-romantica-desayuno-en-candamo-boutique-hotel-3?m=entretenimiento&id_descuento=97505"
+   }
+  ],
+  [
+   "Hotel La Estancia de Chincha",
+   "Cuponatic",
+   "precio",
+   259.0,
+   370.0,
+   "",
+   "",
+   "Chincha para DOS en La Estancia del Sur ¡Momento Relax!",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "dest": "Ica",
+    "url": "https://www.cuponatic.com.pe/descuento/chincha-para-dos-en-la-estancia-del-sur-momento-relax?m=viajes-y-turismo&id_descuento=99272"
+   }
+  ],
+  [
+   "Hotel Miramar",
+   "Cuponatic",
+   "precio",
+   34.9,
+   0,
+   "",
+   "",
+   "Desayuno Buffet by Hotel Miramar",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Buffet",
+    "url": "https://www.cuponatic.com.pe/descuento/desayuno-buffet-by-hotel-miramar?m=gastronomia&id_descuento=118977",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Hotel Miramar",
+   "Cuponatic",
+   "precio",
+   60.9,
+   0,
+   "",
+   "",
+   "Sunset Tea Time by Hotel Miramar",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "url": "https://www.cuponatic.com.pe/descuento/sunset-tea-time-by-hotel-miramar?m=gastronomia&id_descuento=118976",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Hotel Park SUITES",
+   "Cuponatic",
+   "precio",
+   199.9,
+   450.0,
+   "",
+   "2026-12-25",
+   "Escápate en Pareja: Suite Temática + Drinks + Desayuno",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Hospedaje",
+    "dest": "Lima",
+    "url": "https://www.cuponatic.com.pe/descuento/escapate-en-pareja-suite-tematica-drinks-desayuno?m=viajes-y-turismo&id_descuento=120638"
+   }
+  ],
+  [
+   "Hotel Park SUITES",
+   "Cuponatic",
+   "precio",
+   219.9,
+   450.0,
+   "",
+   "",
+   "Suite Estándar + 2 Welcome Drink + 2 Desayunos",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Hospedaje",
+    "dest": "Lima",
+    "url": "https://www.cuponatic.com.pe/descuento/suite-estandar-2-welcome-drink-2-desayunos?m=viajes-y-turismo&id_descuento=112999"
+   }
+  ],
+  [
+   "Hotel Qallwa Pucallpa",
+   "Cuponatic",
+   "precio",
+   150.0,
+   200.0,
+   "",
+   "",
+   "1 O 2 Noches para 2 en Hotel Qallwa Pucallpa+ Piscina",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Hospedaje",
+    "dest": "Ucayali",
+    "url": "https://www.cuponatic.com.pe/descuento/1-o-2-noches-para-2-en-hotel-qallwa-pucallpa-piscina?m=viajes-y-turismo&id_descuento=98762"
+   }
+  ],
+  [
+   "Hotel Royal Kerkus",
+   "Cuponatic",
+   "precio",
+   79.9,
+   0,
+   "",
+   "",
+   "Tarapoto Hotel Kerkus - 2 Días /1 Noche",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Hospedaje",
+    "dest": "San Martín",
+    "url": "https://www.cuponatic.com.pe/descuento/tarapoto-hotel-kerkus-2-dias-1-noche?m=viajes-y-turismo&id_descuento=118274"
+   }
+  ],
+  [
+   "Huancaraylla Tours Perú",
+   "Cuponatic",
+   "precio",
+   34.9,
+   50.0,
+   "",
+   "2027-12-10",
+   "City Tour Colonial",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "dest": "Ayacucho",
+    "url": "https://www.cuponatic.com.pe/descuento/city-tour-colonial?m=viajes-y-turismo&id_descuento=117885"
+   }
+  ],
+  [
+   "Huancaraylla Tours Perú",
+   "Cuponatic",
+   "precio",
+   355.0,
+   600.0,
+   "",
+   "",
+   "3D/2N: La Joya Oculta de Ayacucho, Vilcashuaman y Más",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "dest": "Ayacucho",
+    "url": "https://www.cuponatic.com.pe/descuento/3d-2n-la-joya-oculta-de-ayacucho-vilcashuaman-y-mas?m=viajes-y-turismo&id_descuento=118516"
+   }
+  ],
+  [
+   "Huancaraylla Tours Perú",
+   "Cuponatic",
+   "precio",
+   365.0,
+   600.0,
+   "",
+   "2027-12-10",
+   "3D/2N: La Joya Oculta de Ayacucho, Vilcashuaman y Más",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "dest": "Ayacucho",
+    "url": "https://www.cuponatic.com.pe/descuento/3d-2n-la-joya-oculta-de-ayacucho-vilcashuaman-y-mas?m=viajes-y-turismo&id_descuento=97696"
+   }
+  ],
+  [
+   "Huancaraylla Tours Perú",
+   "Cuponatic",
+   "precio",
+   39.9,
+   50.0,
+   "",
+   "2027-12-10",
+   "City Tour Colonial",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "dest": "Ayacucho",
+    "url": "https://www.cuponatic.com.pe/descuento/city-tour-colonial?m=viajes-y-turismo&id_descuento=115920"
+   }
+  ],
+  [
+   "Huancaraylla Tours Perú",
+   "Cuponatic",
+   "precio",
+   44.9,
+   65.0,
+   "",
+   "2027-12-10",
+   "Tour Wari y Pampa de Ayacucho",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "dest": "Ayacucho",
+    "url": "https://www.cuponatic.com.pe/descuento/tour-wari-y-pampa-de-ayacucho?m=viajes-y-turismo&id_descuento=117881"
+   }
+  ],
+  [
+   "Huancaraylla Tours Perú",
+   "Cuponatic",
+   "precio",
+   49.9,
+   65.0,
+   "",
+   "2027-12-10",
+   "Tour Wari y Pampa de Ayacucho",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "dest": "Ayacucho",
+    "url": "https://www.cuponatic.com.pe/descuento/tour-wari-y-pampa-de-ayacucho?m=viajes-y-turismo&id_descuento=115915"
+   }
+  ],
+  [
+   "Huancaraylla Tours Perú",
+   "Cuponatic",
+   "precio",
+   59.9,
+   90.0,
+   "",
+   "2027-12-10",
+   "Full Day Vilcashuaman Intihuatana",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Tours de un día",
+    "dest": "Ayacucho",
+    "url": "https://www.cuponatic.com.pe/descuento/full-day-vilcashuaman-intihuatana?m=viajes-y-turismo&id_descuento=117882"
+   }
+  ],
+  [
+   "Huancaraylla Tours Perú",
+   "Cuponatic",
+   "precio",
+   59.9,
+   90.0,
+   "",
+   "2027-12-10",
+   "Tour Cascada de Ruqruqa",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "dest": "Ayacucho",
+    "url": "https://www.cuponatic.com.pe/descuento/tour-cascada-de-ruqruqa?m=viajes-y-turismo&id_descuento=117884"
+   }
+  ],
+  [
+   "Huancaraylla Tours Perú",
+   "Cuponatic",
+   "precio",
+   69.9,
+   90.0,
+   "",
+   "",
+   "Tour - Cañones de Qorihuillca",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "dest": "Ayacucho",
+    "url": "https://www.cuponatic.com.pe/descuento/tour-canones-de-qorihuillca?m=viajes-y-turismo&id_descuento=118518"
+   }
+  ],
+  [
+   "Huancaraylla Tours Perú",
+   "Cuponatic",
+   "precio",
+   69.9,
+   90.0,
+   "",
+   "2027-12-10",
+   "Full Day Vilcashuaman Intihuatana",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Tours de un día",
+    "dest": "Ayacucho",
+    "url": "https://www.cuponatic.com.pe/descuento/full-day-vilcashuaman-intihuatana?m=viajes-y-turismo&id_descuento=115916"
+   }
+  ],
+  [
+   "Huancaraylla Tours Perú",
+   "Cuponatic",
+   "precio",
+   69.9,
+   90.0,
+   "",
+   "2027-12-10",
+   "Tour Cascada de Ruqruqa",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "dest": "Ayacucho",
+    "url": "https://www.cuponatic.com.pe/descuento/tour-cascada-de-ruqruqa?m=viajes-y-turismo&id_descuento=115919"
+   }
+  ],
+  [
+   "Huancaraylla Tours Perú",
+   "Cuponatic",
+   "precio",
+   79.9,
+   90.0,
+   "",
+   "2027-12-10",
+   "Tour - Cañones de Qorihuillca",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "dest": "Ayacucho",
+    "url": "https://www.cuponatic.com.pe/descuento/tour-canones-de-qorihuillca?m=viajes-y-turismo&id_descuento=115918"
+   }
+  ],
+  [
+   "Huancaraylla Tours Perú",
+   "Cuponatic",
+   "precio",
+   85.0,
+   120.0,
+   "",
+   "",
+   "¡Impresionante! Full Day Aguas Turquesas +Cascadas de Millpu",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Tours de un día",
+    "dest": "Ayacucho",
+    "url": "https://www.cuponatic.com.pe/descuento/impresionante-full-day-aguas-turquesas-cascadas-de-millpu?m=viajes-y-turismo&id_descuento=118514"
+   }
+  ],
+  [
+   "Ica",
+   "Cuponatic",
+   "precio",
+   100.0,
+   205.0,
+   "",
+   "",
+   "¡Aventura al Cañón de los Perdidos para 1 o 2 Personas!",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "dest": "Ica",
+    "url": "https://www.cuponatic.com.pe/descuento/aventura-al-canon-de-los-perdidos-para-1-o-2-personas?m=viajes-y-turismo&id_descuento=120650"
+   }
+  ],
+  [
+   "Ica",
+   "Cuponatic",
+   "precio",
+   129.0,
+   150.0,
+   "",
+   "",
+   "Full Day Paracas, Ica y Huacachina",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Tours de un día",
+    "dest": "Ica",
+    "url": "https://www.cuponatic.com.pe/descuento/full-day-paracas-ica-y-huacachina?m=viajes-y-turismo&id_descuento=119938"
+   }
+  ],
+  [
+   "Ica",
+   "Cuponatic",
+   "precio",
+   154.0,
+   0,
+   "",
+   "",
+   "Full Day Ica Paracas TOUR COMPLETO - Enlace mundial",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Tours de un día",
+    "dest": "Ica",
+    "url": "https://www.cuponatic.com.pe/descuento/full-day-ica-paracas-tour-completo-enlace-mundial?m=viajes-y-turismo&id_descuento=120043"
+   }
+  ],
+  [
+   "Ica",
+   "Cuponatic",
+   "precio",
+   219.9,
+   400.0,
+   "",
+   "",
+   "Tour 2D/1N: Paracas, Huacachina, Viñedos + Hotel con Piscina",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "dest": "Ica",
+    "url": "https://www.cuponatic.com.pe/descuento/tour-2d-1n-paracas-huacachina-vinedos-hotel-con-piscina?m=viajes-y-turismo&id_descuento=118682"
+   }
+  ],
+  [
+   "Ica",
+   "Cuponatic",
+   "precio",
+   289.0,
+   450.0,
+   "",
+   "2027-09-05",
+   "Escapada Perfecta a Ica: Oasis en Pareja (2 Días / 1 Noche)",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Hospedaje",
+    "dest": "Ica",
+    "url": "https://www.cuponatic.com.pe/descuento/escapada-perfecta-a-ica-oasis-en-pareja-2-dias-1-noche?m=viajes-y-turismo&id_descuento=119567"
+   }
+  ],
+  [
+   "Ica",
+   "Cuponatic",
+   "precio",
+   39.9,
+   99.0,
+   "",
+   "",
+   "Tour de Aventura con Tubulares y Sandboard en la Huacachina",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "dest": "Ica",
+    "url": "https://www.cuponatic.com.pe/descuento/tour-de-aventura-con-tubulares-y-sandboard-en-la-huacachina?m=viajes-y-turismo&id_descuento=108405"
+   }
+  ],
+  [
+   "Ica",
+   "Cuponatic",
+   "precio",
+   44.9,
+   99.9,
+   "",
+   "",
+   "Full Day Paracas Ica + Huacachina + Visita a Dunas y Más",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Tours de un día",
+    "dest": "Ica",
+    "url": "https://www.cuponatic.com.pe/descuento/full-day-paracas-ica-huacachina-visita-a-dunas-y-mas?m=viajes-y-turismo&id_descuento=112065"
+   }
+  ],
+  [
+   "Ica",
+   "Cuponatic",
+   "precio",
+   450.0,
+   550.0,
+   "",
+   "",
+   "¡Descubre las Líneas de Nazca desde el Aire en Avioneta!",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "dest": "Ica",
+    "url": "https://www.cuponatic.com.pe/descuento/descubre-las-lineas-de-nazca-desde-el-aire-en-avioneta?m=viajes-y-turismo&id_descuento=120652"
+   }
+  ],
+  [
+   "Ica",
+   "Cuponatic",
+   "precio",
+   49.9,
+   99.0,
+   "",
+   "2027-05-31",
+   "Full Day Para 2: Paracas, Ica y Chincha con Tour y Traslados",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Tours de un día",
+    "dest": "Ica",
+    "url": "https://www.cuponatic.com.pe/descuento/full-day-para-2-paracas-ica-y-chincha-con-tour-y-traslados?m=viajes-y-turismo&id_descuento=113030"
+   }
+  ],
+  [
+   "Ica",
+   "Cuponatic",
+   "precio",
+   55.0,
+   80.0,
+   "",
+   "",
+   "¡Ruta del Pisco en Ica! Tour con Degustación- 1 o 2 Personas",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "dest": "Ica",
+    "url": "https://www.cuponatic.com.pe/descuento/ruta-del-pisco-en-ica-tour-con-degustacion-1-o-2-personas?m=viajes-y-turismo&id_descuento=120667"
+   }
+  ],
+  [
+   "Ica",
+   "Cuponatic",
+   "precio",
+   59.9,
+   99.0,
+   "",
+   "",
+   "2x1 Full Day Paracas - Ica - Chincha",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Tours de un día",
+    "dest": "Ica",
+    "url": "https://www.cuponatic.com.pe/descuento/2x1-full-day-paracas-ica-chincha?m=viajes-y-turismo&id_descuento=116572"
+   }
+  ],
+  [
+   "Ica",
+   "Cuponatic",
+   "precio",
+   64.9,
+   139.9,
+   "",
+   "",
+   "Paseo sobre el Mar a las Islas Ballestas",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "dest": "Ica",
+    "url": "https://www.cuponatic.com.pe/descuento/paseo-sobre-el-mar-a-las-islas-ballestas?m=viajes-y-turismo&id_descuento=119043"
+   }
+  ],
+  [
+   "Ica",
+   "Cuponatic",
+   "precio",
+   65.0,
+   99.0,
+   "",
+   "",
+   "2x1 Tour de Aventura con Tubulares y Sandboard Huacachina",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "dest": "Ica",
+    "url": "https://www.cuponatic.com.pe/descuento/2x1-tour-de-aventura-con-tubulares-y-sandboard-huacachina?m=viajes-y-turismo&id_descuento=119044"
+   }
+  ],
+  [
+   "Ica",
+   "Cuponatic",
+   "precio",
+   94.9,
+   160.0,
+   "",
+   "",
+   "Full Day Paracas + Islas Ballestas + Visita Reserva y Más",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Tours de un día",
+    "dest": "Ica",
+    "url": "https://www.cuponatic.com.pe/descuento/full-day-paracas-islas-ballestas-visita-reserva-y-mas?m=viajes-y-turismo&id_descuento=117118"
+   }
+  ],
+  [
+   "Isushi",
+   "Cuponatic",
+   "precio",
+   54.9,
+   66.0,
+   "",
+   "",
+   "Barra de Libre de Makis + Alitas + Bebida Ilimitada",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "url": "https://www.cuponatic.com.pe/descuento/barra-de-libre-de-makis-alitas-bebida-ilimitada?m=gastronomia&id_descuento=120485",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Joyería Marca",
    "Cuponatic",
    "precio",
    139.0,
    500.0,
    "",
    "",
-   "Joyería Marca",
+   "¿Todo Listo Para el Sí? ¡Anillo de Compromiso!",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
     "conf": "of",
+    "cat": "Joyas y accesorios",
+    "url": "https://www.cuponatic.com.pe/descuento/todo-listo-para-el-si-anillo-de-compromiso?id_descuento=118873",
     "ciudad": "Lima"
    }
   ],
   [
-   "Buffet Marino, Oriental y Criollo de Lunes a Domingo",
+   "Jump Spot",
+   "Cuponatic",
+   "precio",
+   19.9,
+   35.0,
+   "",
+   "2027-04-07",
+   "TODAS LAS SEDES - Juega 30 o 60 Minutos en JUMP SPOT",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "url": "https://www.cuponatic.com.pe/descuento/todas-las-sedes-juega-30-o-60-minutos-en-jump-spot?m=entretenimiento&id_descuento=119382",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Jump Spot",
+   "Cuponatic",
+   "precio",
+   19.9,
+   50.0,
+   "",
+   "2027-08-31",
+   "30 o 60 Minutos Full Diversión en Jump Spot KIDS - 3 Sedes",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "url": "https://www.cuponatic.com.pe/descuento/30-o-60-minutos-full-diversion-en-jump-spot-kids-3-sedes?m=entretenimiento&id_descuento=119423",
+    "ciudad": "AQP,Lima"
+   }
+  ],
+  [
+   "Kairo Sushi Nikkei",
+   "Cuponatic",
+   "precio",
+   79.9,
+   0,
+   "",
+   "2027-07-31",
+   "Barcos de 60 a 240 Makis, 12 Sabores a Elección y Mucho Más.",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Sushi",
+    "url": "https://www.cuponatic.com.pe/descuento/barcos-de-60-a-240-makis-12-sabores-a-eleccion-y-mucho-mas?m=gastronomia&id_descuento=117212",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Kantha Karaoke",
+   "Cuponatic",
+   "precio",
+   130.0,
+   200.0,
+   "",
+   "2026-12-25",
+   "4 Horas de Box Privado en Miraflores",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Parques y juegos",
+    "url": "https://www.cuponatic.com.pe/descuento/4-horas-de-box-privado-en-miraflores?m=entretenimiento&id_descuento=120637",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Kanuwa Fusion",
+   "Cuponatic",
+   "precio",
+   39.9,
+   250.0,
+   "",
+   "",
+   "Experiencia Romántica Para Dos en Kanuwa - San Miguel",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "url": "https://www.cuponatic.com.pe/descuento/experiencia-romantica-para-dos-en-kanuwa-san-miguel?m=gastronomia&id_descuento=118446",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Kanuwa Fusion",
+   "Cuponatic",
+   "precio",
+   79.9,
+   85.0,
+   "",
+   "",
+   "Desde 40 cortes de Makis + alitas + bebidas en Kanuwa",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Sushi",
+    "url": "https://www.cuponatic.com.pe/descuento/desde-40-cortes-de-makis-alitas-bebidas-en-kanuwa?m=gastronomia&id_descuento=120317",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "La Bistecca",
+   "Cuponatic",
+   "precio",
+   85.9,
+   103.9,
+   "",
+   "2027-03-31",
+   "LA BISTECCA Almuerzo o Cena Buffet + Bebida - 4 Locales",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "url": "https://www.cuponatic.com.pe/descuento/la-bistecca-almuerzo-o-cena-buffet-bebida-4-locales?m=gastronomia&id_descuento=120560",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "La Choza Nautica Breña",
+   "Cuponatic",
+   "precio",
+   27.9,
+   85.0,
+   "",
+   "2027-02-09",
+   "Ronda Chozera para 02: 1 Cebiche + Arroz con mariscos y Más",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "url": "https://www.cuponatic.com.pe/descuento/ronda-chozera-para-02-1-cebiche-arroz-con-mariscos-y-mas?m=gastronomia&id_descuento=119208",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "La Choza Nautica Breña",
+   "Cuponatic",
+   "precio",
+   39.9,
+   85.0,
+   "",
+   "",
+   "Menú Choza: Entrada + Dúo de Fondo - Choza Náutica Breña",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "url": "https://www.cuponatic.com.pe/descuento/menu-choza-entrada-duo-de-fondo-choza-nautica-brena?m=gastronomia&id_descuento=119182",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "La Choza Nautica Breña",
+   "Cuponatic",
+   "precio",
+   39.9,
+   85.0,
+   "",
+   "",
+   "Ronda Mixta para 02 - Choza Náutica Breña",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "url": "https://www.cuponatic.com.pe/descuento/ronda-mixta-para-02-choza-nautica-brena?m=gastronomia&id_descuento=117954",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "La Choza Náutica Chorrillos",
+   "Cuponatic",
+   "precio",
+   35.0,
+   42.9,
+   "",
+   "2027-12-16",
+   "¡Todas las Alitas Que Puedas Comer! + Papas + Varios Sabores",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Pollo frito",
+    "url": "https://www.cuponatic.com.pe/descuento/todas-las-alitas-que-puedas-comer-papas-varios-sabores?m=gastronomia&id_descuento=119321",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "La Choza Náutica Chorrillos",
+   "Cuponatic",
+   "precio",
+   39.9,
+   0,
+   "",
+   "",
+   "ALMUERZO BUFFET: Marino y Criollo en La Choza Náutica",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Buffet",
+    "url": "https://www.cuponatic.com.pe/descuento/almuerzo-buffet-marino-y-criollo-en-la-choza-nautica?m=gastronomia&id_descuento=118348",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "La Choza Náutica de San Borja",
+   "Cuponatic",
+   "precio",
+   29.9,
+   0,
+   "",
+   "2027-10-05",
+   "Dúo o Trio Marino o Criollo - Elije tu favorito",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Criolla",
+    "url": "https://www.cuponatic.com.pe/descuento/duo-o-trio-marino-o-criollo-elije-tu-favorito?m=gastronomia&id_descuento=119499",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "La Condesa",
+   "Cuponatic",
+   "precio",
+   89.0,
+   0,
+   "",
+   "",
+   "Torta De Chocolate 60% Puro Cacao Peruano y mas",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Café y dulces",
+    "url": "https://www.cuponatic.com.pe/descuento/torta-de-chocolate-60-puro-cacao-peruano-y-mas?m=gastronomia&id_descuento=118409",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "La Maza",
+   "Cuponatic",
+   "precio",
+   19.9,
+   42.0,
+   "",
+   "2027-05-31",
+   "¡Super Combos! Pizzas Grandes a Elección - Surquillo",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Pizza",
+    "url": "https://www.cuponatic.com.pe/descuento/super-combos-pizzas-grandes-a-eleccion-surquillo?m=gastronomia&id_descuento=113196",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "La Paperia",
+   "Cuponatic",
+   "precio",
+   15.9,
+   19.9,
+   "",
+   "",
+   "Cono Bacon Cheese: Papas, tocino, queso y bebida bien helada",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "url": "https://www.cuponatic.com.pe/descuento/cono-bacon-cheese-papas-tocino-queso-y-bebida-bien-helada?m=gastronomia&id_descuento=120415",
+    "ciudad": "Otras"
+   }
+  ],
+  [
+   "La Paperia",
+   "Cuponatic",
+   "precio",
+   34.9,
+   39.9,
+   "",
+   "",
+   "Baby Burguers +Alitas +Tiras y Papas: Todo en un Solo Combo",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Pollo frito",
+    "url": "https://www.cuponatic.com.pe/descuento/baby-burguers-alitas-tiras-y-papas-todo-en-un-solo-combo?m=gastronomia&id_descuento=120414",
+    "ciudad": "Otras"
+   }
+  ],
+  [
+   "La Paperia",
+   "Cuponatic",
+   "precio",
+   55.0,
+   65.0,
+   "",
+   "",
+   "20 Alitas + 2 Salsas a Elección + 2 Porciones de Papas",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Pollo frito",
+    "url": "https://www.cuponatic.com.pe/descuento/20-alitas-2-salsas-a-eleccion-2-porciones-de-papas?m=gastronomia&id_descuento=120402",
+    "ciudad": "Otras"
+   }
+  ],
+  [
+   "La Puntita",
+   "Cuponatic",
+   "precio",
+   15.9,
+   28.0,
+   "",
+   "",
+   "La Puntita :1 Waffle Africano, Europeo o Dinamita",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "url": "https://www.cuponatic.com.pe/descuento/la-puntita-1-waffle-africano-europeo-o-dinamita?m=gastronomia&id_descuento=112074",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "La Puntita",
+   "Cuponatic",
+   "precio",
+   23.9,
+   0,
+   "",
+   "",
+   "Wafle Africano + Cappuccino o Chocolate en La Puntita",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Café y dulces",
+    "url": "https://www.cuponatic.com.pe/descuento/wafle-africano-cappuccino-o-chocolate-en-la-puntita?m=gastronomia&id_descuento=118289",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "La Puntita",
+   "Cuponatic",
+   "precio",
+   40.0,
+   50.0,
+   "",
+   "",
+   "ChiPizza Gringo + Chilcano en La Puntita - Miraflores",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "url": "https://www.cuponatic.com.pe/descuento/chipizza-gringo-chilcano-en-la-puntita-miraflores?m=gastronomia&id_descuento=111972",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "La Tia Josefa",
+   "Cuponatic",
+   "precio",
+   112.0,
+   125.0,
+   "",
+   "",
+   "Delicioso Desayuno \"La Fit\" a Domicilio",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "url": "https://www.cuponatic.com.pe/descuento/delicioso-desayuno-la-fit-a-domicilio?m=gastronomia&id_descuento=119885",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "La Tia Josefa",
+   "Cuponatic",
+   "precio",
+   75.0,
+   85.0,
+   "",
+   "",
+   "Desayuno Saludable Sorpresa \"La Balance\"a Domicilio",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "url": "https://www.cuponatic.com.pe/descuento/desayuno-saludable-sorpresa-la-balance-a-domicilio?m=gastronomia&id_descuento=119886",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "La Tia Josefa",
+   "Cuponatic",
+   "precio",
+   80.0,
+   90.0,
+   "",
+   "",
+   "Delicioso Desayuno con Waffles \"La Sweet\" a Domicilio",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "url": "https://www.cuponatic.com.pe/descuento/delicioso-desayuno-con-waffles-la-sweet-a-domicilio?m=gastronomia&id_descuento=119881",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "La candelaria",
+   "Cuponatic",
+   "precio",
+   69.9,
+   124.0,
+   "",
+   "",
+   "2 Entradas + Bebidas a Espectáculo Folklore en La Candelaria",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Shows y circo",
+    "url": "https://www.cuponatic.com.pe/descuento/2-entradas-bebidas-a-espectaculo-folklore-en-la-candelaria?m=entretenimiento&id_descuento=120120",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "La plaza artesanal",
+   "Cuponatic",
+   "precio",
+   31.9,
+   49.9,
+   "",
+   "",
+   "Barra Libre con La Plaza Artesanal en Los Olivos",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Buffet",
+    "url": "https://www.cuponatic.com.pe/descuento/barra-libre-con-la-plaza-artesanal-en-los-olivos?m=gastronomia&id_descuento=119534",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Lima Bajo Cero",
+   "Cuponatic",
+   "precio",
+   39.9,
+   45.0,
+   "",
+   "",
+   "Patinaje Sobre Hielo en Lima Bajo Cero de Lunes a Domingo",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Parques y juegos",
+    "url": "https://www.cuponatic.com.pe/descuento/patinaje-sobre-hielo-en-lima-bajo-cero-de-lunes-a-domingo?m=entretenimiento&id_descuento=120331",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Lima",
+   "Cuponatic",
+   "precio",
+   114.9,
+   160.0,
+   "",
+   "2026-12-25",
+   "Tour Marino Callao a las Islas Palomino + Nado con Lobos",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "dest": "Lima",
+    "url": "https://www.cuponatic.com.pe/descuento/tour-marino-callao-a-las-islas-palomino-nado-con-lobos?m=viajes-y-turismo&id_descuento=120640"
+   }
+  ],
+  [
+   "Lima",
+   "Cuponatic",
+   "precio",
+   119.9,
+   160.0,
+   "",
+   "",
+   "¡Tour a Islas Palomino + Nado con Lobos Marinos y Show!",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "dest": "Lima",
+    "url": "https://www.cuponatic.com.pe/descuento/tour-a-islas-palomino-nado-con-lobos-marinos-y-show?m=viajes-y-turismo&id_descuento=97965"
+   }
+  ],
+  [
+   "Lima",
+   "Cuponatic",
+   "precio",
+   135.0,
+   159.0,
+   "",
+   "",
+   "Huancaya Mágico: Tour con Guía, Cascadas y Degustación",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "dest": "Lima",
+    "url": "https://www.cuponatic.com.pe/descuento/huancaya-magico-tour-con-guia-cascadas-y-degustacion?m=viajes-y-turismo&id_descuento=119219"
+   }
+  ],
+  [
+   "Lima",
+   "Cuponatic",
+   "precio",
+   135.0,
+   165.0,
+   "",
+   "2027-05-04",
+   "Full Day Nevado Raura + Churín + Trekking y Mas",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Tours de un día",
+    "dest": "Lima",
+    "url": "https://www.cuponatic.com.pe/descuento/full-day-nevado-raura-churin-trekking-y-mas?m=viajes-y-turismo&id_descuento=119527"
+   }
+  ],
+  [
+   "Lima",
+   "Cuponatic",
+   "precio",
+   145.0,
+   0,
+   "",
+   "",
+   "Full Day Vichaycocha + Azulcocha - Enlace Mundial",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Tours de un día",
+    "dest": "Lima",
+    "url": "https://www.cuponatic.com.pe/descuento/full-day-vichaycocha-azulcocha-enlace-mundial?m=viajes-y-turismo&id_descuento=120045"
+   }
+  ],
+  [
+   "Lima",
+   "Cuponatic",
+   "precio",
+   155.0,
+   179.0,
+   "",
+   "2027-05-04",
+   "Full Day Huancaya + Trekking al Mirador Carhuayno + CityTour",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Tours de un día",
+    "dest": "Lima",
+    "url": "https://www.cuponatic.com.pe/descuento/full-day-huancaya-trekking-al-mirador-carhuayno-citytour?m=viajes-y-turismo&id_descuento=119526"
+   }
+  ],
+  [
+   "Lima",
+   "Cuponatic",
+   "precio",
+   214.0,
+   0,
+   "",
+   "",
+   "Lunahuaná - 2D/1N Para 2 + Desayuno + Canotaje + Piscina",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Hospedaje",
+    "dest": "Lima",
+    "url": "https://www.cuponatic.com.pe/descuento/lunahuana-2d-1n-para-2-desayuno-canotaje-piscina?m=viajes-y-turismo&id_descuento=118104"
+   }
+  ],
+  [
+   "Lima",
+   "Cuponatic",
+   "precio",
+   349.0,
+   652.0,
+   "",
+   "",
+   "Hotel Antara Miraflores - Escapada con Jacuzzi y Cena para 2",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "dest": "Lima",
+    "url": "https://www.cuponatic.com.pe/descuento/hotel-antara-miraflores-escapada-con-jacuzzi-y-cena-para-2?m=viajes-y-turismo&id_descuento=119179"
+   }
+  ],
+  [
+   "Lima",
+   "Cuponatic",
+   "precio",
+   35.9,
+   79.0,
+   "",
+   "",
+   "Tour Nocturno en ¡Cementerio Presbístero Matías Maestro!",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "dest": "Lima",
+    "url": "https://www.cuponatic.com.pe/descuento/tour-nocturno-en-cementerio-presbistero-matias-maestro?m=viajes-y-turismo&id_descuento=95937"
+   }
+  ],
+  [
+   "Lima",
+   "Cuponatic",
+   "precio",
+   36.9,
+   0,
+   "",
+   "2027-11-16",
+   "Barra Libre de Pastas de Lunes a Domingo - Surco y Barranco",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Buffet",
+    "url": "https://www.cuponatic.com.pe/descuento/barra-libre-de-pastas-de-lunes-a-domingo-surco-y-barranco?m=gastronomia&id_descuento=119612",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Lima",
+   "Cuponatic",
+   "precio",
+   49.9,
+   89.0,
+   "",
+   "",
+   "Full Day Callao: Real Felipe y Chucuito con Friends tour",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Tours de un día",
+    "dest": "Lima",
+    "url": "https://www.cuponatic.com.pe/descuento/full-day-callao-real-felipe-y-chucuito-con-friends-tour?m=viajes-y-turismo&id_descuento=118863"
+   }
+  ],
+  [
+   "Lima",
+   "Cuponatic",
+   "precio",
+   64.9,
+   120.0,
+   "",
+   "",
+   "Full Day Antioquia + Qhapac Ñan + Pueblo de Colores y Más",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Tours de un día",
+    "dest": "Lima",
+    "url": "https://www.cuponatic.com.pe/descuento/full-day-antioquia-qhapac-nan-pueblo-de-colores-y-mas?m=viajes-y-turismo&id_descuento=111855"
+   }
+  ],
+  [
+   "Lima",
+   "Cuponatic",
+   "precio",
+   65.0,
+   85.0,
+   "",
+   "2027-05-04",
+   "Full Day Antioquía Pueblo de Colores+Zona Arqueológica y Más",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Tours de un día",
+    "dest": "Lima",
+    "url": "https://www.cuponatic.com.pe/descuento/full-day-antioquia-pueblo-de-colores-zona-arqueologica-y-mas?m=viajes-y-turismo&id_descuento=119524"
+   }
+  ],
+  [
+   "Lima",
+   "Cuponatic",
+   "precio",
+   69.9,
+   150.0,
+   "",
+   "",
+   "Full Day al Pueblo de Colores - Antioquía",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Tours de un día",
+    "dest": "Lima",
+    "url": "https://www.cuponatic.com.pe/descuento/full-day-al-pueblo-de-colores-antioquia?m=viajes-y-turismo&id_descuento=119939"
+   }
+  ],
+  [
+   "Lima",
+   "Cuponatic",
+   "precio",
+   70.9,
+   120.0,
+   "",
+   "",
+   "Conoce el Machupichu Limeño + Santa Rosa de Quives",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "dest": "Lima",
+    "url": "https://www.cuponatic.com.pe/descuento/conoce-el-machupichu-limeno-santa-rosa-de-quives?m=viajes-y-turismo&id_descuento=118979"
+   }
+  ],
+  [
+   "Lima",
+   "Cuponatic",
+   "precio",
+   74.9,
+   120.0,
+   "",
+   "",
+   "Full Day Lunahuaná + Ruinas Incahuasi + Deportes Extremos y Más",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Tours de un día",
+    "dest": "Lima",
+    "url": "https://www.cuponatic.com.pe/descuento/full-day-lunahuana-ruinas-incahuasi-deportes-extremos-y-mas?m=viajes-y-turismo&id_descuento=100692"
+   }
+  ],
+  [
+   "Lima",
+   "Cuponatic",
+   "precio",
+   75.0,
+   199.0,
+   "",
+   "",
+   "Full Day Pucusana y Quilmaná: Granja, Plaza y Transporte",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Tours de un día",
+    "dest": "Lima",
+    "url": "https://www.cuponatic.com.pe/descuento/full-day-pucusana-y-quilmana-granja-plaza-y-transporte?m=viajes-y-turismo&id_descuento=118865"
+   }
+  ],
+  [
+   "Lima",
+   "Cuponatic",
+   "precio",
+   83.9,
+   100.0,
+   "",
+   "",
+   "Full Day Machu Picchu Limeño y Obrajillo",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Tours de un día",
+    "dest": "Lima",
+    "url": "https://www.cuponatic.com.pe/descuento/full-day-machu-picchu-limeno-y-obrajillo?m=viajes-y-turismo&id_descuento=119937"
+   }
+  ],
+  [
+   "Lima",
+   "Cuponatic",
+   "precio",
+   89.0,
+   0,
+   "",
+   "",
+   "Full Day Churin + Sayán con Enlace mundial",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Tours de un día",
+    "dest": "Lima",
+    "url": "https://www.cuponatic.com.pe/descuento/full-day-churin-sayan-con-enlace-mundial?m=viajes-y-turismo&id_descuento=120037"
+   }
+  ],
+  [
+   "Lima",
+   "Cuponatic",
+   "precio",
+   89.0,
+   0,
+   "",
+   "",
+   "Full Day San Mateo de Otao - Enlace Mundial",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Tours de un día",
+    "dest": "Lima",
+    "url": "https://www.cuponatic.com.pe/descuento/full-day-san-mateo-de-otao-enlace-mundial?m=viajes-y-turismo&id_descuento=120044"
+   }
+  ],
+  [
+   "Lima",
+   "Cuponatic",
+   "precio",
+   89.9,
+   189.9,
+   "",
+   "",
+   "Full Day a Churín: Visita Mamahuarmi, Baños del Tingo y Mas!",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Tours de un día",
+    "dest": "Lima",
+    "url": "https://www.cuponatic.com.pe/descuento/full-day-a-churin-visita-mamahuarmi-banos-del-tingo-y-mas?m=viajes-y-turismo&id_descuento=119924"
+   }
+  ],
+  [
+   "Lima",
+   "Cuponatic",
+   "precio",
+   94.9,
+   98.9,
+   "",
+   "",
+   "Full Day Huaral - Castillo de Chancay y Más",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Tours de un día",
+    "dest": "Lima",
+    "url": "https://www.cuponatic.com.pe/descuento/full-day-huaral-castillo-de-chancay-y-mas?m=viajes-y-turismo&id_descuento=119923"
+   }
+  ],
+  [
+   "Los toboganes de Sta Ana",
+   "Cuponatic",
+   "precio",
+   18.5,
+   0,
+   "",
+   "2027-11-11",
+   "Entrada + PISCINAS con TOBOGANES + Opción a Almuerzo y Más",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Parques y juegos",
+    "url": "https://www.cuponatic.com.pe/descuento/entrada-piscinas-con-toboganes-opcion-a-almuerzo-y-mas?m=entretenimiento&id_descuento=118586",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Lyz Business Hotel",
+   "Cuponatic",
+   "precio",
+   289.0,
+   390.0,
+   "",
+   "",
+   "Noche de Romántica + Desayuno Buffet en Lyz Business Hotel",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Hospedaje",
+    "dest": "Lima",
+    "url": "https://www.cuponatic.com.pe/descuento/noche-de-romantica-desayuno-buffet-en-lyz-business-hotel?m=viajes-y-turismo&id_descuento=105380"
+   }
+  ],
+  [
+   "M&m Food Group",
+   "Cuponatic",
+   "precio",
+   76.0,
+   99.9,
+   "",
+   "",
+   "Burrito GRANDE + Trío Tacos + Flautas en Miraflores",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "url": "https://www.cuponatic.com.pe/descuento/burrito-grande-trio-tacos-flautas-en-miraflores?m=gastronomia&id_descuento=119628",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Machupicchu By World travel Agency",
+   "Cuponatic",
+   "precio",
+   169.9,
+   190.0,
+   "",
+   "",
+   "Waqrapukara Full Day + Guia Profesional + Transporte",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Tours de un día",
+    "dest": "Cusco",
+    "url": "https://www.cuponatic.com.pe/descuento/waqrapukara-full-day-guia-profesional-transporte?m=viajes-y-turismo&id_descuento=113745"
+   }
+  ],
+  [
+   "Machupicchu By World travel Agency",
+   "Cuponatic",
+   "precio",
+   99.9,
+   120.0,
+   "",
+   "",
+   "Laguna Humantay Full Day + Desayuno + Almuerzo",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Tours de un día",
+    "dest": "Cusco",
+    "url": "https://www.cuponatic.com.pe/descuento/laguna-humantay-full-day-desayuno-almuerzo?m=viajes-y-turismo&id_descuento=113746"
+   }
+  ],
+  [
+   "Madera Labrada",
+   "Cuponatic",
+   "precio",
+   129.9,
+   300.0,
+   "",
+   "2026-12-25",
+   "1 a 7 Noches en Madera Labrada TARAPOTO para 2, 3, 4",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Hospedaje",
+    "dest": "San Martín",
+    "url": "https://www.cuponatic.com.pe/descuento/1-a-7-noches-en-madera-labrada-tarapoto-para-2-3-4?m=viajes-y-turismo&id_descuento=118155"
+   }
+  ],
+  [
+   "Magic Trip",
+   "Cuponatic",
+   "precio",
+   640.0,
+   1200.0,
+   "",
+   "",
+   "Machu Picchu Full Day + Traslados + Entradas + Tren Turistic",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Tours de un día",
+    "dest": "Cusco",
+    "url": "https://www.cuponatic.com.pe/descuento/machu-picchu-full-day-traslados-entradas-tren-turistic?m=viajes-y-turismo&id_descuento=117899"
+   }
+  ],
+  [
+   "Majestic Transportes y Turismo",
+   "Cuponatic",
+   "precio",
+   66.0,
+   99.0,
+   "",
+   "",
+   "Full Day Chancay + Castillo Chancay + Huaral y Mucho Más",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Tours de un día",
+    "dest": "Lima",
+    "url": "https://www.cuponatic.com.pe/descuento/full-day-chancay-castillo-chancay-huaral-y-mucho-mas?m=viajes-y-turismo&id_descuento=119770"
+   }
+  ],
+  [
+   "Majestic Transportes y Turismo",
+   "Cuponatic",
+   "precio",
+   69.0,
+   99.0,
+   "",
+   "2027-03-14",
+   "Full Day Antioquia + Qhapac Ñan y Más en Majestic",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Tours de un día",
+    "url": "https://www.cuponatic.com.pe/descuento/full-day-antioquia-qhapac-nan-y-mas-en-majestic?m=viajes-y-turismo&id_descuento=119767"
+   }
+  ],
+  [
+   "Majestic Transportes y Turismo",
+   "Cuponatic",
+   "precio",
+   79.0,
+   99.0,
+   "",
+   "2027-03-14",
+   "Full Day Lunahuaná + Cerro Azul + Aventura y Mucho Más",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Tours de un día",
+    "dest": "Lima",
+    "url": "https://www.cuponatic.com.pe/descuento/full-day-lunahuana-cerro-azul-aventura-y-mucho-mas?m=viajes-y-turismo&id_descuento=119768"
+   }
+  ],
+  [
+   "Majestic Transportes y Turismo",
+   "Cuponatic",
+   "precio",
+   88.0,
+   129.0,
+   "",
+   "2027-11-16",
+   "Full Day Churín: Baños Termales, Mamahuarmi y Más",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Tours de un día",
+    "dest": "Lima",
+    "url": "https://www.cuponatic.com.pe/descuento/full-day-churin-banos-termales-mamahuarmi-y-mas?m=viajes-y-turismo&id_descuento=119769"
+   }
+  ],
+  [
+   "Majestic Transportes y Turismo",
+   "Cuponatic",
+   "precio",
+   88.0,
+   149.0,
+   "",
+   "2027-03-14",
+   "Full Day Paracas + Ica + Islas Ballestas con Majestic",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Tours de un día",
+    "dest": "Ica",
+    "url": "https://www.cuponatic.com.pe/descuento/full-day-paracas-ica-islas-ballestas-con-majestic?m=viajes-y-turismo&id_descuento=119772"
+   }
+  ],
+  [
+   "Mever Producciones",
+   "Cuponatic",
+   "precio",
+   29.9,
+   50.0,
+   "",
+   "2027-01-21",
+   "Entrada para Obra Teatral “LA CENA”",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Shows y circo",
+    "url": "https://www.cuponatic.com.pe/descuento/entrada-para-obra-teatral-la-cena?m=entretenimiento&id_descuento=120665",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Mever Producciones",
+   "Cuponatic",
+   "precio",
+   34.9,
+   50.0,
+   "",
+   "2027-03-07",
+   "Entrada para Obra Teatral “SIEMPRE A TU LADO”",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Shows y circo",
+    "url": "https://www.cuponatic.com.pe/descuento/entrada-para-obra-teatral-siempre-a-tu-lado?m=entretenimiento&id_descuento=120664",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Mikas Tours",
+   "Cuponatic",
+   "precio",
+   386.9,
+   0,
+   "",
+   "",
+   "Tarapoto Desde 3D/2N con Hotel + Tours + Desayuno y Más",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "dest": "San Martín",
+    "url": "https://www.cuponatic.com.pe/descuento/tarapoto-desde-3d-2n-con-hotel-tours-desayuno-y-mas?m=viajes-y-turismo&id_descuento=120438"
+   }
+  ],
+  [
+   "Mirabus",
+   "Cuponatic",
+   "precio",
+   28.9,
+   50.0,
+   "",
+   "2027-05-31",
+   "Lima de Noche y Circuito Mágico del Agua - MIRABUS",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "dest": "Lima",
+    "url": "https://www.cuponatic.com.pe/descuento/lima-de-noche-y-circuito-magico-del-agua-mirabus?m=viajes-y-turismo&id_descuento=107125"
+   }
+  ],
+  [
+   "Mr Jump",
+   "Cuponatic",
+   "precio",
+   27.9,
+   55.0,
+   "",
+   "",
+   "Parque Inflable Más Grande de Lima - Entrada General Mr Jump",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "url": "https://www.cuponatic.com.pe/descuento/parque-inflable-mas-grande-de-lima-entrada-general-mr-jump?m=entretenimiento&id_descuento=114976",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "NAIA hoteles",
+   "Cuponatic",
+   "precio",
+   34.9,
+   40.0,
+   "",
+   "2026-12-23",
+   "BUFFET TEA TIME NAVIDEÑO en NAIA Hoteles Miraflores",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Buffet",
+    "url": "https://www.cuponatic.com.pe/descuento/buffet-tea-time-navideno-en-naia-hoteles-miraflores?m=gastronomia&id_descuento=120564",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Oshi",
+   "Cuponatic",
+   "precio",
+   24.9,
+   0,
+   "",
+   "",
+   "Desayuno OSHI: Pan con Chicharrón, Guarnición, Bebida y Más",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "url": "https://www.cuponatic.com.pe/descuento/desayuno-oshi-pan-con-chicharron-guarnicion-bebida-y-mas?m=gastronomia&id_descuento=119330",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Oshi",
+   "Cuponatic",
+   "precio",
+   39.9,
+   0,
+   "",
+   "",
+   "Barra Libre Clásica: Makis Ilimitados + Bebida y Más",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "url": "https://www.cuponatic.com.pe/descuento/barra-libre-clasica-makis-ilimitados-bebida-y-mas?m=gastronomia&id_descuento=119328",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Oshi",
+   "Cuponatic",
+   "precio",
+   49.9,
+   0,
+   "",
+   "",
+   "BARRA LIBRE: Makis+ Alitas+ Yakimeshi+ Gyozas+ Bebida y Más",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "url": "https://www.cuponatic.com.pe/descuento/barra-libre-makis-alitas-yakimeshi-gyozas-bebida-y-mas?m=gastronomia&id_descuento=119325",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Oshi",
+   "Cuponatic",
+   "precio",
+   9.9,
+   0,
+   "",
+   "",
+   "10 Cortes de Makis Consumo en local en OSHI",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "url": "https://www.cuponatic.com.pe/descuento/10-cortes-de-makis-consumo-en-local-en-oshi?m=gastronomia&id_descuento=119329",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Parapente Kunturfly",
+   "Cuponatic",
+   "precio",
+   164.9,
+   280.0,
+   "",
+   "",
+   "Vuelo en Parapente en la Costa Verde + Video + Seguro y Más",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Parques y juegos",
+    "url": "https://www.cuponatic.com.pe/descuento/vuelo-en-parapente-en-la-costa-verde-video-seguro-y-mas?m=entretenimiento&id_descuento=118827",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Pasco",
+   "Cuponatic",
+   "precio",
+   169.0,
+   250.0,
+   "",
+   "",
+   "Noche para 2 hasta 9 Personas + Desayuno en Oxapampa",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Hospedaje",
+    "dest": "Pasco",
+    "url": "https://www.cuponatic.com.pe/descuento/noche-para-2-hasta-9-personas-desayuno-en-oxapampa?m=viajes-y-turismo&id_descuento=117082"
+   }
+  ],
+  [
+   "Perú Leisure Travel",
+   "Cuponatic",
+   "precio",
+   139.0,
+   350.0,
+   "",
+   "2027-05-30",
+   "Aventura en Cuatrimotos por el Valle Sagrado",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "dest": "Cusco",
+    "url": "https://www.cuponatic.com.pe/descuento/aventura-en-cuatrimotos-por-el-valle-sagrado?m=viajes-y-turismo&id_descuento=119618"
+   }
+  ],
+  [
+   "Pizzarte",
+   "Cuponatic",
+   "precio",
+   55.9,
+   100.0,
+   "",
+   "2027-03-31",
+   "Pizza Familiar 2 Sabores en Pizzarte",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Pizza",
+    "url": "https://www.cuponatic.com.pe/descuento/pizza-familiar-2-sabores-en-pizzarte?m=gastronomia&id_descuento=114370",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Qallwa Asia / Chincha / Casma",
+   "Cuponatic",
+   "precio",
+   100.0,
+   300.0,
+   "",
+   "",
+   "01 Noche para 2 en Hotel Qallwa Asia + Piscina",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Hospedaje",
+    "dest": "Lima",
+    "url": "https://www.cuponatic.com.pe/descuento/01-noche-para-2-en-hotel-qallwa-asia-piscina?m=viajes-y-turismo&id_descuento=119717"
+   }
+  ],
+  [
+   "Qallwa Asia / Chincha / Casma",
+   "Cuponatic",
+   "precio",
+   185.0,
+   380.0,
+   "",
+   "",
+   "01 Noche para 2 en Hotel Qallwa de Chincha",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Hospedaje",
+    "dest": "Ica",
+    "url": "https://www.cuponatic.com.pe/descuento/01-noche-para-2-en-hotel-qallwa-de-chincha?m=viajes-y-turismo&id_descuento=119715"
+   }
+  ],
+  [
+   "Qelqatani Hotel",
+   "Cuponatic",
+   "precio",
+   439.0,
+   0,
+   "",
+   "",
+   "¡Vive Puno! 3 Días y 2 Noches para Dos + Tours",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "dest": "Puno",
+    "url": "https://www.cuponatic.com.pe/descuento/vive-puno-3-dias-y-2-noches-para-dos-tours?m=viajes-y-turismo&id_descuento=120597"
+   }
+  ],
+  [
+   "Qelqatani Hotel",
+   "Cuponatic",
+   "precio",
+   99.9,
+   300.0,
+   "",
+   "",
+   "¡Escápate a Puno! Disfruta 1 Noche de Alojamiento + Desayuno",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Hospedaje",
+    "dest": "Puno",
+    "url": "https://www.cuponatic.com.pe/descuento/escapate-a-puno-disfruta-1-noche-de-alojamiento-desayuno?m=viajes-y-turismo&id_descuento=120596"
+   }
+  ],
+  [
+   "Radisson Red Miraflores",
+   "Cuponatic",
+   "precio",
+   44.9,
+   69.0,
+   "",
+   "",
+   "Desayuno Buffet Completo | Radisson RED Miraflores",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Buffet",
+    "url": "https://www.cuponatic.com.pe/descuento/desayuno-buffet-completo-radisson-red-miraflores?m=gastronomia&id_descuento=119946",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Rancho los Caballos",
+   "Cuponatic",
+   "precio",
+   79.9,
+   150.0,
+   "",
+   "",
+   "Paseos a Caballo + Mini Granjita: Ruta a la Playa y Más",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Parques y juegos",
+    "url": "https://www.cuponatic.com.pe/descuento/paseos-a-caballo-mini-granjita-ruta-a-la-playa-y-mas?m=entretenimiento&id_descuento=117663",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Restaurante Massala",
+   "Cuponatic",
+   "precio",
+   99.9,
+   130.0,
+   "",
+   "",
+   "¡Almuerzo o Cena India Para Dos! en Massala, Miraflores",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "url": "https://www.cuponatic.com.pe/descuento/almuerzo-o-cena-india-para-dos-en-massala-miraflores?m=gastronomia&id_descuento=107943",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Restaurante Vista Al Mar",
+   "Cuponatic",
+   "precio",
+   35.9,
+   79.9,
+   "",
+   "",
+   "Ronda Express para 2 Personas - Válido en sus 5 Locales",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "url": "https://www.cuponatic.com.pe/descuento/ronda-express-para-2-personas-valido-en-sus-5-locales?m=gastronomia&id_descuento=118438",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Restaurante Vista Al Mar",
+   "Cuponatic",
+   "precio",
+   39.9,
+   79.9,
+   "",
+   "",
+   "Ronda Express para 2 - Válido en sus 5 Locales",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "url": "https://www.cuponatic.com.pe/descuento/ronda-express-para-2-valido-en-sus-5-locales?m=gastronomia&id_descuento=115076",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Restaurante Vista Al Mar",
+   "Cuponatic",
+   "precio",
+   86.9,
+   143.9,
+   "",
+   "",
+   "Ronda para 2 a Elección + 2 Tragos - Válido en sus 5 Locales",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "url": "https://www.cuponatic.com.pe/descuento/ronda-para-2-a-eleccion-2-tragos-valido-en-sus-5-locales?m=gastronomia&id_descuento=115077",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Revisiones Técnicas Abc - Ate",
+   "Cuponatic",
+   "precio",
+   69.0,
+   130.0,
+   "",
+   "",
+   "Revisión Técnica para Auto ó Camioneta Categoría M1",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Auto",
+    "url": "https://www.cuponatic.com.pe/descuento/revision-tecnica-para-auto-o-camioneta-categoria-m1?id_descuento=120567",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Rf Karting Asia",
+   "Cuponatic",
+   "precio",
+   39.9,
+   0,
+   "",
+   "",
+   "Circuito de Karting para Niños o Adultos Boulevard Asia",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Parques y juegos",
+    "url": "https://www.cuponatic.com.pe/descuento/circuito-de-karting-para-ninos-o-adultos-boulevard-asia?m=entretenimiento&id_descuento=120248",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Rodizio",
+   "Cuponatic",
+   "precio",
+   89.9,
+   94.9,
+   "",
+   "",
+   "Buffet de Carnes ILIMITADAS + Salad Bar - RODIZIO",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "url": "https://www.cuponatic.com.pe/descuento/buffet-de-carnes-ilimitadas-salad-bar-rodizio?m=gastronomia&id_descuento=119922",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Roll and Roll",
+   "Cuponatic",
+   "precio",
+   29.9,
+   40.0,
+   "",
+   "",
+   "02 Milkshakes en Roll and Roll - Escoge sabor - Varias Sedes",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "url": "https://www.cuponatic.com.pe/descuento/02-milkshakes-en-roll-and-roll-escoge-sabor-varias-sedes?m=gastronomia&id_descuento=116681",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Round Trip",
+   "Cuponatic",
+   "precio",
+   49.9,
+   120.0,
+   "",
+   "2026-12-31",
+   "Pacífico AÑO NUEVO 2027+BarraLibre: Bacanos, Axé Bahía y Más",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Shows y circo",
+    "url": "https://www.cuponatic.com.pe/descuento/pacifico-ano-nuevo-2027-barralibre-bacanos-axe-bahia-y-mas?m=entretenimiento&id_descuento=120668",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Round Trip",
+   "Cuponatic",
+   "precio",
+   69.9,
+   120.0,
+   "",
+   "2026-12-31",
+   "MAJESTIC AÑO NUEVO 2027 - BARRA LIBRE en Miraflores",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Shows y circo",
+    "url": "https://www.cuponatic.com.pe/descuento/majestic-ano-nuevo-2027-barra-libre-en-miraflores?m=entretenimiento&id_descuento=120658",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Rustica Pachacamac",
+   "Cuponatic",
+   "precio",
+   189.0,
+   250.0,
+   "",
+   "",
+   "Rústica Pachacamac: 1 Noche - 2 Adultos + 1 Niño + Desayuno",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Hospedaje",
+    "dest": "Lima",
+    "url": "https://www.cuponatic.com.pe/descuento/rustica-pachacamac-1-noche-2-adultos-1-nino-desayuno?m=viajes-y-turismo&id_descuento=119549"
+   }
+  ],
+  [
+   "Safari Ranch",
+   "Cuponatic",
+   "precio",
+   59.9,
+   130.0,
+   "",
+   "",
+   "¡Apunta y Dispara! Clases de Tiro en Safari Ranch",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Parques y juegos",
+    "url": "https://www.cuponatic.com.pe/descuento/apunta-y-dispara-clases-de-tiro-en-safari-ranch?m=entretenimiento&id_descuento=92517",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "San Martín",
+   "Cuponatic",
+   "precio",
+   385.0,
+   399.0,
+   "",
+   "",
+   "RUSTICA Tarapoto: 1 Noche Para 2 o 3 en Cabañas + Desayuno",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Hospedaje",
+    "dest": "San Martín",
+    "url": "https://www.cuponatic.com.pe/descuento/rustica-tarapoto-1-noche-para-2-o-3-en-cabanas-desayuno?m=viajes-y-turismo&id_descuento=119550"
+   }
+  ],
+  [
+   "San Martín",
+   "Cuponatic",
+   "precio",
+   99.9,
+   150.0,
+   "",
+   "",
+   "Noche para Dos en Tarapoto + Desayuno | Hotel Brest Amazon",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Hospedaje",
+    "dest": "San Martín",
+    "url": "https://www.cuponatic.com.pe/descuento/noche-para-dos-en-tarapoto-desayuno-hotel-brest-amazon?m=viajes-y-turismo&id_descuento=106837"
+   }
+  ],
+  [
+   "Santoku Sushi Bar",
+   "Cuponatic",
+   "precio",
+   11.9,
+   18.0,
+   "",
+   "",
+   "12 Cortes de Makis Sabores a Elección en Santoku Sushi Bar",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Sushi",
+    "url": "https://www.cuponatic.com.pe/descuento/12-cortes-de-makis-sabores-a-eleccion-en-santoku-sushi-bar?m=gastronomia&id_descuento=119761",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Santoku Sushi Bar",
+   "Cuponatic",
+   "precio",
+   120.0,
+   140.0,
+   "",
+   "",
+   "Barco de Makis: 60 o 120 Cortes con Sabores a Elección",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Sushi",
+    "url": "https://www.cuponatic.com.pe/descuento/barco-de-makis-60-o-120-cortes-con-sabores-a-eleccion?m=gastronomia&id_descuento=119774",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Santoku Sushi Bar",
+   "Cuponatic",
+   "precio",
+   21.9,
+   25.0,
+   "",
+   "",
+   "8 und de Alitas a la BBQ + 100gr Papas Amarillas",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Sushi",
+    "url": "https://www.cuponatic.com.pe/descuento/8-und-de-alitas-a-la-bbq-100gr-papas-amarillas?m=gastronomia&id_descuento=119771",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Santoku Sushi Bar",
+   "Cuponatic",
+   "precio",
+   29.9,
+   36.0,
+   "",
+   "",
+   "Para 2: 2 Tablas Makis con 12 Cortes cada una + 2 Bebidas",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Sushi",
+    "url": "https://www.cuponatic.com.pe/descuento/para-2-2-tablas-makis-con-12-cortes-cada-una-2-bebidas?m=gastronomia&id_descuento=119764",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Santoku Sushi Bar",
+   "Cuponatic",
+   "precio",
+   34.9,
+   56.0,
+   "",
+   "",
+   "Barra Libre de Makis + Porción Alitas + Bebida del día",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Sushi",
+    "url": "https://www.cuponatic.com.pe/descuento/barra-libre-de-makis-porcion-alitas-bebida-del-dia?m=gastronomia&id_descuento=119674",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Sin Fronteras Tours And Travel",
+   "Cuponatic",
+   "precio",
+   109.9,
+   0,
+   "",
+   "",
+   "¡Cusco Natural! Tour Laguna Huamantay",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "dest": "Cusco",
+    "url": "https://www.cuponatic.com.pe/descuento/cusco-natural-tour-laguna-huamantay?m=viajes-y-turismo&id_descuento=118277"
+   }
+  ],
+  [
+   "Sisa Coffee and wine",
+   "Cuponatic",
+   "precio",
+   84.9,
+   142.0,
+   "",
+   "",
+   "Cena Romántica: Pasta + Vino + Postre para 2",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Café y dulces",
+    "url": "https://www.cuponatic.com.pe/descuento/cena-romantica-pasta-vino-postre-para-2?m=gastronomia&id_descuento=118915",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Stacion Chips",
+   "Cuponatic",
+   "precio",
+   32.9,
+   35.9,
+   "",
+   "",
+   "Box Stación BBQ: 10 Alitas BBQ+Papas Artesanales+ 2 Gaseosas",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Pollo frito",
+    "url": "https://www.cuponatic.com.pe/descuento/box-stacion-bbq-10-alitas-bbq-papas-artesanales-2-gaseosas?m=gastronomia&id_descuento=118969",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Status Prod",
+   "Cuponatic",
+   "precio",
+   120.0,
+   0,
+   "",
+   "2027-01-01",
+   "Mónaco Gold Año Nuevo 2027: Barra Libre CALORÉ, DJs y Show!",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Shows y circo",
+    "url": "https://www.cuponatic.com.pe/descuento/monaco-gold-ano-nuevo-2027-barra-libre-calore-djs-y-show?m=entretenimiento&id_descuento=120645",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "TSS tubos surf school",
+   "Cuponatic",
+   "precio",
+   90.0,
+   140.0,
+   "",
+   "",
+   "Clase de Surf 1 Hora y Media + Equipo + Seguro y Más en TSS",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Parques y juegos",
+    "url": "https://www.cuponatic.com.pe/descuento/clase-de-surf-1-hora-y-media-equipo-seguro-y-mas-en-tss?m=entretenimiento&id_descuento=118343",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Te Voy A Contar",
+   "Cuponatic",
+   "precio",
+   79.9,
+   0,
+   "",
+   "",
+   "Full Day Machu Picchu Limeño + Canta y Mucho Más",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Tours de un día",
+    "dest": "Lima",
+    "url": "https://www.cuponatic.com.pe/descuento/full-day-machu-picchu-limeno-canta-y-mucho-mas?m=viajes-y-turismo&id_descuento=109884"
+   }
+  ],
+  [
+   "Te Voy A Contar",
+   "Cuponatic",
+   "precio",
+   79.9,
+   130.0,
+   "",
+   "",
+   "Full Day San Mateo de Otao + Catarata Huatangoy y Más",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Tours de un día",
+    "dest": "Lima",
+    "url": "https://www.cuponatic.com.pe/descuento/full-day-san-mateo-de-otao-catarata-huatangoy-y-mas?m=viajes-y-turismo&id_descuento=109877"
+   }
+  ],
+  [
+   "Team Norte Paintball",
+   "Cuponatic",
+   "precio",
+   279.9,
+   480.0,
+   "",
+   "",
+   "GELSOFT Extremo + Balas Ilimitadas + 4 Operaciones",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Parques y juegos",
+    "url": "https://www.cuponatic.com.pe/descuento/gelsoft-extremo-balas-ilimitadas-4-operaciones?m=entretenimiento&id_descuento=119363",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Terranova Restobar",
+   "Cuponatic",
+   "precio",
+   49.9,
+   55.9,
+   "",
+   "",
+   "2 Hamburguesas a Elección + 1 Jarra de Refresco y Más",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Hamburguesa",
+    "url": "https://www.cuponatic.com.pe/descuento/2-hamburguesas-a-eleccion-1-jarra-de-refresco-y-mas?m=gastronomia&id_descuento=119600",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Terranova Restobar",
    "Cuponatic",
    "precio",
    59.0,
-   0,
+   85.0,
    "",
    "",
-   "Divino Mar Chorrillos",
-   "Buffet Marino, Oriental y Criollo de Lunes a Domingo",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Suscrito",
-   "Cuponatic",
-   "porcentaje",
-   15,
-   0,
-   "",
-   "",
-   "¡Súper! Ya estás suscrit@.",
+   "¡PARA 2! Desayuno: 1 Waffle + 1 Crepe + 2 Smoothies",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
     "conf": "of",
+    "cat": "Café y dulces",
+    "url": "https://www.cuponatic.com.pe/descuento/para-2-desayuno-1-waffle-1-crepe-2-smoothies?m=gastronomia&id_descuento=119598",
     "ciudad": "Lima"
    }
   ],
   [
-   "cashback",
+   "Terranova Restobar",
    "Cuponatic",
-   "porcentaje",
-   15,
-   0,
+   "precio",
+   59.0,
+   89.0,
    "",
    "",
-   "Válido solo para nuevos suscriptores. Sujeto a límites y Términos y Condiciones.",
-   "Válido solo para nuevos suscriptores. Sujeto a límites y Términos y Condiciones.",
+   "PARA 2: 20 Alitas a Elección + 2 Bebidas",
+   "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
     "conf": "of",
+    "cat": "Pollo frito",
+    "url": "https://www.cuponatic.com.pe/descuento/para-2-20-alitas-a-eleccion-2-bebidas?m=gastronomia&id_descuento=119599",
     "ciudad": "Lima"
+   }
+  ],
+  [
+   "Therapy Spa",
+   "Cuponatic",
+   "precio",
+   99.0,
+   189.0,
+   "",
+   "",
+   "¡Renuevate! Día de SPA para 02 - THERAPY SPA",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Belleza y bienestar",
+    "url": "https://www.cuponatic.com.pe/descuento/renuevate-dia-de-spa-para-02-therapy-spa?id_descuento=102387",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Tour nocturno baquijano",
+   "Cuponatic",
+   "precio",
+   35.0,
+   76.9,
+   "",
+   "",
+   "Tour Baquíjano Nocturno: Individual o Dúo ¡No Vayas Solo!",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "dest": "Lima",
+    "url": "https://www.cuponatic.com.pe/descuento/tour-baquijano-nocturno-individual-o-duo-no-vayas-solo?m=viajes-y-turismo&id_descuento=119385"
+   }
+  ],
+  [
+   "Tours MyG",
+   "Cuponatic",
+   "precio",
+   115.0,
+   150.0,
+   "",
+   "",
+   "Full Day! Paseo en Yate, en Islas Palomino con Tours MyG",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Tours de un día",
+    "dest": "Lima",
+    "url": "https://www.cuponatic.com.pe/descuento/full-day-paseo-en-yate-en-islas-palomino-con-tours-myg?m=viajes-y-turismo&id_descuento=118780"
+   }
+  ],
+  [
+   "Vicky Paz Producciones (Usar)",
+   "Cuponatic",
+   "precio",
+   14.9,
+   30.0,
+   "",
+   "2026-12-24",
+   "Los Amigos de Santa Claus en el Jazz Zone - Nov y Dic",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Parques y juegos",
+    "url": "https://www.cuponatic.com.pe/descuento/los-amigos-de-santa-claus-en-el-jazz-zone-nov-y-dic?m=entretenimiento&id_descuento=120373",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Vicky Paz Producciones (Usar)",
+   "Cuponatic",
+   "precio",
+   14.9,
+   30.0,
+   "",
+   "2026-12-27",
+   "Obra Musical: RODOLFO EL RENO en el Jazz Zone - Diciembre",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Parques y juegos",
+    "url": "https://www.cuponatic.com.pe/descuento/obra-musical-rodolfo-el-reno-en-el-jazz-zone-diciembre?m=entretenimiento&id_descuento=120435",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Vicky Paz Producciones (Usar)",
+   "Cuponatic",
+   "precio",
+   14.9,
+   30.0,
+   "",
+   "2026-12-27",
+   "Obra Teatral Musical: EL GRINCH en el Jazz Zone - Diciembre",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Shows y circo",
+    "url": "https://www.cuponatic.com.pe/descuento/obra-teatral-musical-el-grinch-en-el-jazz-zone-diciembre?m=entretenimiento&id_descuento=120444",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Vicky Paz Producciones (Usar)",
+   "Cuponatic",
+   "precio",
+   14.9,
+   30.0,
+   "",
+   "2026-12-27",
+   "Obra: UN CUENTO DE NAVIDAD en el Jazz Zone - Diciembre",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Parques y juegos",
+    "url": "https://www.cuponatic.com.pe/descuento/obra-un-cuento-de-navidad-en-el-jazz-zone-diciembre?m=entretenimiento&id_descuento=120436",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Vicky Paz Producciones (Usar)",
+   "Cuponatic",
+   "precio",
+   99.0,
+   0,
+   "",
+   "2026-12-31",
+   "SHOW de Papá Noel a Domicilio: Bailes + Cuento + Foto y Más",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Shows y circo",
+    "url": "https://www.cuponatic.com.pe/descuento/show-de-papa-noel-a-domicilio-bailes-cuento-foto-y-mas?m=entretenimiento&id_descuento=120573",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Yakupark Adventure",
+   "Cuponatic",
+   "precio",
+   44.9,
+   50.0,
+   "",
+   "",
+   "45 o 90 Minutos de Diversión En Yakupark - PARACAS",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Parques y juegos",
+    "url": "https://www.cuponatic.com.pe/descuento/45-o-90-minutos-de-diversion-en-yakupark-paracas?m=entretenimiento&id_descuento=112923",
+    "ciudad": "Otras"
+   }
+  ],
+  [
+   "Yorifer Café",
+   "Cuponatic",
+   "precio",
+   29.9,
+   35.0,
+   "",
+   "",
+   "2 Panes con Chicharrón de 250 g + 2 Jugos o 2 Cafés",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Café y dulces",
+    "url": "https://www.cuponatic.com.pe/descuento/2-panes-con-chicharron-de-250-g-2-jugos-o-2-cafes?m=gastronomia&id_descuento=120255",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Yorifer Café",
+   "Cuponatic",
+   "precio",
+   39.9,
+   60.0,
+   "",
+   "2026-12-26",
+   "Barra Libre de Makis + Bebidas Frutos Rojos Ilimitados!",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Sushi",
+    "url": "https://www.cuponatic.com.pe/descuento/barra-libre-de-makis-bebidas-frutos-rojos-ilimitados?m=gastronomia&id_descuento=120377",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Áncash",
+   "Cuponatic",
+   "precio",
+   150.0,
+   200.0,
+   "",
+   "",
+   "01 Noche para 2 ,en Hotel Qallwa Casma",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Hospedaje",
+    "dest": "Áncash",
+    "url": "https://www.cuponatic.com.pe/descuento/01-noche-para-2-en-hotel-qallwa-casma?m=viajes-y-turismo&id_descuento=98764"
    }
   ]
  ]

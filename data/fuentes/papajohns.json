@@ -1,53 +1,22 @@
 {
  "id": "papajohns",
- "leido": "2026-12-22T12:59",
+ "leido": "2026-12-22T15:42",
  "filas": [
   [
    "Papa Johns",
    "Web/app de la marca",
    "precio",
-   35.9,
-   83.8,
+   129.9,
+   223.6,
    "",
    "",
-   "1 pizza grande clásica mas gaseosa de 1LT con 3 rolls de pepperoni",
+   "Superpack Familiar: 4 Pizzas familiares",
    "Promo de la web y app de Papa Johns",
    "Web/app de la marca",
    {
     "conf": "of",
-    "canal": "A"
-   }
-  ],
-  [
-   "Papa Johns",
-   "Web/app de la marca",
-   "precio",
-   79.9,
-   183.6,
-   "",
-   "",
-   "2 pizzas grandes clásicas con 1 pizza grande signature y 1 gaseosa 1L",
-   "Promo de la web y app de Papa Johns",
-   "Web/app de la marca",
-   {
-    "conf": "of",
-    "canal": "A"
-   }
-  ],
-  [
-   "Papa Johns",
-   "Web/app de la marca",
-   "precio",
-   7.0,
-   71.7,
-   "",
-   "",
-   "1 Pizza Grande Clásica + 1 Pizza Grande Power Pepperoni + 1 Gaseosa 1 L",
-   "Promo de la web y app de Papa Johns",
-   "Web/app de la marca",
-   {
-    "conf": "of",
-    "canal": "A"
+    "canal": "A",
+    "url": "https://www.papajohns.com.pe/superpack-familiar"
    }
   ],
   [
@@ -58,12 +27,438 @@
    15.9,
    "",
    "",
-   "1 Pizza mediana clásica con  3 rolls de pepperoni y gaseosa",
+   "Combo Personal Clásico: 1 Pizza clásica personal con 1 una gaseosa de 500ml",
    "Promo de la web y app de Papa Johns",
    "Web/app de la marca",
    {
     "conf": "of",
-    "canal": "A"
+    "canal": "A",
+    "url": "https://www.papajohns.com.pe/combo-personal-clasico"
+   }
+  ],
+  [
+   "Papa Johns",
+   "Web/app de la marca",
+   "precio",
+   16.9,
+   20.7,
+   "",
+   "",
+   "Combo Personal Full: Pizza personal clásica con 3 rolls de pepperoni y gaseosa",
+   "Promo de la web y app de Papa Johns",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.papajohns.com.pe/combo-personal-full"
+   }
+  ],
+  [
+   "Papa Johns",
+   "Web/app de la marca",
+   "precio",
+   16.9,
+   25.8,
+   "",
+   "",
+   "Combo Papadia Personal: 1 Papadia con Rolls Pepperoni x3",
+   "Promo de la web y app de Papa Johns",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.papajohns.com.pe/combo-papadia-personal"
+   }
+  ],
+  [
+   "Papa Johns",
+   "Web/app de la marca",
+   "precio",
+   19.9,
+   27.7,
+   "",
+   "",
+   "Combo Calzone Full: 1 calzone con 3 rolls de pepperoni y gaseosa personal",
+   "Promo de la web y app de Papa Johns",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.papajohns.com.pe/combo-calzone-full"
+   }
+  ],
+  [
+   "Papa Johns",
+   "Web/app de la marca",
+   "precio",
+   22.9,
+   29.6,
+   "",
+   "",
+   "Papa Full Dúo: 2 Pizzas clásicas personales con 2 gaseosas de 500ml",
+   "Promo de la web y app de Papa Johns",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.papajohns.com.pe/papa-full-duo"
+   }
+  ],
+  [
+   "Papa Johns",
+   "Web/app de la marca",
+   "precio",
+   23.9,
+   26.7,
+   "",
+   "",
+   "Combo Mediano Full: 1 Pizza mediana clásica con 3 rolls de pepperoni y gaseosa",
+   "Promo de la web y app de Papa Johns",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.papajohns.com.pe/combo-mediano-full"
+   }
+  ],
+  [
+   "Papa Johns",
+   "Web/app de la marca",
+   "precio",
+   29.9,
+   51.8,
+   "",
+   "",
+   "Perfecta Especial: 1 pizza grande clásica con 3 palitos a la parmesana",
+   "Promo de la web y app de Papa Johns",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.papajohns.com.pe/perfecta-especial"
+   }
+  ],
+  [
+   "Papa Johns",
+   "Web/app de la marca",
+   "precio",
+   32.9,
+   41.8,
+   "",
+   "",
+   "Combo Doble: 2 Pizzas Clásicas Medianas.",
+   "Promo de la web y app de Papa Johns",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.papajohns.com.pe/combo-doble"
+   }
+  ],
+  [
+   "Papa Johns",
+   "Web/app de la marca",
+   "precio",
+   35.9,
+   60.7,
+   "",
+   "",
+   "Combinación Perfecta: 1 pizza grande clásica mas gaseosa de 1LT con 3 rolls de pepperoni",
+   "Promo de la web y app de Papa Johns",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.papajohns.com.pe/combinacion-perfecta"
+   }
+  ],
+  [
+   "Papa Johns",
+   "Web/app de la marca",
+   "precio",
+   45.9,
+   71.7,
+   "",
+   "",
+   "Combo Pizza Grande: 1 Pizza grande clásica con complemento y gaseosa 1LT",
+   "Promo de la web y app de Papa Johns",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.papajohns.com.pe/combo-pizza-grande"
+   }
+  ],
+  [
+   "Papa Johns",
+   "Web/app de la marca",
+   "precio",
+   49.9,
+   59.8,
+   "",
+   "",
+   "Pan Pizza: Especialidad o Signature: 1 Pizza Grande Especialidad o Signature con la nueva Masa Pan Pizza (+S/7 Agrega 1 Gaseosa de 1L)",
+   "Promo de la web y app de Papa Johns",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.papajohns.com.pe/pan-pizza-especialidad-o-signature"
+   }
+  ],
+  [
+   "Papa Johns",
+   "Web/app de la marca",
+   "precio",
+   49.9,
+   79.7,
+   "",
+   "",
+   "Combo Dúo Grande Power: 1 Pizza Grande Clásica + 1 Pizza Grande Power Pepperoni + 1 Gaseosa 1 L",
+   "Promo de la web y app de Papa Johns",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.papajohns.com.pe/como-duo-grande-power"
+   }
+  ],
+  [
+   "Papa Johns",
+   "Web/app de la marca",
+   "precio",
+   49.9,
+   91.8,
+   "",
+   "",
+   "Dupla Perfecta: 2 Pizzas grandes Clásicas",
+   "Promo de la web y app de Papa Johns",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.papajohns.com.pe/dupla-perfecta"
+   }
+  ],
+  [
+   "Papa Johns",
+   "Web/app de la marca",
+   "precio",
+   54.9,
+   99.7,
+   "",
+   "",
+   "Dupla Perfecta Especial: 2 Pizzas grandes clásicas o especiales con 1 Mini Cheeseticks",
+   "Promo de la web y app de Papa Johns",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.papajohns.com.pe/dupla-perfecta-especial"
+   }
+  ],
+  [
+   "Papa Johns",
+   "Web/app de la marca",
+   "precio",
+   59.9,
+   112.6,
+   "",
+   "",
+   "Combo Trio Grande Power: 2 Pizzas Grandes Clásicas + 1 Pizza Grande Power Pepperoni",
+   "Promo de la web y app de Papa Johns",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.papajohns.com.pe/combo-trio-grande-power"
+   }
+  ],
+  [
+   "Papa Johns",
+   "Web/app de la marca",
+   "precio",
+   59.9,
+   81.7,
+   "",
+   "",
+   "Combo SuperFamiliar Navideño: 1 Pizza Familiar Clásica + Pack de salsas + 1 Gaseosa de 1L",
+   "Promo de la web y app de Papa Johns",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.papajohns.com.pe/combo-superfamiliar-navideno"
+   }
+  ],
+  [
+   "Papa Johns",
+   "Web/app de la marca",
+   "precio",
+   59.9,
+   83.8,
+   "",
+   "",
+   "Dúo Power Signature: Disfruta de 2 pizzas grandes signature",
+   "Promo de la web y app de Papa Johns",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.papajohns.com.pe/duo-power-signature"
+   }
+  ],
+  [
+   "Papa Johns",
+   "Web/app de la marca",
+   "precio",
+   79.9,
+   103.8,
+   "",
+   "",
+   "Dúo Power Signature Familiar: 2 pizzas familiares signature.",
+   "Promo de la web y app de Papa Johns",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.papajohns.com.pe/duo-power-signature-familiar"
+   }
+  ],
+  [
+   "Papa Johns",
+   "Web/app de la marca",
+   "precio",
+   79.9,
+   137.7,
+   "",
+   "",
+   "Duo SuperFamiliar Navideño: 2 Superfamiliares Clásicas + 1 Pack de Salsas",
+   "Promo de la web y app de Papa Johns",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.papajohns.com.pe/duo-superfamiliar-navideno"
+   }
+  ],
+  [
+   "Papa Johns",
+   "Web/app de la marca",
+   "precio",
+   79.9,
+   142.6,
+   "",
+   "",
+   "Combo Trio Familiar Power: 2 Pizzas Familiares Clásicas + 1 Pizza Familiar Power Pepperoni",
+   "Promo de la web y app de Papa Johns",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.papajohns.com.pe/combo-trio-familiar-power"
+   }
+  ],
+  [
+   "Papa Johns",
+   "Web/app de la marca",
+   "precio",
+   79.9,
+   93.5,
+   "",
+   "",
+   "Combos Tripack y Share Box: 2 pizzas grandes clásicas con share box",
+   "Promo de la web y app de Papa Johns",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.papajohns.com.pe/combos-tripack-y-share-box"
+   }
+  ],
+  [
+   "Papa Johns",
+   "Web/app de la marca",
+   "precio",
+   79.9,
+   95.6,
+   "",
+   "",
+   "Triple Pack Grande: 3 Pizzas grandes clásicas con 6 pepperoni rolls",
+   "Promo de la web y app de Papa Johns",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.papajohns.com.pe/triple-pack-grande"
+   }
+  ],
+  [
+   "Papa Johns",
+   "Web/app de la marca",
+   "precio",
+   85.9,
+   135.6,
+   "",
+   "",
+   "Combo 2 Pizzas Familiares: 2 Pizza familiares clásicas con complemento y gaseosa 1.5LT.",
+   "Promo de la web y app de Papa Johns",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.papajohns.com.pe/combo-2-pizzas-familiares"
+   }
+  ],
+  [
+   "Papa Johns",
+   "Web/app de la marca",
+   "precio",
+   89.9,
+   117.9,
+   "",
+   "",
+   "Combos Tripack Box: 2 pizzas grandes clásicas con 1 pizza grande signature y 1 gaseosa 1L",
+   "Promo de la web y app de Papa Johns",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.papajohns.com.pe/combos-tripack-box"
+   }
+  ],
+  [
+   "Papa Johns",
+   "Web/app de la marca",
+   "precio",
+   99.9,
+   138.6,
+   "",
+   "",
+   "Triple Pack Familiar: 3 Pizzas Familiares clásicas con 6 pepperoni rolls",
+   "Promo de la web y app de Papa Johns",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.papajohns.com.pe/triple-pack-familiar"
+   }
+  ],
+  [
+   "Papa Johns",
+   "Web/app de la marca",
+   "precio",
+   99.9,
+   183.6,
+   "",
+   "",
+   "Superpack: 4 Pizzas grandes",
+   "Promo de la web y app de Papa Johns",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.papajohns.com.pe/superpack"
    }
   ]
  ]

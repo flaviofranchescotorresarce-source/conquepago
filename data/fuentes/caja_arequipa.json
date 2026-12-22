@@ -1,101 +1,23 @@
 {
  "id": "caja_arequipa",
- "leido": "2026-12-22T12:59",
+ "leido": "2026-12-22T15:42",
  "filas": [
-  [
-   "logo-negro-espacio-200",
-   "Tarjeta Caja Arequipa",
-   "porcentaje",
-   20,
-   0,
-   "",
-   "",
-   "Alquiler de espacios corporativos",
-   "Pagando con tarjeta de débito VISA de Caja Arequipa",
-   "Tarjeta Caja Arequipa",
-   {
-    "conf": "of",
-    "ciudad": "AQP"
-   }
-  ],
-  [
-   "logo-negro-espacio-200",
-   "Tarjeta Caja Arequipa",
-   "porcentaje",
-   50,
-   0,
-   "",
-   "",
-   "Alquiler de espacios corporativos",
-   "Pagando con tarjeta de débito VISA de Caja Arequipa",
-   "Tarjeta Caja Arequipa",
-   {
-    "conf": "of",
-    "ciudad": "AQP"
-   }
-  ],
-  [
-   "LOGO_Kuro Nikkei",
-   "Tarjeta Caja Arequipa",
-   "precio",
-   49.9,
-   0,
-   "",
-   "",
-   "KURO NIKKEI STREET FOOD",
-   "Pagando con tarjeta de débito VISA de Caja Arequipa",
-   "Tarjeta Caja Arequipa",
-   {
-    "conf": "of",
-    "ciudad": "AQP"
-   }
-  ],
-  [
-   "Fulana",
-   "Tarjeta Caja Arequipa",
-   "porcentaje",
-   20,
-   0,
-   "",
-   "",
-   "Entretenimiento",
-   "Pagando con tarjeta de débito VISA de Caja Arequipa",
-   "Tarjeta Caja Arequipa",
-   {
-    "conf": "of",
-    "ciudad": "AQP"
-   }
-  ],
   [
    "Alfa",
    "Tarjeta Caja Arequipa",
    "porcentaje",
    20,
    0,
-   "",
-   "",
-   "Restaurantes",
-   "Pagando con tarjeta de débito VISA de Caja Arequipa",
+   "2026-07-08",
+   "2027-07-08",
+   "20% de descuento en toda la carta",
+   "Válido para un descuento máximo de S/100 por mesa y/o pedido · 1 descuento por cliente y tarjeta",
    "Tarjeta Caja Arequipa",
    {
     "conf": "of",
-    "ciudad": "AQP"
-   }
-  ],
-  [
-   "Patria",
-   "Tarjeta Caja Arequipa",
-   "porcentaje",
-   20,
-   0,
-   "",
-   "",
-   "Entretenimiento",
-   "Pagando con tarjeta de débito VISA de Caja Arequipa",
-   "Tarjeta Caja Arequipa",
-   {
-    "conf": "of",
-    "ciudad": "AQP"
+    "ciudad": "AQP",
+    "url": "https://www.cajaarequipa.pe/programa-de-beneficios/restaurantes/alfa-2/",
+    "tope": 100.0
    }
   ],
   [
@@ -104,14 +26,156 @@
    "porcentaje",
    20,
    0,
-   "",
-   "",
-   "Restaurantes",
-   "Pagando con tarjeta de débito VISA de Caja Arequipa",
+   "2026-07-30",
+   "2027-07-30",
+   "20% de descuento en toda la carta",
+   "Válido para un descuento máximo de S/100 por mesa y/o pedido · Promoción vigente de martes a domingo de 11am a 4pm",
    "Tarjeta Caja Arequipa",
    {
     "conf": "of",
-    "ciudad": "AQP"
+    "ciudad": "AQP",
+    "url": "https://www.cajaarequipa.pe/programa-de-beneficios/restaurantes/barra-420/",
+    "dias": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "tope": 100.0
+   }
+  ],
+  [
+   "Brunno Pizzería",
+   "Tarjeta Caja Arequipa",
+   "porcentaje",
+   25,
+   0,
+   "2026-03-09",
+   "2026-12-31",
+   "25%de descuento en precios de carta",
+   "Válido para servirse o llevar · No válido en Menus, combos y promociones · Promoción válida de lunes a domingo de 1:00 pm a 10:00 pm",
+   "Tarjeta Caja Arequipa",
+   {
+    "conf": "of",
+    "ciudad": "AQP",
+    "url": "https://www.cajaarequipa.pe/programa-de-beneficios/restaurantes/brunno-pizzeria/"
+   }
+  ],
+  [
+   "Cassinelli",
+   "Tarjeta Caja Arequipa",
+   "porcentaje",
+   10,
+   0,
+   "2026-10-29",
+   "2026-12-28",
+   "10% de descuento por compras desde s/1,499 · Descuento máximo de S/200 en toda la tienda",
+   "Promoción válida del 29 de octubre al 28 de diciembre del 2026 o hasta agotar fondo promocional de S/4,000. · Participan las Tarjetas de Débito de Caja Arequipa. · No válido para ventas…",
+   "Tarjeta Caja Arequipa",
+   {
+    "conf": "of",
+    "ciudad": "AQP",
+    "cat": "Hogar y regalos",
+    "url": "https://www.cajaarequipa.pe/programa-de-beneficios/hogar-y-servicios/cassinelli/",
+    "min": 1499.0,
+    "tope": 200.0
+   }
+  ],
+  [
+   "Ccala restaurante",
+   "Tarjeta Caja Arequipa",
+   "variable",
+   0,
+   0,
+   "2026-07-12",
+   "2026-12-31",
+   "1 plato de entrada gratis",
+   "Válido para Ocopa arequipeña, Sarza de cabeza, empanaditas de queso o juegos inflables · No válido para locales express (Sede Palomar – C. el Palomar 103 7-B, Sede Cercado – C. San José 322, Sede…",
+   "Tarjeta Caja Arequipa",
+   {
+    "conf": "of",
+    "ciudad": "AQP",
+    "cat": "Varios",
+    "url": "https://www.cajaarequipa.pe/programa-de-beneficios/restaurantes/puerto-92/",
+    "dias": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  ],
+  [
+   "Centro Optico Guillen Tamayo",
+   "Tarjeta Caja Arequipa",
+   "porcentaje",
+   20,
+   0,
+   "",
+   "",
+   "20% de descuento en lentes oftálmicos y productos ópticos · 10% de descuento en promociones del mes",
+   "Descuento válido de Lunes a Sábado. · La web no dice hasta cuándo vale: confirma antes de ir",
+   "Tarjeta Caja Arequipa",
+   {
+    "conf": "of",
+    "ciudad": "AQP",
+    "cat": "Botica y medicinas",
+    "url": "https://www.cajaarequipa.pe/programa-de-beneficios/salud/centro-optico-guillen-tamayo/",
+    "dias": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   }
+  ],
+  [
+   "Chingolito",
+   "Tarjeta Caja Arequipa",
+   "porcentaje",
+   15,
+   0,
+   "2026-08-20",
+   "2027-02-20",
+   "15% en buggies correpasillos",
+   "Promoción válida en sede Av. Ejercito: Lunes a Sábado de 9:30 am hasta las 9:00 pm · Promoción válida en sede Av. Ejercito: domingos de 10:00 am hasta las 8:00 pm",
+   "Tarjeta Caja Arequipa",
+   {
+    "conf": "of",
+    "ciudad": "AQP",
+    "cat": "Ropa y vestuario",
+    "url": "https://www.cajaarequipa.pe/programa-de-beneficios/moda-y-calzado/chingolito/"
+   }
+  ],
+  [
+   "DeliFruta",
+   "Tarjeta Caja Arequipa",
+   "porcentaje",
+   20,
+   0,
+   "",
+   "",
+   "20% descuento en el catálogo completo",
+   "No incluye promociones. · Válido solo para recojo en tienda. · Horario de atención de Lunes a Sabado de 9:00 am a 6:00 pm. · La web no dice hasta cuándo vale: confirma antes de ir",
+   "Tarjeta Caja Arequipa",
+   {
+    "conf": "of",
+    "ciudad": "AQP",
+    "cat": "Varios",
+    "url": "https://www.cajaarequipa.pe/programa-de-beneficios/restaurantes/delifruta/",
+    "dias": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
    }
   ],
   [
@@ -120,14 +184,274 @@
    "porcentaje",
    20,
    0,
-   "",
-   "",
-   "Restaurantes",
-   "Pagando con tarjeta de débito VISA de Caja Arequipa",
+   "2026-07-08",
+   "2027-07-08",
+   "20% de descuento en toda la carta",
+   "Válido para un descuento máximo de S/100 por mesa y/o pedido · Lunes a jueves de 12:00 pm a 10:00 pm · Viernes y sábados de 12:00 pm a 11:00 pm · Domingos de 12:00 pm a 9:00 pm",
    "Tarjeta Caja Arequipa",
    {
     "conf": "of",
-    "ciudad": "AQP"
+    "ciudad": "AQP",
+    "url": "https://www.cajaarequipa.pe/programa-de-beneficios/restaurantes/di-mazza-2/",
+    "tope": 100.0
+   }
+  ],
+  [
+   "Florever",
+   "Tarjeta Caja Arequipa",
+   "porcentaje",
+   15,
+   0,
+   "",
+   "",
+   "15% de descuento en boxes seleccionados",
+   "Validos para boxes en stock del día. · Descuento válido de Lunes a Sábado. · La web no dice hasta cuándo vale: confirma antes de ir",
+   "Tarjeta Caja Arequipa",
+   {
+    "conf": "of",
+    "ciudad": "AQP,Otras",
+    "cat": "Hogar y regalos",
+    "url": "https://www.cajaarequipa.pe/programa-de-beneficios/hogar-y-servicios/florever/",
+    "dias": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   }
+  ],
+  [
+   "Fulana",
+   "Tarjeta Caja Arequipa",
+   "porcentaje",
+   20,
+   0,
+   "2026-07-30",
+   "2027-07-30",
+   "20% de descuento en toda la carta",
+   "Válido para un descuento máximo de S/100 por mesa y/o pedido · Promoción vigente los martes a sábado desde las 6 pm a 3 am.",
+   "Tarjeta Caja Arequipa",
+   {
+    "conf": "of",
+    "ciudad": "AQP",
+    "url": "https://www.cajaarequipa.pe/programa-de-beneficios/entretenimiento/fulana-2/",
+    "dias": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "tope": 100.0
+   }
+  ],
+  [
+   "IBN Sina",
+   "Tarjeta Caja Arequipa",
+   "porcentaje",
+   20,
+   0,
+   "",
+   "",
+   "20% de descuento en tratamientos láser · 50% de descuento en consultas",
+   "Descuento válido de Lunes a Sábado · La web no dice hasta cuándo vale: confirma antes de ir",
+   "Tarjeta Caja Arequipa",
+   {
+    "conf": "of",
+    "ciudad": "AQP,Lima",
+    "cat": "Belleza y bienestar",
+    "url": "https://www.cajaarequipa.pe/programa-de-beneficios/cuidado-personal/ibn-sina/",
+    "dias": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   }
+  ],
+  [
+   "Infinito",
+   "Tarjeta Caja Arequipa",
+   "porcentaje",
+   15,
+   0,
+   "",
+   "",
+   "15% de descuento sobre precios de etiqueta · En calzado, bolsos y carteras.",
+   "No aplica para productos en liquidación. · Valido de Lunes a Domingo de 10:00 a.m. a 10:00p.m. · La web no dice hasta cuándo vale: confirma antes de ir",
+   "Tarjeta Caja Arequipa",
+   {
+    "conf": "of",
+    "ciudad": "AQP",
+    "cat": "Joyas y accesorios",
+    "url": "https://www.cajaarequipa.pe/programa-de-beneficios/moda-y-calzado/infinito/"
+   }
+  ],
+  [
+   "JC Store",
+   "Tarjeta Caja Arequipa",
+   "porcentaje",
+   20,
+   0,
+   "",
+   "",
+   "20% descuento en lentes, relojes y accesorios",
+   "No incluye marca Victorinox, ni repuesto en general. · Horario de atención de Lunes a Sábado de 10:00 a 20:00 horas y Domingos de 10:00 a 17:00 horas · La web no dice hasta cuándo vale: confirma…",
+   "Tarjeta Caja Arequipa",
+   {
+    "conf": "of",
+    "ciudad": "AQP",
+    "cat": "Botica y medicinas",
+    "url": "https://www.cajaarequipa.pe/programa-de-beneficios/hogar-y-servicios/jc-store/"
+   }
+  ],
+  [
+   "Kuro Nikkei Street Food",
+   "Tarjeta Caja Arequipa",
+   "precio",
+   49.9,
+   0,
+   "",
+   "2027-04-30",
+   "S/. 49.90 en promoción duo nikkei",
+   "20 rolls de maki (2 sabores a elección) + 5 gyosas fritas ó 5 causa rolls acevichadas + 2 limonadas o chichas moradas. · Solo ingresan makis clásicos en la promoción. · Promoción disponible para…",
+   "Tarjeta Caja Arequipa",
+   {
+    "conf": "of",
+    "ciudad": "AQP",
+    "cat": "Sushi",
+    "url": "https://www.cajaarequipa.pe/programa-de-beneficios/restaurantes/kuru-nikkei-2/",
+    "dias": [
+     0,
+     1,
+     2,
+     4,
+     5,
+     6
+    ]
+   }
+  ],
+  [
+   "Munanqui",
+   "Tarjeta Caja Arequipa",
+   "porcentaje",
+   20,
+   0,
+   "",
+   "",
+   "20% descuento en todos los té munanqui y complementos",
+   "Válido para delivery y recojo en tienda. · Descuento no aplica sobre costo de delivery. · Descuento válido de Lunes a Sábado. · Horario de atención de 10:00 am. a 06:00 pm. · La web no dice hasta…",
+   "Tarjeta Caja Arequipa",
+   {
+    "conf": "of",
+    "ciudad": "AQP",
+    "cat": "Varios",
+    "url": "https://www.cajaarequipa.pe/programa-de-beneficios/restaurantes/munanqui/",
+    "dias": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   }
+  ],
+  [
+   "Ojeda El Palacio",
+   "Tarjeta Caja Arequipa",
+   "porcentaje",
+   10,
+   0,
+   "",
+   "",
+   "10% descuento en todo calzado · Precio de etiqueta",
+   "Sujeto al horario de atención de cada local. · La web no dice hasta cuándo vale: confirma antes de ir",
+   "Tarjeta Caja Arequipa",
+   {
+    "conf": "of",
+    "ciudad": "AQP",
+    "cat": "Calzado",
+    "url": "https://www.cajaarequipa.pe/programa-de-beneficios/moda-y-calzado/ojeda-el-palacio/"
+   }
+  ],
+  [
+   "Oltursa",
+   "Tarjeta Caja Arequipa",
+   "porcentaje",
+   10,
+   0,
+   "",
+   "",
+   "10% de descuento en compra de pasajes",
+   "Sujeto al horario de atención de cada local. · La web no dice hasta cuándo vale: confirma antes de ir",
+   "Tarjeta Caja Arequipa",
+   {
+    "conf": "of",
+    "url": "https://www.cajaarequipa.pe/programa-de-beneficios/viajes/oltursa/"
+   }
+  ],
+  [
+   "Patria",
+   "Tarjeta Caja Arequipa",
+   "porcentaje",
+   20,
+   0,
+   "2026-07-30",
+   "2027-07-30",
+   "20% de descuento en toda la carta",
+   "Válido para un descuento máximo de S/100 por mesa y/o pedido · Promoción vigente los miércoles a sábado de 6 pm a 2 am.",
+   "Tarjeta Caja Arequipa",
+   {
+    "conf": "of",
+    "ciudad": "AQP",
+    "url": "https://www.cajaarequipa.pe/programa-de-beneficios/entretenimiento/patria-2/",
+    "dias": [
+     3,
+     4,
+     5,
+     6
+    ],
+    "tope": 100.0
+   }
+  ],
+  [
+   "Pazart",
+   "Tarjeta Caja Arequipa",
+   "porcentaje",
+   15,
+   0,
+   "2025-02-03",
+   "2027-02-03",
+   "Hasta 15% de descuento sobre el precio de oferta de los productos en la web",
+   "El descuento no aplica para los costos de envío o transporte, ni tampoco para el costo de instalación. · El transporte e instalación de los productos tienen un costo adicional. · Aplica solo para…",
+   "Tarjeta Caja Arequipa",
+   {
+    "conf": "of",
+    "cat": "Hogar y regalos",
+    "url": "https://www.cajaarequipa.pe/programa-de-beneficios/hogar-y-servicios/pazart/"
+   }
+  ],
+  [
+   "Plenitud",
+   "Tarjeta Caja Arequipa",
+   "porcentaje",
+   20,
+   0,
+   "",
+   "",
+   "Hasta 20% de descuento en tratamientos seleccionados · Ginecología Estética y Regenerativa",
+   "La web no dice hasta cuándo vale: confirma antes de ir",
+   "Tarjeta Caja Arequipa",
+   {
+    "conf": "of",
+    "ciudad": "AQP",
+    "cat": "Belleza y bienestar",
+    "url": "https://www.cajaarequipa.pe/programa-de-beneficios/cuidado-personal/plenitud/"
    }
   ],
   [
@@ -136,14 +460,102 @@
    "porcentaje",
    20,
    0,
-   "",
-   "",
-   "Restaurantes",
-   "Pagando con tarjeta de débito VISA de Caja Arequipa",
+   "2026-07-30",
+   "2027-07-30",
+   "20% de descuento en toda la carta",
+   "Válido para un descuento máximo de S/100 por mesa y/o pedido · Promoción vigente los lunes a sábado: 12:30 pm a 10:00 pm y domingos: 12:00 pm a 10:00 pm",
    "Tarjeta Caja Arequipa",
    {
     "conf": "of",
-    "ciudad": "AQP"
+    "ciudad": "AQP",
+    "url": "https://www.cajaarequipa.pe/programa-de-beneficios/restaurantes/posho-2/",
+    "tope": 100.0
+   }
+  ],
+  [
+   "Puerto 92",
+   "Tarjeta Caja Arequipa",
+   "variable",
+   0,
+   0,
+   "2026-07-12",
+   "2026-12-31",
+   "1 plato de entrada gratis",
+   "Válido para Choritos a la Chalaca, Taquitos de mariscos o empanaditas de queso · No válido para locales express (Sede Palomar – C. el Palomar 103 7-B, Sede Cercado – C. San José 322, Sede Filtro –…",
+   "Tarjeta Caja Arequipa",
+   {
+    "conf": "of",
+    "ciudad": "AQP",
+    "cat": "Criolla",
+    "url": "https://www.cajaarequipa.pe/programa-de-beneficios/restaurantes/puerto-92-4/",
+    "dias": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  ],
+  [
+   "Rosas y Motivos",
+   "Tarjeta Caja Arequipa",
+   "porcentaje",
+   10,
+   0,
+   "",
+   "",
+   "10% de descuento en todas las cajas y en todos los regalos",
+   "Descuento válido de Lunes a Sábado. · La web no dice hasta cuándo vale: confirma antes de ir",
+   "Tarjeta Caja Arequipa",
+   {
+    "conf": "of",
+    "ciudad": "AQP",
+    "cat": "Hogar y regalos",
+    "url": "https://www.cajaarequipa.pe/programa-de-beneficios/hogar-y-servicios/rosas-y-motivos/",
+    "dias": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   }
+  ],
+  [
+   "Scoyser",
+   "Tarjeta Caja Arequipa",
+   "porcentaje",
+   20,
+   0,
+   "",
+   "",
+   "20% en todas nuestras tintas y servicio técnico",
+   "No aplica para packs ni tintas de litro · La web no dice hasta cuándo vale: confirma antes de ir",
+   "Tarjeta Caja Arequipa",
+   {
+    "conf": "of",
+    "ciudad": "Lima",
+    "cat": "Hogar y regalos",
+    "url": "https://www.cajaarequipa.pe/programa-de-beneficios/hogar-y-servicios/scoyser/"
+   }
+  ],
+  [
+   "WeCool",
+   "Tarjeta Caja Arequipa",
+   "porcentaje",
+   20,
+   0,
+   "",
+   "",
+   "20% DE DESCUENTO EN TODAS LAS BOTELLAS DE 1064 ML y en TODOS los productos de la web · Válido con el código: WeCajaArequipa",
+   "No válido con otras promociones. · Solo para comprar por web. · 100 unidades máximo · La web no dice hasta cuándo vale: confirma antes de ir",
+   "Tarjeta Caja Arequipa",
+   {
+    "conf": "of",
+    "cat": "Hogar y regalos",
+    "url": "https://www.cajaarequipa.pe/programa-de-beneficios/hogar-y-servicios/wecool/"
    }
   ]
  ]

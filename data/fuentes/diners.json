@@ -1,0 +1,379 @@
+{
+ "id": "diners",
+ "leido": "2026-12-22T15:42",
+ "filas": [
+  [
+   "Aranwa Hotels Resorts & Spas",
+   "Diners Club",
+   "porcentaje",
+   25,
+   0,
+   "2026-10-01",
+   "2026-12-29",
+   "Hasta 25% de descuento en alojamiento con \"BENEFDINERS4\" y hasta 9 Cuotas Sin Intereses",
+   "25% de descuento en alojamiento válido en Paracas, Valle Sagrado, Cusco, Colca, Vichayito y Sarapiqui – Costa Rica. Para acceder a la promoción, el cliente deberá ingresar el código BENEFDINERS4 en…",
+   "Diners Club",
+   {
+    "conf": "of",
+    "cat": "Hospedaje",
+    "canal": "WEB",
+    "url": "https://establecimientos.dinersclub.pe/modotravel/aranwa-hotels-resorts-spas",
+    "como": "Usa el código BENEFDINERS4"
+   }
+  ],
+  [
+   "Arennas Mancora",
+   "Diners Club",
+   "porcentaje",
+   25,
+   0,
+   "2026-01-01",
+   "2026-12-28",
+   "25% de descuento sobre el bar del día",
+   "25% de descuento sobre la bar del día.. No acumulable con otras promociones. Tarifa sujeta a disponibilidad. 2 Cupos máximos por día. Para fechas adicionales se aplicará la mejor tarifa del día.…",
+   "Diners Club",
+   {
+    "conf": "of",
+    "cat": "Hospedaje",
+    "canal": "WEB",
+    "url": "https://establecimientos.dinersclub.pe/modotravel/arennas-mancora",
+    "dest": "Piura"
+   }
+  ],
+  [
+   "BTH Hotel Arequipa Lake",
+   "Diners Club",
+   "variable",
+   0,
+   0,
+   "",
+   "",
+   "Hasta 6 Cuotas Sin Intereses",
+   "Cuotas Sin Intereses es un beneficio permanente. El Beneficio de Hasta 6 Cuotas Sin Intereses es un beneficio que aplica exclusivamente a las Tarjetas de Crédito Diners Club emitidas a nivel…",
+   "Diners Club",
+   {
+    "conf": "of",
+    "cat": "Hospedaje",
+    "canal": "WEB",
+    "url": "https://establecimientos.dinersclub.pe/modotravel/bth-hotel-arequipa-lake",
+    "dest": "Arequipa"
+   }
+  ],
+  [
+   "Casa Andina Hoteles",
+   "Diners Club",
+   "porcentaje",
+   22,
+   0,
+   "2026-10-01",
+   "2026-12-31",
+   "Hasta 22% descuento con \"DINERS3\" y hasta 6 Cuotas Sin Intereses",
+   "Válida para reservar en www.casa-andina.com, llamando al 391-6500 o escribiendo a centraldereservas@casa-andina.com. Hasta 22% de descuento en 30 hoteles. 22% de dto. en HA Fundo San José; 17% de…",
+   "Diners Club",
+   {
+    "conf": "of",
+    "cat": "Hospedaje",
+    "canal": "WEB",
+    "url": "https://establecimientos.dinersclub.pe/modotravel/casa-andina-hoteles",
+    "como": "Usa el código DINERSCA4 o DINERS3"
+   }
+  ],
+  [
+   "Costa del Sol",
+   "Diners Club",
+   "porcentaje",
+   28,
+   0,
+   "2026-01-02",
+   "2026-12-31",
+   "Hasta 28% de descuento en alojamiento con DINERSCDS",
+   "28% de descuento válido sobre la tarifa reembolsable del día en Costa del Sol Wyndham Pucallpa. 25% de descuento válido sobre la tarifa reembolsable del día en las siguientes sedes: Tumbes, Piura…",
+   "Diners Club",
+   {
+    "conf": "of",
+    "cat": "Hospedaje",
+    "canal": "WEB",
+    "url": "https://establecimientos.dinersclub.pe/modotravel/costa-del-sol",
+    "dest": "Lima",
+    "como": "Usa el código DINERSCDS"
+   }
+  ],
+  [
+   "Costamar Travel",
+   "Diners Club",
+   "variable",
+   0,
+   0,
+   "",
+   "",
+   "Hasta en 12 Cuotas Sin Intereses",
+   "Cuotas Sin Intereses es un beneficio permanente. El Beneficio de hasta 12 Cuotas Sin Intereses es un beneficio que aplica exclusivamente a las Tarjetas de Crédito Diners Club emitidas a nivel…",
+   "Diners Club",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "canal": "WEB",
+    "url": "https://establecimientos.dinersclub.pe/modotravel/costamar-travel"
+   }
+  ],
+  [
+   "Country Club Lima Hotel",
+   "Diners Club",
+   "porcentaje",
+   30,
+   0,
+   "2026-01-01",
+   "2026-12-28",
+   "30% de descuento sobre el bar del día",
+   "30% de descuento sobre la tarifa bar del día. No acumulable con otras promociones. Tarifa sujeta a disponibilidad. 2 Cupos máximos por día. Para fechas adicionales se aplicará la mejor tarifa del…",
+   "Diners Club",
+   {
+    "conf": "of",
+    "cat": "Hospedaje",
+    "canal": "WEB",
+    "url": "https://establecimientos.dinersclub.pe/modotravel/country-club-lima-hotel",
+    "dest": "Lima"
+   }
+  ],
+  [
+   "Courtyard by Marriott",
+   "Diners Club",
+   "variable",
+   0,
+   0,
+   "",
+   "",
+   "Hasta 6 Cuotas Sin Intereses",
+   "Cuotas Sin Intereses es un beneficio permanente. Beneficio de hasta 6 Cuotas Sin Intereses es válido para hospedaje. Beneficio no aplica para pagos online. No aplica para consumos con pago diferido.…",
+   "Diners Club",
+   {
+    "conf": "of",
+    "cat": "Hospedaje",
+    "canal": "WEB",
+    "url": "https://establecimientos.dinersclub.pe/modotravel/courtyard-by-marriott",
+    "dest": "Lima"
+   }
+  ],
+  [
+   "Decameron Hotels & Resorts",
+   "Diners Club",
+   "variable",
+   0,
+   0,
+   "2026-01-01",
+   "2026-12-31",
+   "Hasta 12 Cuotas Sin Intereses",
+   "Beneficio de hasta 12 Cuotas Sin Intereses aplica en alojamientos todo incluido. Beneficio exclusivo para tarjetas de crédito Diners Club emitidas a nivel nacional. Válido para tarjetas titulares y…",
+   "Diners Club",
+   {
+    "conf": "of",
+    "cat": "Hospedaje",
+    "canal": "WEB",
+    "url": "https://establecimientos.dinersclub.pe/modotravel/decameron-hotels-resorts"
+   }
+  ],
+  [
+   "Delfines Hotel & Casino",
+   "Diners Club",
+   "variable",
+   0,
+   0,
+   "",
+   "",
+   "Hasta 6 Cuotas Sin Intereses",
+   "Cuotas Sin Intereses es un beneficio permanente. El Beneficio de Hasta 6 Cuotas Sin Intereses es un beneficio que aplica exclusivamente a las Tarjetas de Crédito Diners Club emitidas a nivel…",
+   "Diners Club",
+   {
+    "conf": "of",
+    "cat": "Hospedaje",
+    "canal": "WEB",
+    "url": "https://establecimientos.dinersclub.pe/modotravel/delfines-hotel-casino",
+    "dest": "Lima"
+   }
+  ],
+  [
+   "Despegar",
+   "Diners Club",
+   "variable",
+   0,
+   0,
+   "",
+   "",
+   "Hasta 12 Cuotas Sin Intereses",
+   "Paga en 3, 6 y 12 Cuotas Sin Intereses con tarjetas de crédito Diners Club en Paquetes, Autos, Actividades y Seguros a destinos internacionales; y en 3 Cuotas Sin Intereses con tarjetas de crédito…",
+   "Diners Club",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "canal": "WEB",
+    "url": "https://establecimientos.dinersclub.pe/modotravel/despegar"
+   }
+  ],
+  [
+   "Diners Travel",
+   "Diners Club",
+   "variable",
+   0,
+   0,
+   "",
+   "",
+   "Hasta en 24 Cuotas Sin Intereses",
+   "Cuotas Sin Intereses es un beneficio permanente. Beneficio de hasta en 24 Cuotas Sin Intereses es válido para paquetes seleccionados, aplica para Socios Diners Club que realicen compras a través de…",
+   "Diners Club",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "canal": "WEB",
+    "url": "https://establecimientos.dinersclub.pe/modotravel/diners-travel"
+   }
+  ],
+  [
+   "Hertz",
+   "Diners Club",
+   "porcentaje",
+   15,
+   0,
+   "2026-01-01",
+   "2026-12-31",
+   "Hasta en 6 Cuotas Sin Intereses + 15% de descuento en alquiler de vehículos",
+   "La promoción aplica únicamente a la tarifa base más el seguro básico, con un mínimo de alquiler de 4 días. No es acumulable con otros descuentos y/o promociones. Sujeta a disponibilidad y cambios…",
+   "Diners Club",
+   {
+    "conf": "of",
+    "cat": "Transporte",
+    "canal": "WEB",
+    "url": "https://establecimientos.dinersclub.pe/modotravel/hertz"
+   }
+  ],
+  [
+   "Hotel Viñas Queirolo",
+   "Diners Club",
+   "variable",
+   0,
+   0,
+   "",
+   "",
+   "Hasta en 3 Cuotas Sin Intereses",
+   "Cuotas Sin Intereses es un beneficio permanente. El Beneficio de Hasta 3 Cuotas Sin Intereses es un beneficio que aplica exclusivamente a las Tarjetas de Crédito Diners Club emitidas a nivel…",
+   "Diners Club",
+   {
+    "conf": "of",
+    "cat": "Hospedaje",
+    "canal": "WEB",
+    "url": "https://establecimientos.dinersclub.pe/modotravel/hotel-vinas-queirolo",
+    "dest": "Ica"
+   }
+  ],
+  [
+   "Jw Marriott Lima",
+   "Diners Club",
+   "variable",
+   0,
+   0,
+   "",
+   "",
+   "Hasta 6 Cuotas Sin Intereses",
+   "Cuotas Sin Intereses es un beneficio permanente. Beneficio de hasta 6 Cuotas Sin Intereses es válido para hospedaje. Beneficio no aplica para pagos online. No aplica para consumos con pago diferido.…",
+   "Diners Club",
+   {
+    "conf": "of",
+    "cat": "Hospedaje",
+    "canal": "WEB",
+    "url": "https://establecimientos.dinersclub.pe/modotravel/jw-marriott-lima",
+    "dest": "Lima"
+   }
+  ],
+  [
+   "LATAM",
+   "Diners Club",
+   "variable",
+   0,
+   0,
+   "",
+   "",
+   "Hasta 6 Cuotas Sin Intereses",
+   "Cuotas Sin Intereses es un beneficio permantente. El beneficio de hasta 6 Cuotas Sin Intereses solo es válido en la compra online de boletos aéreos nacionales e internacionales a través de…",
+   "Diners Club",
+   {
+    "conf": "of",
+    "cat": "Vuelos",
+    "canal": "WEB",
+    "url": "https://establecimientos.dinersclub.pe/modotravel/latam-airlines-con-diners-travel"
+   }
+  ],
+  [
+   "LP Tarma",
+   "Diners Club",
+   "porcentaje",
+   25,
+   0,
+   "2026-01-01",
+   "2026-12-28",
+   "25% de descuento sobre el bar del día",
+   "25% de descuento sobre la tarifa bar del día. No acumulable con otras promociones. Tarifa sujeta a disponibilidad. 2 Cupos máximos por día. Para fechas adicionales se aplicará la mejor tarifa del…",
+   "Diners Club",
+   {
+    "conf": "of",
+    "cat": "Hospedaje",
+    "canal": "WEB",
+    "url": "https://establecimientos.dinersclub.pe/modotravel/lp-tarma",
+    "dest": "Junín"
+   }
+  ],
+  [
+   "SKY Airline",
+   "Diners Club",
+   "variable",
+   0,
+   0,
+   "",
+   "",
+   "Hasta 6 Cuotas Sin Intereses",
+   "Cuotas Sin Intereses es un beneficio permantente. El beneficio de hasta 6 Cuotas Sin Intereses solo es válido en la compra online de boletos aéreos nacionales e internacionales a través de…",
+   "Diners Club",
+   {
+    "conf": "of",
+    "cat": "Vuelos",
+    "canal": "WEB",
+    "url": "https://establecimientos.dinersclub.pe/modotravel/sky-airline-con-diners-travel"
+   }
+  ],
+  [
+   "SKY Airline",
+   "Diners Club",
+   "variable",
+   0,
+   0,
+   "2026-07-01",
+   "2026-12-31",
+   "Hasta 3 Cuotas Sin Intereses",
+   "El beneficio de hasta 3 Cuotas Sin Intereses solo es válido en la compra online de boletos aéreos nacionales e internacionales a través de https://www.dinerstravel.com.pe Stock mínimo una (1)…",
+   "Diners Club",
+   {
+    "conf": "of",
+    "cat": "Vuelos",
+    "canal": "WEB",
+    "url": "https://establecimientos.dinersclub.pe/modotravel/sky-airline"
+   }
+  ],
+  [
+   "Swissotel Lima",
+   "Diners Club",
+   "variable",
+   0,
+   0,
+   "",
+   "",
+   "Hasta 3 Cuotas Sin Intereses",
+   "Cuotas Sin Intereses es un beneficio permanente. Beneficio de hasta 3 Cuotas Sin Intereses es válido para hospedaje. Beneficio de Cuotas Sin Intereses no aplica para consumos en restaurantes ni…",
+   "Diners Club",
+   {
+    "conf": "of",
+    "cat": "Hospedaje",
+    "canal": "WEB",
+    "url": "https://establecimientos.dinersclub.pe/modotravel/swissotel-lima",
+    "dest": "Lima"
+   }
+  ]
+ ]
+}

@@ -1,211 +1,20 @@
 {
  "id": "interbank",
- "leido": "2026-12-22T12:59",
+ "leido": "2026-12-22T15:42",
  "filas": [
   [
-   "¡Gana con InDrive y Plin!",
+   "Anyli Café Bar",
    "Plin Interbank",
-   "precio",
-   1000.0,
+   "porcentaje",
+   15,
    0,
-   "",
-   "",
-   "Canjea tu código en Interbank APP para recibir hasta S/1,000.",
+   "2026-07-01",
+   "2026-12-30",
+   "15% descuento en platos a la carta.",
    "Pagando con QR Plin en el local",
    "Plin Interbank",
    {
     "conf": "of"
-   }
-  ],
-  [
-   "Tambo",
-   "Plin Interbank",
-   "precio",
-   5.9,
-   13.9,
-   "",
-   "2026-12-31",
-   "1 Panetón Tradicional La Vita Panettiere de 800 g a S/5.90 (Precio regular S/13.90).",
-   "Vigente hasta agotar stock. · Válido indicando el código: IBK1BDIC26.",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Tambo",
-   "Plin Interbank",
-   "precio",
-   22.9,
-   32.99,
-   "",
-   "2026-12-31",
-   "1 Panetón D’Onofrio en bolsa de 880 g a S/22.90 (precio regular S/32.99).",
-   "Vigente hasta agotar stock. · Válido indicando el código: PLIN1ADIC26.",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Tambo",
-   "Plin Interbank",
-   "precio",
-   15.9,
-   25.99,
-   "",
-   "2026-12-31",
-   "1 Panetón D’Onofrio Chocotón en bolsa de 450 g a S/15.90 (precio regular S/25.99).",
-   "Vigente hasta agotar stock. · Válido indicando el código: PLIN1BDIC26.",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Tambo",
-   "Plin Interbank",
-   "precio",
-   10.9,
-   19.99,
-   "",
-   "2026-12-31",
-   "1 Vino Tabernero Semi Seco Malbec, Borgoña o Rosé de 750 ml a S/10.90 (precio regular S/19.99).",
-   "Vigente hasta agotar stock. · Válido indicando el código: PLIN1CDIC26.",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "OXXO",
-   "Plin Interbank",
-   "precio",
-   3.0,
-   4.4,
-   "2026-12-03",
-   "2027-01-06",
-   "2 Aguas con Gas Cielo Saborizada de 600 ml a S/3.00 (precio regular S/4.40).",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "OXXO",
-   "Plin Interbank",
-   "precio",
-   5.5,
-   7.8,
-   "2026-12-03",
-   "2027-01-06",
-   "2 Gaseosas Pepsi de 1 L a S/5.50 (precio regular S/7.80).",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "KFC",
-   "Plin Interbank",
-   "precio",
-   12.9,
-   18.7,
-   "2026-10-01",
-   "2027-01-31",
-   "1 Krunchy BBQ + 1 Complemento Regular + 1 Gaseosa Regular a S/12.90 (precio regular S/18.70).",
-   "Vigente hasta agotar stock.",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "KFC",
-   "Plin Interbank",
-   "precio",
-   13.9,
-   26.4,
-   "2026-11-01",
-   "2027-01-31",
-   "2 Piezas de Pollo + 2 Hot Wings + 1 Papa Regular a S/13.90 (precio regular S/26.40).",
-   "Vigente hasta agotar stock.",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "KFC",
-   "Plin Interbank",
-   "precio",
-   29.9,
-   41.6,
-   "2026-10-01",
-   "2027-01-31",
-   "4 Piezas de Pollo + 1 Papa Familiar a S/29.90 (precio regular S/41.60).",
-   "Vigente hasta agotar stock.",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "KFC",
-   "Plin Interbank",
-   "precio",
-   39.9,
-   59.8,
-   "2026-10-01",
-   "2027-01-31",
-   "4 Piezas de Pollo + 4 Nuggets + 2 Papas Regulares + 2 Gaseosas Regulares a S/39.90 (precio regular S/59.80).",
-   "Vigente hasta agotar stock.",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Repsol",
-   "Plin Interbank",
-   "monto",
-   2.5,
-   0,
-   "",
-   "2026-12-31",
-   "S/2.50 de descuento por cada galón de Gasolina Regular y Premium.",
-   "Vigente hasta agotar stock.",
-   "Plin Interbank",
-   {
-    "conf": "of",
-    "dias": [
-     0
-    ]
-   }
-  ],
-  [
-   "Repsol",
-   "Plin Interbank",
-   "monto",
-   2.0,
-   0,
-   "",
-   "2026-12-31",
-   "S/2.00 de descuento por cada galón de Gasolina Regular y Premium.",
-   "Vigente hasta agotar stock.",
-   "Plin Interbank",
-   {
-    "conf": "of",
-    "dias": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6
-    ]
    }
   ],
   [
@@ -239,45 +48,30 @@
    }
   ],
   [
-   "Papa Johns",
+   "Barber X",
    "Plin Interbank",
-   "precio",
-   15.9,
-   24.4,
-   "2026-10-01",
-   "2026-12-31",
-   "1 Pizza Personal Americana o Pepperoni + 6 Rolls de Pepperoni + 1 Vaso de Gaseosa de 10 oz a S/15.90 (precio regular S/24.40).",
-   "Vigente hasta agotar stock.",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Papa Johns",
-   "Plin Interbank",
-   "precio",
-   11.9,
-   24.9,
-   "2026-10-01",
-   "2026-12-31",
-   "1 Pizza Mediana Hawaiana a S/11.90 (precio regular S/24.90).",
-   "Vigente hasta agotar stock.",
+   "porcentaje",
+   15,
+   0,
+   "2026-07-01",
+   "2026-12-30",
+   "15% de descuento en todos los servicios.",
+   "Pagando con QR Plin en el local",
    "Plin Interbank",
    {
     "conf": "of"
    }
   ],
   [
-   "Bembos",
+   "Barber X",
    "Plin Interbank",
-   "precio",
-   18.9,
-   33.7,
-   "2026-10-01",
-   "2026-12-31",
-   "1 Cheese Regular + 1 Queso Tocino Regular + 2 Papas Regulares a S/18.90 (precio regular S/33.70).",
-   "Vigente hasta agotar stock.",
+   "porcentaje",
+   5,
+   0,
+   "2026-07-01",
+   "2026-12-30",
+   "5% de descuento en productos.",
+   "Pagando con QR Plin en el local",
    "Plin Interbank",
    {
     "conf": "of"
@@ -314,14 +108,89 @@
    }
   ],
   [
-   "Dunkin",
+   "Beso Francés",
    "Plin Interbank",
    "precio",
-   14.9,
-   44.9,
+   25.0,
+   34.0,
+   "2026-12-01",
+   "2026-12-31",
+   "2 Crepes de manjar con fresas a S/25.00 (precio regular S/34.00).",
+   "Vigente hasta agotar stock.",
+   "Plin Interbank",
+   {
+    "conf": "of"
+   }
+  ],
+  [
+   "Big Head",
+   "Plin Interbank",
+   "porcentaje",
+   30,
+   0,
+   "2026-07-01",
+   "2026-12-30",
+   "30% de descuento en prendas de vestir, lentes y accesorios.",
+   "Pagando con QR Plin en el local",
+   "Plin Interbank",
+   {
+    "conf": "of"
+   }
+  ],
+  [
+   "Bimba y Lola",
+   "Plin Interbank",
+   "porcentaje",
+   10,
+   0,
+   "2026-07-01",
+   "2026-12-30",
+   "10% de descuento en textil y calzado.",
+   "Pagando con QR Plin en el local",
+   "Plin Interbank",
+   {
+    "conf": "of"
+   }
+  ],
+  [
+   "Bohoo",
+   "Plin Interbank",
+   "porcentaje",
+   40,
+   0,
+   "2026-07-01",
+   "2026-12-30",
+   "40% de descuento en tus joyas favoritas.",
+   "Pagando con QR Plin en el local",
+   "Plin Interbank",
+   {
+    "conf": "of"
+   }
+  ],
+  [
+   "Bottega Capuccino",
+   "Plin Interbank",
+   "porcentaje",
+   10,
+   0,
+   "2026-07-01",
+   "2026-12-30",
+   "10% de descuento en toda la carta.",
+   "Pagando con QR Plin en el local",
+   "Plin Interbank",
+   {
+    "conf": "of"
+   }
+  ],
+  [
+   "Burger King",
+   "Plin Interbank",
+   "precio",
+   27.9,
+   47.4,
    "2026-10-01",
-   "2026-12-31",
-   "2 Donuts + 1 Iced Latte de 12 oz a S/14.90 (precio regular S/44.90).",
+   "2027-01-31",
+   "2 Whopper Jr. + 2 Papas Jr. + 2 Gaseosas de 12 oz a S/27.90 (precio regular S/47.40).",
    "Vigente hasta agotar stock.",
    "Plin Interbank",
    {
@@ -329,14 +198,14 @@
    }
   ],
   [
-   "Dunkin",
+   "Chili’s",
    "Plin Interbank",
    "precio",
-   12.9,
-   17.9,
-   "",
-   "2026-12-31",
-   "3 Donuts Clásicas a S/12.90 (precio regular S/17.90).",
+   28.0,
+   41.0,
+   "2026-10-01",
+   "2027-01-31",
+   "1 Old Timer Cheese + 1 Gaseosa Personal a S/28.00 (precio regular S/41.00).",
    "Vigente hasta agotar stock.",
    "Plin Interbank",
    {
@@ -344,7 +213,52 @@
    }
   ],
   [
-   "ChinaWok",
+   "Chili’s",
+   "Plin Interbank",
+   "precio",
+   28.0,
+   42.0,
+   "2026-10-01",
+   "2027-01-31",
+   "12 unidades de Boneless Wings a S/28.00 (precio regular S/42.00).",
+   "Vigente hasta agotar stock.",
+   "Plin Interbank",
+   {
+    "conf": "of"
+   }
+  ],
+  [
+   "Chili’s",
+   "Plin Interbank",
+   "precio",
+   29.0,
+   48.0,
+   "2026-10-01",
+   "2027-01-31",
+   "1 Chicken Fried Chicken + 1 Gaseosa Personal a S/29.00 (precio regular S/48.00).",
+   "Vigente hasta agotar stock.",
+   "Plin Interbank",
+   {
+    "conf": "of"
+   }
+  ],
+  [
+   "Chili’s",
+   "Plin Interbank",
+   "precio",
+   30.0,
+   43.0,
+   "2026-10-01",
+   "2027-01-31",
+   "1 Big Smasher + 1 Gaseosa a elección a S/30.00 (precio regular S/43.00).",
+   "Vigente hasta agotar stock.",
+   "Plin Interbank",
+   {
+    "conf": "of"
+   }
+  ],
+  [
+   "China Wok",
    "Plin Interbank",
    "precio",
    10.9,
@@ -359,7 +273,7 @@
    }
   ],
   [
-   "ChinaWok",
+   "China Wok",
    "Plin Interbank",
    "precio",
    15.9,
@@ -374,7 +288,7 @@
    }
   ],
   [
-   "ChinaWok",
+   "China Wok",
    "Plin Interbank",
    "precio",
    19.9,
@@ -389,27 +303,12 @@
    }
   ],
   [
-   "Tai Loy",
-   "Plin Interbank",
-   "porcentaje",
-   20,
-   0,
-   "",
-   "2026-12-10",
-   "20% de descuento adicional en la categoría Juguetes.",
-   "Vigente hasta agotar stock.",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
    "Cinnabon",
    "Plin Interbank",
    "precio",
    19.9,
    28.0,
-   "",
+   "2026-12-01",
    "2026-12-31",
    "1 Pack de 12 BonBites a S/19.90 (precio regular S/28.00).",
    "Vigente hasta agotar stock.",
@@ -419,105 +318,15 @@
    }
   ],
   [
-   "Repshop",
+   "Creditex Factory",
    "Plin Interbank",
-   "precio",
-   17.9,
-   19.9,
-   "",
-   "2026-12-31",
-   "1 Panetón Repsol en lata de 800 g a S/17.90 (precio regular S/19.90).",
-   "Vigente hasta agotar stock.",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Wanta",
-   "Plin Interbank",
-   "precio",
-   23.9,
-   32.7,
-   "2026-09-07",
-   "2027-01-31",
-   "1 Combinado Chijaukay + 1 Sopa Wantan Jr. + 1 Bebida de 12 oz a S/23.90 (precio regular S/32.70).",
-   "Vigente hasta agotar stock.",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Wanta",
-   "Plin Interbank",
-   "precio",
-   19.9,
-   28.7,
-   "2026-09-07",
-   "2027-01-31",
-   "1 Combinado con fondo a elección (Chijaukay o Tipakay), montado con huevo y plátano frito + 1 Bebida de 12 oz a S/19.90 (precio regular S/28",
-   "Vigente hasta agotar stock.",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Pinkberry",
-   "Plin Interbank",
-   "precio",
-   10.9,
-   13.9,
-   "2026-10-01",
-   "2027-01-31",
-   "1 Pinkberry Small con Toppings a S/10.90 (precio regular S/13.90).",
-   "Vigente hasta agotar stock.",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Pinkberry",
-   "Plin Interbank",
-   "precio",
-   21.9,
-   27.8,
-   "2026-10-01",
-   "2027-01-31",
-   "2 Pinkberry Small con Toppings a S/21.90 (precio regular S/27.80).",
-   "Vigente hasta agotar stock.",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Little Caesars",
-   "Plin Interbank",
-   "precio",
-   12.9,
-   19.4,
-   "2026-11-01",
-   "2026-12-31",
-   "1 Crazy Cheese Bread + 1 Gaseosa de 355 ml + 1 Dip a S/12.90 (precio regular S/19.40).",
-   "Vigente hasta agotar stock.",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Little Caesars",
-   "Plin Interbank",
-   "precio",
-   27.9,
-   32.8,
-   "2026-11-01",
-   "2026-12-31",
-   "1 Pizza Familiar Mitad y Mitad + 1 Crazy Puff a S/27.90 (precio regular S/32.80).",
-   "Vigente hasta agotar stock.",
+   "porcentaje",
+   10,
+   0,
+   "2026-07-01",
+   "2026-12-30",
+   "10% de descuento adicional en tienda.",
+   "Pagando con QR Plin en el local",
    "Plin Interbank",
    {
     "conf": "of"
@@ -529,7 +338,7 @@
    "precio",
    17.9,
    31.8,
-   "",
+   "2026-12-11",
    "2026-12-31",
    "1/4 de Pollo + Papas + 1 Vaso de Gaseosa + Salsas a S/17.90 (precio regular S/31.80).",
    "Válido solo de lunes a viernes. · Vigente hasta agotar stock.",
@@ -568,7 +377,7 @@
    89.9,
    "2026-10-01",
    "2026-12-31",
-   "1 Pollo a la Brasa + Papas Fritas Familiares + 4 Vasos de Gaseosa + Salsas a S/59.90 (precio regular S/89.90), con opción de agregar 1 Ensal",
+   "1 Pollo a la Brasa + Papas Fritas Familiares + 4 Vasos de Gaseosa + Salsas a S/59.90 (precio regular S/89.90), con opción de agregar 1…",
    "Válido solo de lunes a viernes. · Vigente hasta agotar stock.",
    "Plin Interbank",
    {
@@ -583,59 +392,14 @@
    }
   ],
   [
-   "Popeyes",
+   "Dunkin",
    "Plin Interbank",
    "precio",
-   14.9,
-   21.8,
-   "2026-10-01",
-   "2026-12-31",
-   "2 Piezas de Pollo + 1 Papa Regular a S/14.90 (precio regular S/21.80).",
-   "Vigente hasta agotar stock.",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Popeyes",
-   "Plin Interbank",
-   "precio",
-   29.9,
-   47.9,
-   "2026-10-01",
-   "2026-12-31",
-   "4 Piezas de Pollo + 2 Papas Regulares a S/29.90 (precio regular S/47.90), con opción de agregar 2 Gaseosas Junior por S/4.00.",
-   "Vigente hasta agotar stock.",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Popeyes",
-   "Plin Interbank",
-   "precio",
-   29.9,
-   60.5,
-   "",
-   "2026-12-30",
-   "6 piezas de pollo + Papa Cajún Familiar + 3 gaseosas Jr. a S/29.90 (precio regular S/60.50).",
-   "Vigente hasta agotar stock.",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Subway",
-   "Plin Interbank",
-   "precio",
-   5.9,
+   12.9,
    17.9,
-   "",
+   "2026-12-15",
    "2026-12-31",
-   "1 Sub Ají de Pollo de 15 cm a S/5.90 (precio regular S/17.90).",
+   "3 Donuts Clásicas a S/12.90 (precio regular S/17.90).",
    "Vigente hasta agotar stock.",
    "Plin Interbank",
    {
@@ -643,330 +407,15 @@
    }
   ],
   [
-   "Pizza Hut",
-   "Plin Interbank",
-   "precio",
-   10.5,
-   15.8,
-   "2026-10-01",
-   "2027-01-31",
-   "1 Pizza Personal (Americana, Pepperoni o Hawaiana) + 1 Gaseosa Regular a S/10.50 (precio regular S/15.80).",
-   "Vigente hasta agotar stock.",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Pizza Hut",
-   "Plin Interbank",
-   "precio",
-   39.9,
-   77.4,
-   "2026-10-01",
-   "2027-01-31",
-   "3 Pizzas Medianas (Americana o Pepperoni) + 3 Gaseosas Regulares a S/39.90 (precio regular S/77.40).",
-   "Vigente hasta agotar stock.",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Pizza Hut",
-   "Plin Interbank",
-   "precio",
-   35.9,
-   57.9,
-   "2026-10-01",
-   "2027-01-31",
-   "1 Pizza Grande (Americana o Pepperoni) + 6 Palitos a la Siciliana + 3 Gaseosas Regulares a S/35.90 (precio regular S/57.90).",
-   "Vigente hasta agotar stock.",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Norky’s",
+   "Dunkin",
    "Plin Interbank",
    "precio",
    14.9,
-   23.9,
-   "",
+   44.9,
+   "2026-10-01",
    "2026-12-31",
-   "1/4 de Pollo + Papas Fritas a S/14.90 (precio regular S/23.90).",
+   "2 Donuts + 1 Iced Latte de 12 oz a S/14.90 (precio regular S/44.90).",
    "Vigente hasta agotar stock.",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Norky’s",
-   "Plin Interbank",
-   "precio",
-   32.9,
-   42.9,
-   "",
-   "2026-12-31",
-   "1/2 Pollo + Papas Fritas a S/32.90 (precio regular S/42.90).",
-   "Vigente hasta agotar stock.",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Norky’s",
-   "Plin Interbank",
-   "precio",
-   62.9,
-   72.9,
-   "",
-   "2026-12-31",
-   "1 Pollo + Papas Fritas a S/62.90 (precio regular S/72.90).",
-   "Vigente hasta agotar stock.",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Norky’s",
-   "Plin Interbank",
-   "precio",
-   82.9,
-   95.9,
-   "",
-   "2026-12-31",
-   "1 pollo + papas + chaufa + 6 tequeños a S/82.90 (precio regular S/95.90).",
-   "Vigente hasta agotar stock.",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Burger King",
-   "Plin Interbank",
-   "precio",
-   15.9,
-   21.8,
-   "2026-10-01",
-   "2027-01-31",
-   "1 Power Crunch Jr. + 1 Papa Regular a S/15.90 (precio regular S/21.80).",
-   "Vigente hasta agotar stock.",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Burger King",
-   "Plin Interbank",
-   "precio",
-   27.9,
-   49.4,
-   "2026-10-01",
-   "2027-01-31",
-   "1 Whopper Jr. + 1 King de Pollo + 2 Papas Regulares + 2 Gaseosas Regulares a S/27.90 (precio regular S/49.40).",
-   "Vigente hasta agotar stock.",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Burger King",
-   "Plin Interbank",
-   "precio",
-   27.9,
-   47.4,
-   "2026-10-01",
-   "2027-01-31",
-   "2 Whopper Jr. + 2 Papas Jr. + 2 Gaseosas de 12 oz a S/27.90 (precio regular S/47.40).",
-   "Vigente hasta agotar stock.",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Beso Francés",
-   "Plin Interbank",
-   "precio",
-   25.0,
-   34.0,
-   "",
-   "2026-12-31",
-   "2 Crepes de manjar con fresas a S/25.00 (precio regular S/34.00).",
-   "Vigente hasta agotar stock.",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Fridays",
-   "Plin Interbank",
-   "porcentaje",
-   25,
-   0,
-   "2026-07-01",
-   "2026-12-31",
-   "25% de descuento en platos a la carta.",
-   "Vigente hasta agotar stock.",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Chili’s",
-   "Plin Interbank",
-   "precio",
-   28.0,
-   42.0,
-   "2026-10-01",
-   "2027-01-31",
-   "12 unidades de Boneless Wings a S/28.00 (precio regular S/42.00).",
-   "Vigente hasta agotar stock.",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Chili’s",
-   "Plin Interbank",
-   "precio",
-   28.0,
-   41.0,
-   "2026-10-01",
-   "2027-01-31",
-   "1 Old Timer Cheese + 1 Gaseosa Personal a S/28.00 (precio regular S/41.00).",
-   "Vigente hasta agotar stock.",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Chili’s",
-   "Plin Interbank",
-   "precio",
-   29.0,
-   48.0,
-   "2026-10-01",
-   "2027-01-31",
-   "1 Chicken Fried Chicken + 1 Gaseosa Personal a S/29.00 (precio regular S/48.00).",
-   "Vigente hasta agotar stock.",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Chili’s",
-   "Plin Interbank",
-   "precio",
-   30.0,
-   43.0,
-   "2026-10-01",
-   "2027-01-31",
-   "1 Big Smasher + 1 Gaseosa a elección a S/30.00 (precio regular S/43.00).",
-   "Vigente hasta agotar stock.",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Madam Tusan",
-   "Plin Interbank",
-   "precio",
-   29.0,
-   44.0,
-   "2026-10-01",
-   "2026-11-30",
-   "1 Aero Tipakay + 1 Gaseosa Personal a S/29.00 (precio regular S/44.00).",
-   "Vigente hasta agotar stock.",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Madam Tusan",
-   "Plin Interbank",
-   "precio",
-   32.0,
-   46.0,
-   "2026-10-01",
-   "2027-01-31",
-   "1 Aero Chijaukay o Tipakay + 2 Wantanes Clásicos + 1 Limonada de Hierba Luisa a S/32.00 (precio regular S/46.00).",
-   "Vigente hasta agotar stock.",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Madam Tusan",
-   "Plin Interbank",
-   "precio",
-   69.0,
-   97.0,
-   "2026-10-01",
-   "2027-01-31",
-   "1 Chaufa de Pollo + 1 Tallarín de Pollo en Trozos + 4 Wantanes Clásicos + 2 Gaseosas Personales a S/69.00 (precio regular S/97.00).",
-   "Vigente hasta agotar stock.",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Montalvo",
-   "Plin Interbank",
-   "porcentaje",
-   20,
-   0,
-   "2026-07-01",
-   "2026-12-31",
-   "20% de descuento en peluquería y spa.",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Anyli Café Bar",
-   "Plin Interbank",
-   "porcentaje",
-   15,
-   0,
-   "2026-07-01",
-   "2026-12-30",
-   "15% descuento en platos a la carta.",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Bottega Capuccino",
-   "Plin Interbank",
-   "porcentaje",
-   10,
-   0,
-   "2026-07-01",
-   "2026-12-30",
-   "10% de descuento en toda la carta.",
-   "Pagando con QR Plin en el local",
    "Plin Interbank",
    {
     "conf": "of"
@@ -988,21 +437,6 @@
    }
   ],
   [
-   "Épico Bar",
-   "Plin Interbank",
-   "porcentaje",
-   20,
-   0,
-   "2026-07-01",
-   "2026-12-30",
-   "20% de descuento en toda la carta.",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
    "Gran Carbón",
    "Plin Interbank",
    "porcentaje",
@@ -1011,6 +445,66 @@
    "2026-07-01",
    "2026-12-30",
    "20% de descuento en platos a la carta.",
+   "Pagando con QR Plin en el local",
+   "Plin Interbank",
+   {
+    "conf": "of"
+   }
+  ],
+  [
+   "Granja Azul",
+   "Plin Interbank",
+   "porcentaje",
+   20,
+   0,
+   "2026-07-01",
+   "2026-12-31",
+   "20% de descuento en la carta.",
+   "Pagando con QR Plin en el local",
+   "Plin Interbank",
+   {
+    "conf": "of"
+   }
+  ],
+  [
+   "InDrive",
+   "Plin Interbank",
+   "variable",
+   0,
+   0,
+   "",
+   "",
+   "Canjea tu código en Interbank APP para recibir hasta S/1,000.",
+   "Pagando con QR Plin en el local",
+   "Plin Interbank",
+   {
+    "conf": "of"
+   }
+  ],
+  [
+   "KFC",
+   "Plin Interbank",
+   "precio",
+   29.9,
+   41.6,
+   "2026-10-01",
+   "2027-01-31",
+   "4 Piezas de Pollo + 1 Papa Familiar a S/29.90 (precio regular S/41.60).",
+   "Vigente hasta agotar stock.",
+   "Plin Interbank",
+   {
+    "conf": "of"
+   }
+  ],
+  [
+   "Kelly’s Shoes",
+   "Plin Interbank",
+   "porcentaje",
+   20,
+   0,
+   "2026-07-01",
+   "2026-12-30",
+   "20% de descuento en todo calzado.",
    "Pagando con QR Plin en el local",
    "Plin Interbank",
    {
@@ -1108,14 +602,14 @@
    }
   ],
   [
-   "Beso Francés",
+   "La Nevera Fit",
    "Plin Interbank",
-   "precio",
-   17.0,
-   20.0,
-   "",
-   "2026-07-31",
-   "1 Crepe de Manjar + Fresas + Chocolate KitKat a S/17.00 (precio regular S/20.00)",
+   "porcentaje",
+   15,
+   0,
+   "2026-07-01",
+   "2026-12-30",
+   "15% de descuento en toda la carta.",
    "Pagando con QR Plin en el local",
    "Plin Interbank",
    {
@@ -1123,15 +617,75 @@
    }
   ],
   [
-   "Beso Francés",
+   "Little Caesars",
    "Plin Interbank",
    "precio",
-   19.0,
-   27.0,
-   "",
-   "2026-07-31",
-   "1 Crepe de Nutella + Fresas + Brownie + Helado Clásico de Vainilla a S/19.00 (precio regular S/27.00)",
+   12.9,
+   19.4,
+   "2026-11-01",
+   "2026-12-31",
+   "1 Crazy Cheese Bread + 1 Gaseosa de 355 ml + 1 Dip a S/12.90 (precio regular S/19.40).",
+   "Vigente hasta agotar stock.",
+   "Plin Interbank",
+   {
+    "conf": "of"
+   }
+  ],
+  [
+   "Little Caesars",
+   "Plin Interbank",
+   "precio",
+   27.9,
+   32.8,
+   "2026-11-01",
+   "2026-12-31",
+   "1 Pizza Familiar Mitad y Mitad + 1 Crazy Puff a S/27.90 (precio regular S/32.80).",
+   "Vigente hasta agotar stock.",
+   "Plin Interbank",
+   {
+    "conf": "of"
+   }
+  ],
+  [
+   "MBO",
+   "Plin Interbank",
+   "porcentaje",
+   20,
+   0,
+   "2026-07-01",
+   "2026-12-30",
+   "20% de descuento adicional en colección vigente.",
    "Pagando con QR Plin en el local",
+   "Plin Interbank",
+   {
+    "conf": "of"
+   }
+  ],
+  [
+   "Madam Tusan",
+   "Plin Interbank",
+   "precio",
+   32.0,
+   46.0,
+   "2026-10-01",
+   "2027-01-31",
+   "1 Aero Chijaukay o Tipakay + 2 Wantanes Clásicos + 1 Limonada de Hierba Luisa a S/32.00 (precio regular S/46.00).",
+   "Vigente hasta agotar stock.",
+   "Plin Interbank",
+   {
+    "conf": "of"
+   }
+  ],
+  [
+   "Madam Tusan",
+   "Plin Interbank",
+   "precio",
+   69.0,
+   97.0,
+   "2026-10-01",
+   "2027-01-31",
+   "1 Chaufa de Pollo + 1 Tallarín de Pollo en Trozos + 4 Wantanes Clásicos + 2 Gaseosas Personales a S/69.00 (precio regular S/97.00).",
+   "Vigente hasta agotar stock.",
    "Plin Interbank",
    {
     "conf": "of"
@@ -1168,6 +722,36 @@
    }
   ],
   [
+   "Mis Costillitas",
+   "Plin Interbank",
+   "precio",
+   79.9,
+   99.7,
+   "2026-07-01",
+   "2026-12-30",
+   "Promoción de 02 costillas Jr. + 02 papas fritas + 02 ensaladas de col + jarra de limonada a S/79.90 (precio regular S/99.70).",
+   "Pagando con QR Plin en el local",
+   "Plin Interbank",
+   {
+    "conf": "of"
+   }
+  ],
+  [
+   "Montalvo",
+   "Plin Interbank",
+   "porcentaje",
+   20,
+   0,
+   "2026-07-01",
+   "2026-12-31",
+   "20% de descuento en peluquería y spa.",
+   "Pagando con QR Plin en el local",
+   "Plin Interbank",
+   {
+    "conf": "of"
+   }
+  ],
+  [
    "Mr. Sushi",
    "Plin Interbank",
    "porcentaje",
@@ -1180,6 +764,317 @@
    "Plin Interbank",
    {
     "conf": "of"
+   }
+  ],
+  [
+   "Multident",
+   "Plin Interbank",
+   "porcentaje",
+   50,
+   0,
+   "2026-07-01",
+   "2026-12-30",
+   "50% de descuento en blanqueamiento dental y profilaxis.",
+   "Pagando con QR Plin en el local",
+   "Plin Interbank",
+   {
+    "conf": "of"
+   }
+  ],
+  [
+   "New Athletic",
+   "Plin Interbank",
+   "porcentaje",
+   35,
+   0,
+   "2026-07-01",
+   "2026-12-30",
+   "Hasta 35% de descuento en productos seleccionados.",
+   "Pagando con QR Plin en el local",
+   "Plin Interbank",
+   {
+    "conf": "of"
+   }
+  ],
+  [
+   "Norky’s",
+   "Plin Interbank",
+   "precio",
+   14.9,
+   23.9,
+   "2026-12-01",
+   "2026-12-31",
+   "1/4 de Pollo + Papas Fritas a S/14.90 (precio regular S/23.90).",
+   "Vigente hasta agotar stock.",
+   "Plin Interbank",
+   {
+    "conf": "of"
+   }
+  ],
+  [
+   "Norky’s",
+   "Plin Interbank",
+   "precio",
+   32.9,
+   42.9,
+   "2026-12-01",
+   "2026-12-31",
+   "1/2 Pollo + Papas Fritas a S/32.90 (precio regular S/42.90).",
+   "Vigente hasta agotar stock.",
+   "Plin Interbank",
+   {
+    "conf": "of"
+   }
+  ],
+  [
+   "Norky’s",
+   "Plin Interbank",
+   "precio",
+   62.9,
+   72.9,
+   "2026-12-01",
+   "2026-12-31",
+   "1 Pollo + Papas Fritas a S/62.90 (precio regular S/72.90).",
+   "Vigente hasta agotar stock.",
+   "Plin Interbank",
+   {
+    "conf": "of"
+   }
+  ],
+  [
+   "Norky’s",
+   "Plin Interbank",
+   "precio",
+   82.9,
+   95.9,
+   "2026-12-01",
+   "2026-12-31",
+   "1 pollo + papas + chaufa + 6 tequeños a S/82.90 (precio regular S/95.90).",
+   "Vigente hasta agotar stock.",
+   "Plin Interbank",
+   {
+    "conf": "of"
+   }
+  ],
+  [
+   "OXXO",
+   "Plin Interbank",
+   "precio",
+   3.0,
+   4.4,
+   "2026-12-03",
+   "2027-01-06",
+   "2 Aguas con Gas Cielo Saborizada de 600 ml a S/3.00 (precio regular S/4.40).",
+   "Pagando con QR Plin en el local",
+   "Plin Interbank",
+   {
+    "conf": "of"
+   }
+  ],
+  [
+   "OXXO",
+   "Plin Interbank",
+   "precio",
+   5.5,
+   7.8,
+   "2026-12-03",
+   "2027-01-06",
+   "2 Gaseosas Pepsi de 1 L a S/5.50 (precio regular S/7.80).",
+   "Pagando con QR Plin en el local",
+   "Plin Interbank",
+   {
+    "conf": "of"
+   }
+  ],
+  [
+   "Oakley",
+   "Plin Interbank",
+   "porcentaje",
+   30,
+   0,
+   "2026-07-01",
+   "2026-12-30",
+   "30% de descuento en prendas de vestir, lentes y accesorios.",
+   "Pagando con QR Plin en el local",
+   "Plin Interbank",
+   {
+    "conf": "of"
+   }
+  ],
+  [
+   "Oltursa",
+   "Plin Interbank",
+   "porcentaje",
+   10,
+   0,
+   "2026-07-01",
+   "2026-12-30",
+   "10% de descuento en la compra de pasajes a cualquier destino.",
+   "Pagando con QR Plin en el local",
+   "Plin Interbank",
+   {
+    "conf": "of"
+   }
+  ],
+  [
+   "Otto Grill",
+   "Plin Interbank",
+   "precio",
+   18.9,
+   22.9,
+   "2026-07-01",
+   "2026-12-30",
+   "Filete de pierna a la carta a S/18.90 (precio regular S/22.90).",
+   "Pagando con QR Plin en el local",
+   "Plin Interbank",
+   {
+    "conf": "of"
+   }
+  ],
+  [
+   "Papa Johns",
+   "Plin Interbank",
+   "precio",
+   11.9,
+   24.9,
+   "2026-10-01",
+   "2026-12-31",
+   "1 Pizza Mediana Hawaiana a S/11.90 (precio regular S/24.90).",
+   "Vigente hasta agotar stock.",
+   "Plin Interbank",
+   {
+    "conf": "of"
+   }
+  ],
+  [
+   "Papa Johns",
+   "Plin Interbank",
+   "precio",
+   15.9,
+   24.4,
+   "2026-10-01",
+   "2026-12-31",
+   "1 Pizza Personal Americana o Pepperoni + 6 Rolls de Pepperoni + 1 Vaso de Gaseosa de 10 oz a S/15.90 (precio regular S/24.40).",
+   "Vigente hasta agotar stock.",
+   "Plin Interbank",
+   {
+    "conf": "of"
+   }
+  ],
+  [
+   "Pinkberry",
+   "Plin Interbank",
+   "precio",
+   10.9,
+   13.9,
+   "2026-10-01",
+   "2027-01-31",
+   "1 Pinkberry Small con Toppings a S/10.90 (precio regular S/13.90).",
+   "Vigente hasta agotar stock.",
+   "Plin Interbank",
+   {
+    "conf": "of"
+   }
+  ],
+  [
+   "Pinkberry",
+   "Plin Interbank",
+   "precio",
+   21.9,
+   27.8,
+   "2026-10-01",
+   "2027-01-31",
+   "2 Pinkberry Small con Toppings a S/21.90 (precio regular S/27.80).",
+   "Vigente hasta agotar stock.",
+   "Plin Interbank",
+   {
+    "conf": "of"
+   }
+  ],
+  [
+   "Popeyes",
+   "Plin Interbank",
+   "precio",
+   29.9,
+   47.9,
+   "2026-10-01",
+   "2026-12-31",
+   "4 Piezas de Pollo + 2 Papas Regulares a S/29.90 (precio regular S/47.90), con opción de agregar 2 Gaseosas Junior por S/4.00.",
+   "Vigente hasta agotar stock.",
+   "Plin Interbank",
+   {
+    "conf": "of"
+   }
+  ],
+  [
+   "Popeyes",
+   "Plin Interbank",
+   "precio",
+   29.9,
+   60.5,
+   "",
+   "2026-12-30",
+   "6 piezas de pollo + Papa Cajún Familiar + 3 gaseosas Jr. a S/29.90 (precio regular S/60.50).",
+   "Vigente hasta agotar stock.",
+   "Plin Interbank",
+   {
+    "conf": "of"
+   }
+  ],
+  [
+   "Repshop",
+   "Plin Interbank",
+   "precio",
+   17.9,
+   19.9,
+   "2026-12-01",
+   "2026-12-31",
+   "1 Panetón Repsol en lata de 800 g a S/17.90 (precio regular S/19.90).",
+   "Vigente hasta agotar stock.",
+   "Plin Interbank",
+   {
+    "conf": "of"
+   }
+  ],
+  [
+   "Repsol",
+   "Plin Interbank",
+   "monto",
+   2.0,
+   0,
+   "",
+   "2026-12-31",
+   "S/2.00 de descuento por cada galón de Gasolina Regular y Premium.",
+   "Vigente hasta agotar stock.",
+   "Plin Interbank",
+   {
+    "conf": "of",
+    "dias": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   }
+  ],
+  [
+   "Repsol",
+   "Plin Interbank",
+   "monto",
+   2.5,
+   0,
+   "",
+   "2026-12-31",
+   "S/2.50 de descuento por cada galón de Gasolina Regular y Premium.",
+   "Vigente hasta agotar stock.",
+   "Plin Interbank",
+   {
+    "conf": "of",
+    "dias": [
+     0
+    ]
    }
   ],
   [
@@ -1198,6 +1093,21 @@
    }
   ],
   [
+   "Subway",
+   "Plin Interbank",
+   "precio",
+   5.9,
+   17.9,
+   "2026-12-01",
+   "2026-12-31",
+   "1 Sub Ají de Pollo de 15 cm a S/5.90 (precio regular S/17.90).",
+   "Vigente hasta agotar stock.",
+   "Plin Interbank",
+   {
+    "conf": "of"
+   }
+  ],
+  [
    "Suyu Peruvian Restaurant",
    "Plin Interbank",
    "porcentaje",
@@ -1206,6 +1116,96 @@
    "2026-07-01",
    "2026-12-30",
    "20% de descuento en toda la carta de comidas y bebidas.",
+   "Pagando con QR Plin en el local",
+   "Plin Interbank",
+   {
+    "conf": "of"
+   }
+  ],
+  [
+   "TGI Fridays",
+   "Plin Interbank",
+   "porcentaje",
+   25,
+   0,
+   "2026-07-01",
+   "2026-12-31",
+   "25% de descuento en platos a la carta.",
+   "Vigente hasta agotar stock.",
+   "Plin Interbank",
+   {
+    "conf": "of"
+   }
+  ],
+  [
+   "Tambo",
+   "Plin Interbank",
+   "precio",
+   10.9,
+   19.99,
+   "2026-12-01",
+   "2026-12-31",
+   "1 Vino Tabernero Semi Seco Malbec, Borgoña o Rosé de 750 ml a S/10.90 (precio regular S/19.99).",
+   "Vigente hasta agotar stock. · Válido indicando el código: PLIN1CDIC26.",
+   "Plin Interbank",
+   {
+    "conf": "of"
+   }
+  ],
+  [
+   "Tambo",
+   "Plin Interbank",
+   "precio",
+   15.9,
+   25.99,
+   "2026-12-01",
+   "2026-12-31",
+   "1 Panetón D’Onofrio Chocotón en bolsa de 450 g a S/15.90 (precio regular S/25.99).",
+   "Vigente hasta agotar stock. · Válido indicando el código: PLIN1BDIC26.",
+   "Plin Interbank",
+   {
+    "conf": "of"
+   }
+  ],
+  [
+   "Tambo",
+   "Plin Interbank",
+   "precio",
+   22.9,
+   32.99,
+   "2026-12-01",
+   "2026-12-31",
+   "1 Panetón D’Onofrio en bolsa de 880 g a S/22.90 (precio regular S/32.99).",
+   "Vigente hasta agotar stock. · Válido indicando el código: PLIN1ADIC26.",
+   "Plin Interbank",
+   {
+    "conf": "of"
+   }
+  ],
+  [
+   "Tambo",
+   "Plin Interbank",
+   "precio",
+   5.9,
+   13.9,
+   "2026-12-01",
+   "2026-12-31",
+   "1 Panetón Tradicional La Vita Panettiere de 800 g a S/5.90 (Precio regular S/13.90).",
+   "Vigente hasta agotar stock. · Válido indicando el código: IBK1BDIC26.",
+   "Plin Interbank",
+   {
+    "conf": "of"
+   }
+  ],
+  [
+   "Taxi 365",
+   "Plin Interbank",
+   "porcentaje",
+   40,
+   0,
+   "2026-07-01",
+   "2026-12-30",
+   "40% de descuento para traslados desde y hacia el Nuevo Aeropuerto Jorge Chávez.",
    "Pagando con QR Plin en el local",
    "Plin Interbank",
    {
@@ -1243,74 +1243,14 @@
    }
   ],
   [
-   "Uchu Peruvian Steakhouse",
+   "Toque X",
    "Plin Interbank",
    "porcentaje",
-   20,
+   25,
    0,
    "2026-07-01",
    "2026-12-30",
-   "20% de descuento en la carta.",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Barber X",
-   "Plin Interbank",
-   "porcentaje",
-   15,
-   0,
-   "2026-07-01",
-   "2026-12-30",
-   "15% de descuento en todos los servicios.",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Barber X",
-   "Plin Interbank",
-   "porcentaje",
-   5,
-   0,
-   "2026-07-01",
-   "2026-12-30",
-   "5% de descuento en productos.",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Oltursa",
-   "Plin Interbank",
-   "porcentaje",
-   10,
-   0,
-   "2026-07-01",
-   "2026-12-30",
-   "10% de descuento en la compra de pasajes a cualquier destino.",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Taxi 365",
-   "Plin Interbank",
-   "porcentaje",
-   40,
-   0,
-   "2026-07-01",
-   "2026-12-30",
-   "40% de descuento para traslados desde y hacia el Nuevo Aeropuerto Jorge Chávez.",
+   "25% descuento en tratamientos.",
    "Pagando con QR Plin en el local",
    "Plin Interbank",
    {
@@ -1333,171 +1273,6 @@
    }
   ],
   [
-   "Toque X",
-   "Plin Interbank",
-   "porcentaje",
-   25,
-   0,
-   "2026-07-01",
-   "2026-12-30",
-   "25% descuento en tratamientos.",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Big Head",
-   "Plin Interbank",
-   "porcentaje",
-   30,
-   0,
-   "2026-07-01",
-   "2026-12-30",
-   "30% de descuento en prendas de vestir, lentes y accesorios.",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Bimba y Lola",
-   "Plin Interbank",
-   "porcentaje",
-   10,
-   0,
-   "2026-07-01",
-   "2026-12-30",
-   "10% de descuento en textil y calzado.",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Bohoo",
-   "Plin Interbank",
-   "porcentaje",
-   40,
-   0,
-   "2026-07-01",
-   "2026-12-30",
-   "40% de descuento en tus joyas favoritas.",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Creditex Factory",
-   "Plin Interbank",
-   "porcentaje",
-   10,
-   0,
-   "2026-07-01",
-   "2026-12-30",
-   "10% de descuento adicional en tienda.",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Kelly’s Shoes",
-   "Plin Interbank",
-   "porcentaje",
-   20,
-   0,
-   "2026-07-01",
-   "2026-12-30",
-   "20% de descuento en todo calzado.",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "MBO",
-   "Plin Interbank",
-   "porcentaje",
-   20,
-   0,
-   "2026-07-01",
-   "2026-12-30",
-   "20% de descuento adicional en colección vigente.",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Multident",
-   "Plin Interbank",
-   "porcentaje",
-   50,
-   0,
-   "2026-07-01",
-   "2026-12-30",
-   "50% de descuento en blanqueamiento dental y profilaxis.",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "New Athletic",
-   "Plin Interbank",
-   "porcentaje",
-   35,
-   0,
-   "2026-07-01",
-   "2026-12-30",
-   "Hasta 35% de descuento en productos seleccionados.",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Norman & Taylor",
-   "Plin Interbank",
-   "porcentaje",
-   20,
-   0,
-   "2026-01-01",
-   "2026-06-30",
-   "20% de descuento adicional en colección vigente.",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Oakley",
-   "Plin Interbank",
-   "porcentaje",
-   30,
-   0,
-   "2026-07-01",
-   "2026-12-30",
-   "30% de descuento en prendas de vestir, lentes y accesorios.",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
    "Tous",
    "Plin Interbank",
    "porcentaje",
@@ -1513,6 +1288,21 @@
    }
   ],
   [
+   "Uchu Peruvian Steakhouse",
+   "Plin Interbank",
+   "porcentaje",
+   20,
+   0,
+   "2026-07-01",
+   "2026-12-30",
+   "20% de descuento en la carta.",
+   "Pagando con QR Plin en el local",
+   "Plin Interbank",
+   {
+    "conf": "of"
+   }
+  ],
+  [
    "Volcom",
    "Plin Interbank",
    "porcentaje",
@@ -1528,939 +1318,30 @@
    }
   ],
   [
-   "Mis Costillitas",
-   "Plin Interbank",
-   "precio",
-   79.9,
-   99.7,
-   "2026-07-01",
-   "2026-12-30",
-   "Promoción de 02 costillas Jr. + 02 papas fritas + 02 ensaladas de col + jarra de limonada a S/79.90 (precio regular S/99.70).",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "La Nevera Fit",
-   "Plin Interbank",
-   "porcentaje",
-   15,
-   0,
-   "2026-07-01",
-   "2026-12-30",
-   "15% de descuento en toda la carta.",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Otto Grill",
-   "Plin Interbank",
-   "precio",
-   18.9,
-   22.9,
-   "2026-07-01",
-   "2026-12-30",
-   "Filete de pierna a la carta a S/18.90 (precio regular S/22.90).",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Granja Azul",
-   "Plin Interbank",
-   "porcentaje",
-   20,
-   0,
-   "2026-07-01",
-   "2026-12-31",
-   "20% de descuento en la carta.",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Soho.color",
-   "Plin Interbank",
-   "precio",
-   108.0,
-   135.0,
-   "2026-05-01",
-   "2026-07-31",
-   "Cepillado + Planchado + Manicure en Color + Depilación de Ceja y Bozo a S/108.00 (precio regular S/135.00)",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Soho.color",
-   "Plin Interbank",
-   "precio",
-   208.0,
-   260.0,
-   "2026-05-01",
-   "2026-07-31",
-   "Manicure en Color Gel + Botox Japonés a S/208.00 (precio regular S/260.00)",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Soho.color",
-   "Plin Interbank",
-   "precio",
-   232.0,
-   290.0,
-   "2026-05-01",
-   "2026-07-31",
-   "Corte Elaborado + Ritual de Moroccanoil Intensivo a S/232.00 (precio regular S/290.00)",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Soho.color",
-   "Plin Interbank",
-   "precio",
-   336.0,
-   419.0,
-   "2026-05-01",
-   "2026-07-31",
-   "Laceado Cacao + Tratamiento Acidic Concentrate (REDKEN) a S/336.00 (precio regular S/419.00)",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Pizza Hut",
-   "Plin Interbank",
-   "precio",
-   10.5,
-   15.8,
-   "2026-05-01",
-   "2026-06-30",
-   "1 Pizza personal (americana, pepperoni o hawaiana) + 1 Gaseosa regular a S/10.50 (precio regular S/15.80)",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Pizza Hut",
-   "Plin Interbank",
-   "precio",
-   39.9,
-   77.4,
-   "",
-   "2026-06-30",
-   "3 Pizzas medianas (americana o pepperoni) + 3 Gaseosas regulares a S/39.90 (precio regular S/77.40)",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Papa Johns",
-   "Plin Interbank",
-   "precio",
-   20.9,
-   27.9,
-   "2026-04-01",
-   "2026-06-30",
-   "1 Pizza Grande Clásica (Americana o Pepperoni) a S/20.90 (precio regular S/27.90)",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Papa Johns",
-   "Plin Interbank",
-   "porcentaje",
-   25,
-   0,
-   "2025-07-01",
-   "2026-07-31",
-   "25% dcto. en consumo a la carta utilizando el código IBKPJ25",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Papa Johns",
-   "Plin Interbank",
-   "precio",
-   15.9,
-   24.4,
-   "2026-04-01",
-   "2026-06-30",
-   "1 papabox (1 pizza personal clásica + 3 rolls de jamón + 3 rolls (de pepperoni o de canela) a S/15.90. (precio regular S/24.40)",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Papa Johns",
-   "Plin Interbank",
-   "precio",
-   13.9,
-   27.9,
-   "2026-04-01",
-   "2026-06-30",
-   "1 Pizza Grande Clásica (Americana o Pepperoni) a S/13.90 (precio regular S/27.90)",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "KFC",
-   "Plin Interbank",
-   "precio",
-   12.9,
-   18.7,
-   "2026-04-01",
-   "2026-06-30",
-   "1 Krunchy BBQ + 1 complemento regular + 1 gaseosa regular a S/12.90 (precio regular S/18.70)",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "KFC",
-   "Plin Interbank",
-   "precio",
-   16.9,
-   26.4,
-   "2026-04-01",
-   "2026-06-30",
-   "2 Piezas de pollo + 2 Hotwings + 1 Papa regular a S/16.90 (precio regular S/26.40)",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "KFC",
-   "Plin Interbank",
-   "precio",
-   29.9,
-   41.6,
-   "2026-04-01",
-   "2026-06-30",
-   "4 Piezas de pollo + 1 Papa familiar a S/29.90 (precio regular S/41.60)",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "KFC",
-   "Plin Interbank",
-   "precio",
-   39.9,
-   59.8,
-   "2026-04-01",
-   "2026-06-30",
-   "4 Piezas de pollo + 4 Nuggets + 2 Papas regulares + 2 Gaseosas regulares a S/39.90 (precio regular S/59.80)",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Norky’s",
-   "Plin Interbank",
-   "precio",
-   14.9,
-   23.9,
-   "2026-04-01",
-   "2026-05-31",
-   "1/4 de Pollo + papas a S/14.90 (precio regular S/23.90)",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Norky’s",
-   "Plin Interbank",
-   "precio",
-   29.9,
-   42.9,
-   "2026-04-01",
-   "2026-05-31",
-   "1/2 Pollo + papas a S/29.90 (precio regular S/42.90)",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Norky’s",
-   "Plin Interbank",
-   "precio",
-   54.9,
-   72.9,
-   "2026-04-01",
-   "2026-05-31",
-   "1 Pollo + papas a S/54.90 (precio regular S/72.90)",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Bembos",
-   "Plin Interbank",
-   "precio",
-   7.9,
-   19.8,
-   "",
-   "2026-05-31",
-   "1 hamburguesa clásica + 1 papa regular a S/7.90 (precio regular S/19.80)",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of",
-    "dias": [
-     4
-    ]
-   }
-  ],
-  [
-   "Bembos",
-   "Plin Interbank",
-   "precio",
-   18.9,
-   27.7,
-   "2026-04-01",
-   "2026-06-30",
-   "1 Royal regular + papa regular + gaseosa a S/18.90 (precio regular S/27.70)",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Bembos",
-   "Plin Interbank",
-   "porcentaje",
-   25,
-   0,
-   "2025-07-01",
-   "2026-07-31",
-   "25% dcto. en consumo a la carta utilizando el código IBKBB25",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Bembos",
-   "Plin Interbank",
-   "precio",
-   14.9,
-   30.7,
-   "2026-04-01",
-   "2026-06-30",
-   "1 Cheese regular + 1 papa regular + 4 nuggets a S/14.90 (precio regular S/30.70)",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Bembos",
-   "Plin Interbank",
-   "precio",
-   18.9,
-   44.6,
-   "2026-04-01",
-   "2026-06-30",
-   "PLIN DUO: 1 Cheese regular + 1 Queso tocino regular + 2 Papa regular a S/18.90 (precio regular S/44.60)",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Don Belisario",
-   "Plin Interbank",
-   "precio",
-   15.9,
-   31.8,
-   "2026-04-01",
-   "2026-06-30",
-   "1/4 de pollo + papas + vaso de gaseosa + salsas a S/15.90 (precio regular S/31.80)",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of",
-    "dias": [
-     1,
-     2,
-     3,
-     4,
-     5
-    ]
-   }
-  ],
-  [
-   "Don Belisario",
-   "Plin Interbank",
-   "precio",
-   59.9,
-   89.9,
-   "2026-04-01",
-   "2026-06-30",
-   "1 pollo a la brasa + papas fritas familiares + 4 vasos de gaseosa + salsas a S/59.90 (+9.90 agrega una ensalada fresca familiar) (precio reg",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of",
-    "dias": [
-     1,
-     2,
-     3,
-     4,
-     5
-    ]
-   }
-  ],
-  [
-   "Don Belisario",
-   "Plin Interbank",
-   "porcentaje",
-   25,
-   0,
-   "2025-07-01",
-   "2026-07-31",
-   "25% dcto. en consumo a la carta utilizando el código IBKDB25",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Popeyes",
-   "Plin Interbank",
-   "porcentaje",
-   25,
-   0,
-   "2025-07-01",
-   "2026-07-31",
-   "25% dcto. en consumo a la carta utilizando el código IBKPP25",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Popeyes",
-   "Plin Interbank",
-   "precio",
-   14.9,
-   21.8,
-   "2026-04-01",
-   "2026-06-30",
-   "2 piezas + 1 papa regular a S/14.90 (precio regular S/21.80)",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Cinnabon",
+   "Wanta",
    "Plin Interbank",
    "precio",
    19.9,
-   28.0,
-   "2026-04-01",
-   "2026-05-31",
-   "Pack 12 Bonbites a S/19.90 (precio regular S/28.00)",
-   "Pagando con QR Plin en el local",
+   28.7,
+   "2026-09-07",
+   "2027-01-31",
+   "1 Combinado con fondo a elección (Chijaukay o Tipakay), montado con huevo y plátano frito + 1 Bebida de 12 oz a S/19.90 (precio regular…",
+   "Vigente hasta agotar stock.",
    "Plin Interbank",
    {
     "conf": "of"
    }
   ],
   [
-   "ChinaWok",
-   "Plin Interbank",
-   "precio",
-   10.9,
-   24.9,
-   "",
-   "2026-02-28",
-   "1 Mostrazo chicharrón + 1 gaseosa jr a S/10.90 (precio regular S/24.90)",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "ChinaWok",
-   "Plin Interbank",
-   "porcentaje",
-   25,
-   0,
-   "2025-07-01",
-   "2026-07-31",
-   "25% dcto. en consumo a la carta utilizando el código IBKCW25",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "ChinaWok",
-   "Plin Interbank",
-   "precio",
-   13.9,
-   28.8,
-   "2026-02-01",
-   "2026-03-31",
-   "1 a lo pobre chijaukay + 1 gaseosa a S/ 13.90 (precio regular S/28.80)",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "ChinaWok",
-   "Plin Interbank",
-   "precio",
-   19.9,
-   38.6,
-   "2026-02-01",
-   "2026-03-31",
-   "1 tallarin taypa + 1 arroz chaufa + 2 gaseosas a S/ 19.90 (precio regular S/38.60)",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Chili’s",
-   "Plin Interbank",
-   "precio",
-   29.9,
-   43.0,
-   "2026-04-01",
-   "2026-06-30",
-   "1 Honey Crispy Chicken Sandwich + 1 gaseosa personal a S/ 29.90 (precio regular S/43.00)",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Chili’s",
-   "Plin Interbank",
-   "precio",
-   28.0,
-   42.0,
-   "2026-04-01",
-   "2026-06-30",
-   "12 unidades boneless wings a S/28.00 (precio regular S/42.00)",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Chili’s",
-   "Plin Interbank",
-   "precio",
-   25.0,
-   37.0,
-   "2026-04-01",
-   "2026-06-30",
-   "3 piezas crispy chicken crispers + 1 porción de papas + 1 coleslaw a S/25.00 (precio regular S/37.00)",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Chili’s",
-   "Plin Interbank",
-   "precio",
-   29.0,
-   47.0,
-   "2026-04-01",
-   "2026-06-30",
-   "1 Chicken Club Tacos + 1 Gaseosa personal a S/29.00 (precio regular S/47.00)",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Burger King",
+   "Wanta",
    "Plin Interbank",
    "precio",
    23.9,
-   47.8,
-   "2026-05-01",
-   "2026-06-30",
-   "1 Whopper Jr. + 1 King de pollo + 2 Papas Jr. + 2 Gaseosas Jr. a S/23.90 (precio regular S/47.80)",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Burger King",
-   "Plin Interbank",
-   "precio",
-   12.9,
-   19.4,
-   "2026-05-01",
-   "2026-06-30",
-   "1 Power Crunch Jr. + 1 Papa Jr. a S/12.90 (precio regular S/19.40)",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Burger King",
-   "Plin Interbank",
-   "precio",
-   22.9,
-   43.8,
-   "2026-04-01",
-   "2026-06-30",
-   "2 Whopper Jr. + 2 Papa Jr. + 2 Gaseosas 12oz a S/22.90 (precio regular S/43.80)",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Pinkberry",
-   "Plin Interbank",
-   "precio",
-   5.9,
-   13.9,
-   "",
-   "2026-04-23",
-   "1 Pinkberry small a S/5.90 (precio regular S/13.90)",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Pinkberry",
-   "Plin Interbank",
-   "precio",
-   10.9,
-   13.9,
-   "",
-   "2026-04-30",
-   "1 Pinkberry small a S/10.90 (precio regular S/13.90)",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Pinkberry",
-   "Plin Interbank",
-   "precio",
-   21.9,
-   27.8,
-   "2026-04-01",
-   "2026-06-30",
-   "2 Pinkberry small con toppings a S/21.90 (precio regular S/27.80)",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Madam Tusan",
-   "Plin Interbank",
-   "precio",
-   29.0,
-   44.0,
-   "2026-04-01",
-   "2026-06-30",
-   "Aero tipakay + gaseosa personal a S/29.00 (precio regular S/44.00)",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Madam Tusan",
-   "Plin Interbank",
-   "precio",
-   69.0,
-   80.0,
-   "2026-04-01",
-   "2026-06-30",
-   "Exclusivo con Plin de Interbank!",
-   "Del 01 de abril al 30 de junio del 2026 4 wantanes clásicos + 1 chaufa de pollo + 1 chancho con piña a S/69.00 (precio regular S/80.00)",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Madam Tusan",
-   "Plin Interbank",
-   "precio",
-   69.0,
-   97.0,
-   "2026-04-01",
-   "2026-06-30",
-   "1 Chaufa de pollo + 1 tallarín de pollo en trozos + 4 wantanes clasicos + 2 gaseosas personales a S/69.00 (precio regular S/97.00)",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Madam Tusan",
-   "Plin Interbank",
-   "precio",
-   32.0,
-   46.0,
-   "2026-04-01",
-   "2026-06-30",
-   "1 aero chijaukay o tipakay + 2 wantanes clásicos + 1 limonada de hierba luisa a S/32.00 (precio regular S/46.00)",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Fridays",
-   "Plin Interbank",
-   "precio",
-   15.9,
-   31.0,
-   "2026-05-01",
-   "2026-06-30",
-   "1 Raspberry Pisco Shaker a S/15.90 (precio regular S/31.00)",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of",
-    "dias": [
-     1,
-     2,
-     3,
-     4,
-     5
-    ]
-   }
-  ],
-  [
-   "Fridays",
-   "Plin Interbank",
-   "precio",
-   29.9,
-   37.0,
-   "2026-05-01",
-   "2026-06-30",
-   "1 Fridays Cheeseburger a S/29.90 (precio regular S/37.00)",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Fridays",
-   "Plin Interbank",
-   "precio",
-   10.9,
-   24.0,
-   "2026-05-01",
-   "2026-06-30",
-   "1 Cookies and Cream Madness Single a S/10.90 (precio regular S/24.00)",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Fridays",
-   "Plin Interbank",
-   "precio",
-   49.9,
-   79.9,
-   "2026-05-01",
-   "2026-06-30",
-   "Fridays Cheeseburger + Chicken fingers + papas fritas y honey mustard a S/49.90 (precio regular S/79.90)",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Fridays",
-   "Plin Interbank",
-   "precio",
-   23.9,
-   37.0,
-   "2026-05-01",
-   "2026-06-30",
-   "Crispy Chicken Tacos con papas fritas a S/23.90 (precio regular S/37.00)",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Fridays",
-   "Plin Interbank",
-   "porcentaje",
-   25,
-   0,
-   "2026-05-01",
-   "2026-06-30",
-   "25% de descuento en plato a la carta",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Little Caesars",
-   "Plin Interbank",
-   "precio",
-   15.9,
-   19.9,
-   "2026-04-01",
-   "2026-05-31",
-   "1 pizza familiar pepperoni a S/15.90 (precio regular S/19.90)",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Little Caesars",
-   "Plin Interbank",
-   "precio",
-   6.9,
-   14.9,
-   "2026-04-01",
-   "2026-05-31",
-   "Crazy cheese bread bacon o queso + gaseosa 355ml a S/6.90 (precio regular S/14.90)",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Anyli Café Bar",
-   "Plin Interbank",
-   "porcentaje",
-   15,
-   0,
-   "2026-01-01",
-   "2026-06-30",
-   "15% descuento en platos a la carta",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Bottega Capuccino",
-   "Plin Interbank",
-   "porcentaje",
-   10,
-   0,
-   "2026-01-01",
-   "2026-06-30",
-   "10% de descuento en toda la carta",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "El Cordón y La Rosa",
-   "Plin Interbank",
-   "porcentaje",
-   15,
-   0,
-   "2026-01-01",
-   "2026-06-30",
-   "15% de descuento en la sección de platos criollos y recomendaciones del chef",
-   "Pagando con QR Plin en el local",
+   32.7,
+   "2026-09-07",
+   "2027-01-31",
+   "1 Combinado Chijaukay + 1 Sopa Wantan Jr. + 1 Bebida de 12 oz a S/23.90 (precio regular S/32.70).",
+   "Vigente hasta agotar stock.",
    "Plin Interbank",
    {
     "conf": "of"
@@ -2472,719 +1353,13 @@
    "porcentaje",
    20,
    0,
-   "2026-01-01",
-   "2026-06-30",
-   "20% de descuento en toda la carta",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "KenDo Sushi Lounge",
-   "Plin Interbank",
-   "precio",
-   39.9,
-   54.9,
-   "2026-01-01",
-   "2026-06-30",
-   "Combo Interbank 1: 24 cortes x S/ 39.90 (acevichado, furai, salmón spicy, pulpo tártara). (precio regular S/54.90)",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "KenDo Sushi Lounge",
-   "Plin Interbank",
-   "precio",
-   9.9,
-   12.9,
-   "2026-01-01",
-   "2026-06-30",
-   "Combo Interbank 2: 6 cortes de makis acevichados x S/ 9.90. (precio regular S/12.90)",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "La B Restaurante y Pastelería",
-   "Plin Interbank",
-   "porcentaje",
-   20,
-   0,
-   "2026-01-01",
-   "2026-06-30",
-   "20% de descuento en toda la carta en La B Pastelería",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "La B Restaurante y Pastelería",
-   "Plin Interbank",
-   "porcentaje",
-   20,
-   0,
-   "2026-01-01",
-   "2026-06-30",
-   "20% de descuento en toda la carta en La B Restaurante",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "La Barra del Chino",
-   "Plin Interbank",
-   "porcentaje",
-   10,
-   0,
-   "2026-01-01",
-   "2026-06-30",
-   "10% de descuento en toda la carta",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "La Bocca",
-   "Plin Interbank",
-   "porcentaje",
-   15,
-   0,
-   "2026-01-01",
-   "2026-06-30",
-   "15% de descuento en toda la carta",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "La Boutique de las Carnes",
-   "Plin Interbank",
-   "porcentaje",
-   15,
-   0,
-   "2026-01-01",
-   "2026-06-30",
-   "15% de descuento en la carta de comidas",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "La Feria Valle Sagrado",
-   "Plin Interbank",
-   "precio",
-   45.0,
-   55.0,
-   "2026-01-01",
-   "2026-06-30",
-   "Buffet Interbank: Adulto S/55.00 y niño S/45.00",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Manta",
-   "Plin Interbank",
-   "porcentaje",
-   20,
-   0,
-   "2026-01-01",
-   "2026-06-30",
-   "20% de descuento en toda la carta",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Marakos Grill",
-   "Plin Interbank",
-   "porcentaje",
-   15,
-   0,
-   "2026-01-01",
-   "2026-06-30",
-   "15% de descuento en platos a la carta",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Mr. Sushi",
-   "Plin Interbank",
-   "precio",
-   14.9,
-   21.9,
-   "2026-01-01",
-   "2026-06-30",
-   "10 Rolls sabor Baby + 1 salsa a elegir + 1 ohashi a S/ 14.90. (precio regular S/21.90).",
-   "Válido para Arequipa",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Mr. Sushi",
-   "Plin Interbank",
-   "porcentaje",
-   15,
-   0,
-   "2026-01-01",
-   "2026-06-30",
-   "15% de descuento en platos a la carta.",
-   "Válido para Arequipa",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Panorama Garden Inn",
-   "Plin Interbank",
-   "porcentaje",
-   20,
-   0,
-   "2026-01-01",
-   "2026-06-30",
-   "20% de descuento en alojamiento",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "SAMI’S Burgers",
-   "Plin Interbank",
-   "porcentaje",
-   20,
-   0,
-   "2026-01-01",
-   "2026-06-30",
-   "20% de descuento en la carta",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Suyu Peruvian Restaurant",
-   "Plin Interbank",
-   "porcentaje",
-   15,
-   0,
-   "2026-01-01",
-   "2026-06-30",
-   "15% de descuento en toda la carta de comidas y bebidas",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Tokuyo",
-   "Plin Interbank",
-   "porcentaje",
-   25,
-   0,
-   "2026-01-01",
-   "2026-06-30",
-   "25% de descuento en toda la carta",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Tomasa Pollo & Grill",
-   "Plin Interbank",
-   "porcentaje",
-   10,
-   0,
-   "2026-01-01",
-   "2026-06-30",
-   "10% de descuento en toda la carta",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Uchu Peruvian Steakhouse",
-   "Plin Interbank",
-   "porcentaje",
-   20,
-   0,
-   "2026-01-01",
-   "2026-06-30",
-   "20% de descuento en la carta",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Barber X",
-   "Plin Interbank",
-   "porcentaje",
-   15,
-   0,
-   "2026-01-01",
-   "2026-06-30",
-   "15% de descuento en todos los servicios",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Barber X",
-   "Plin Interbank",
-   "porcentaje",
-   5,
-   0,
-   "2026-01-01",
-   "2026-06-30",
-   "5% de descuento en productos",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Montalvo",
-   "Plin Interbank",
-   "porcentaje",
-   20,
-   0,
-   "2026-01-01",
-   "2026-06-30",
-   "20% de descuento en peluquería y spa",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Movil Bus",
-   "Plin Interbank",
-   "porcentaje",
-   20,
-   0,
-   "2026-01-01",
-   "2026-06-30",
-   "Hasta 20% de descuento en pasajes a nivel nacional",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Movil Bus",
-   "Plin Interbank",
-   "porcentaje",
-   15,
-   0,
-   "2026-01-01",
-   "2026-06-30",
-   "15% de descuento en envíos regulares",
-   "Pagando con QR Plin en el local",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Repshop",
-   "Plin Interbank",
-   "precio",
-   17.9,
-   19.9,
-   "",
-   "2026-12-31",
-   "Promoción 1: Promoción válida del 01 al 31 de diciembre de 2026 o hasta agotar stock promocional; lo que ocurra primero.",
-   "Panetón Repsol Lata 800g a S/17.90 (precio regular S/19.90). · Promoción exclusiva pagando con PLIN, escaneando el código QR en los POS físicos. · El precio promocional con PLIN no",
-   "Plin Interbank",
-   {
-    "conf": "of",
-    "stock": 20000,
-    "max": 1
-   }
-  ],
-  [
-   "Beso Francés",
-   "Plin Interbank",
-   "precio",
-   25.0,
-   34.0,
-   "",
-   "2026-12-31",
-   "Promoción 1: Promoción válida del 01 al 31 de diciembre de 2026 o hasta agotar stock promocional; lo que ocurra primero. 2 Crepes de manjar ",
-   "Promoción exclusiva pagando con PLIN, escaneando el código QR en los POS físicos. · El precio promocional con PLIN no aplica para delivery ni pick up, ni pedidos por aplicativos (P",
-   "Plin Interbank",
-   {
-    "conf": "of",
-    "stock": 1000,
-    "max": 1
-   }
-  ],
-  [
-   "Fridays",
-   "Plin Interbank",
-   "precio",
-   100.0,
-   0,
    "2026-07-01",
-   "2026-12-31",
-   "Promoción 1: Promoción válida del 01 de julio al 31 de diciembre de 2026 o hasta agotar stock promocional; lo que ocurra primero. 25% de des",
-   "Promoción exclusiva pagando con PLIN, escaneando el código QR en los POS físicos. · Válido de lunes a domingo. · Válido para consumo en salón y para llevar realizando el pedido en ",
-   "Plin Interbank",
-   {
-    "conf": "of",
-    "stock": 3000,
-    "max": 1
-   }
-  ],
-  [
-   "Madam Tusan",
-   "Plin Interbank",
-   "precio",
-   29.0,
-   44.0,
-   "2026-10-01",
-   "2027-01-31",
-   "Promoción 1: Promoción válida del 01 de octubre al 30 de noviembre de 2026 o hasta agotar stock promocional; lo que ocurra primero. 1 Aero T",
-   "Promoción exclusiva pagando con PLIN, escaneando el código QR en los POS físicos. · Válido de lunes a domingo, Válido sólo para consumo en el salón, Sujeto a cambio sin previo avis",
-   "Plin Interbank",
-   {
-    "conf": "of",
-    "stock": 500,
-    "max": 1
-   }
-  ],
-  [
-   "Tomasa Pollo & Grill",
-   "Plin Interbank",
-   "precio",
-   100.0,
-   0,
-   "",
-   "",
-   "Válido para consumo en salón y recojo en tienda.",
-   "Horario de atención de lunes a domingo de 12:00 pm a 3:00 pm y de 6:00 pm a 11:00 pm. · Central telefónica de pedidos 073-384358 y WhatsApp 942 643 098. · Al momento de solicitar l",
+   "2026-12-30",
+   "20% de descuento en toda la carta.",
+   "Pagando con QR Plin en el local",
    "Plin Interbank",
    {
     "conf": "of"
-   }
-  ],
-  [
-   "Uchu Peruvian Steakhouse",
-   "Plin Interbank",
-   "precio",
-   50.0,
-   0,
-   "",
-   "",
-   "Valido para consumo en salón y recojo en tienda.",
-   "Horarios de atención de lunes a domingo 12:30 p.m. – 10:00 p.m. · Teléfono para reservas +51 984 524 149. · Al momento de solicitar la promoción, el cliente deberá indicar que es c",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Taxi 365",
-   "Plin Interbank",
-   "porcentaje",
-   40,
-   0,
-   "2026-07-01",
-   "2026-12-31",
-   "Promoción válida y vigente desde el 01/07/2026 al 31/12/2026 o hasta agotar stock.",
-   "Válido hasta agotar stock de 1000 cupones. · Válida únicamente pagando anticipadamente la reserva con el cupón IBK2026. · Stock sujeto a la disponibilidad de la empresa al momento ",
-   "Plin Interbank",
-   {
-    "conf": "of",
-    "stock": 1000
-   }
-  ],
-  [
-   "Big Head",
-   "Plin Interbank",
-   "porcentaje",
-   30,
-   0,
-   "2026-07-01",
-   "2026-12-31",
-   "Descuento del 30% en prendas de vestir, lentes y accesorios.",
-   "Válido para compras en tiendas físicas. · Al momento de solicitar la promoción, el cliente deberá indicar que es cliente Interbank y mostrar la promoción en el APP. · Válido para p",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Bohoo",
-   "Plin Interbank",
-   "porcentaje",
-   40,
-   0,
-   "2026-07-01",
-   "2026-12-31",
-   "40% de descuento en las colecciones Bohoo Golden, Silver, Artisan, Timeless, Style.",
-   "Promoción válida para web https://bohooaccesorios.com/ y todas las tiendas físicas. · Para acceder al descuento en web, deberá digitar el cupón IBK40 al momento del pago y en tiend",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Creditex Factory",
-   "Plin Interbank",
-   "precio",
-   100.0,
-   0,
-   "2026-07-01",
-   "2026-12-31",
-   "10% dcto. adicional.",
-   "Válido para compras en tienda física y online con el cupón IBK10. · Válido para un descuento máximo de S/100. · Indispensable presentar DNI físico para acceder a la promoción. · Be",
-   "Plin Interbank",
-   {
-    "conf": "of",
-    "stock": 1
-   }
-  ],
-  [
-   "Kelly’s Shoes",
-   "Plin Interbank",
-   "precio",
-   50.0,
-   0,
-   "2026-07-01",
-   "2026-12-31",
-   "Beneficio del 20% de descuento en todo calzado.",
-   "Válido únicamente en tiendas físicas. · Aplica para pagos con tarjetas Interbank, Plin QR Interbank, Apple Pay, Garmin Pay y Google Pay. · Vigencia del 1 de julio al 31 de diciembr",
-   "Plin Interbank",
-   {
-    "conf": "of",
-    "dias": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6
-    ]
-   }
-  ],
-  [
-   "MBO",
-   "Plin Interbank",
-   "precio",
-   150.0,
-   0,
-   "2026-07-01",
-   "2026-12-31",
-   "20% dcto.",
-   "Adicional en prendas de temporada vigente. · Válido para compras en tienda física y online con el cupón IBK20. · Válido para un descuento máximo de S/150. · Indispensable presentar",
-   "Plin Interbank",
-   {
-    "conf": "of",
-    "stock": 1
-   }
-  ],
-  [
-   "Multident",
-   "Plin Interbank",
-   "porcentaje",
-   50,
-   0,
-   "",
-   "",
-   "Descuento del 50% de descuento en blanqueamiento dental y profilaxis.",
-   "Válido para todas las sedes Multident a nivel nacional. · Incluye evaluación especializada sin costo adicional (incluye costo de consulta). · Válido previa cita escribiendo al What",
-   "Plin Interbank",
-   {
-    "conf": "of",
-    "dias": [
-     1,
-     2,
-     3,
-     4,
-     5
-    ]
-   }
-  ],
-  [
-   "New Athletic",
-   "Plin Interbank",
-   "porcentaje",
-   35,
-   0,
-   "2026-07-01",
-   "2026-12-31",
-   "Hasta el 35% de descuento en modelos seleccionados.",
-   "Promoción válida para web https://www.newathletic.pe/ y todas las tiendas físicas retail. · Para acceder al descuento en web, deberá digitar el cupón NEWIBK2026 al momento del pago",
-   "Plin Interbank",
-   {
-    "conf": "of",
-    "stock": 1
-   }
-  ],
-  [
-   "Norman & Taylor",
-   "Plin Interbank",
-   "precio",
-   150.0,
-   0,
-   "2026-07-01",
-   "2026-12-31",
-   "20% dcto. adicional.",
-   "Válido para compras en tienda física Norman & Taylor. · Válido para un descuento máximo de S/150. · Indispensable presentar DNI físico para acceder a la promoción. · Beneficio No T",
-   "Plin Interbank",
-   {
-    "conf": "of",
-    "stock": 1
-   }
-  ],
-  [
-   "Oakley",
-   "Plin Interbank",
-   "porcentaje",
-   30,
-   0,
-   "2026-07-01",
-   "2026-12-31",
-   "Descuento del 30% en prendas de vestir, lentes y accesorios.",
-   "Válido para compras en tiendas físicas. · Al momento de solicitar la promoción, el cliente deberá indicar que es cliente Interbank y mostrar la promoción en el APP. · Válido para p",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Volcom",
-   "Plin Interbank",
-   "porcentaje",
-   30,
-   0,
-   "",
-   "",
-   "Descuento del 30% en prendas de vestir, lentes y accesorios.",
-   "Válido para compras en tiendas físicas. · Al momento de solicitar la promoción, el cliente deberá indicar que es cliente Interbank y mostrar la promoción en el APP. · Válido para p",
-   "Plin Interbank",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Mis Costillitas",
-   "Plin Interbank",
-   "precio",
-   79.9,
-   0,
-   "",
-   "",
-   "La promoción incluye 02 costillas JR + 02 papas fritas + 02 ensaladas de col + jarra de limonada a S/79.90.",
-   "Válido solo para consumo en salón. · Aplica 1 promoción por mesa. · Aplica en todos los locales de Lima y Arequipa. · Válido solo de lunes a jueves. · Horarios de atención en salón",
-   "Plin Interbank",
-   {
-    "conf": "of",
-    "dias": [
-     1,
-     2,
-     3,
-     4
-    ]
-   }
-  ],
-  [
-   "La Nevera Fit",
-   "Plin Interbank",
-   "precio",
-   18.9,
-   22.9,
-   "",
-   "",
-   "Promoción válida solo para consumo en salón.",
-   "El descuento se aplica al precio de lista. · Monto mínimo de consumo S/30.00. · Aplica un descuento por mesa. · Válido de lunes a domingo. · Válido en todos los locales. · Aplica 1",
-   "Plin Interbank",
-   {
-    "conf": "of",
-    "min": 30.0
-   }
-  ],
-  [
-   "Granja Azul",
-   "Plin Interbank",
-   "precio",
-   70.0,
-   0,
-   "",
-   "",
-   "Válido sólo para salón.",
-   "Válido de lunes a domingo en Granja Azul Grill San Isidro, El Polo y de martes a domingo en Granja Azul Santa Clara. · Aplica un descuento por mesa. · Descuento máximo S/70.00. · H",
-   "Plin Interbank",
-   {
-    "conf": "of",
-    "max": 10
-   }
-  ],
-  [
-   "Marakos Grill",
-   "Plin Interbank",
-   "precio",
-   19.9,
-   35.8,
-   "2026-06-01",
-   "2026-07-31",
-   "Promoción 1 : Promoción válida del 01 al 30 de junio de 2026 o hasta agotar stock promocional; lo que ocurra primero. 02 bebidas alcohólicas",
-   "Promoción exclusiva pagando con PLIN, escaneando el código QR en los POS físicos. · Horario de atención de 12:00 am a 22:30 pm de acuerdo con las disposiciones del gobierno y de la",
-   "Plin Interbank",
-   {
-    "conf": "of",
-    "stock": 1000,
-    "max": 1,
-    "dias": [
-     1,
-     2,
-     3,
-     4,
-     5
-    ],
-    "min": 50.0
    }
   ]
  ]

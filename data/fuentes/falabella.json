@@ -1,0 +1,4536 @@
+{
+ "id": "falabella",
+ "leido": "2026-12-22T15:42",
+ "filas": [
+  [
+   "Adex",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-05-01",
+   "2027-12-31",
+   "Hasta 20% en diplomados · Y 15% dto. en cursos",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Educación",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/adex-escuela"
+   }
+  ],
+  [
+   "Adventure Rooms",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2025-02-27",
+   "2027-12-31",
+   "20% por escenario · Válido con reserva",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Parques y juegos",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/adventurerooms-20"
+   }
+  ],
+  [
+   "Alcaria",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-12-15",
+   "2027-06-30",
+   "20% en platos a la carta · Válido en Arequipa",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "AQP",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/alcaria"
+   }
+  ],
+  [
+   "Amassa Focacceria",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-05-21",
+   "2027-12-31",
+   "20% en la carta · Válido para consumo en salón",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Pizza",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/amassa-focacceria"
+   }
+  ],
+  [
+   "Andiamo",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   25,
+   0,
+   "2026-01-08",
+   "2027-12-31",
+   "25% de dto. en la carta y bebidas sin alcohol · Válido para consumo en salón",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/andiamo-restaurante"
+   }
+  ],
+  [
+   "Anthony Arce Estilistas Salón",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-04-15",
+   "2027-07-15",
+   "20% en servicios · Válido con cita",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Belleza y bienestar",
+    "ciudad": "Lima",
+    "dias": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/anthony-arce-estilistas-salon"
+   }
+  ],
+  [
+   "Aquatica Pool Park",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-03-24",
+   "2026-12-31",
+   "20% en entradas · Válido en Ica",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Parques y juegos",
+    "ciudad": "Otras",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/aquatica-pool"
+   }
+  ],
+  [
+   "Aramis Kids",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-01-29",
+   "2027-12-31",
+   "20% en cortes de niñas · Válido en todas las sedes",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Belleza y bienestar",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/aramiskids20"
+   }
+  ],
+  [
+   "Asnapa",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   25,
+   0,
+   "2026-06-25",
+   "2027-07-31",
+   "25% en carta almuerzos · Válido para consumo en local",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/asnapa"
+   }
+  ],
+  [
+   "B2 Balance",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   10,
+   0,
+   "2026-01-08",
+   "2027-01-31",
+   "10% en planes · En planes de 6 y 12 meses",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Otros",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/gimnasio-b2-35-cp"
+   }
+  ],
+  [
+   "Baco y Vaca",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2025-04-16",
+   "2027-12-31",
+   "20% en la carta · San Isidro y Miraflores",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/baco-y-vaca"
+   }
+  ],
+  [
+   "Balance studio",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2025-03-18",
+   "2027-12-31",
+   "Hasta 20% en paquetes · Válido en ambas sedes",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Otros",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/balance-studio"
+   }
+  ],
+  [
+   "Bath & Body Works",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   15,
+   0,
+   "2025-08-27",
+   "2026-12-31",
+   "15% en productos · Sobre precio regular",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Piel y belleza",
+    "ciudad": "AQP,Lima,Otras",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/bath-y-body-works"
+   }
+  ],
+  [
+   "Bembos",
+   "Tarjeta CMR Falabella",
+   "precio",
+   12.9,
+   19.9,
+   "2025-08-21",
+   "2026-12-31",
+   "Cheese, papa y gaseosa · Precio Regular S/19.90",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "ciudad": "AQP,Lima,Otras",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/bembos-ago25"
+   }
+  ],
+  [
+   "Beneficios Visa",
+   "Tarjeta CMR Falabella",
+   "monto",
+   18.0,
+   0,
+   "2026-08-09",
+   "2026-12-31",
+   "Ahorra S/18 en aelia: comprando desde S/120 · Por compras desde S/120",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Vuelos",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/beneficios-visa2",
+    "min": 120.0
+   }
+  ],
+  [
+   "Beneficios Visa",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   10,
+   0,
+   "2026-08-10",
+   "2026-12-31",
+   "Disfruta del 10% DTO en restaurantes · Por compras desde S/50",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/beneficios-visa1",
+    "min": 50.0
+   }
+  ],
+  [
+   "Boba Station",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-01-20",
+   "2027-06-30",
+   "20% en total de compra · Válido en todos los locales",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Café y dulces",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/boba-station"
+   }
+  ],
+  [
+   "Borde Pizza Atelier",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-02-02",
+   "2027-07-31",
+   "20% en la carta · Válido para consumo en salón",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Pizza",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/borde-pizza-atelier"
+   }
+  ],
+  [
+   "Boticas y Salud",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   30,
+   0,
+   "2026-01-01",
+   "2026-12-31",
+   "30% en Farmacia · Válidos con CMR y Débito",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/boticas-y-salud"
+   }
+  ],
+  [
+   "Burger King",
+   "Tarjeta CMR Falabella",
+   "precio",
+   12.9,
+   24.7,
+   "2026-02-01",
+   "2027-01-31",
+   "Cheese + camote y más · Precio Referencial S/24.70",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/bk-personal-nuevo"
+   }
+  ],
+  [
+   "COA",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   10,
+   0,
+   "2026-10-14",
+   "2026-12-31",
+   "10% en blanqueamiento dental · Válido a nivel nacional",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Botica y medicinas",
+    "ciudad": "AQP,Lima,Otras",
+    "dias": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/coa-10"
+   }
+  ],
+  [
+   "Cabify",
+   "Cuenta sueldo Falabella",
+   "porcentaje",
+   50,
+   0,
+   "2026-11-03",
+   "2027-03-31",
+   "50% en viajes a nivel nacional · Exclusivo con Banco Falabella",
+   "Solo si recibes tu sueldo en Banco Falabella",
+   "Cuenta sueldo Falabella",
+   {
+    "conf": "of",
+    "dias": [
+     5
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/cabify-cs"
+   }
+  ],
+  [
+   "Cabify",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   35,
+   0,
+   "2026-04-01",
+   "2026-12-31",
+   "35% en 3 viajes · Con CMR y Débito",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "ciudad": "Lima,Otras",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/cabify"
+   }
+  ],
+  [
+   "Cabify",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   40,
+   0,
+   "2026-10-31",
+   "2026-12-31",
+   "40% con CMR Platinum · Con tu CMR Platinum",
+   "Solo con CMR Visa Platinum",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/cabify-platinum"
+   }
+  ],
+  [
+   "Cabify",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   45,
+   0,
+   "2026-07-01",
+   "2026-12-31",
+   "45% con CMR Signature · Con tu CMR Signature",
+   "Solo con CMR Visa Signature",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/cabify-signature"
+   }
+  ],
+  [
+   "Cabify",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   50,
+   0,
+   "2026-11-04",
+   "2027-03-31",
+   "50% en viajes a nivel nacional · Exclusivo con Banco Falabella",
+   "Solo con Cuenta para Todos",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "dias": [
+     5
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/cuenta-para-todos-cabify"
+   }
+  ],
+  [
+   "Carnívoro",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-12-01",
+   "2027-07-31",
+   "20% de dto. en combos · Válido para salón y recojo",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Carnes y parrilla",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/carnivoro"
+   }
+  ],
+  [
+   "Casa Tambo",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-06-01",
+   "2027-03-31",
+   "20% en comidas y bebidas · Con tarjeta CMR Signature",
+   "Solo con CMR Visa Signature",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "Lima",
+    "dias": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/casa-tambo-signature"
+   }
+  ],
+  [
+   "Chicha",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   40,
+   0,
+   "2026-09-30",
+   "2026-12-31",
+   "40% en la carta · Con tarjeta CMR Signature",
+   "Solo con CMR Visa Signature",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "AQP",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/chicha-signature"
+   }
+  ],
+  [
+   "Chifa Fu Sen",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-02-17",
+   "2026-12-31",
+   "20% en platos a la carta · Válido para consumo en salón",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Chifa",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/chifa-fun-sen"
+   }
+  ],
+  [
+   "Chifles San Miguel",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2025-10-01",
+   "2027-12-31",
+   "20% en los productos · Válido para compra presencial",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Tienda",
+    "ciudad": "Otras",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/chifles-san-miguel"
+   }
+  ],
+  [
+   "China Wok",
+   "Tarjeta CMR Falabella",
+   "precio",
+   20.5,
+   29.6,
+   "2025-08-21",
+   "2026-12-31",
+   "2 encajates + wantanes · Precio Regular: S/29.60",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/chinawok"
+   }
+  ],
+  [
+   "Chocodosis",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   15,
+   0,
+   "2026-03-24",
+   "2027-01-31",
+   "15% de descuento · Válido en Chiclayo",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Café y dulces",
+    "ciudad": "Otras",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/chocodosis"
+   }
+  ],
+  [
+   "Cinemark",
+   "Cuenta sueldo Falabella",
+   "porcentaje",
+   50,
+   0,
+   "2026-11-03",
+   "2027-03-31",
+   "50% en entradas 2D · Exclusivo con Banco Falabella",
+   "Solo si recibes tu sueldo en Banco Falabella",
+   "Cuenta sueldo Falabella",
+   {
+    "conf": "of",
+    "dias": [
+     0
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/cinemark-cs"
+   }
+  ],
+  [
+   "Cinemark",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   25,
+   0,
+   "2026-02-01",
+   "2026-12-31",
+   "25% en 2 gaseosas + canchita · 2 gaseosas + 1 canchita salada",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "ciudad": "AQP,Lima,Otras",
+    "dias": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/cinemark-combo"
+   }
+  ],
+  [
+   "Cinemark",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   50,
+   0,
+   "2026-11-03",
+   "2027-03-31",
+   "50% en entradas 2D · Exclusivo con Banco Falabella",
+   "Solo con Cuenta para Todos",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "dias": [
+     0
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/cuenta-para-todos-cinemark"
+   }
+  ],
+  [
+   "Cinemark",
+   "Tarjeta CMR Falabella",
+   "precio",
+   9.9,
+   25.0,
+   "2026-08-03",
+   "2026-12-31",
+   "Entradas 2D · Precio Regular: S/25.00",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "dias": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/cinemark-entradas"
+   }
+  ],
+  [
+   "Cinnabon",
+   "Tarjeta CMR Falabella",
+   "precio",
+   36.0,
+   48.0,
+   "2026-01-02",
+   "2026-12-30",
+   "CinnaPack 6 Minibon · Precio regular: S/48",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/cinnabon-40"
+   }
+  ],
+  [
+   "Cinépolis",
+   "Tarjeta CMR Falabella",
+   "precio",
+   8.9,
+   0,
+   "2026-04-13",
+   "2027-12-31",
+   "Entrada 2d · Válido a nivel nacional",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "ciudad": "AQP,Lima,Otras",
+    "dias": [
+     4,
+     5
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/cinepolis-8-90"
+   }
+  ],
+  [
+   "Clinica Internacional",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-12-03",
+   "2027-02-28",
+   "20% en Programa Vive Bien · Válido en todas las sedes",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Botica y medicinas",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/clinica-internacional"
+   }
+  ],
+  [
+   "Clinica San Pablo",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   50,
+   0,
+   "2026-12-04",
+   "2027-05-31",
+   "50% en Planes Integrales de Salud: Plus, Gold y Top · Válido en sus 4 redes",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Botica y medicinas",
+    "ciudad": "AQP,Lima,Otras",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/clinica-san-pablo"
+   }
+  ],
+  [
+   "Clínica San Judas Tadeo",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-01-16",
+   "2026-12-30",
+   "20% en plan Salud Segura · Válido en los primeros 6 meses",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Botica y medicinas",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/clinica-san-judas-tadeo"
+   }
+  ],
+  [
+   "Coney Active",
+   "Tarjeta CMR Falabella",
+   "precio",
+   50.0,
+   60.0,
+   "2026-01-12",
+   "2026-12-31",
+   "Paga S/50 y juega S/60 · Todos los días",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Parques y juegos",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/coney-active"
+   }
+  ],
+  [
+   "Coney Park",
+   "Tarjeta CMR Falabella",
+   "precio",
+   50.0,
+   60.0,
+   "2026-01-12",
+   "2026-12-31",
+   "Paga S/50 y juega S/60 · Todos los días",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/coney-park"
+   }
+  ],
+  [
+   "Cosmic Bowling",
+   "Tarjeta CMR Falabella",
+   "variable",
+   0,
+   0,
+   "2026-01-18",
+   "2026-12-31",
+   "Obtén 30 minutos gratis: paga 60 minutos y · Válido de lunes a domingo",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Parques y juegos",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/cosmic-bowling-30"
+   }
+  ],
+  [
+   "Countdown",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-04-01",
+   "2027-07-31",
+   "20% en juegos de escape · Válido con reserva",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Parques y juegos",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/countdown-2026"
+   }
+  ],
+  [
+   "Cru Cevichería",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   25,
+   0,
+   "2026-09-22",
+   "2026-12-31",
+   "25% en la carta · Válido para consumo en local",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Criolla",
+    "ciudad": "Lima",
+    "dias": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/cru-cevicheria"
+   }
+  ],
+  [
+   "Cámara de Comercio Exterior",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   45,
+   0,
+   "2025-01-01",
+   "2027-09-30",
+   "Hasta 45% en cursos · Válido para 1 año de acceso",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Educación",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/camara-de-comercio-exterior-2025"
+   }
+  ],
+  [
+   "D'amour",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-05-01",
+   "2027-12-31",
+   "20% en rosas y tulipanes · Válido para compra virtual",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Hogar y regalos",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/damour"
+   }
+  ],
+  [
+   "DepilZONE",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   50,
+   0,
+   "2026-05-19",
+   "2027-05-15",
+   "Hasta 50% en servicios de piel · Para clientes nuevos",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Belleza y bienestar",
+    "ciudad": "Lima",
+    "dias": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/depilzone"
+   }
+  ],
+  [
+   "Depilarte",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   50,
+   0,
+   "2026-04-29",
+   "2027-12-31",
+   "50% en zona mediana · Además 6 sesiones en zona mini",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Belleza y bienestar",
+    "ciudad": "Lima",
+    "dias": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/depilarte"
+   }
+  ],
+  [
+   "Dermashop",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-07-07",
+   "2026-12-31",
+   "20% en marcas selectas · Válido para compra presencial",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Piel y belleza",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/dermashop"
+   }
+  ],
+  [
+   "Dodo Donuts",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2025-07-01",
+   "2027-12-31",
+   "20% en la carta · Válido en Miraflores",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Café y dulces",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/dodo-donuts"
+   }
+  ],
+  [
+   "Don Belisario",
+   "Tarjeta CMR Falabella",
+   "precio",
+   15.9,
+   39.9,
+   "2025-08-21",
+   "2026-12-31",
+   "1/4 pollo + papas · Precio Regular S/39.90",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/don-belisario"
+   }
+  ],
+  [
+   "Don Belisario",
+   "Tarjeta CMR Falabella",
+   "precio",
+   49.9,
+   72.9,
+   "2025-08-21",
+   "2026-12-31",
+   "1 pollo + papas · Precio Regular: S/72.90",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/don-belisario-octubre"
+   }
+  ],
+  [
+   "Don Toribio",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-01-20",
+   "2027-06-30",
+   "20% en cortes de carnes y vinos · Válido en Arequipa",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Carnes y parrilla",
+    "ciudad": "AQP",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/don-toribio"
+   }
+  ],
+  [
+   "Duck Donuts",
+   "Tarjeta CMR Falabella",
+   "precio",
+   15.9,
+   20.0,
+   "2026-03-23",
+   "2027-06-30",
+   "6 donuts clásicas · Precio Regular: S/20.00",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Café y dulces",
+    "ciudad": "Otras",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/duck-donuts"
+   }
+  ],
+  [
+   "Ekono Llantas",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   50,
+   0,
+   "2026-01-06",
+   "2026-12-31",
+   "50% en servicios selectos · Válido en todas las sedes",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Auto",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/ekono-llantas-50"
+   }
+  ],
+  [
+   "El + churro",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-03-23",
+   "2027-06-30",
+   "20% en la carta · Válido en Iquitos y Pucallpa",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Café y dulces",
+    "ciudad": "Otras",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/el-mas-churro"
+   }
+  ],
+  [
+   "El Chito",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   30,
+   0,
+   "2026-06-11",
+   "2027-03-31",
+   "30% en la carta · Válido para local y llevar",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/el-chito"
+   }
+  ],
+  [
+   "El Cielo",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   40,
+   0,
+   "2026-09-30",
+   "2026-12-31",
+   "40% en la carta · Con tarjeta CMR Signature",
+   "Solo con CMR Visa Signature",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "AQP",
+    "dias": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/el-cielo-signature"
+   }
+  ],
+  [
+   "El Fogón del Asador",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   25,
+   0,
+   "2026-03-30",
+   "2027-12-31",
+   "25% en la carta · Válido en todos los locales",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Carnes y parrilla",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/el-fogon-del-asador"
+   }
+  ],
+  [
+   "El Patrón Piura",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   15,
+   0,
+   "2026-06-10",
+   "2027-06-30",
+   "15% en la carta · Válido para consumo en salón",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "Otras",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/el-patron-piura"
+   }
+  ],
+  [
+   "El Point Carwash",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-05-19",
+   "2026-12-31",
+   "20% en lavado y cerámico · 20% dto en lavado salón deluxe",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Auto",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/el-point-carwash"
+   }
+  ],
+  [
+   "El Rocoto",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-09-03",
+   "2027-01-31",
+   "20% en toda la carta · Válido para consumo en salón",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "Lima",
+    "dias": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/el-rocoto"
+   }
+  ],
+  [
+   "El Tablón",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   15,
+   0,
+   "2026-02-03",
+   "2027-12-31",
+   "15% de dto. en toda la carta · Válido en Arequipa y Cusco",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "AQP,Cusco",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/el-tablon-15"
+   }
+  ],
+  [
+   "Embarcadero",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2025-11-03",
+   "2027-06-30",
+   "20% en platos a la carta · Válido en Lima y Arequipa",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "AQP,Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/embarcadero-41"
+   }
+  ],
+  [
+   "Etna",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   25,
+   0,
+   "2026-10-22",
+   "2027-04-21",
+   "25% en baterías ETNA · Válido en Lima y Callao",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Auto",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/etna"
+   }
+  ],
+  [
+   "Eureka Park",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-09-09",
+   "2027-03-31",
+   "20% en pulsera Mega Pass · Válido en todas las sedes",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Parques y juegos",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/eureka-park"
+   }
+  ],
+  [
+   "Euroclínica",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   40,
+   0,
+   "2026-10-21",
+   "2027-01-31",
+   "Hasta 40% en consulta médica · 30% de dto. en lavado de oídos",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Botica y medicinas",
+    "ciudad": "Lima",
+    "dias": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/euroclinica"
+   }
+  ],
+  [
+   "Eyes Illusion",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   30,
+   0,
+   "2026-01-02",
+   "2027-06-30",
+   "30% en lunas · Válido para todo tipo de lunas",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Botica y medicinas",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/eyes-illusion-30"
+   }
+  ],
+  [
+   "Fantasy Park Softplay",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-02-26",
+   "2027-01-30",
+   "20% en entradas · Todos los días",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Parques y juegos",
+    "ciudad": "Lima,Otras",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/fantasy-park-softplay"
+   }
+  ],
+  [
+   "Fantasy Park",
+   "Tarjeta CMR Falabella",
+   "precio",
+   45.0,
+   120.0,
+   "2026-02-26",
+   "2027-01-30",
+   "Paga S/45 y juega S/120 · Válido a nivel nacional",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Parques y juegos",
+    "ciudad": "Lima,Otras",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/fantasy-park"
+   }
+  ],
+  [
+   "Farmacia Universal",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   30,
+   0,
+   "2026-02-26",
+   "2026-12-31",
+   "30% en web desde S/130 · Comprando desde S/130.00",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Botica y medicinas",
+    "dias": [
+     0,
+     5,
+     6
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/farmacia-universal",
+    "min": 130.0
+   }
+  ],
+  [
+   "Fide",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   60,
+   0,
+   "2025-10-01",
+   "2027-12-31",
+   "Hasta 60% en pago mensual · Comprando en web y local",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Otros",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/fide"
+   }
+  ],
+  [
+   "Florerías Aurora",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   25,
+   0,
+   "2026-05-01",
+   "2027-12-31",
+   "25% en toda la tienda · Válido presencial y web",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Hogar y regalos",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/florerias-aurora"
+   }
+  ],
+  [
+   "Fun Jungle Kids",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   50,
+   0,
+   "2026-07-07",
+   "2027-03-31",
+   "50% o tiempo duplicado · Válido en sede Mega Plaza",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Parques y juegos",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/fun-jungle-kids"
+   }
+  ],
+  [
+   "Fun Jungle",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   50,
+   0,
+   "2026-07-07",
+   "2027-03-31",
+   "50% en tiempo duplicado · Válido para parque inflable",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Parques y juegos",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/fun-jungle"
+   }
+  ],
+  [
+   "GO Pet",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   10,
+   0,
+   "2025-07-03",
+   "2027-03-31",
+   "10% en alimentos secos · Valido para compras en la web",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Mascotas",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/go-pet"
+   }
+  ],
+  [
+   "GV Odontólogos",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   39,
+   0,
+   "2026-10-01",
+   "2027-04-30",
+   "Consulta gratis y hasta 39% de dto. en servicios · Válido en Lima",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Botica y medicinas",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/gv-odontologos"
+   }
+  ],
+  [
+   "Gallo Pollería",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-08-13",
+   "2027-02-28",
+   "20% en la carta · Válido para salón y take out",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Pollo a la brasa",
+    "ciudad": "Lima",
+    "dias": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/gallo-polleria"
+   }
+  ],
+  [
+   "Gastrovida",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   50,
+   0,
+   "2026-10-21",
+   "2027-01-31",
+   "Hasta 50% en servicios seleccionados · Agenda tu cita online",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Otros",
+    "ciudad": "Lima",
+    "dias": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/gastrovida"
+   }
+  ],
+  [
+   "Go Enjoy City",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-06-10",
+   "2027-04-30",
+   "20% en entradas · Para niños y adultos",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Parques y juegos",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/go-enjoy-city"
+   }
+  ],
+  [
+   "Grin",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2025-07-01",
+   "2027-12-31",
+   "20% en todos los planes · Skick y Smax",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Otros",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/grin"
+   }
+  ],
+  [
+   "Grúas Bolivar",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   15,
+   0,
+   "2026-04-20",
+   "2027-12-31",
+   "15% en grúa y auxilio · Atención las 24 horas",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Auto",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/gruas-bolivar-15"
+   }
+  ],
+  [
+   "Happyland",
+   "Tarjeta CMR Falabella",
+   "precio",
+   60.0,
+   120.0,
+   "2026-03-31",
+   "2027-03-31",
+   "Paga S/60 y juega S/120 · Válido a nivel nacional",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "ciudad": "AQP,Lima,Otras",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/happyland-2026"
+   }
+  ],
+  [
+   "Huanka",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-04-14",
+   "2027-07-31",
+   "20% en la carta · Válido en Chiclayo",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "Otras",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/huanka"
+   }
+  ],
+  [
+   "ISIL Admisión",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   60,
+   0,
+   "2026-01-02",
+   "2027-10-01",
+   "60% en cursos y diplomados · Para alumnos nuevos",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Educación",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/isil-ct-es"
+   }
+  ],
+  [
+   "Imperia Gourmet",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-07-01",
+   "2026-12-31",
+   "20% en la carta · Válido para consumo en salón",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/imperia-gourmet"
+   }
+  ],
+  [
+   "Inflaventura",
+   "Tarjeta CMR Falabella",
+   "variable",
+   0,
+   0,
+   "2026-06-15",
+   "2026-12-31",
+   "Disfruta 30 minutos gratis: comprando 60 minutos · Válido en Arequipa",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Parques y juegos",
+    "ciudad": "AQP",
+    "dias": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/inflaventura"
+   }
+  ],
+  [
+   "Isushi",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   30,
+   0,
+   "2025-08-20",
+   "2027-02-28",
+   "30% en 30 makis + alitas · Válido en todos los locales",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/isushi-2"
+   }
+  ],
+  [
+   "Isushi",
+   "Tarjeta CMR Falabella",
+   "precio",
+   34.9,
+   59.8,
+   "2025-08-20",
+   "2027-02-28",
+   "20 makis: Tabla de 20 makis · Precio regular: S/59.80",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/isushi-1"
+   }
+  ],
+  [
+   "Iza Motors",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   50,
+   0,
+   "2026-01-22",
+   "2026-12-31",
+   "50% en servicios selectos · Válido en todas las sedes",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Auto",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/iza-motors-2026-1"
+   }
+  ],
+  [
+   "Johnny Rockets",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-01-02",
+   "2027-05-31",
+   "20% de dto. en toda la carta de Johnny Rockets · Válido solo en Lima",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "Lima",
+    "dias": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/johnny-rockets-20"
+   }
+  ],
+  [
+   "Jump Spot",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   25,
+   0,
+   "2026-01-02",
+   "2026-12-31",
+   "25% en brazaletes · Válido en Lima y Arequipa",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "ciudad": "AQP,Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/jump-spot-25"
+   }
+  ],
+  [
+   "KFC",
+   "Tarjeta CMR Falabella",
+   "precio",
+   18.9,
+   0,
+   "2026-08-20",
+   "2026-12-31",
+   "Pollo + nuggets · Cómpralo a S/18.90",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/kfc-personal"
+   }
+  ],
+  [
+   "KFC",
+   "Tarjeta CMR Falabella",
+   "precio",
+   40.0,
+   0,
+   "2026-02-02",
+   "2027-02-28",
+   "Pollo + papas · Cómpralo a S/40.00",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/kfc-familiar"
+   }
+  ],
+  [
+   "Kame Sushi House",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   25,
+   0,
+   "2026-06-15",
+   "2027-04-30",
+   "25% en la carta · Para consumo en salón",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Sushi",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/kame-sushi-house"
+   }
+  ],
+  [
+   "Kisho",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-06-18",
+   "2027-03-31",
+   "20% en platos y bebidas · Válido para consumo en salón",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/kisho"
+   }
+  ],
+  [
+   "Kyoto",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   25,
+   0,
+   "2026-06-18",
+   "2027-06-30",
+   "25% en toda la carta · Válido para consumo en salón",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/kyoto"
+   }
+  ],
+  [
+   "La Barra de Jackili",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   25,
+   0,
+   "2026-08-21",
+   "2026-12-31",
+   "25% en platos a la carta · Válido en local de Miraflores",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/la-barra-de-jackili"
+   }
+  ],
+  [
+   "La Boutique de las Carnes",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   25,
+   0,
+   "2025-08-13",
+   "2027-02-28",
+   "Hasta 25% en platos y cócteles",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "ciudad": "Otras",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/la-boutique-de-las-carnes"
+   }
+  ],
+  [
+   "La Canastería",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   50,
+   0,
+   "2026-06-01",
+   "2026-12-30",
+   "Hasta 50% en packs de vinos · Válido para compra presencial",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Tienda",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/la-canasteria"
+   }
+  ],
+  [
+   "La Clementina",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-06-04",
+   "2027-12-31",
+   "20% en toda la tienda · Válido presencial y web",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Otros",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/la-clementina"
+   }
+  ],
+  [
+   "La Mora",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2025-02-26",
+   "2026-12-31",
+   "20% en la carta · Válido en las 3 sedes",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/la-mora-20"
+   }
+  ],
+  [
+   "La Nacional",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   25,
+   0,
+   "2026-01-02",
+   "2027-07-31",
+   "25% en la carta · Válido en 6 locales",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/la-nacional-25"
+   }
+  ],
+  [
+   "La Perica",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   25,
+   0,
+   "2025-07-22",
+   "2027-12-31",
+   "25% en joyas · Válido en la web y módulos",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Joyas y accesorios",
+    "ciudad": "Lima,Otras",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/la-perica"
+   }
+  ],
+  [
+   "La Repostería",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-02-01",
+   "2027-07-31",
+   "20% en toda la carta · Válido para consumo en salón",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Café y dulces",
+    "ciudad": "Lima",
+    "dias": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/la-reposteria"
+   }
+  ],
+  [
+   "La Seño",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2025-07-01",
+   "2027-12-31",
+   "20% en la carta · Válido en Arequipa",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "AQP",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/la-seno"
+   }
+  ],
+  [
+   "La Vaca Loca",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2025-09-16",
+   "2027-12-31",
+   "20% en la carta · Válido para local y recojo",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/la-vaca-loca"
+   }
+  ],
+  [
+   "La Viniteca",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   10,
+   0,
+   "2026-06-30",
+   "2027-12-31",
+   "10% en vinos y licores · Comprando en web y local",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Tienda",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/la-viniteca"
+   }
+  ],
+  [
+   "Lalá Restaurante",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   25,
+   0,
+   "2026-10-08",
+   "2027-03-31",
+   "25% en la carta · Con tarjeta CMR Signature",
+   "Solo con CMR Visa Signature",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/lala-restaurante-signature"
+   }
+  ],
+  [
+   "Las Costillitas Ñam",
+   "Tarjeta CMR Falabella",
+   "precio",
+   59.9,
+   85.0,
+   "2026-06-16",
+   "2026-12-31",
+   "Pollo + complementos · Precio regular: S/85",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Pollo a la brasa",
+    "ciudad": "Otras",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/las-costillitas-nam"
+   }
+  ],
+  [
+   "Lexus",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   10,
+   0,
+   "2024-05-01",
+   "2027-12-31",
+   "10% en tiendas · Sibre precio de etiqueta",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Otros",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/lexus-kids-10"
+   }
+  ],
+  [
+   "Leñon Pollos a la brasa",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   25,
+   0,
+   "2026-09-09",
+   "2026-12-31",
+   "Hasta 25% en combos · Válido en todos los locales",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Pollo a la brasa",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/lenon-pollos-a-la-brasa"
+   }
+  ],
+  [
+   "Lilith Beauty Lounge",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-04-15",
+   "2026-12-30",
+   "Hasta 20% en servicios exclusivos · Atención previa cita",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Belleza y bienestar",
+    "ciudad": "Lima",
+    "dias": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/lilith-beauty-lounge"
+   }
+  ],
+  [
+   "Limaná",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   25,
+   0,
+   "2026-12-01",
+   "2027-03-31",
+   "25% en la carta · Con tarjeta CMR Platinum",
+   "Solo con CMR Visa Platinum",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/limana-platinum"
+   }
+  ],
+  [
+   "Limaná",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   40,
+   0,
+   "2026-12-01",
+   "2027-03-31",
+   "40% en la carta · Con tarjeta CMR Signature",
+   "Solo con CMR Visa Signature",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/limana-signature"
+   }
+  ],
+  [
+   "Limeñita",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2025-06-06",
+   "2027-12-31",
+   "20% en entradas y platos · Disfruta en el Centro de Lima",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Shows y circo",
+    "ciudad": "Lima",
+    "dias": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/limenita-20"
+   }
+  ],
+  [
+   "Lonche",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-06-05",
+   "2027-07-31",
+   "20% en toda la carta · Válido en Piura",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "Otras",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/lonche"
+   }
+  ],
+  [
+   "Magia.pe",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-11-12",
+   "2027-07-09",
+   "20% en colección AMOR · Con el código FALABELLAMAGIA",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Otros",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/magia-pe"
+   }
+  ],
+  [
+   "Maleta Gratis",
+   "Tarjeta CMR Falabella",
+   "variable",
+   0,
+   0,
+   "2026-08-03",
+   "2026-12-31",
+   "2 maletas gratis: en tu próximo viaje · Con tu CMR Signature",
+   "Solo con CMR Visa Signature",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Vuelos",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/maleta-gratis"
+   }
+  ],
+  [
+   "Mares",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-03-03",
+   "2027-06-30",
+   "20% en platos a la carta · Válido en Arequipa",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "AQP",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/mares-arequipa"
+   }
+  ],
+  [
+   "Mash",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   30,
+   0,
+   "2025-09-04",
+   "2027-12-31",
+   "30% en la carta · Válido en Arequipa",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "AQP",
+    "dias": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/mash"
+   }
+  ],
+  [
+   "Mattoni",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2025-03-26",
+   "2026-12-31",
+   "20% en la carta · Válido todos los días",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/mattoni-20"
+   }
+  ],
+  [
+   "Medical & Health",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   50,
+   0,
+   "2026-09-03",
+   "2026-12-31",
+   "Hasta 50% en vacunas y exámenes · Válido en Lima",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Botica y medicinas",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/medical-y-health"
+   }
+  ],
+  [
+   "Melange",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   25,
+   0,
+   "2026-12-01",
+   "2026-12-31",
+   "25% en la carta · Con tarjeta CMR Platinum",
+   "Solo con CMR Visa Platinum",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/melange-platinum"
+   }
+  ],
+  [
+   "Melange",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   40,
+   0,
+   "2026-12-01",
+   "2027-03-31",
+   "40% en la carta · Con tarjeta CMR Signature",
+   "Solo con CMR Visa Signature",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/melange-signature"
+   }
+  ],
+  [
+   "Mi Propiedad Privada",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-01-02",
+   "2027-12-31",
+   "20% en la carta · Válido para consumo en salón",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "Lima",
+    "dias": [
+     2,
+     3,
+     4,
+     5
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/mi-propiedad-privada-2024"
+   }
+  ],
+  [
+   "Mikaela",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-06-02",
+   "2027-12-31",
+   "Y 10% DTO en web · Además, 10% de dto. en la web",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Otros",
+    "ciudad": "Cusco,Lima,Otras",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/mikaela"
+   }
+  ],
+  [
+   "Mis Costillitas",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2025-10-31",
+   "2027-12-31",
+   "20% en la carta · Válido en Arequipa",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "ciudad": "AQP",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/mis-costillitas-arequipa"
+   }
+  ],
+  [
+   "Miércoles Gourmet Arequipa",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   50,
+   0,
+   "2026-10-28",
+   "2026-12-31",
+   "50% en restaurantes Arequipa · Válido con tu CMR y Débito",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "AQP",
+    "dias": [
+     3
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/gourmet-arequipa"
+   }
+  ],
+  [
+   "Miércoles Gourmet Cajamarca",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   50,
+   0,
+   "2026-10-30",
+   "2026-12-31",
+   "50% en restaurantes Cajamarca · Válido con tu CMR y Débito",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "Otras",
+    "dias": [
+     3
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/gourmet-cajamarca"
+   }
+  ],
+  [
+   "Miércoles Gourmet Chiclayo",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   50,
+   0,
+   "2026-10-28",
+   "2026-12-31",
+   "50% en restaurantes Chiclayo · Válido con tu CMR y Débito",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "Otras",
+    "dias": [
+     3
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/gourmet-chiclayo"
+   }
+  ],
+  [
+   "Miércoles Gourmet Chimbote",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   50,
+   0,
+   "2026-10-30",
+   "2026-12-31",
+   "50% en restaurantes Chimbote · Válido con tu CMR y Débito",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "Otras",
+    "dias": [
+     3
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/gourmet-chimbote"
+   }
+  ],
+  [
+   "Miércoles Gourmet Cusco",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   50,
+   0,
+   "2026-10-30",
+   "2026-12-31",
+   "50% en restaurante Cusco · Válido con tu CMR y Débito",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "Cusco",
+    "dias": [
+     3
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/gourmet-cusco"
+   }
+  ],
+  [
+   "Miércoles Gourmet Ica",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   50,
+   0,
+   "2026-10-30",
+   "2026-12-31",
+   "50% en restaurante Ica · Válido con tu CMR y Débito",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "Otras",
+    "dias": [
+     3
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/gourmet-ica"
+   }
+  ],
+  [
+   "Miércoles Gourmet Iquitos",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   50,
+   0,
+   "2026-10-30",
+   "2026-12-31",
+   "50% en restaurante Iquitos · Válido con tu CMR y Débito",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "Otras",
+    "dias": [
+     3
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/gourmet-iquitos"
+   }
+  ],
+  [
+   "Miércoles Gourmet Lima",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   50,
+   0,
+   "2026-11-26",
+   "2027-01-28",
+   "50% en restaurantes Lima · Válido con CMR y Débito",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "Lima",
+    "dias": [
+     3
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/gourmet-lima"
+   }
+  ],
+  [
+   "Miércoles Gourmet Piura",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   50,
+   0,
+   "2026-10-28",
+   "2026-12-31",
+   "50% en restaurantes Piura · Válido con tu CMR y Débito",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "Otras",
+    "dias": [
+     3
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/gourmet-piura"
+   }
+  ],
+  [
+   "Miércoles Gourmet Sullana",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   50,
+   0,
+   "2026-10-30",
+   "2026-12-31",
+   "50% en restaurante Sullana · Válido con tu CMR y Débito",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "Otras",
+    "dias": [
+     3
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/gourmet-sullana"
+   }
+  ],
+  [
+   "Miércoles Gourmet Tacna",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   50,
+   0,
+   "2026-10-30",
+   "2026-12-31",
+   "50% en restaurantes Tacna · Válido con tu CMR y Débito",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "Otras",
+    "dias": [
+     3
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/gourmet-tacna"
+   }
+  ],
+  [
+   "Miércoles Gourmet Trujillo",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   50,
+   0,
+   "2026-10-28",
+   "2026-12-31",
+   "50% en restaurante Trujillo · Válido con tu CMR y Débito",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "Otras",
+    "dias": [
+     3
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/gourmet-trujillo"
+   }
+  ],
+  [
+   "Miércoles Gourmet",
+   "Cuenta sueldo Falabella",
+   "porcentaje",
+   50,
+   0,
+   "2026-11-11",
+   "2027-03-31",
+   "50% en miércoles Gourmet SIN TOPE · Exclusivo con Banco Falabella",
+   "Solo si recibes tu sueldo en Banco Falabella",
+   "Cuenta sueldo Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "dias": [
+     3
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/mg-cuenta-sueldo"
+   }
+  ],
+  [
+   "Montalvo",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-01-02",
+   "2027-12-30",
+   "20% en peluquería y spa · Válido a nivel nacional",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "dias": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/montalvo-20-2"
+   }
+  ],
+  [
+   "Montalvo",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-01-02",
+   "2027-12-30",
+   "20% en peluquería y spa · Válido en todos sus locales",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "dias": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/montalvo-for-men-20"
+   }
+  ],
+  [
+   "Muelle",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-08-12",
+   "2027-01-31",
+   "20% en la carta · Válido para consumo en local",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "Otras",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/muelle-27"
+   }
+  ],
+  [
+   "Multident",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   50,
+   0,
+   "2024-01-01",
+   "2027-06-30",
+   "50% en limpieza y blanqueo · Agenda tu cita online",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "ciudad": "AQP,Lima,Otras",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/multident50"
+   }
+  ],
+  [
+   "Mundo Baterías",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-10-20",
+   "2027-01-14",
+   "20% en baterías · Válido en marcas seleccionadas",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Auto",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/mundo-baterias"
+   }
+  ],
+  [
+   "Nagoya",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   25,
+   0,
+   "2026-06-24",
+   "2027-03-31",
+   "25% en la carta salón · Válido para salón",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/nagoya-25"
+   }
+  ],
+  [
+   "Nuestra Picantería",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2025-09-11",
+   "2027-12-31",
+   "20% en la carta · Válido en Arequipa",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Criolla",
+    "ciudad": "AQP",
+    "dias": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/nuestra-picanteria"
+   }
+  ],
+  [
+   "Open English Jr",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   75,
+   0,
+   "2024-05-01",
+   "2027-12-31",
+   "75% en membresía Junior · Válido por pago total de curso",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Educación",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/open-english-junior-75"
+   }
+  ],
+  [
+   "Open English",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   75,
+   0,
+   "2024-05-01",
+   "2027-12-31",
+   "75% en membresías · Válido por pago total de curso",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Educación",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/open-english-75"
+   }
+  ],
+  [
+   "Otto Grill",
+   "Tarjeta CMR Falabella",
+   "precio",
+   19.9,
+   0,
+   "2025-08-20",
+   "2027-03-31",
+   "Chuleta + guarniciones · con papas, plátano y ensalada",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/otto-grill"
+   }
+  ],
+  [
+   "Palais Rooftop",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2024-04-01",
+   "2027-12-31",
+   "20% en cócteles y piqueos · Disfruta en el Centro de Lima",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Restobar",
+    "ciudad": "Lima",
+    "dias": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/palais-rooftop-20"
+   }
+  ],
+  [
+   "Pankos Sanguchería Criolla",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-02-10",
+   "2027-12-31",
+   "20% en toda la carta · Válido para salón y llevar",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Sándwich",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/pankos-sangucheria-criolla"
+   }
+  ],
+  [
+   "Papa Johns",
+   "Tarjeta CMR Falabella",
+   "precio",
+   19.9,
+   39.9,
+   "2025-08-21",
+   "2026-12-31",
+   "1 pizza: Tamaño grande · Precio Regular: S/39.90",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/papa-johns-ago25"
+   }
+  ],
+  [
+   "Papacho's",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   40,
+   0,
+   "2026-09-30",
+   "2026-12-31",
+   "40% en la carta · Con tarjeta CMR Signature",
+   "Solo con CMR Visa Signature",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/papachos-signature"
+   }
+  ],
+  [
+   "Paprika",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2024-11-20",
+   "2026-12-31",
+   "20% en la carta · Válido para consumo en salón",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/paprika"
+   }
+  ],
+  [
+   "Paralelo Restaurante",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   30,
+   0,
+   "2026-12-01",
+   "2027-03-31",
+   "30% en comidas y bebidas · Con tarjeta CMR Signature",
+   "Solo con CMR Visa Signature",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/paralelo-restaurante-signature"
+   }
+  ],
+  [
+   "Paralelo",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-12-01",
+   "2027-03-31",
+   "20% en comidas y bebidas · Con tarjeta CMR Platinum",
+   "Solo con CMR Visa Platinum",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/paralelo-restaurante-platinum"
+   }
+  ],
+  [
+   "Parisien",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   30,
+   0,
+   "2024-10-01",
+   "2026-12-31",
+   "30% en la carta · Válido para consumo en salón",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/parisien"
+   }
+  ],
+  [
+   "Parú",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   25,
+   0,
+   "2026-12-04",
+   "2027-02-28",
+   "25% en toda la carta · 20% en experiencia SteakLaunch",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Carnes y parrilla",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/paru-steakhouse"
+   }
+  ],
+  [
+   "PedidosYa",
+   "Cuenta sueldo Falabella",
+   "porcentaje",
+   50,
+   0,
+   "2026-11-03",
+   "2027-03-31",
+   "50% en pedido del día · Exclusivo con Banco Falabella",
+   "Solo si recibes tu sueldo en Banco Falabella",
+   "Cuenta sueldo Falabella",
+   {
+    "conf": "of",
+    "dias": [
+     1
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/pedidos-ya-cs"
+   }
+  ],
+  [
+   "PedidosYa",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   30,
+   0,
+   "2026-01-01",
+   "2026-12-31",
+   "Hasta 30% en PedidosYa · 30% dto. Con PedidosYa Plus",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "dias": [
+     5
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/pedidosya"
+   }
+  ],
+  [
+   "PedidosYa",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   30,
+   0,
+   "2026-07-01",
+   "2026-12-31",
+   "30% con CMR Signature · Con tu CMR Signature",
+   "Solo con CMR Visa Signature",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/pedidosya-signature"
+   }
+  ],
+  [
+   "PedidosYa",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   50,
+   0,
+   "2026-11-03",
+   "2027-03-31",
+   "50% en pedido del día · Exclusivo con Banco Falabella",
+   "Solo con Cuenta para Todos",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "dias": [
+     1
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/cuenta-para-todos-pedidos-ya"
+   }
+  ],
+  [
+   "Pet Time",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   60,
+   0,
+   "2026-05-14",
+   "2027-06-30",
+   "Hasta 60% en servicios · Atención previa cita",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Mascotas",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/pet-time"
+   }
+  ],
+  [
+   "Petmovil",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   25,
+   0,
+   "2024-01-01",
+   "2026-12-31",
+   "25% en baños para perros · Atención con reserva",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Mascotas",
+    "ciudad": "Lima",
+    "dias": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/pet-movil-25-lunes-a-sabado"
+   }
+  ],
+  [
+   "Pezon",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2025-01-02",
+   "2027-02-28",
+   "20% en platos a la carta · Válido en ambos locales",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "Lima",
+    "dias": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/pezon-20"
+   }
+  ],
+  [
+   "Pikas y Kopas",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-08-03",
+   "2027-06-30",
+   "20% en la carta · Válido para consumo en local",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "Lima",
+    "dias": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/pikas-y-kopas-20"
+   }
+  ],
+  [
+   "Pimentel",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   25,
+   0,
+   "2026-10-08",
+   "2026-12-31",
+   "25% en mantenimiento preventivo · Válido en sucursales",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Auto",
+    "ciudad": "AQP,Lima,Otras",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/pimentel"
+   }
+  ],
+  [
+   "Pizza Hut",
+   "Tarjeta CMR Falabella",
+   "precio",
+   15.9,
+   29.7,
+   "2025-09-19",
+   "2027-01-31",
+   "Pizza + gaseosa y más · Precio referencial S/29.70",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "ciudad": "AQP,Lima,Otras",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/pizza-hut-set"
+   }
+  ],
+  [
+   "Pizzarte",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-09-03",
+   "2027-12-31",
+   "20% en carta de pizzas · Válido para consumo en local",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Pizza",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/pizzarte"
+   }
+  ],
+  [
+   "Point Fit",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-04-10",
+   "2027-07-31",
+   "20% en todos los planes · Válido para clientes nuevos",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Belleza y bienestar",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/point-fit"
+   }
+  ],
+  [
+   "Pollo Days",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   30,
+   0,
+   "2026-02-11",
+   "2027-01-31",
+   "30% en combo pollo + papas · Exclusivo con Banco Falabella",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Pollo a la brasa",
+    "ciudad": "AQP,Lima,Otras",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/pollo-days"
+   }
+  ],
+  [
+   "Popeyes",
+   "Tarjeta CMR Falabella",
+   "precio",
+   19.9,
+   31.7,
+   "2025-09-01",
+   "2026-12-31",
+   "2 piezas + 4 nuggets · Precio Regular S/31.70",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/popeyes"
+   }
+  ],
+  [
+   "Presto",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   25,
+   0,
+   "2025-10-17",
+   "2027-12-31",
+   "25% de dto. en platos a la carta · Válido en todos los locales",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "AQP,Otras",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/presto-italo-peruano"
+   }
+  ],
+  [
+   "Píkalo Salón",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-09-01",
+   "2027-06-30",
+   "20% en la carta salón · Válido en todos los locales",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/pikalo-salon"
+   }
+  ],
+  [
+   "Píkalo",
+   "Tarjeta CMR Falabella",
+   "precio",
+   79.9,
+   106.7,
+   "2026-09-01",
+   "2027-06-30",
+   "1 Píkalo leña + papas · Precio regular: S/106.70",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Otros",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/pikalo-1"
+   }
+  ],
+  [
+   "Qarbon",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   25,
+   0,
+   "2026-04-09",
+   "2026-12-30",
+   "25% en la carta · Válido en Piura",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "Otras",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/qarbon"
+   }
+  ],
+  [
+   "RJ Restaurante",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-07-21",
+   "2026-12-31",
+   "20% en la carta · Válido para consumo en local",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/rj-restaurante"
+   }
+  ],
+  [
+   "RTP (Revisiones Técnicas del Perú)",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   10,
+   0,
+   "2026-11-09",
+   "2027-12-31",
+   "10% en revisiones técnicas · auto y camioneta particulares",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Auto",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/rtp-10"
+   }
+  ],
+  [
+   "Rally Kart",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   40,
+   0,
+   "2026-01-02",
+   "2026-12-31",
+   "40% en compras online · Utiliza el cupón CMR4026",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Parques y juegos",
+    "ciudad": "Lima,Otras",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/rally-kart-4024"
+   }
+  ],
+  [
+   "Rappi",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   30,
+   0,
+   "2026-03-31",
+   "2026-12-31",
+   "30% en restaurantes · Exclusivo con Banco Falabella",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "dias": [
+     2,
+     4
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/rappi-pro"
+   }
+  ],
+  [
+   "Raza",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2024-04-01",
+   "2027-12-31",
+   "20% en carnes y vinos · Disfruta en el Centro de Lima",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Carnes y parrilla",
+    "ciudad": "Lima",
+    "dias": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/raza20"
+   }
+  ],
+  [
+   "Rentcars",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   10,
+   0,
+   "2025-11-09",
+   "2026-12-31",
+   "10% en alquiler de autos · Disfruta de un 10% off",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Transporte",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/rentcars"
+   }
+  ],
+  [
+   "Repsol",
+   "Tarjeta CMR Falabella",
+   "monto",
+   3.0,
+   0,
+   "2026-02-02",
+   "2026-12-31",
+   "Ahorra S/3.00 por galón: dto en gasolina · Y S/ 1.00 por galón en GLP",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/beneficio-repsol-exclusivo"
+   }
+  ],
+  [
+   "Restaurante Royal",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-01-02",
+   "2027-07-31",
+   "20% en la carta · Válido para consumo en salón",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "Lima",
+    "dias": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/restaurante-royal-20"
+   }
+  ],
+  [
+   "Rosatel",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-04-23",
+   "2027-05-31",
+   "20% de dto. en cajas de rosas y tulipanes · Válido en web",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Hogar y regalos",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/rosatel20"
+   }
+  ],
+  [
+   "Sandwiches Monstruos",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-06-17",
+   "2027-12-31",
+   "20% en sanguches y burgers · Válido en todos los locales",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Hamburguesa",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/sandwiches-monstruos"
+   }
+  ],
+  [
+   "Saria",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2024-11-20",
+   "2026-12-31",
+   "20% en la carta · Válido para consumo en salón",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/saria"
+   }
+  ],
+  [
+   "Servando y Florentino",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   35,
+   0,
+   "2026-11-10",
+   "2027-03-12",
+   "35% en entradas · Servando y Florentino en Lima",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Shows y circo",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/servando-florentino"
+   }
+  ],
+  [
+   "Servimedic",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   10,
+   0,
+   "2026-11-24",
+   "2027-12-31",
+   "10% en examen médico para brevete · Válido en todos los locales",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Auto",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/servimedic"
+   }
+  ],
+  [
+   "Servus",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-12-04",
+   "2027-06-30",
+   "20% en la carta de comidas · Válido en Arequipa",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "AQP",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/servus"
+   }
+  ],
+  [
+   "Shimaya Ramen",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2025-02-10",
+   "2027-06-30",
+   "20% en la carta · Válido en salón o para llevar",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Sushi",
+    "ciudad": "Lima",
+    "dias": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/shimaya-ramen"
+   }
+  ],
+  [
+   "Small Place",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   25,
+   0,
+   "2025-11-01",
+   "2026-12-31",
+   "25% en ingreso de 2 horas · Tarifa regular: S/59.00",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Parques y juegos",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/small-place"
+   }
+  ],
+  [
+   "Sofá Café",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   25,
+   0,
+   "2025-12-01",
+   "2027-03-31",
+   "25% en toda la carta · Válido en todos los locales",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Café y dulces",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/sofa-cafe"
+   }
+  ],
+  [
+   "Soho.color",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-01-02",
+   "2027-01-31",
+   "20% en paquetes selectos · Válido en todas las sedes",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/soho-color-40"
+   }
+  ],
+  [
+   "Sorprende Lima",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   25,
+   0,
+   "2025-02-20",
+   "2027-12-31",
+   "25% en toda la web · Válido en toda la web",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Otros",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/sorprende-lima-25"
+   }
+  ],
+  [
+   "Spotify Premium",
+   "Cuenta sueldo Falabella",
+   "porcentaje",
+   50,
+   0,
+   "2026-11-03",
+   "2027-03-31",
+   "50% en membresía individual Premium · Exclusivo con Banco Falabella",
+   "Solo si recibes tu sueldo en Banco Falabella",
+   "Cuenta sueldo Falabella",
+   {
+    "conf": "of",
+    "cat": "Otros",
+    "dias": [
+     2
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/spotify-cs"
+   }
+  ],
+  [
+   "Spotify Premium",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   50,
+   0,
+   "2026-11-03",
+   "2027-03-31",
+   "50% en membresía individual Premium · Exclusivo con Banco Falabella",
+   "Solo con Cuenta para Todos",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Otros",
+    "dias": [
+     2
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/cuenta-para-todos-spotify"
+   }
+  ],
+  [
+   "Suiza Lab",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   30,
+   0,
+   "2026-01-29",
+   "2026-12-31",
+   "30% en laboratorio · Válido en Miraflores y Surco",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Botica y medicinas",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/suiza-lab-examenes-de-laboratorio"
+   }
+  ],
+  [
+   "SuperPet",
+   "Cuenta sueldo Falabella",
+   "monto",
+   35.0,
+   0,
+   "2026-11-03",
+   "2027-03-31",
+   "S/35 descuento: válido en todas las categorías · Exclusivo con Banco Falabella",
+   "Solo si recibes tu sueldo en Banco Falabella",
+   "Cuenta sueldo Falabella",
+   {
+    "conf": "of",
+    "dias": [
+     6
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/superpet-cs"
+   }
+  ],
+  [
+   "SuperPet",
+   "Tarjeta CMR Falabella",
+   "monto",
+   35.0,
+   0,
+   "2026-11-03",
+   "2027-03-31",
+   "S/ 35 descuento: válido en todas las categorías · Exclusivo con Banco Falabella",
+   "Solo con Cuenta para Todos",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "dias": [
+     6
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/cuenta-para-todos-superpet"
+   }
+  ],
+  [
+   "Tambo",
+   "Tarjeta CMR Falabella",
+   "precio",
+   6.9,
+   11.4,
+   "2026-06-30",
+   "2026-12-31",
+   "1 papa pringles · Precio Regular: S/ 11.40",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/tambo-combo"
+   }
+  ],
+  [
+   "Tambo",
+   "Tarjeta CMR Falabella",
+   "precio",
+   7.9,
+   15.59,
+   "2026-07-01",
+   "2026-12-31",
+   "2 sandwiches + gaseosa · Precio Regular: S/15.59",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/tambo-promocion"
+   }
+  ],
+  [
+   "Tanta",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   40,
+   0,
+   "2026-09-30",
+   "2026-12-31",
+   "40% en la carta · Con tarjeta CMR Signature",
+   "Solo con CMR Visa Signature",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "AQP",
+    "dias": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/tanta-signature"
+   }
+  ],
+  [
+   "Terra Fest",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-08-03",
+   "2027-06-30",
+   "20% en la carta · Válido para consumo en local",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "Lima",
+    "dias": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/terra-fest-20"
+   }
+  ],
+  [
+   "The Club",
+   "Tarjeta CMR Falabella",
+   "variable",
+   0,
+   0,
+   "2026-06-01",
+   "2026-12-30",
+   "Hasta 6 ingresos gratis: salón VIP Aeropuerto · Con tu CMR Signature",
+   "Solo con CMR Visa Signature",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Vuelos",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/the-club"
+   }
+  ],
+  [
+   "The Coffee Road",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-02-02",
+   "2027-01-31",
+   "20% en toda la carta · Válido para consumo en salón",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Café y dulces",
+    "ciudad": "Lima,Otras",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/the-coffee-road"
+   }
+  ],
+  [
+   "Tiqti",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-01-02",
+   "2027-12-31",
+   "20% en carta de comida · Válido en Piura",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "Otras",
+    "dias": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/tiqti"
+   }
+  ],
+  [
+   "Tottus",
+   "Cuenta sueldo Falabella",
+   "porcentaje",
+   10,
+   0,
+   "2025-03-31",
+   "2027-03-31",
+   "10% en alimentos y bebidas · Todos los días",
+   "Solo si recibes tu sueldo en Banco Falabella",
+   "Cuenta sueldo Falabella",
+   {
+    "conf": "of",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/tottus-cuenta-sueldo"
+   }
+  ],
+  [
+   "Tottus",
+   "Cuenta sueldo Falabella",
+   "porcentaje",
+   50,
+   0,
+   "2026-11-03",
+   "2027-03-31",
+   "50% en Sixpack de cerveza Pilsen · Exclusivo con Banco Falabella",
+   "Solo si recibes tu sueldo en Banco Falabella",
+   "Cuenta sueldo Falabella",
+   {
+    "conf": "of",
+    "dias": [
+     4
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/tottus-cs"
+   }
+  ],
+  [
+   "Tottus",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-08-30",
+   "2027-01-31",
+   "20% en carne de res · Los viernes en Tottus",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "dias": [
+     5
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/dias-cmr-tottus-viernes-de-carnes"
+   }
+  ],
+  [
+   "Tottus",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   50,
+   0,
+   "2026-11-03",
+   "2027-03-31",
+   "50% en Sixpack de cerveza Pilsen · Exclusivo con Banco Falabella",
+   "Solo con Cuenta para Todos",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "dias": [
+     4
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/cuenta-para-todos-tottus"
+   }
+  ],
+  [
+   "Tottus",
+   "Tarjeta CMR Falabella",
+   "variable",
+   0,
+   0,
+   "2026-08-30",
+   "2027-01-31",
+   "50% descuento: 2do vino importado · Los jueves en Tottus",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "dias": [
+     4
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/dias-cmr-tottus-jueves-de-vinos-importados"
+   }
+  ],
+  [
+   "Tottus",
+   "Tarjeta CMR Falabella",
+   "variable",
+   0,
+   0,
+   "2026-08-31",
+   "2027-01-31",
+   "50% descuento: 2do detergente · Los miércoles en Tottus",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "dias": [
+     3
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/dias-cmr-tottus-miercoles-detergentes"
+   }
+  ],
+  [
+   "Tottus",
+   "Tarjeta CMR Falabella",
+   "variable",
+   0,
+   0,
+   "2026-08-31",
+   "2027-01-31",
+   "50% descuento: 2do licor peruano · Los martes en Tottus",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "dias": [
+     2
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/dias-cmr-tottus-martes-vinos-y-licores-nacionales"
+   }
+  ],
+  [
+   "Tottus",
+   "Tarjeta CMR Falabella",
+   "variable",
+   0,
+   0,
+   "2026-08-31",
+   "2027-01-31",
+   "50% descuento: 2do pack de huevos · Los lunes en Tottus",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "dias": [
+     1
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/dias-cmr-tottus-lunes-huevos-de-gallina"
+   }
+  ],
+  [
+   "Transportes Via",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   15,
+   0,
+   "2026-11-03",
+   "2027-10-31",
+   "15% en pasajes · Válido en todas las sedes",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Buses",
+    "ciudad": "Lima,Otras",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/transportes-via"
+   }
+  ],
+  [
+   "TuLicencia.com",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   10,
+   0,
+   "2026-05-28",
+   "2027-03-31",
+   "10% en clases de manejo · En San Borja y Cercado de Lima",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Auto",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/tulicencia-com"
+   }
+  ],
+  [
+   "Uber",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   30,
+   0,
+   "2026-01-08",
+   "2026-12-31",
+   "30% en 3 viajes · Con CMR y Débito",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/uber-2026"
+   }
+  ],
+  [
+   "V Studio",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-04-01",
+   "2027-03-30",
+   "Hasta 20% en servicios · Válido a nivel nacional",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Otros",
+    "ciudad": "AQP,Lima,Otras",
+    "dias": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/v-studio-by-natalie-vertiz"
+   }
+  ],
+  [
+   "Vasca",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-06-19",
+   "2026-12-31",
+   "20% en la carta · Válido para consumo en local",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "Otras",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/vasca"
+   }
+  ],
+  [
+   "Veterinaria Groomers",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   50,
+   0,
+   "2024-01-01",
+   "2026-12-31",
+   "Hasta 50% en servicios · Atención previa cita",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Mascotas",
+    "ciudad": "Lima",
+    "dias": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/veterinaria-groomers"
+   }
+  ],
+  [
+   "Veterinaria North",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   50,
+   0,
+   "2025-04-08",
+   "2027-03-31",
+   "Hasta 50% en servicios · Servicios seleccionados",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Mascotas",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/veterinaria-north"
+   }
+  ],
+  [
+   "Victoria's Secret",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   10,
+   0,
+   "2025-08-27",
+   "2026-12-31",
+   "10% en productos · Sobre precio regular",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Piel y belleza",
+    "ciudad": "AQP,Lima,Otras",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/victorias-secret"
+   }
+  ],
+  [
+   "Villa Lara",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-08-20",
+   "2027-01-31",
+   "20% en la carta · Válido para consumo en salón",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "Otras",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/villa-lara"
+   }
+  ],
+  [
+   "Vincenzo Ristorante",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-09-28",
+   "2027-03-31",
+   "20% en platos y bebidas · Válido para consumo en salón",
+   "Solo con CMR Visa Signature",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/vincenzo-ristorante-signature"
+   }
+  ],
+  [
+   "Woof Spaw",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   15,
+   0,
+   "2026-04-24",
+   "2027-07-31",
+   "15% en servicios · Atención con reserva",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Mascotas",
+    "ciudad": "Lima",
+    "dias": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/woof-spaw"
+   }
+  ],
+  [
+   "World Light",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-07-08",
+   "2027-12-31",
+   "20% en planes · Válido en planes BLUE y WORLD",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Belleza y bienestar",
+    "ciudad": "Otras",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/world-light"
+   }
+  ],
+  [
+   "Xdao",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-08-18",
+   "2027-01-31",
+   "20% en motos eléctricas · Válido presencial y virtual",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Auto",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/xdao"
+   }
+  ],
+  [
+   "Xtreme Carwash",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   25,
+   0,
+   "2026-07-15",
+   "2026-12-31",
+   "25% en servicios de lavado · Básico, detallado y de salón",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Auto",
+    "ciudad": "Lima",
+    "dias": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/xtreme-carwash"
+   }
+  ],
+  [
+   "Zona Brasa Chicken & Grill",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-09-24",
+   "2026-12-31",
+   "20% en Promos Brasa · Válido para consumo en salón",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Pollo a la brasa",
+    "ciudad": "Otras",
+    "dias": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/zona-brasa-chicken-y-grill"
+   }
+  ],
+  [
+   "redBus",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   10,
+   0,
+   "2026-04-06",
+   "2026-12-31",
+   "10% en pasajes · Además 5% de cashback",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/redbus-2026"
+   }
+  ]
+ ]
+}
