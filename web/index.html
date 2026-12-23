@@ -436,7 +436,6 @@ dl.datos dd:last-of-type,dl.datos dt:last-of-type{border-bottom:none}
 
 <script>
 const DIAS=['Dom','Lun','Mar','Mié','Jue','Vie','Sáb'];
-const LUNVIE=[1,2,3,4,5];
 const MEDIOS=['Yape','Billetera Sip','Plin BBVA','Plin Interbank','Plin Scotiabank','Tarjeta BBVA','Tarjeta Interbank',
  'Tarjeta BCP','Cuenta sueldo BCP','Tarjeta Scotiabank','Cuenta sueldo Falabella','Tarjeta CMR Falabella','Diners Club',
  'App Rappi','Rappi Pro','App PedidosYa','PedidosYa Plus','App DiDi Food',
@@ -450,20 +449,21 @@ const PLIN=['Plin BBVA','Plin Interbank','Plin Scotiabank'];
 const CATS=['Hamburguesa','Pizza','Pollo frito','Pollo a la brasa','Chifa','Sushi','Sándwich','Carnes y parrilla',
  'Criolla','Gourmet','Restobar','Café y dulces','Helados','Saludable','Buffet','Delivery','Tienda','Varios',
  'Cine','Parques y juegos','Shows y circo','Paseos',
- 'Botica y medicinas','Proteínas y creatina','Vitaminas','Piel y belleza','Belleza y bienestar',
+ 'Botica y medicinas','Proteínas y creatina','Vitaminas','Shampoo y cabello','Protector solar','Piel y belleza','Belleza y bienestar',
  'Ropa y vestuario','Calzado','Joyas y accesorios','Deportivo',
  'Vuelos','Paquetes y tours','Tours de un día','Hospedaje','Buses','Seguro de viaje',
  'Compras','Transporte','Combustible','Auto','Hogar y regalos','Mascotas','Educación','Otros'];
 /* Rubro: la app empezó siendo solo comida, ahora también hay planes, salud y ropa.
    Se separan para que el filtro de categorías no mezcle pollo a la brasa con creatina. */
-const RUBROS=['Comida','Entretenimiento','Salud','Ropa','Viajes','Compras y servicios'];
+const RUBROS=['Comida','Entretenimiento','Farmacia y salud','Ropa y zapatos','Viajes','Compras y servicios'];
 const CATS_ENT=['Cine','Parques y juegos','Shows y circo','Paseos'];
-const CATS_SALUD=['Botica y medicinas','Proteínas y creatina','Vitaminas','Piel y belleza','Belleza y bienestar'];
+const CATS_SALUD=['Botica y medicinas','Proteínas y creatina','Vitaminas','Shampoo y cabello','Protector solar','Piel y belleza','Belleza y bienestar'];
+const nomCat=c=>c==='Vitaminas'?'Vitaminas y omega 3':c;
 const CATS_ROPA=['Ropa y vestuario','Calzado','Joyas y accesorios','Deportivo'];
 const CATS_VIAJE=['Vuelos','Paquetes y tours','Tours de un día','Hospedaje','Buses','Seguro de viaje'];
 const CATS_SERV=['Compras','Transporte','Combustible','Auto','Hogar y regalos','Mascotas','Educación','Otros',''];
 const rubroDeCat=c=>CATS_ENT.includes(c)?'Entretenimiento'
-  :CATS_SALUD.includes(c)?'Salud':CATS_ROPA.includes(c)?'Ropa'
+  :CATS_SALUD.includes(c)?'Farmacia y salud':CATS_ROPA.includes(c)?'Ropa y zapatos'
   :CATS_VIAJE.includes(c)?'Viajes':CATS_SERV.includes(c)?'Compras y servicios':'Comida';
 
 /* Calendario de tarifa aérea: no es una promo, es cuándo conviene comprar.
@@ -520,6 +520,7 @@ const PROGRAMAS={
  'JetSMART':{nom:'JetSMART',tipo:'Aerolínea',url:'https://jetsmart.com/ofertas/es-pe/vuelos-nacionales-peru',via:'Compra en jetsmart.com',ver:'2026-12-22'},
  'SKY Airline':{nom:'SKY Airline',tipo:'Aerolínea',url:'https://www.skyairline.com/flights/es-pe/vuelos-desde-peru',via:'Compra en skyairline.com',ver:'2026-12-22'},
  'Y tú qué planes':{nom:'Y tú qué planes',tipo:'Agencia de viajes',url:'https://www.ytuqueplanes.com/ofertas',via:'Portal oficial de PROMPERÚ: abre la oferta y escríbele a la agencia',ver:'2026-12-22'},
+ 'Tienda online':{nom:'Tienda online',tipo:'Tienda',url:'',via:'Compra en la web de la tienda: no necesitas un medio de pago especial',ver:'2026-12-23'},
  'Código promocional':{nom:'Código promocional',tipo:'Cuponera',url:'https://www.cuponesperu.com.pe/tienda/falabella-peru/',via:'Pega el código al pagar — los publican cuentas como @concupon',ver:'2026-07-29'}
 };
 
@@ -549,6 +550,9 @@ const LOCALES={
  'Popeyes':{cat:'Pollo frito',sedes:[]},
  'Papa Johns':{cat:'Pizza',sedes:[['Av. Ejército (Cayma)',-16.3892,-71.5497],['Mall Aventura Porongoche',-16.4079,-71.5073]]},
  'Pizza Hut':{cat:'Pizza',sedes:[['Mall Aventura Porongoche',-16.4079,-71.5073],['Real Plaza Arequipa',-16.3903,-71.5513]]},
+ 'Taco Bell':{cat:'Varios',sedes:[]},
+ 'McDonald’s':{cat:'Hamburguesa',sedes:[]},
+ 'Pikalo':{cat:'Pollo a la brasa',sedes:[]},
  'Little Caesars':{cat:'Pizza',sedes:[['Mall Plaza Cayma',-16.3778,-71.5486]]},
  'China Wok':{cat:'Chifa',sedes:[['Mall Plaza Cayma',-16.3778,-71.5486],['Mall Aventura Porongoche',-16.4079,-71.5073],['Parque Lambramani',-16.4103,-71.5222]]},
  'Chowking':{cat:'Chifa',sedes:[]},
@@ -637,6 +641,8 @@ const LOCALES={
  'Oechsle':{cat:'Ropa y vestuario',sedes:[['Mall Plaza Cayma',-16.3778,-71.5486]]},
  'Topitop':{cat:'Ropa y vestuario',sedes:[]},
  'Platanitos':{cat:'Calzado',sedes:[]},
+ 'Footloose':{cat:'Calzado',sedes:[]},
+ 'Hush Puppies':{cat:'Calzado',sedes:[]},
  'Tiendas de ropa online':{cat:'Ropa y vestuario',sedes:[]},
  'Montalvo':{cat:'Belleza y bienestar',sedes:[]},
  'Barber X':{cat:'Belleza y bienestar',sedes:[]},
@@ -716,7 +722,7 @@ function expandir(r){
   /* cat sale del local, salvo que la promo la pise: una botica vende vitaminas, cremas y proteína */
   return {local:r[0],cat:e.cat||LOCALES[r[0]]?.cat||'',mets,tipo:r[2],valor:r[3],regular:r[4],
     desde:r[5],vence:r[6],detalle:r[7],nota:r[8],banco:r[9],
-    url:e.url||PROGRAMAS[r[9]]?.url||'',dest:e.dest||'',mon:e.mon||'',dias:e.dias||[],canal:e.canal||'S',
+    url:e.url||PROGRAMAS[r[9]]?.url||'',dest:e.dest||'',prod:!!e.prod,mon:e.mon||'',dias:e.dias||[],canal:e.canal||'S',
     /* la ciudad puede venir del local (un restaurante limeño lo es en toda promo) */
     tope:e.tope||0,min:e.min||0,ciudad:e.ciudad||LOCALES[r[0]]?.ciudad||'',stock:e.stock||0,max:e.max||0,
     hora:e.hora||'',como:e.como||PROGRAMAS[r[9]]?.via||'',conf:e.conf||'rep'};
@@ -834,12 +840,18 @@ function baseFiltrada(){
 function pintarCats(){
   const visibles=CATS.filter(c=>rubroFiltro?rubroDeCat(c)===rubroFiltro:!CATS_VIAJE.concat(CATS_SERV).includes(c));
   if(catFiltro&&!visibles.includes(catFiltro))catFiltro='';
-  chips($('#cats'),['Todas',...visibles],(i,t)=>(i===0?catFiltro==='':catFiltro===t),i=>{
+  chips($('#cats'),['Todas',...visibles.map(nomCat)],i=>(i===0?catFiltro==='':catFiltro===visibles[i-1]),i=>{
     catFiltro=i===0?'':visibles[i-1];
     $$('#cats .chip').forEach((b,j)=>b.setAttribute('aria-pressed',j===i));render();});
 }
 
 /* ── etiquetas ── */
+/* tres días seguidos o más se dicen «lun a sáb»; si no, se nombran */
+function diasTxt(dias){
+  const o=ORDEN_SEMANA.filter(d=>dias.includes(d)),fin=o[o.length-1];
+  return o.length>2&&ORDEN_SEMANA.indexOf(fin)-ORDEN_SEMANA.indexOf(o[0])===o.length-1
+    ?`${DIAS[o[0]]} a ${DIAS[fin]}`.toLowerCase():'solo '+o.map(d=>DIAS[d]).join(', ');
+}
 function tags(p,e){
   const t=[],r=restan(p);
   const quedan=n=>n===1?'queda 1 día':'quedan '+n+' días';
@@ -849,7 +861,7 @@ function tags(p,e){
   else if(esTarifa(p)){}
   else if(r!=null&&r<=3)t.push(['urg',r<=0?'último día':quedan(r)]);
   else if(r!=null&&r<=10)t.push(['pronto',quedan(r)]);
-  if(p.dias&&p.dias.length)t.push(['dia',p.dias.length===5&&p.dias.every(d=>LUNVIE.includes(d))?'lun a vie':'solo '+p.dias.map(d=>DIAS[d]).join(', ')]);
+  if(p.dias&&p.dias.length)t.push(['dia',diasTxt(p.dias)]);
   if(p.hora)t.push(['dia',p.hora.toLowerCase()]);
   const vuelo=catDe(p)==='Vuelos';
   if(p.ciudad&&!(vuelo&&p.ciudad==='Otras'))t.push(['geo',(vuelo?'sale de ':'solo ')+ciudadTxt(p.ciudad)]);
@@ -956,10 +968,10 @@ function vistaExplorar(base,ctx){
   };
   /* con una ciudad elegida, lo que es exclusivo de ahí sube antes que lo nacional (en Viajes no: esos vuelos ya van arriba) */
   const local=e=>ctx.ciudad&&e.p.ciudad===ctx.ciudad&&!enViajes()?1:0;
-  /* un paquete «ahorra» S/400 y una pizza S/20: si compiten en la misma lista, los viajes tapan todo lo demás */
-  const viaje=e=>rubroDeCat(catDe(e.p))==='Viajes'?1:0;
+  /* un paquete «ahorra» S/400, unas zapatillas S/150 y una pizza S/20: si compiten en la misma lista, tapan todo lo demás */
+  const alFinal=e=>!rubroFiltro&&(e.p.prod||rubroDeCat(catDe(e.p))==='Viajes')?1:0;
   evs.sort((a,b)=>(b.mio?1:0)-(a.mio?1:0)||(b.aplica?1:0)-(a.aplica?1:0)||local(b)-local(a)||
-    (orden==='local'?a.p.local.localeCompare(b.p.local):viaje(a)-viaje(b)||val(b)-val(a)));
+    (orden==='local'?a.p.local.localeCompare(b.p.local):alFinal(a)-alFinal(b)||val(b)-val(a)));
 
   const vig=evs.filter(e=>e.aplica).length;
   const top=evs.filter(e=>e.aplica&&e.mio&&e.ahorro>0)[0];
@@ -1008,8 +1020,8 @@ function filaOp(e,esGanadora,mostrarLocal){
 }
 function vistaLocal(base,ctx){
   const g={};
-  /* un paquete a Cusco no compite con una pizza: los viajes solo entran aquí si se elige ese rubro */
-  if(!rubroFiltro)base=base.filter(p=>rubroDeCat(catDe(p))!=='Viajes');
+  /* un paquete a Cusco o una creatina no compiten con una pizza: solo entran aquí si se elige su rubro */
+  if(!rubroFiltro&&!texto.trim())base=base.filter(p=>!p.prod&&rubroDeCat(catDe(p))!=='Viajes');
   base.forEach(p=>(g[p.local]=g[p.local]||[]).push(evalPromo(p,ctx)));
   const grupos=Object.entries(g).map(([n,evs])=>{
     const ok=evs.filter(e=>e.aplica&&e.mio&&e.pagas!=null).sort((a,b)=>b.ahorro-a.ahorro);
@@ -1035,6 +1047,7 @@ function vistaLocal(base,ctx){
 /* ── vista POR BANCO ── */
 const deViaje=p=>['Aerolínea','Agencia de viajes'].includes(tipoDe(p))?1:0;
 function vistaBanco(base,ctx){
+  if(!rubroFiltro&&!texto.trim())base=base.filter(p=>!p.prod);
   const porLocal={};
   base.forEach(p=>{(porLocal[p.local]=porLocal[p.local]||new Set()).add(progNom(p));});
   const g={};
@@ -1266,7 +1279,7 @@ async function init(){
   medios=Array.isArray(gm)?gm:[...MEDIOS];
   if(gu){ubic=gu;$('#geoEst').textContent='Usando: '+gu.label;}
   chips($('#rubros'),['Todo',...RUBROS],(i,t)=>(i===0?rubroFiltro==='':rubroFiltro===t),i=>{
-    rubroFiltro=i===0?'':RUBROS[i-1];marcarRubro();render();});
+    rubroFiltro=i===0?'':RUBROS[i-1];catFiltro='';marcarRubro();render();});
   pintarCats();
   chips($('#tipos'),['De todas partes',...TIPOS],(i,t)=>(i===0?tipoFiltro==='':tipoFiltro===t),i=>{
     tipoFiltro=i===0?'':TIPOS[i-1];$$('#tipos .chip').forEach((b,j)=>b.setAttribute('aria-pressed',j===i));render();});

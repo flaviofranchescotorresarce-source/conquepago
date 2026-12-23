@@ -8,9 +8,12 @@ from pathlib import Path
 from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / 'scripts'))
+import comida  # noqa: E402
 import comun  # noqa: E402
 import fuentes  # noqa: E402
 import refrescar  # noqa: E402
+import reporte  # noqa: E402
+import tiendas  # noqa: E402
 import viajes  # noqa: E402
 
 HOY = date(2026, 12, 22)
@@ -27,7 +30,8 @@ class Lectores(unittest.TestCase):
         """Corre un lector con páginas de mentira: gana la primera cuya clave aparece en la dirección o en lo que se le manda."""
         def bajar(url, *_, datos=None, **__):
             return next(html for clave, html in paginas.items() if clave in f'{url} {json.dumps(datos)}')
-        with mock.patch.object(fuentes, 'bajar', bajar), mock.patch.object(viajes, 'bajar', bajar):
+        with mock.patch.multiple(fuentes, bajar=bajar), mock.patch.multiple(viajes, bajar=bajar), \
+                mock.patch.multiple(comida, bajar=bajar), mock.patch.multiple(tiendas, bajar=bajar):
             return lector(*args)
 
     # ── textos ──
@@ -64,7 +68,7 @@ class Lectores(unittest.TestCase):
     def test_dias(self):
         casos = {'Válido de lunes a viernes. No aplica feriados, sábados ni domingos': [1, 2, 3, 4, 5],
                  'Lunes a jueves de 12 a 10 / Viernes y sábados hasta las 11 / Domingos hasta las 9': [],
-                 'Sábado 10% de dscto': [6]}
+                 'Sábado 10% de dscto': [6], 'No aplica los domingos ni feriados': [1, 2, 3, 4, 5, 6], 'Todos los días': []}
         for texto, esperado in casos.items():
             self.assertEqual(comun.dias_validos(texto), esperado, texto)
 
@@ -93,8 +97,98 @@ class Lectores(unittest.TestCase):
                 '<div class="product-item-description">Dos Pizzas (+S/6 Agrega 3 Palitos)</div>'
                 '<span data-price-type="finalPrice" data-price-amount="29.9"></span>'
                 '<span data-price-type="oldPrice" data-price-amount="55.8"></span></li>')
-        f, = self.leer(fuentes.leer_papajohns, {'': html})
+        f, = self.leer(comida.leer_marca, {'': html}, 'Papa Johns', 'https://www.papajohns.com.pe')
         self.assertEqual((f[3], f[4], f[10]['url']), (29.9, 55.8, 'https://pj/duo'))
+
+    def test_marcas_con_codigo_de_yape_u_otro(self):
+        def producto(nombre, que, final, antes=''):
+            return (f'<li class="product-item"><a class="product-item-link" href="https://b/{norm_url(nombre)}">{nombre}</a>'
+                    f'<div class="product-item-description">{que}</div><span data-price-type="finalPrice" data-price-amount="{final}"></span>'
+                    + (f'<span data-price-type="oldPrice" data-price-amount="{antes}"></span>' if antes else '') + '</li>')
+
+        def norm_url(x):
+            return comun.norm(x).replace(' ', '-')
+        html = (producto('Yape Dúo', 'Con el código yape, por S/20.90 llévate 1 clásica regular y 2 papas regulares', 43.6)
+                + producto('Pausa Yape', 'Con el código yape, por S/17.90 llévate 8 alitas. Válido solo los lunes en la web.', 44.75)
+                + producto('Combo A la Tinka', 'Con el código de LA TINKA, por S/19.90 lleva 1 Chaufa', 28.7)
+                + producto('Entel 2x1 Royal', '2 Royal medianas, 2 papas medianas a S/26.80', 55.6)
+                + producto('Martes y Jueves', '1 Queso Tocino y Nuggets x4', 25.9, 53.6))
+        filas = self.leer(comida.leer_marca, {'': html}, 'Bembos', 'https://www.bembos.com.pe')
+        self.assertEqual([(f[1], f[3], f[4], f[10].get('dias', [])) for f in filas],
+                         [('Yape', 20.9, 43.6, []), ('Yape', 17.9, 44.75, [1]), ('Código promocional', 19.9, 28.7, []),
+                          ('Código promocional', 26.8, 55.6, []), ('Web/app de la marca', 25.9, 53.6, [2, 4])])
+        self.assertEqual((filas[0][7], filas[0][10]['como']),
+                         ('Yape Dúo: 1 clásica regular y 2 papas regulares', 'Pide en bembos.com.pe, ingresa el código YAPE y paga con Yape'))
+
+    def test_yape_con_su_ficha(self):
+        lista = ('# Promos vigentes\n\n'
+                 '- KFC: 1 Krunchy BBQ a S/ 9.90 en KFC con Yape · S/ 9.90 (antes S/ 13.90) · Yape · hasta el 27 de diciembre · https://d/kfc\n'
+                 '- Tambo: 2 Tortas A 7.90 Dic26 a S/ 7.90 en Tambo con Yape · S/ 7.90 (antes S/ 10.80) · Yape · hasta el 6 de enero · https://d/tambo\n'
+                 "- Papa John's: 1 Pizza a S/ 11.90 en Papa John's con Plin · S/ 11.90 · Plin · hasta el 31 de diciembre · https://d/plin\n"
+                 '- El Tambo II: No aplica feriados: 1/4 Pollo a S/ 18.50 en El Tambo II con Yape · S/ 18.50 (antes S/ 28.90) · Yape · hasta el 27 de diciembre · https://d/dos\n'
+                 '# Ofertas online activas\n- Ripley: algo · S/ 1.00 · Yape · hasta el 1 de enero · https://d/no\n')
+
+        def ficha(pasos, *condiciones):
+            return ('<main><h2>Cómo conseguirla</h2><p>1</p><p>' + pasos + '</p><h2>Condiciones</h2>' + ''.join(f'<li>{c}</li>' for c in condiciones)
+                    + '<p>Esta promo no se compra en El Datero.</p></main>')
+        paginas = {'llms-full': lista,
+                   'd/kfc': ficha('Pide en caja.', 'Es una promo exclusiva para pagar con Yape.', 'Máximo 2 promociones por usuario al día.',
+                                  'Válida solo en provincia.'),
+                   'd/tambo': ficha('Pide en caja.', 'Presenta el código YAP1MDIC26 en un establecimiento físico participante de Tambo.'),
+                   'd/dos': ficha('Compra el cupón dentro de Yape.', 'Solo de Lunes a Viernes.', 'Válida en locales a nivel nacional, excepto en Puno.')}
+        with tempfile.TemporaryDirectory() as carpeta, mock.patch.object(comun, 'locales_conocidos', return_value={'KFC': '', 'Tambo': ''}), \
+                mock.patch.object(comun, 'DATA', Path(carpeta)):
+            kfc, tambo, dos = self.leer(comida.leer_yape, paginas)
+        self.assertEqual((kfc[0], kfc[1], kfc[3], kfc[4], kfc[6], kfc[7]), ('KFC', 'Yape', 9.9, 13.9, '2026-12-27', '1 Krunchy BBQ'))
+        self.assertEqual((kfc[10]['max'], kfc[10]['ciudad'], kfc[10]['conf']), (2, 'AQP,Cusco,Otras', 'rep'))
+        self.assertEqual((tambo[6], tambo[7], tambo[10]['como']), ('2027-01-06', '2 Tortas', 'En caja, di el código YAP1MDIC26 y paga con Yape'))
+        self.assertEqual((dos[0], dos[7], dos[10]['dias'], dos[10].get('ciudad', '')), ('El Tambo II', '1/4 Pollo', [1, 2, 3, 4, 5], ''))  # no es la tienda Tambo
+        self.assertIn('app Yape', dos[10]['como'])
+
+    # ── tiendas ──
+    def test_falabella_separa_el_precio_con_cmr(self):
+        def producto(nombre, marca, vende='Falabella', **precios):
+            return {'displayName': nombre, 'brand': marca, 'url': f'https://f/{comun.norm(nombre)}', 'sellerName': vende,
+                    'prices': [{'type': t, 'price': [v]} for t, v in precios.items()]}
+        creatinas = [producto('Creatina Monohidratada - 1Kg', 'Applied Nutrition', 'Colosal Shop', cmrPrice='129.90', eventPrice='139', normalPrice='200'),
+                     producto('Creatina UN 500g - Vainilla', 'Universe', eventPrice='92', normalPrice='220'),
+                     producto('Creatina UN 500g Chocolate', 'Universe', eventPrice='92', normalPrice='220'),  # la misma en otro sabor
+                     producto('Creatina casi sin rebaja', 'Otra', eventPrice='95', normalPrice='100'),
+                     producto('Shaker para creatina', 'Otra', eventPrice='10', normalPrice='50')]
+        datos = {'props': {'pageProps': {'results': creatinas}}}
+        vacia = '<script id="__NEXT_DATA__" type="application/json">{"props":{"pageProps":{"results":[]}}}</script>'
+        filas = self.leer(tiendas.leer_falabella_tienda, {
+            'Ntt=creatina': f'<script id="__NEXT_DATA__" type="application/json">{json.dumps(datos)}</script>', '': vacia})
+        self.assertEqual([(f[1], f[3], f[4], f[7]) for f in filas],
+                         [('Promo del local', 92, 220, 'Universe · Creatina UN 500g - Vainilla'),
+                          ('Promo del local', 139, 200, 'Applied Nutrition · Creatina Monohidratada - 1Kg'),
+                          ('Tarjeta CMR Falabella', 129.9, 200, 'Applied Nutrition · Creatina Monohidratada - 1Kg')])
+        self.assertTrue(filas[2][8].startswith('Con otro medio de pago: S/139 · Lo vende Colosal Shop'), filas[2][8])
+
+    def test_farmacia_precio_en_linea_y_con_sip(self):
+        def producto(i, nombre, normal, en_linea, sip, stock=5):
+            return {'id': i, 'name': nombre, 'slug': f's-{i}', 'brand': 'ISDIN', 'stock': stock, 'prescription': 'Venta Libre',
+                    'presentations': [{'description': 'FRASCO 50 ML', 'price': normal, 'regularPrice': en_linea, 'offerPrice': sip}]}
+        filas_web = [producto('1', 'Pack Isdin Fusion Fluid', 229.8, 144.9, 137.6), producto('2', 'Serum Isdinceutics', 200, 150, 0),
+                     producto('3', 'Isdin Agotado SPF 50', 100, 50, 0, stock=0), producto('4', 'Isdin sin rebaja SPF 50', 100, 0, 0)]
+
+        def pagina(rows):
+            return f'<script id="ng-state">{json.dumps({"search-landing-ssr:/buscador": {"response": {"rows": rows}}})}</script>'
+        filas = self.leer(tiendas.leer_farmacia, {'keyword=isdin': pagina(filas_web), '': pagina([])}, 'Inkafarma', 'https://inkafarma.pe')
+        self.assertEqual([(f[1], f[3], f[4], f[10]['cat']) for f in filas],
+                         [('Promo del local', 144.9, 229.8, 'Protector solar'), ('Billetera Sip', 137.6, 229.8, 'Protector solar'),
+                          ('Promo del local', 150, 200, 'Piel y belleza')])
+        self.assertEqual(filas[0][10]['url'], 'https://inkafarma.pe/producto/s-1/1')
+
+    def test_calzado_con_tallas(self):
+        def zapato(titulo, tipo, precio, antes, *tallas):
+            return {'title': titulo, 'product_type': tipo, 'handle': comun.norm(titulo).replace(' ', '-'),
+                    'variants': [{'title': t, 'price': precio, 'compare_at_price': antes, 'available': True} for t in tallas]}
+        lote = [zapato('Botin One Mujer', 'Botines', '195.60', '489.00', '35', '36', '37'), zapato('Casaca Lina', 'Casacas', '50.00', '279.00', '4', '6', '8'),
+                zapato('Zapato Solo Una Talla', 'Zapatos', '50.00', '300.00', '45')]
+        f, = self.leer(tiendas.leer_hushpuppies, {'': json.dumps({'products': lote})})
+        self.assertEqual((f[7], f[3], f[4]), ('Botin One Mujer · tallas 35 a 37', 195.6, 489))
+        self.assertEqual(tiendas._con_tallas({}, ['28', '29', '31', '7,5'])['tallas'], 'tallas 7.5, 28, 29, 31')
 
     def test_cuponidad_lee_las_categorias_sin_mezclar_cupones(self):
         def cupon(i, comercio, titulo, lugar, precio):
@@ -234,6 +328,17 @@ class Lectores(unittest.TestCase):
         self.assertEqual((uros[7], uros[10]['cat']), ('Islas Uros · día completo', 'Tours de un día'))
         self.assertNotIn('mínimo', uros[8])
         self.assertEqual(refrescar.limpiar(filas)[1], {'vencida': 1})
+
+    # ── reporte ──
+    def test_reporte_resume_las_tiendas(self):
+        filas = [comun.fila('Oechsle', 'Promo del local', 'Tienda online', 'Creatina A', 'precio', 50, 100, cat='Proteínas y creatina', prod=1),
+                 comun.fila('Inkafarma', 'Billetera Sip', 'Billetera Sip', 'Creatina B', 'precio', 30, 100, cat='Proteínas y creatina', prod=1),
+                 comun.fila('Footloose', 'Promo del local', 'Tienda online', 'Zapato', 'precio', 40, 160, cat='Calzado', prod=1),
+                 comun.fila('KFC', 'Yape', 'Yape', '1 Krunchy', 'precio', 1, 100)]
+        self.assertEqual(reporte.rebajas_de_tienda(filas), [
+            '### 🛒 Lo más rebajado en farmacia y zapatos', '- Calzado: Zapato a **S/ 40.00** (antes S/ 160.00) en Footloose',
+            '- Proteínas y creatina: Creatina B a **S/ 30.00** (antes S/ 100.00) en Inkafarma con Billetera Sip', ''])
+        self.assertEqual(reporte.rebajas_de_tienda(filas[3:]), [])
 
     # ── controles ──
     def test_fichas_se_abren_solo_cuando_toca(self):

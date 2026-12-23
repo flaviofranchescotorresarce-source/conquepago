@@ -148,7 +148,7 @@ def _num_dia(d):
 
 def dias_validos(texto):
     """Días en que vale la promo (0 = domingo; [] = todos): «de lunes a viernes», «los jueves», «sábados y domingos»."""
-    t, dias = texto.lower(), set()
+    t, dias, menos = texto.lower(), set(), set()
 
     def negado(pos):  # «no aplica feriados, sábados ni domingos»: se mira desde donde empieza la frase
         frase = re.split(r'[.;/·\n(]|,\s*(?=v[aá]lid)', t[:pos])[-1]
@@ -161,8 +161,8 @@ def dias_validos(texto):
     t = DIA_A_DIA.sub(lambda m: ' ' * len(m.group(0)), t)
     # «lunes 5 al domingo 11» son fechas, no días; «Sábado 10% de dscto» sí es un día
     for m in re.finditer(r'\b' + DIA + r'\b(?!\s+\d{1,2}\b(?!\s*%))', t):
-        if not negado(m.start()):
-            dias.add(_num_dia(m.group(1)))
+        (menos if negado(m.start()) else dias).add(_num_dia(m.group(1)))
+    dias = dias or (set(range(7)) - menos if menos else set())  # «No aplica los domingos» = todos los demás
     return sorted(dias) if len(dias) < 7 else []
 
 
@@ -309,6 +309,18 @@ def categoria(texto, pista=''):
     t, pista = norm(texto), norm(pista)
     tabla = {'restaurantes': COMIDA, 'viajes': [UN_DIA] + [x for x in OTRAS if x[0] in CAT_VIAJES]}.get(pista, OTRAS + COMIDA)
     return next((c for c, x in tabla if re.search(rf'\b(?:{x})\b', t)), PISTAS.get(pista, 'Otros'))
+
+
+# estos nombres también son palabras comunes: «Casa Tambo» y «Tambo II Hotel Campestre» no son la tienda Tambo
+AMBIGUOS = {'Tambo', 'Metro', 'Manta', 'Alfa', 'Patria', 'Tinta', 'Ava', 'Tous', 'Posho', 'Fulana'}
+
+
+def reconocer(nombre, detalle='', pista=''):
+    """(local, categoría): el nombre del catálogo si ya lo conoce; si no, el de la web con una categoría deducida."""
+    conocido = casar_local(nombre, locales_conocidos())
+    if conocido in AMBIGUOS and not (norm(nombre).startswith(norm(conocido)) and len(conocido) > len(nombre) * 0.3):
+        conocido = None
+    return (conocido, '') if conocido else (bonito(nombre), categoria(f'{nombre} {detalle}', pista))
 
 
 # ── qué ofrece un texto ──

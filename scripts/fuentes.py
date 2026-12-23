@@ -6,24 +6,14 @@ from time import sleep
 
 from bs4 import BeautifulSoup
 
-from comun import (CAT_VIAJES, DATA, DEBUG, LIMA, NUM_DIA, a_fila, bajar, bonito, casar_local, categoria, ciudad_de, codigo_de,
+from comun import (CAT_VIAJES, DATA, DEBUG, LIMA, NUM_DIA, a_fila, bajar, casar_local, categoria, ciudad_de, codigo_de,
                    destino_de, dias_validos, fechas, fichas_guardadas, fila, hoy_lima, leer_json, leer_oferta, limites_de, limpio,
-                   locales_conocidos, norm, num, precios, recortar, regiones_en, vigencia)
+                   locales_conocidos, norm, num, precios, reconocer, recortar, regiones_en, vigencia)
+from comida import leer_marca, leer_yape
+from tiendas import leer_falabella_tienda, leer_farmacia, leer_footloose, leer_hushpuppies, leer_oechsle
 from viajes import leer_aerolinea, leer_diners, leer_ytqp
 
 DISPARADOR = re.compile(r'S/\.?\s*\d|\d{1,2}\s*%|2\s*x\s*1', re.I)
-# estos nombres también son palabras comunes: «Casa Tambo» y «Tambo II Hotel Campestre» no son la tienda Tambo
-AMBIGUOS = {'Tambo', 'Metro', 'Manta', 'Alfa', 'Patria', 'Tinta', 'Ava', 'Tous', 'Posho', 'Fulana'}
-
-
-def reconocer(nombre, detalle='', pista=''):
-    """(local, categoría): el nombre del catálogo si ya lo conoce; si no, el de la web con una categoría deducida."""
-    conocido = casar_local(nombre, locales_conocidos())
-    if conocido in AMBIGUOS and not (norm(nombre).startswith(norm(conocido)) and len(conocido) > len(nombre) * 0.3):
-        conocido = None
-    return (conocido, '') if conocido else (bonito(nombre), categoria(f'{nombre} {detalle}', pista))
-
-
 # ── Interbank: primero busca datos JSON dentro de la página; si no hay, lee las tarjetas del HTML ──
 CLAVES_MARCA = ('marca', 'brand', 'comercio', 'partner', 'store', 'tienda', 'establecimiento')
 CLAVES_TITULO = ('title', 'titulo', 'nombre', 'name', 'descripcion', 'description', 'detalle')
@@ -547,20 +537,7 @@ def leer_cuponatic():
     return list(filas.values())
 
 
-# ── Tiendas con su propia lista de promos ──
-def leer_papajohns():
-    soup = BeautifulSoup(bajar('https://www.papajohns.com.pe/menu/promociones', 'papajohns.html'), 'html.parser')
-    filas = []
-    for t in soup.select('li.product-item'):
-        nombre, final = t.select_one('a.product-item-link'), t.select_one('[data-price-type=finalPrice]')
-        if nombre and final:
-            antes, que = t.select_one('[data-price-type=oldPrice]'), limpio(t.select_one('.product-item-description'))
-            filas.append(fila('Papa Johns', 'Web/app de la marca', 'Web/app de la marca', f'{limpio(nombre)}: {que}' if que else limpio(nombre),
-                              'precio', float(final['data-price-amount']), float(antes['data-price-amount']) if antes else 0,
-                              nota='Promo de la web y app de Papa Johns', canal='A', url=nombre['href']))
-    return filas
-
-
+# ── NutriPoint: la tienda de suplementos, desde su propia API ──
 def leer_nutripoint():
     sitio = 'https://www.nutripoint.com.pe'
     productos = json.loads(bajar(f'{sitio}/api/catalog_system/pub/products/search/promociones', 'nutripoint.json',
@@ -572,7 +549,7 @@ def leer_nutripoint():
         if ofertas:
             o = min(ofertas, key=lambda x: x['Price'])
             filas.append(fila('NutriPoint', 'Promo del local', 'Promo del local', p['productName'].capitalize(), 'precio', o['Price'],
-                              o['ListPrice'], nota='Precio de la tienda web de NutriPoint', canal='A', url=f'{sitio}/{p["linkText"]}/p'))
+                              o['ListPrice'], nota='Precio de la tienda web de NutriPoint', canal='A', prod=1, url=f'{sitio}/{p["linkText"]}/p'))
     return filas
 
 
@@ -583,6 +560,9 @@ def es(local=None, programa=None, ciudad=None, menos=()):
     return f
 
 
+MARCAS = [('Papa Johns', 'https://www.papajohns.com.pe'), ('Bembos', 'https://www.bembos.com.pe'),
+          ('Popeyes', 'https://www.popeyes.com.pe'), ('Don Belisario', 'https://www.donbelisario.com.pe'),
+          ('China Wok', 'https://www.chinawok.com.pe')]
 VUELOS = {'LATAM', 'SKY Airline', 'JetSMART', 'Star Perú', 'Despegar'}
 
 FUENTES = [
@@ -598,8 +578,20 @@ FUENTES = [
     {'id': 'cencosud', 'leer': leer_cencosud, 'minimo': 40, 'propias': es(programa={'Tarjeta Cencosud'}), 'ver': ['Tarjeta Cencosud']},
     {'id': 'cuponatic', 'leer': leer_cuponatic, 'minimo': 60, 'propias': es(programa={'Cuponatic'}), 'ver': ['Cuponatic']},
     {'id': 'cuponidad', 'leer': leer_cuponidad, 'minimo': 100, 'propias': es(programa={'Cuponidad'}), 'ver': ['Cuponidad']},
-    {'id': 'papajohns', 'leer': leer_papajohns, 'minimo': 5, 'propias': es('Papa Johns', {'Web/app de la marca'}),
-     'ver': ['Web/app de la marca']},
+    # ── comida: las webs de las marcas y Yape ──
+    *({'id': norm(marca).replace(' ', ''), 'leer': lambda marca=marca, sitio=sitio: leer_marca(marca, sitio), 'minimo': 5,
+       'propias': es(marca, {'Web/app de la marca'}), 'ver': ['Web/app de la marca']} for marca, sitio in MARCAS),
+    # Rappi y PedidosYa pagando con Yape siguen a mano: no salen en esa lista
+    {'id': 'yape', 'leer': leer_yape, 'minimo': 15, 'propias': lambda r: r[9] == 'Yape' and r[0] not in ('Rappi', 'PedidosYa'), 'ver': ['Yape']},
+    # ── tiendas: suplementos, cuidado personal y calzado ──
+    {'id': 'saga', 'leer': leer_falabella_tienda, 'minimo': 30, 'propias': es('Falabella', {'Tienda online'}), 'ver': ['Tienda online']},
+    {'id': 'oechsle', 'leer': leer_oechsle, 'minimo': 20, 'propias': es('Oechsle', {'Tienda online'}), 'ver': ['Tienda online']},
+    {'id': 'inkafarma', 'leer': lambda: leer_farmacia('Inkafarma', 'https://inkafarma.pe'), 'minimo': 15,
+     'propias': es('Inkafarma', {'Tienda online'}), 'ver': ['Tienda online']},
+    {'id': 'mifarma', 'leer': lambda: leer_farmacia('Mifarma', 'https://www.mifarma.com.pe'), 'minimo': 15,
+     'propias': es('Mifarma', {'Tienda online'}), 'ver': ['Tienda online']},
+    {'id': 'footloose', 'leer': leer_footloose, 'minimo': 5, 'propias': es('Footloose', {'Tienda online'}), 'ver': ['Tienda online']},
+    {'id': 'hushpuppies', 'leer': leer_hushpuppies, 'minimo': 8, 'propias': es('Hush Puppies', {'Tienda online'}), 'ver': ['Tienda online']},
     {'id': 'nutripoint', 'leer': leer_nutripoint, 'minimo': 3, 'propias': es('NutriPoint', {'Promo del local'}), 'ver': []},
     # ── viajes ──
     {'id': 'jetsmart', 'leer': lambda: leer_aerolinea('JetSMART'), 'minimo': 8,
