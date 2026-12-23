@@ -1,6 +1,6 @@
 {
  "id": "falabella",
- "leido": "2026-12-23T00:55",
+ "leido": "2026-12-23T10:46",
  "filas": [
   [
    "Adex",
@@ -328,22 +328,6 @@
     "cat": "Pizza",
     "ciudad": "Lima",
     "url": "https://www.bancofalabella.pe/promociones/detalle/borde-pizza-atelier"
-   }
-  ],
-  [
-   "Boticas y Salud",
-   "Tarjeta CMR Falabella",
-   "porcentaje",
-   30,
-   0,
-   "2026-01-01",
-   "2026-12-31",
-   "30% en Farmacia · Válidos con CMR y Débito",
-   "Con tarjeta CMR o débito de Banco Falabella",
-   "Tarjeta CMR Falabella",
-   {
-    "conf": "of",
-    "url": "https://www.bancofalabella.pe/promociones/detalle/boticas-y-salud"
    }
   ],
   [

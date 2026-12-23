@@ -1,6 +1,6 @@
 {
  "id": "cencosud",
- "leido": "2026-12-23T00:55",
+ "leido": "2026-12-23T10:46",
  "filas": [
   [
    "Aerolíneas",
@@ -2050,6 +2050,22 @@
      3
     ],
     "url": "https://www.tarjetacencosud.pe/promotion/wong-agenda-miercoles/"
+   }
+  ],
+  [
+   "Wong",
+   "Tarjeta Cencosud",
+   "porcentaje",
+   15,
+   0,
+   "2026-11-23",
+   "2026-12-24",
+   "Complementos y horneados navideños 15% dsct adicional",
+   "Pagando el total con tu Tarjeta Cencosud",
+   "Tarjeta Cencosud",
+   {
+    "conf": "of",
+    "url": "https://www.tarjetacencosud.pe/promotion/wong-complementos-y-horneados-navidenos/"
    }
   ],
   [
