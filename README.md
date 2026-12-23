@@ -7,7 +7,7 @@ Varias veces al día, GitHub Actions lee las páginas oficiales, copia los preci
 1. **Pages:** Settings → Pages → Source: **GitHub Actions**.
 2. **Primera corrida:** pestaña Actions → «Refrescar promos» → **Run workflow**.
 3. La página queda en `https://<tu-usuario>.github.io/conquepago/`.
-4. **Reporte diario:** se crea un issue llamado «Reporte diario de promos» y cada mañana llega ahí un comentario con lo nuevo, los vuelos más baratos, lo que cambió de precio, lo que salió y lo que vence en 3 días. GitHub te lo manda por correo.
+4. **Reporte diario:** se crea un issue llamado «Reporte diario de promos» y cada mañana llega ahí un comentario con lo nuevo, los vuelos más baratos, lo más rebajado en farmacia y zapatos, lo que cambió de precio, lo que salió y lo que vence en 3 días. GitHub te lo manda por correo.
 
 **¿A qué hora se actualiza?** Hay seis horarios al día, porque GitHub atrasa las tareas programadas (con un solo horario llegaban unas 7 horas tarde). Si dos caen juntos, el segundo no hace nada. El correo sale una vez por día, con la primera lectura.
 

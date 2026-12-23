@@ -12,6 +12,7 @@ import comida  # noqa: E402
 import comun  # noqa: E402
 import fuentes  # noqa: E402
 import refrescar  # noqa: E402
+import reporte  # noqa: E402
 import tiendas  # noqa: E402
 import viajes  # noqa: E402
 
@@ -327,6 +328,17 @@ class Lectores(unittest.TestCase):
         self.assertEqual((uros[7], uros[10]['cat']), ('Islas Uros · día completo', 'Tours de un día'))
         self.assertNotIn('mínimo', uros[8])
         self.assertEqual(refrescar.limpiar(filas)[1], {'vencida': 1})
+
+    # ── reporte ──
+    def test_reporte_resume_las_tiendas(self):
+        filas = [comun.fila('Oechsle', 'Promo del local', 'Tienda online', 'Creatina A', 'precio', 50, 100, cat='Proteínas y creatina', prod=1),
+                 comun.fila('Inkafarma', 'Billetera Sip', 'Billetera Sip', 'Creatina B', 'precio', 30, 100, cat='Proteínas y creatina', prod=1),
+                 comun.fila('Footloose', 'Promo del local', 'Tienda online', 'Zapato', 'precio', 40, 160, cat='Calzado', prod=1),
+                 comun.fila('KFC', 'Yape', 'Yape', '1 Krunchy', 'precio', 1, 100)]
+        self.assertEqual(reporte.rebajas_de_tienda(filas), [
+            '### 🛒 Lo más rebajado en farmacia y zapatos', '- Calzado: Zapato a **S/ 40.00** (antes S/ 160.00) en Footloose',
+            '- Proteínas y creatina: Creatina B a **S/ 30.00** (antes S/ 100.00) en Inkafarma con Billetera Sip', ''])
+        self.assertEqual(reporte.rebajas_de_tienda(filas[3:]), [])
 
     # ── controles ──
     def test_fichas_se_abren_solo_cuando_toca(self):

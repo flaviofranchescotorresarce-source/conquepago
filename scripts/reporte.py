@@ -43,6 +43,18 @@ def vuelos_baratos(filas, cambio):
     return ['### ✈️ Vuelos más baratos hoy'] + L + [''] if L else []
 
 
+def rebajas_de_tienda(filas):
+    """Lo más rebajado de cada tema en farmacias y zapaterías. Los cientos de productos cambian a diario: no van uno por uno."""
+    mejor = {}
+    for r in filas:
+        if r[10].get('prod') and r[4]:
+            tema = r[10].get('cat') or 'Proteínas y creatina'  # NutriPoint solo vende eso
+            mejor[tema] = min(mejor.get(tema, r), r, key=lambda x: x[3] / x[4])
+    L = [f'- {tema}: {r[7]} a **{precio(r)}** (antes S/ {r[4]:.2f}) en {r[0]}' + ('' if r[1] == 'Promo del local' else f' con {r[1]}')
+         for tema, r in sorted(mejor.items())]
+    return ['### 🛒 Lo más rebajado en farmacia y zapatos'] + L + [''] if L else []
+
+
 def main():
     nuevo = leer_json(RAIZ / '_site' / 'promos.json')
     viejo = leer_json(DATA / 'publicado.json', {'filas': []})
@@ -52,13 +64,13 @@ def main():
     if evento == 'push' or (evento == 'schedule' and viejo.get('actualizado', '')[:10] == hoy.isoformat()):
         print('El reporte de hoy ya salió o no toca: no se escribe otro.')
         return
-    a = {clave(r): r for r in viejo['filas']}
-    b = {clave(r): r for r in nuevo['filas']}
+    a = {clave(r): r for r in viejo['filas'] if not r[10].get('prod')}
+    b = {clave(r): r for r in nuevo['filas'] if not r[10].get('prod')}
     en3 = hoy + timedelta(days=3)
 
     entraron = [b[k] for k in b if k not in a]
     salieron = [a[k] for k in a if k not in b]
-    cambiaron = [(a[k], b[k]) for k in b if k in a and (a[k][3], a[k][4]) != (b[k][3], b[k][4])]
+    cambiaron = [(a[k], b[k]) for k in b if k in a and k[1] not in VUELOS and (a[k][3], a[k][4]) != (b[k][3], b[k][4])]
     vencen = sorted((r for r in nuevo['filas'] if r[6] and r[9] not in SIN_AVISO and hoy <= date.fromisoformat(r[6]) <= en3),
                     key=lambda r: r[6])
     relampago = [r for r in nuevo['relampago'] if r['f'] >= (hoy - timedelta(days=1)).isoformat()]
@@ -71,7 +83,7 @@ def main():
     if relampago:
         L += ['### Relámpago'] + [f'- {r["t"]}: {r["o"]}' + (f' — S/ {r["p"]:.2f}' if r['p'] else '')
                                   + ('' if r['f'] == hoy.isoformat() else ' (ayer)') for r in relampago] + ['']
-    L += vuelos_baratos(nuevo['filas'], nuevo.get('tc') or 3.5)
+    L += vuelos_baratos(nuevo['filas'], nuevo.get('tc') or 3.5) + rebajas_de_tienda(nuevo['filas'])
     if entraron:
         L += [f'### Nuevas ({len(entraron)})'] + [f'- {r[0]} · {r[7]} · {precio(r)} ({r[9]})' for r in entraron[:60]] + ['']
     if cambiaron:
