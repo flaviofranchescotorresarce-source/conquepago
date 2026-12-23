@@ -1,0 +1,488 @@
+{
+ "id": "bembos",
+ "leido": "2026-12-23T12:02",
+ "filas": [
+  [
+   "Bembos",
+   "Código promocional",
+   "precio",
+   24.8,
+   49.6,
+   "",
+   "",
+   "Entel 2x1 Clásica: 2 Clásicas medianas, 2 papas medianas",
+   "Es para clientes de Entel",
+   "Código promocional",
+   {
+    "conf": "of",
+    "como": "Ingresa el código que te da Entel en bembos.com.pe",
+    "canal": "A",
+    "url": "https://www.bembos.com.pe/entel-2x1-clasica"
+   }
+  ],
+  [
+   "Bembos",
+   "Código promocional",
+   "precio",
+   26.8,
+   55.6,
+   "",
+   "",
+   "Entel 2x1 Royal: 2 Royal medianas, 2 papas medianas",
+   "Es para clientes de Entel",
+   "Código promocional",
+   {
+    "conf": "of",
+    "como": "Ingresa el código que te da Entel en bembos.com.pe",
+    "canal": "A",
+    "url": "https://www.bembos.com.pe/entel-2x1-royal"
+   }
+  ],
+  [
+   "Bembos",
+   "Código promocional",
+   "precio",
+   30.8,
+   61.6,
+   "",
+   "",
+   "Entel 2x1 Parrilleras: 2 Parrilleras medianas, 2 papas medianas",
+   "Es para clientes de Entel",
+   "Código promocional",
+   {
+    "conf": "of",
+    "como": "Ingresa el código que te da Entel en bembos.com.pe",
+    "canal": "A",
+    "url": "https://www.bembos.com.pe/entel-2x1-parrilleras"
+   }
+  ],
+  [
+   "Bembos",
+   "Web/app de la marca",
+   "precio",
+   12.9,
+   19.8,
+   "",
+   "",
+   "Dúo Kit Kat: 2 Sundaes Kit Kat.",
+   "Promo de la web y app de Bembos",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.bembos.com.pe/duo-kit-kat"
+   }
+  ],
+  [
+   "Bembos",
+   "Web/app de la marca",
+   "precio",
+   12.9,
+   21.8,
+   "",
+   "",
+   "Personal Clásica: Promoción de 1 Hamburguesa Clásica regular y 1 papa mediana",
+   "Promo de la web y app de Bembos",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.bembos.com.pe/personal-clasica"
+   }
+  ],
+  [
+   "Bembos",
+   "Web/app de la marca",
+   "precio",
+   16.9,
+   22.7,
+   "",
+   "",
+   "Promo Tártara: 1 Tártara regular + 1 papa regular + 1 gaseosa personal",
+   "Promo de la web y app de Bembos",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.bembos.com.pe/promo-tartara-del-barrio"
+   }
+  ],
+  [
+   "Bembos",
+   "Web/app de la marca",
+   "precio",
+   16.9,
+   27.8,
+   "",
+   "",
+   "Personal Churrita: 1 Churrita mediana, 1 papa regular",
+   "Promo de la web y app de Bembos",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.bembos.com.pe/personal-churrita"
+   }
+  ],
+  [
+   "Bembos",
+   "Web/app de la marca",
+   "precio",
+   17.9,
+   22.7,
+   "",
+   "",
+   "Promo La Épica: 1 Épica regular + 1 papa regular + 1 gaseosa personal",
+   "Promo de la web y app de Bembos",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.bembos.com.pe/promo-la-epica-del-barrio"
+   }
+  ],
+  [
+   "Bembos",
+   "Web/app de la marca",
+   "precio",
+   18.9,
+   40.6,
+   "",
+   "",
+   "Promo Kit Kat: 1 Hamburguesa regular a elección, 1 papa regular, 1 gaseosa personal y 1 sundae Kit Kat.",
+   "Promo de la web y app de Bembos",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.bembos.com.pe/promo-kit-kat"
+   }
+  ],
+  [
+   "Bembos",
+   "Web/app de la marca",
+   "precio",
+   19.9,
+   34.7,
+   "",
+   "",
+   "Promo Doble Queso Tocino: 1 Doble queso tocino regular, 1 papa regular, gaseosa personal.",
+   "Promo de la web y app de Bembos",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.bembos.com.pe/promo-doble-queso-tocino"
+   }
+  ],
+  [
+   "Bembos",
+   "Web/app de la marca",
+   "precio",
+   19.9,
+   37.7,
+   "",
+   "",
+   "Combo Power: 1 Queso Tocino regular, 1 papa regular, 1 gaseosa personal y nuggets x4",
+   "Promo de la web y app de Bembos",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.bembos.com.pe/combo-power"
+   }
+  ],
+  [
+   "Bembos",
+   "Web/app de la marca",
+   "precio",
+   19.9,
+   43.6,
+   "",
+   "",
+   "Arma tu Dúo regular: 2 Hamburguesas regulares a elección, 2 papas regulares",
+   "Promo de la web y app de Bembos",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.bembos.com.pe/arma-tu-duo-regular"
+   }
+  ],
+  [
+   "Bembos",
+   "Web/app de la marca",
+   "precio",
+   19.9,
+   43.6,
+   "",
+   "",
+   "Dúo Bembástico: 2 Queso tocinos regulares, 2 papas regulares.",
+   "Promo de la web y app de Bembos",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.bembos.com.pe/duo-bembastico"
+   }
+  ],
+  [
+   "Bembos",
+   "Web/app de la marca",
+   "precio",
+   19.9,
+   45.6,
+   "",
+   "",
+   "Dúo Imperdible: 1 Clásica regular, 1 Churrita regular, 2 papas regulares",
+   "Promo de la web y app de Bembos",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.bembos.com.pe/duo-imperdible"
+   }
+  ],
+  [
+   "Bembos",
+   "Web/app de la marca",
+   "precio",
+   25.9,
+   43.6,
+   "",
+   "",
+   "Dúo Queso Tocino: 2 Queso Tocino regulares, 2 papas regulares",
+   "Promo de la web y app de Bembos",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.bembos.com.pe/duo-queso-tocino"
+   }
+  ],
+  [
+   "Bembos",
+   "Web/app de la marca",
+   "precio",
+   27.9,
+   56.4,
+   "",
+   "",
+   "Dúo Futbolero: 1 cheese regular, 1 clásica regular, 2 papa regulares y 2 gaseosas personales",
+   "Promo de la web y app de Bembos",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.bembos.com.pe/duo-futbolero"
+   }
+  ],
+  [
+   "Bembos",
+   "Web/app de la marca",
+   "precio",
+   28.9,
+   68.4,
+   "",
+   "",
+   "Dúo Sabroso: 2 A lo Pobre regulares, 2 papas regulares, 2 gaseosas personales",
+   "Promo de la web y app de Bembos",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.bembos.com.pe/duo-sabroso"
+   }
+  ],
+  [
+   "Bembos",
+   "Web/app de la marca",
+   "precio",
+   29.9,
+   49.6,
+   "",
+   "",
+   "Arma tu Dúo mediano: 2 Hamburguesas medianas a elección, 2 papas medianas.",
+   "Promo de la web y app de Bembos",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.bembos.com.pe/arma-tu-duo-mediano"
+   }
+  ],
+  [
+   "Bembos",
+   "Web/app de la marca",
+   "precio",
+   33.9,
+   41.4,
+   "",
+   "",
+   "Dúo del barrio: 1 Tártara regular + 1 Épica regular + 2 papas regulares + 2 gaseosas personales",
+   "Promo de la web y app de Bembos",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.bembos.com.pe/duo-del-barrio"
+   }
+  ],
+  [
+   "Bembos",
+   "Web/app de la marca",
+   "precio",
+   39.9,
+   71.4,
+   "",
+   "",
+   "Combo Trío: 1 Royal regular, 2 Cheese regulares, 3 papas regulares",
+   "Promo de la web y app de Bembos",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.bembos.com.pe/combo-trio"
+   }
+  ],
+  [
+   "Bembos",
+   "Web/app de la marca",
+   "precio",
+   43.9,
+   88.1,
+   "",
+   "",
+   "Trío Futbolero: 2 Queso Tocino regulares, 1 Cheese regular, 3 papas regulares, 3 gaseosas personales",
+   "Promo de la web y app de Bembos",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.bembos.com.pe/trio-futbolero"
+   }
+  ],
+  [
+   "Bembos",
+   "Web/app de la marca",
+   "precio",
+   50.9,
+   112.8,
+   "",
+   "",
+   "Familiar Perfecto: 2 Clásicas regulares, 2 Cheese regulares, 4 papas regulares, 4 gaseosas personales",
+   "Promo de la web y app de Bembos",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.bembos.com.pe/familiar-perfecto"
+   }
+  ],
+  [
+   "Bembos",
+   "Web/app de la marca",
+   "precio",
+   54.9,
+   104.48,
+   "",
+   "",
+   "La Bembonera Regular: 4 Hamburguesas regulares a elección, 4 papas regulares, nuggets x6 y 2 salsas a elección. Desde S/54.90.",
+   "Promo de la web y app de Bembos",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.bembos.com.pe/la-bembonera-regular"
+   }
+  ],
+  [
+   "Bembos",
+   "Web/app de la marca",
+   "precio",
+   56.9,
+   103.2,
+   "",
+   "",
+   "Compartir Extremo: 2 Extremas regulares, 2 Queso Tocino regulares, 4 papas regulares",
+   "Promo de la web y app de Bembos",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.bembos.com.pe/compartir-extremo"
+   }
+  ],
+  [
+   "Bembos",
+   "Web/app de la marca",
+   "precio",
+   74.9,
+   123.38,
+   "",
+   "",
+   "La Bembonera Mediana: 4 Hamburguesas medianas a elección, 4 papas medianas, nuggets x8 y 2 salsas a elección. Desde S/74.90.",
+   "Promo de la web y app de Bembos",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.bembos.com.pe/la-bembonera-mediana"
+   }
+  ],
+  [
+   "Bembos",
+   "Yape",
+   "precio",
+   18.9,
+   28.8,
+   "",
+   "",
+   "Yape Queso Tocino: 1 queso tocino mediana y 1 papa mediana.",
+   "Solo pidiendo en la web o app de Bembos",
+   "Yape",
+   {
+    "conf": "of",
+    "como": "Pide en bembos.com.pe, ingresa el código YAPE y paga con Yape",
+    "canal": "A",
+    "url": "https://www.bembos.com.pe/yape-queso-tocino"
+   }
+  ],
+  [
+   "Bembos",
+   "Yape",
+   "precio",
+   20.9,
+   43.6,
+   "",
+   "",
+   "Yape Dúo: 1 clásica regular, 1 cheese regular y 2 papas regulares",
+   "Solo pidiendo en la web o app de Bembos",
+   "Yape",
+   {
+    "conf": "of",
+    "como": "Pide en bembos.com.pe, ingresa el código YAPE y paga con Yape",
+    "canal": "A",
+    "url": "https://www.bembos.com.pe/yape-duo-2"
+   }
+  ],
+  [
+   "Bembos",
+   "Yape",
+   "precio",
+   39.9,
+   81.2,
+   "",
+   "",
+   "Familiar Yape: 4 clásicas regulares y 4 papas regulares",
+   "Solo pidiendo en la web o app de Bembos",
+   "Yape",
+   {
+    "conf": "of",
+    "como": "Pide en bembos.com.pe, ingresa el código YAPE y paga con Yape",
+    "canal": "A",
+    "url": "https://www.bembos.com.pe/familiar-yape"
+   }
+  ]
+ ]
+}

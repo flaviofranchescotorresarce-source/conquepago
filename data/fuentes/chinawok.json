@@ -1,0 +1,387 @@
+{
+ "id": "chinawok",
+ "leido": "2026-12-23T12:02",
+ "filas": [
+  [
+   "China Wok",
+   "Código promocional",
+   "precio",
+   19.9,
+   28.7,
+   "",
+   "",
+   "Combo A la Tinka: 1 Arroz Chaufa de Pollo + 3 Wantanes + 1 Gaseosa 500ml",
+   "Es para clientes de LA TINKA",
+   "Código promocional",
+   {
+    "conf": "of",
+    "como": "Ingresa el código que te da LA TINKA en chinawok.com.pe",
+    "canal": "A",
+    "url": "https://www.chinawok.com.pe/combo-a-la-tinka"
+   }
+  ],
+  [
+   "China Wok",
+   "Código promocional",
+   "precio",
+   24.9,
+   31.8,
+   "",
+   "",
+   "Seguro Dúo Encájate: 2 Encájate a elección + 2 Wantanes",
+   "Es para clientes de Interseguro",
+   "Código promocional",
+   {
+    "conf": "of",
+    "como": "Ingresa el código que te da Interseguro en chinawok.com.pe",
+    "canal": "A",
+    "url": "https://www.chinawok.com.pe/seguro-duo-encajate"
+   }
+  ],
+  [
+   "China Wok",
+   "Web/app de la marca",
+   "precio",
+   14.9,
+   26.7,
+   "",
+   "",
+   "Dias Encájate Personal: 1 Encajate a Elección y 1 Gaseosa de 500ml. Imágenes referenciales.",
+   "Promo de la web y app de China Wok",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.chinawok.com.pe/dias-encajate-personal"
+   }
+  ],
+  [
+   "China Wok",
+   "Web/app de la marca",
+   "precio",
+   15.9,
+   21.9,
+   "",
+   "",
+   "Promo Sopa: 1 Sopa Wantan o Sopa Womin",
+   "Promo de la web y app de China Wok",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.chinawok.com.pe/promo-sopa"
+   }
+  ],
+  [
+   "China Wok",
+   "Web/app de la marca",
+   "precio",
+   18.9,
+   31.7,
+   "",
+   "",
+   "Menú Encájate: 1 Encajate + 2 Wantanes o 1 Sopa personal + 1 Gaseosa 500ml",
+   "Promo de la web y app de China Wok",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.chinawok.com.pe/menu-encajate"
+   }
+  ],
+  [
+   "China Wok",
+   "Web/app de la marca",
+   "precio",
+   19.9,
+   27.8,
+   "",
+   "",
+   "Promo Sopa al Wok: 1 Combinado Taypa + 1 Sopa Wantan Personal",
+   "Promo de la web y app de China Wok",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.chinawok.com.pe/sopa-promo-al-wok"
+   }
+  ],
+  [
+   "China Wok",
+   "Web/app de la marca",
+   "precio",
+   19.9,
+   33.8,
+   "",
+   "",
+   "Días Encájate Dúo: 2 Encajate a Elección . Imágenes referenciales.",
+   "Promo de la web y app de China Wok",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.chinawok.com.pe/dias-encajate-duo"
+   }
+  ],
+  [
+   "China Wok",
+   "Web/app de la marca",
+   "precio",
+   23.9,
+   36.7,
+   "",
+   "",
+   "Promo Mostrazo: 1 Mostrazo Chicharron + 3 Wantanes + 1 Gaseosa 500ml",
+   "Promo de la web y app de China Wok",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.chinawok.com.pe/mostrazo-promo"
+   }
+  ],
+  [
+   "China Wok",
+   "Web/app de la marca",
+   "precio",
+   24.9,
+   44.6,
+   "",
+   "",
+   "Dúo Clásico al Wok: 1 Arroz Chaufa de Pollo + 1 Tallarin Taypa + 2 Gaseosas 500ml",
+   "Promo de la web y app de China Wok",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.chinawok.com.pe/clasico-duo-al-wok"
+   }
+  ],
+  [
+   "China Wok",
+   "Web/app de la marca",
+   "precio",
+   25.9,
+   43.6,
+   "",
+   "",
+   "Promo Dúo Encajate: 2 Encájates a elección + 2 Gaseosas 500ml",
+   "Promo de la web y app de China Wok",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.chinawok.com.pe/duo-promo-encajate"
+   }
+  ],
+  [
+   "China Wok",
+   "Web/app de la marca",
+   "precio",
+   29.9,
+   51.5,
+   "",
+   "",
+   "Dúo Encajate al Wok: 2 Encájates a elección + 4 Wantanes + 2 Gaseosas 500ml",
+   "Promo de la web y app de China Wok",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.chinawok.com.pe/encajate-duo-al-wok"
+   }
+  ],
+  [
+   "China Wok",
+   "Web/app de la marca",
+   "precio",
+   32.9,
+   63.6,
+   "",
+   "",
+   "Promo Dúo A lo Pobre: 2 Chijaukay A lo Pobre + 2 Gaseosas 500ml",
+   "Promo de la web y app de China Wok",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.chinawok.com.pe/promo-duo-a-lo-pobre"
+   }
+  ],
+  [
+   "China Wok",
+   "Web/app de la marca",
+   "precio",
+   36.9,
+   60.6,
+   "",
+   "",
+   "Dias Encájate Trio: 3 Encájate a elección (honey, chijaukay, tipakay y mandarin) acompañado de 1 Gaseosa 1lt . Imágenes referenciales.",
+   "Promo de la web y app de China Wok",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.chinawok.com.pe/dias-encajate-trio"
+   }
+  ],
+  [
+   "China Wok",
+   "Web/app de la marca",
+   "precio",
+   39.9,
+   63.6,
+   "",
+   "",
+   "Compartir Encájate: 4 Encajates a elección",
+   "Promo de la web y app de China Wok",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.chinawok.com.pe/encajate-compartir"
+   }
+  ],
+  [
+   "China Wok",
+   "Web/app de la marca",
+   "precio",
+   44.9,
+   77.5,
+   "",
+   "",
+   "Dias Encájate Familiar: 4 Encajate a Elección y 8 wantanes. Imágenes referenciales.",
+   "Promo de la web y app de China Wok",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.chinawok.com.pe/dias-encajate-familiar"
+   }
+  ],
+  [
+   "China Wok",
+   "Web/app de la marca",
+   "precio",
+   49.9,
+   82.5,
+   "",
+   "",
+   "Banquetazo Navideño: 2 Medios Potaje a elección + 2 Arroz Chaufa de Pollo + 1 Salsa 2oz a elección + 1 Gaseosa de 1Lt",
+   "Promo de la web y app de China Wok",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.chinawok.com.pe/banquetazo-navideno"
+   }
+  ],
+  [
+   "China Wok",
+   "Web/app de la marca",
+   "precio",
+   59.9,
+   98.4,
+   "",
+   "",
+   "Super Banquetazo Navideño: 2 Medios Potaje a elección + 3 Arroz Chaufa de Pollo + 1 Salsa 2oz a elección + 1 Gaseosa de 1Lt",
+   "Promo de la web y app de China Wok",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.chinawok.com.pe/super-banquetazo-navideno"
+   }
+  ],
+  [
+   "China Wok",
+   "Yape",
+   "precio",
+   19.9,
+   29.9,
+   "",
+   "",
+   "Dúo Encajate Yapero: 2 Encajate a Elección",
+   "Solo pidiendo en la web o app de China Wok",
+   "Yape",
+   {
+    "conf": "of",
+    "como": "Pide en chinawok.com.pe, ingresa el código YAPE y paga con Yape",
+    "canal": "A",
+    "url": "https://www.chinawok.com.pe/duo-encajate-yapero"
+   }
+  ],
+  [
+   "China Wok",
+   "Yape",
+   "precio",
+   29.9,
+   57.8,
+   "",
+   "",
+   "Mostrazo Yapero a elección: 2 Mostrazo a elección (Mostrazo Broaster o Mostrazo Chicharron) + 2 Salsas 2oz a elección",
+   "Solo pidiendo en la web o app de China Wok",
+   "Yape",
+   {
+    "conf": "of",
+    "como": "Pide en chinawok.com.pe, ingresa el código YAPE y paga con Yape",
+    "canal": "A",
+    "url": "https://www.chinawok.com.pe/mostrazo-yapero-a-eleccion"
+   }
+  ],
+  [
+   "China Wok",
+   "Yape",
+   "precio",
+   32.9,
+   54.7,
+   "",
+   "",
+   "Dúo Clásico Yapero: 1 Arroz Chaufa de Pollo + 1 Tallarin Taypa + 1 Medio Potaje a elección",
+   "Solo pidiendo en la web o app de China Wok",
+   "Yape",
+   {
+    "conf": "of",
+    "como": "Pide en chinawok.com.pe, ingresa el código YAPE y paga con Yape",
+    "canal": "A",
+    "url": "https://www.chinawok.com.pe/duo-clasico-yapero"
+   }
+  ],
+  [
+   "China Wok",
+   "Yape",
+   "precio",
+   36.9,
+   56.6,
+   "",
+   "",
+   "Trio Encajate Yapero: 3 Encajate a elección y 1 Gaseosa de 1LT",
+   "Solo pidiendo en la web o app de China Wok",
+   "Yape",
+   {
+    "conf": "of",
+    "como": "Pide en chinawok.com.pe, ingresa el código YAPE y paga con Yape",
+    "canal": "A",
+    "url": "https://www.chinawok.com.pe/trio-encajate-yapero"
+   }
+  ],
+  [
+   "China Wok",
+   "Yape",
+   "precio",
+   39.9,
+   70.6,
+   "",
+   "",
+   "Trío Clásico Yapero: 2 Arroz Chaufa de Pollo + 1 Tallarin Taypa + 1 Medio Potaje a elección",
+   "Solo pidiendo en la web o app de China Wok",
+   "Yape",
+   {
+    "conf": "of",
+    "como": "Pide en chinawok.com.pe, ingresa el código YAPE y paga con Yape",
+    "canal": "A",
+    "url": "https://www.chinawok.com.pe/trio-clasico-yapero"
+   }
+  ]
+ ]
+}

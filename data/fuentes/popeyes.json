@@ -1,0 +1,471 @@
+{
+ "id": "popeyes",
+ "leido": "2026-12-23T12:02",
+ "filas": [
+  [
+   "Popeyes",
+   "Código promocional",
+   "precio",
+   19.9,
+   39.9,
+   "",
+   "",
+   "Promo La Tinka 2 Piezas Power: 2 piezas de pollo + 6 nuggets + 1 papa cajún regular (precio regular S/39.90). Válido solo para delivery o…",
+   "Es para clientes de La Tinka",
+   "Código promocional",
+   {
+    "conf": "of",
+    "como": "Ingresa el código que te da La Tinka en popeyes.com.pe",
+    "canal": "A",
+    "url": "https://www.popeyes.com.pe/promo-la-tinka-2-piezas-power"
+   }
+  ],
+  [
+   "Popeyes",
+   "Web/app de la marca",
+   "precio",
+   17.9,
+   44.75,
+   "",
+   "",
+   "Pausa de Alitas Power: 8 Alitas, 1 Papa Cajún Regular y 1 Gaseosa 500ml",
+   "Promo de la web y app de Popeyes",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.popeyes.com.pe/pausa-de-alitas-power"
+   }
+  ],
+  [
+   "Popeyes",
+   "Web/app de la marca",
+   "precio",
+   19.9,
+   26.9,
+   "",
+   "",
+   "Combazo Chicken Wrap: 1 Chicken Wrap + 1 papa cajún regular + 1 gaseosa 500 ML+ 1 salsa familiar",
+   "Promo de la web y app de Popeyes",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.popeyes.com.pe/combazo-chicken-wrap"
+   }
+  ],
+  [
+   "Popeyes",
+   "Web/app de la marca",
+   "precio",
+   19.9,
+   34.9,
+   "",
+   "",
+   "Pausa Crujiente Power: 4 piezas de pollo. Agregale +5 soles una papa familiar y +3.9 soles la experiencia Salsatón",
+   "Promo de la web y app de Popeyes",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.popeyes.com.pe/pausa-crujiente-power"
+   }
+  ],
+  [
+   "Popeyes",
+   "Web/app de la marca",
+   "precio",
+   19.9,
+   44.5,
+   "",
+   "",
+   "Divino Pollo 5 Piezas: 5 piezas de pollo crujiente. Añade +5 soles 1 papa cajún familiar",
+   "Promo de la web y app de Popeyes",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.popeyes.com.pe/divino-pollo-5-piezas"
+   }
+  ],
+  [
+   "Popeyes",
+   "Web/app de la marca",
+   "precio",
+   19.9,
+   49.75,
+   "",
+   "",
+   "Pausa de Alitas Personal: 10 Alitas y 1 Papa Cajún Regular",
+   "Promo de la web y app de Popeyes",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.popeyes.com.pe/pausa-de-alitas-personal"
+   }
+  ],
+  [
+   "Popeyes",
+   "Web/app de la marca",
+   "precio",
+   23.9,
+   47.5,
+   "",
+   "",
+   "Pausa Crujiente 5 Piezas: 5 piezas de pollo crujiente. Añade +5 soles 1 papa cajún familiar",
+   "Promo de la web y app de Popeyes",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.popeyes.com.pe/pausa-crujiente-5pz"
+   }
+  ],
+  [
+   "Popeyes",
+   "Web/app de la marca",
+   "precio",
+   29.9,
+   48.9,
+   "",
+   "",
+   "Pausa Crujiente Festi: 6 piezas de pollo. Agregale +5 soles una papa familiar y +3.90 soles la experiencia Salsatón",
+   "Promo de la web y app de Popeyes",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.popeyes.com.pe/pausa-crujiente-festi"
+   }
+  ],
+  [
+   "Popeyes",
+   "Web/app de la marca",
+   "precio",
+   29.9,
+   62.3,
+   "",
+   "",
+   "Divino Pollo 7 Piezas: 7 piezas de pollo crujiente. Añade +5 soles 1 papa cajún familiar",
+   "Promo de la web y app de Popeyes",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.popeyes.com.pe/divino-pollo-7-piezas"
+   }
+  ],
+  [
+   "Popeyes",
+   "Web/app de la marca",
+   "precio",
+   32.9,
+   66.5,
+   "",
+   "",
+   "Pausa Crujiente 7 Piezas: 7 piezas de pollo crujiente. Añade +5 soles 1 papa cajún familiar",
+   "Promo de la web y app de Popeyes",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.popeyes.com.pe/pausa-crujiente-7pz"
+   }
+  ],
+  [
+   "Popeyes",
+   "Web/app de la marca",
+   "precio",
+   39.9,
+   108.8,
+   "",
+   "",
+   "Miércoles de Popeyes: Llevate 12 piezas de pollo crujiente, No incluye salsas. Agrega +8 soles 1 papa familiar. Válido solo los miércoles.",
+   "Promo de la web y app de Popeyes",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "dias": [
+     3
+    ],
+    "canal": "A",
+    "url": "https://www.popeyes.com.pe/miercoles-de-popeyes"
+   }
+  ],
+  [
+   "Popeyes",
+   "Web/app de la marca",
+   "precio",
+   39.9,
+   62.9,
+   "",
+   "",
+   "Pausa Crujiente XL: 8 piezas de pollo. Agregale +5 soles una papa familiar y +3.9 soles la experiencia Salsatón",
+   "Promo de la web y app de Popeyes",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.popeyes.com.pe/pausa-crujiente-xl"
+   }
+  ],
+  [
+   "Popeyes",
+   "Web/app de la marca",
+   "precio",
+   39.9,
+   63.84,
+   "",
+   "",
+   "Festi Banquete 6 Piezas: 6 piezas de pollo crujiente + 1 papa cajun familiar + 2 gaseosas 500ml + 1 salsa familiar + agrega 6 nuggets…",
+   "Promo de la web y app de Popeyes",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.popeyes.com.pe/festi-banquete-6-piezas"
+   }
+  ],
+  [
+   "Popeyes",
+   "Web/app de la marca",
+   "precio",
+   39.9,
+   80.1,
+   "",
+   "",
+   "Divino Pollo 9 Piezas: 9 piezas de pollo crujiente. Añade +5 soles 1 papa cajún familiar",
+   "Promo de la web y app de Popeyes",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.popeyes.com.pe/divino-pollo-9-piezas"
+   }
+  ],
+  [
+   "Popeyes",
+   "Web/app de la marca",
+   "precio",
+   39.9,
+   99.75,
+   "",
+   "",
+   "Pausa de Alitas Dúo: 18 alitas y 1 papa cajún familiar",
+   "Promo de la web y app de Popeyes",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.popeyes.com.pe/pausa-de-alitas-duo"
+   }
+  ],
+  [
+   "Popeyes",
+   "Web/app de la marca",
+   "precio",
+   41.9,
+   85.5,
+   "",
+   "",
+   "Pausa Crujiente 9 Piezas: 9 piezas de pollo crujiente. Añade +5 soles 1 papa cajún familiar",
+   "Promo de la web y app de Popeyes",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.popeyes.com.pe/pausa-crujiente-9pz"
+   }
+  ],
+  [
+   "Popeyes",
+   "Yape",
+   "precio",
+   17.9,
+   44.75,
+   "",
+   "",
+   "Pausa 8 Alitas Power Yape: 8 alitas o 8 nuggets o 3 tenders + 1 papa cajún regular + 1 gaseosa 500 ml. Válido solo los lunes en la web.",
+   "Solo pidiendo en la web o app de Popeyes",
+   "Yape",
+   {
+    "conf": "of",
+    "como": "Pide en popeyes.com.pe, ingresa el código YAPE y paga con Yape",
+    "dias": [
+     1
+    ],
+    "canal": "A",
+    "url": "https://www.popeyes.com.pe/pausa-8-alitas-power-yape"
+   }
+  ],
+  [
+   "Popeyes",
+   "Yape",
+   "precio",
+   19.9,
+   34.8,
+   "",
+   "",
+   "Yape Salsaton Nuggets: 12 nuggets + 1 papa cajun regular + 1 salsa familiar",
+   "Solo pidiendo en la web o app de Popeyes",
+   "Yape",
+   {
+    "conf": "of",
+    "como": "Pide en popeyes.com.pe, ingresa el código YAPE y paga con Yape",
+    "canal": "A",
+    "url": "https://www.popeyes.com.pe/yape-salsaton-nuggets"
+   }
+  ],
+  [
+   "Popeyes",
+   "Yape",
+   "precio",
+   19.9,
+   49.75,
+   "",
+   "",
+   "Pausa 10 Alitas Personal Yape: 10 alitas o 10 nuggets o 3 tenders + 1 papa cajún regular. Válido solo los lunes en la web.",
+   "Solo pidiendo en la web o app de Popeyes",
+   "Yape",
+   {
+    "conf": "of",
+    "como": "Pide en popeyes.com.pe, ingresa el código YAPE y paga con Yape",
+    "dias": [
+     1
+    ],
+    "canal": "A",
+    "url": "https://www.popeyes.com.pe/pausa-10-alitas-personal-yape"
+   }
+  ],
+  [
+   "Popeyes",
+   "Yape",
+   "precio",
+   25.9,
+   51.4,
+   "",
+   "",
+   "Yape Popeyes Dúo: 4 piezas de pollo crujiente y 2 papas cajún regular. +S/.4 agrega 2 gaseosas de 500ml",
+   "Solo pidiendo en la web o app de Popeyes",
+   "Yape",
+   {
+    "conf": "of",
+    "como": "Pide en popeyes.com.pe, ingresa el código YAPE y paga con Yape",
+    "canal": "A",
+    "url": "https://www.popeyes.com.pe/yape-popeyes-duo"
+   }
+  ],
+  [
+   "Popeyes",
+   "Yape",
+   "precio",
+   29.9,
+   63.9,
+   "",
+   "",
+   "Yape Salsaton Tenders: 6 tenders + 2 papas cajun regulares + 1 salsa familiar",
+   "Solo pidiendo en la web o app de Popeyes",
+   "Yape",
+   {
+    "conf": "of",
+    "como": "Pide en popeyes.com.pe, ingresa el código YAPE y paga con Yape",
+    "canal": "A",
+    "url": "https://www.popeyes.com.pe/yape-salsaton-tenders"
+   }
+  ],
+  [
+   "Popeyes",
+   "Yape",
+   "precio",
+   32.9,
+   68.9,
+   "",
+   "",
+   "Yape Cajún Dúo: 4 piezas, 4 nuggets y 2 papas cajún regulares.",
+   "Solo pidiendo en la web o app de Popeyes",
+   "Yape",
+   {
+    "conf": "of",
+    "como": "Pide en popeyes.com.pe, ingresa el código YAPE y paga con Yape",
+    "canal": "A",
+    "url": "https://www.popeyes.com.pe/yape-cajun-duo"
+   }
+  ],
+  [
+   "Popeyes",
+   "Yape",
+   "precio",
+   38.9,
+   59.9,
+   "",
+   "",
+   "Full Box: Crea tu box eligiendo entre estas 3 diferentes opciones: 7 nuggets y/o 5 alitas y/o 4 tenders. Como parte de la experiencia…",
+   "Solo pidiendo en la web o app de Popeyes",
+   "Yape",
+   {
+    "conf": "of",
+    "como": "Pide en popeyes.com.pe, ingresa el código YAPE y paga con Yape",
+    "canal": "A",
+    "url": "https://www.popeyes.com.pe/full-box-yape"
+   }
+  ],
+  [
+   "Popeyes",
+   "Yape",
+   "precio",
+   39.9,
+   99.75,
+   "",
+   "",
+   "Pausa Festi 18 Alitas Yape: 18 alitas o 18 nuggets o 6 tenders + 1 papa cajún familiar. Válido solo los lunes en la web.",
+   "Solo pidiendo en la web o app de Popeyes",
+   "Yape",
+   {
+    "conf": "of",
+    "como": "Pide en popeyes.com.pe, ingresa el código YAPE y paga con Yape",
+    "dias": [
+     1
+    ],
+    "canal": "A",
+    "url": "https://www.popeyes.com.pe/pausa-festi-18-alitas-yape"
+   }
+  ],
+  [
+   "Popeyes",
+   "Yape",
+   "precio",
+   44.9,
+   75.84,
+   "",
+   "",
+   "Festi Banquete Yape: 6 piezas de pollo + 1 papa cajun familiar + 2 gaseosas 500ml + 1 salsa familiar + 6 nuggets o alitas",
+   "Solo pidiendo en la web o app de Popeyes",
+   "Yape",
+   {
+    "conf": "of",
+    "como": "Pide en popeyes.com.pe, ingresa el código YAPE y paga con Yape",
+    "canal": "A",
+    "url": "https://www.popeyes.com.pe/festi-banquete-yape"
+   }
+  ],
+  [
+   "Popeyes",
+   "Yape",
+   "precio",
+   49.9,
+   74.35,
+   "",
+   "",
+   "Yape Popeyes 6 Piezas: 6 piezas de pollo crujiente + 8 nuggets + 1 papa cajun familiar",
+   "Solo pidiendo en la web o app de Popeyes",
+   "Yape",
+   {
+    "conf": "of",
+    "como": "Pide en popeyes.com.pe, ingresa el código YAPE y paga con Yape",
+    "canal": "A",
+    "url": "https://www.popeyes.com.pe/yape-popeyes-6-piezas"
+   }
+  ]
+ ]
+}

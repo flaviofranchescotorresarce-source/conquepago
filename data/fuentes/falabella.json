@@ -1,6 +1,6 @@
 {
  "id": "falabella",
- "leido": "2026-12-23T10:46",
+ "leido": "2026-12-23T12:02",
  "filas": [
   [
    "Adex",
@@ -3241,6 +3241,40 @@
    }
   ],
   [
+   "Pikalo",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2026-09-01",
+   "2027-06-30",
+   "20% en la carta salón · Válido en todos los locales",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/pikalo-salon"
+   }
+  ],
+  [
+   "Pikalo",
+   "Tarjeta CMR Falabella",
+   "precio",
+   79.9,
+   106.7,
+   "2026-09-01",
+   "2027-06-30",
+   "1 Píkalo leña + papas · Precio regular: S/106.70",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "ciudad": "Lima",
+    "url": "https://www.bancofalabella.pe/promociones/detalle/pikalo-1"
+   }
+  ],
+  [
    "Pikas y Kopas",
    "Tarjeta CMR Falabella",
    "porcentaje",
@@ -3387,42 +3421,6 @@
     "cat": "Varios",
     "ciudad": "AQP,Otras",
     "url": "https://www.bancofalabella.pe/promociones/detalle/presto-italo-peruano"
-   }
-  ],
-  [
-   "Píkalo Salón",
-   "Tarjeta CMR Falabella",
-   "porcentaje",
-   20,
-   0,
-   "2026-09-01",
-   "2027-06-30",
-   "20% en la carta salón · Válido en todos los locales",
-   "Con tarjeta CMR o débito de Banco Falabella",
-   "Tarjeta CMR Falabella",
-   {
-    "conf": "of",
-    "cat": "Varios",
-    "ciudad": "Lima",
-    "url": "https://www.bancofalabella.pe/promociones/detalle/pikalo-salon"
-   }
-  ],
-  [
-   "Píkalo",
-   "Tarjeta CMR Falabella",
-   "precio",
-   79.9,
-   106.7,
-   "2026-09-01",
-   "2027-06-30",
-   "1 Píkalo leña + papas · Precio regular: S/106.70",
-   "Con tarjeta CMR o débito de Banco Falabella",
-   "Tarjeta CMR Falabella",
-   {
-    "conf": "of",
-    "cat": "Otros",
-    "ciudad": "Lima",
-    "url": "https://www.bancofalabella.pe/promociones/detalle/pikalo-1"
    }
   ],
   [

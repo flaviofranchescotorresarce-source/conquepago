@@ -1,0 +1,1640 @@
+{
+ "id": "inkafarma",
+ "leido": "2026-12-23T12:02",
+ "filas": [
+  [
+   "Inkafarma",
+   "Billetera Sip",
+   "precio",
+   11.4,
+   14.9,
+   "",
+   "",
+   "Shampoo Garnier Fructis Adiós Esponjado (frasco 350 ml)",
+   "Con otro medio de pago: S/12.8",
+   "Billetera Sip",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://inkafarma.pe/producto/shampoo-garnier-fructis-adios-esponjado/080022",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Billetera Sip",
+   "precio",
+   111,
+   179.9,
+   "",
+   "",
+   "Lab Nutrition · Creatine Unflavored Polvo para Solución Oral (pote 500 gr)",
+   "Con otro medio de pago: S/116.9",
+   "Billetera Sip",
+   {
+    "conf": "of",
+    "cat": "Proteínas y creatina",
+    "url": "https://inkafarma.pe/producto/creatine-unflavored-polvo-para-solucion-oral/037896",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Billetera Sip",
+   "precio",
+   137.6,
+   229.8,
+   "",
+   "",
+   "Pack Fotoprotector Isdin Fusion Fluid (super pack)",
+   "Con otro medio de pago: S/144.9",
+   "Billetera Sip",
+   {
+    "conf": "of",
+    "cat": "Protector solar",
+    "url": "https://inkafarma.pe/producto/pack-fotoprotector-isdin-fusion-fluid/PACKDB3",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Billetera Sip",
+   "precio",
+   139.2,
+   195.5,
+   "",
+   "",
+   "Omega 3 Cápsula Blanda Sunwarrior (frasco 60 un)",
+   "Con otro medio de pago: S/146.6",
+   "Billetera Sip",
+   {
+    "conf": "of",
+    "cat": "Vitaminas",
+    "url": "https://inkafarma.pe/producto/omega-3-capsula-blanda-sunwarrior/088206",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Billetera Sip",
+   "precio",
+   151.8,
+   199.8,
+   "",
+   "",
+   "Pack Creatina Applied Nutrition 250gr 2 UN (super pack)",
+   "Con otro medio de pago: S/159.8",
+   "Billetera Sip",
+   {
+    "conf": "of",
+    "cat": "Proteínas y creatina",
+    "url": "https://inkafarma.pe/producto/pack-creatina-applied-nutrition-250gr-2-un/PACKNT577",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Billetera Sip",
+   "precio",
+   167.9,
+   229.8,
+   "",
+   "",
+   "Pack 02 Fotoprotector Isdin Fusion Water Magic SPF50 (super pack)",
+   "Con otro medio de pago: S/176.8",
+   "Billetera Sip",
+   {
+    "conf": "of",
+    "cat": "Protector solar",
+    "url": "https://inkafarma.pe/producto/pack-02-fotoprotector-isdin-fusion-water-magic/PACKDB269",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Billetera Sip",
+   "precio",
+   186.2,
+   280,
+   "",
+   "",
+   "Proteína Muscle Whey Musclen Sabor Fudgy Chocolate (pote 2 kg)",
+   "Con otro medio de pago: S/196",
+   "Billetera Sip",
+   {
+    "conf": "of",
+    "cat": "Proteínas y creatina",
+    "url": "https://inkafarma.pe/producto/supemento-proteico-muscle-whey-musclen-fudgy-chocolate/084505",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Billetera Sip",
+   "precio",
+   186.2,
+   280,
+   "",
+   "",
+   "Suplemento Proteico Musclen Muscle Whey Sabor Creamy Vanilla (pote 2 kg)",
+   "Con otro medio de pago: S/196",
+   "Billetera Sip",
+   {
+    "conf": "of",
+    "cat": "Proteínas y creatina",
+    "url": "https://inkafarma.pe/producto/suplemento-proteico-musclen-muscle-whey-vanilla/084501",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Billetera Sip",
+   "precio",
+   19.9,
+   25.9,
+   "",
+   "",
+   "Shampoo Efecto Keratina Elvive Dream Liso (frasco 370 ml)",
+   "Con otro medio de pago: S/20.9",
+   "Billetera Sip",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://inkafarma.pe/producto/shampoo-efecto-keratina-elvive-dream-liso/078786",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Billetera Sip",
+   "precio",
+   19.9,
+   25.9,
+   "",
+   "",
+   "Shampoo Elvive Hialurónico Pure 370 ML (frasco 370 ml)",
+   "Con otro medio de pago: S/20.9",
+   "Billetera Sip",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://inkafarma.pe/producto/shampoo-hidra-purificante-elvive-hialuronico-pure/067620",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Billetera Sip",
+   "precio",
+   205.2,
+   249.9,
+   "",
+   "",
+   "Applied Nutrition · ISO- XP 100% Proteína Isolatada Sabor Chocolate (bolsa 1000 gr)",
+   "Con otro medio de pago: S/216",
+   "Billetera Sip",
+   {
+    "conf": "of",
+    "cat": "Proteínas y creatina",
+    "url": "https://inkafarma.pe/producto/iso-xp-100-proteina-isolatada-sabor-chocolate/069091",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Billetera Sip",
+   "precio",
+   29.9,
+   39.8,
+   "",
+   "",
+   "Pack Shampoo y Acondicionador Dove Bond Intense Repair (super pack)",
+   "Con otro medio de pago: S/31.9",
+   "Billetera Sip",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://inkafarma.pe/producto/pack-shampoo-y-acondicionador-dove-bond-intense/PACKCP320",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Billetera Sip",
+   "precio",
+   338.3,
+   399.9,
+   "",
+   "",
+   "Muscletech Nitro tech 100% Whey Gold Sabor vainilla (pote 2270 gr)",
+   "Con otro medio de pago: S/356.2",
+   "Billetera Sip",
+   {
+    "conf": "of",
+    "cat": "Proteínas y creatina",
+    "url": "https://inkafarma.pe/producto/muscletech-nitro-tech-100-whey-gold-sabor-vainilla/068497",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Billetera Sip",
+   "precio",
+   338.3,
+   399.9,
+   "",
+   "",
+   "Muscletech Nitro tech Whey Gold Sabor chocolate (pote 2280 gr)",
+   "Con otro medio de pago: S/356.2",
+   "Billetera Sip",
+   {
+    "conf": "of",
+    "cat": "Proteínas y creatina",
+    "url": "https://inkafarma.pe/producto/muscletech-nitro-tech-whey-gold-sabor-chocolate/068498",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Billetera Sip",
+   "precio",
+   34.9,
+   48.2,
+   "",
+   "",
+   "Pack Shampoo y Acondicionador Pantene Pro-V Colageno (super pack)",
+   "Con otro medio de pago: S/36.9",
+   "Billetera Sip",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://inkafarma.pe/producto/pack-shampoo-y-acondionador-pantene-colageno/PACKCB04",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Billetera Sip",
+   "precio",
+   35.5,
+   49.9,
+   "",
+   "",
+   "Demolitor Creatina Monohidratada con Maca Cápsulas (frasco 120 un)",
+   "Con otro medio de pago: S/37.4",
+   "Billetera Sip",
+   {
+    "conf": "of",
+    "cat": "Proteínas y creatina",
+    "url": "https://inkafarma.pe/producto/demolitor-creatina-monohidratada-con-maca-capsulas/067295",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Billetera Sip",
+   "precio",
+   379.9,
+   469.9,
+   "",
+   "",
+   "Applied Nutrition · ISO-XP Whey Protein Isolate Chocolate (pote 1800 gr)",
+   "Con otro medio de pago: S/399.9",
+   "Billetera Sip",
+   {
+    "conf": "of",
+    "cat": "Proteínas y creatina",
+    "url": "https://inkafarma.pe/producto/iso-xp-whey-protein-isolate-chocolate/070069",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Billetera Sip",
+   "precio",
+   379.9,
+   469.9,
+   "",
+   "",
+   "Applied Nutrition · ISO-XP Whey Protein Isolate Vainilla (pote 1 kg)",
+   "Con otro medio de pago: S/399.9",
+   "Billetera Sip",
+   {
+    "conf": "of",
+    "cat": "Proteínas y creatina",
+    "url": "https://inkafarma.pe/producto/iso-xp-whey-protein-isolate-vainilla/070068",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Billetera Sip",
+   "precio",
+   39,
+   54.9,
+   "",
+   "",
+   "Sunvit Fish Oil 1000 mg Cápsula Blanda (frasco 60 un)",
+   "Con otro medio de pago: S/41.1",
+   "Billetera Sip",
+   {
+    "conf": "of",
+    "cat": "Vitaminas",
+    "url": "https://inkafarma.pe/producto/sunvit-fish-oil-1000-mg-capsula-blanda/066626",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Billetera Sip",
+   "precio",
+   44.4,
+   62.5,
+   "",
+   "",
+   "Sunvit Nat Omega 3-6-9 500mg Cápsulas blanda (frasco 90 un)",
+   "Con otro medio de pago: S/46.8",
+   "Billetera Sip",
+   {
+    "conf": "of",
+    "cat": "Vitaminas",
+    "url": "https://inkafarma.pe/producto/sunvit-nat-omega-3-500mg-capsulas-blanda/037840",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Billetera Sip",
+   "precio",
+   455.8,
+   569.8,
+   "",
+   "",
+   "Pack Applied Nutrition Iso XP Chocolate Dessert + Creatine Monohydrate (super pack)",
+   "Con otro medio de pago: S/479.8",
+   "Billetera Sip",
+   {
+    "conf": "of",
+    "cat": "Proteínas y creatina",
+    "url": "https://inkafarma.pe/producto/pack-iso-xp-chocolate-dessert-creatine-monohydrate/PACKNT566",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Billetera Sip",
+   "precio",
+   47,
+   66,
+   "",
+   "",
+   "Aceite De Pescado 1000 mg MaxXomega 3 (caja 30 un)",
+   "Con otro medio de pago: S/49.5",
+   "Billetera Sip",
+   {
+    "conf": "of",
+    "cat": "Vitaminas",
+    "url": "https://inkafarma.pe/producto/aceite-de-pescado-1000-mg-maxxomega-3/006551",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Billetera Sip",
+   "precio",
+   49,
+   68.9,
+   "",
+   "",
+   "Omega 3 + Vitamina E Drasanvi Cápsula Blanda (frasco 100 un)",
+   "Con otro medio de pago: S/51.6",
+   "Billetera Sip",
+   {
+    "conf": "of",
+    "cat": "Vitaminas",
+    "url": "https://inkafarma.pe/producto/omega-3-vitamina-e-capsula-blanda/085051",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Billetera Sip",
+   "precio",
+   49.1,
+   69,
+   "",
+   "",
+   "Amazon Andes · Omega 3-6-9 Sacha Inchi Capsulas blandas (frasco 100 un)",
+   "Con otro medio de pago: S/51.7",
+   "Billetera Sip",
+   {
+    "conf": "of",
+    "cat": "Vitaminas",
+    "url": "https://inkafarma.pe/producto/omega-3-6-9-sacha-inchi-capsulas-blandas/068447",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Billetera Sip",
+   "precio",
+   53.3,
+   75,
+   "",
+   "",
+   "Mason · Omega 3 Fish Oil Cápsulas Blandas (frasco 60 un)",
+   "Con otro medio de pago: S/56.2",
+   "Billetera Sip",
+   {
+    "conf": "of",
+    "cat": "Vitaminas",
+    "url": "https://inkafarma.pe/producto/omega-3-fish-oil-capsulas-blandas/017916",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Billetera Sip",
+   "precio",
+   53.3,
+   75,
+   "",
+   "",
+   "Sacha Inchi Omega 3-6-9 Amazon Andes (frasco 60 un)",
+   "Con otro medio de pago: S/56.2",
+   "Billetera Sip",
+   {
+    "conf": "of",
+    "cat": "Vitaminas",
+    "url": "https://inkafarma.pe/producto/sacha-inchi-omega-3-6-9-amazon-andes-/034700",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Billetera Sip",
+   "precio",
+   54.7,
+   76.9,
+   "",
+   "",
+   "Sunvit Fish Oil 1000 mg Cápsula Blanda (frasco 100 un)",
+   "Con otro medio de pago: S/57.6",
+   "Billetera Sip",
+   {
+    "conf": "of",
+    "cat": "Vitaminas",
+    "url": "https://inkafarma.pe/producto/sunvit-fish-oil-1000-mg-capsula-blanda/037803",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Billetera Sip",
+   "precio",
+   74.9,
+   97.8,
+   "",
+   "",
+   "Pack 02 Shampoo Head & Shoulders Anti-resequedad 1 LT (super pack)",
+   "Con otro medio de pago: S/79.9",
+   "Billetera Sip",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://inkafarma.pe/producto/pack-02-shampoo-h-s-anti-resequedad-1lt/PACKCP318",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Billetera Sip",
+   "precio",
+   75.5,
+   106,
+   "",
+   "",
+   "Newscience · Up Omega 3 Ultra Pure Cápsula Blanda (frasco 60 un)",
+   "Con otro medio de pago: S/79.5",
+   "Billetera Sip",
+   {
+    "conf": "of",
+    "cat": "Vitaminas",
+    "url": "https://inkafarma.pe/producto/up-omega-3-ultra-pure-capsula-blanda/084768",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Billetera Sip",
+   "precio",
+   75.9,
+   99.9,
+   "",
+   "",
+   "Applied Nutrition · Creatine Monohydrate 250g Polvo Oral (pote 250 gr)",
+   "Con otro medio de pago: S/79.9",
+   "Billetera Sip",
+   {
+    "conf": "of",
+    "cat": "Proteínas y creatina",
+    "url": "https://inkafarma.pe/producto/creatine-monohydrate-250g-polvo-oral/076939",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Billetera Sip",
+   "precio",
+   85.4,
+   119.9,
+   "",
+   "",
+   "Demolitor Creatina Monohidratada con Maca Polvo (pote 500 gr)",
+   "Con otro medio de pago: S/89.9",
+   "Billetera Sip",
+   {
+    "conf": "of",
+    "cat": "Proteínas y creatina",
+    "url": "https://inkafarma.pe/producto/demolitor-creatina-monohidratada-con-maca-polvo/067294",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Billetera Sip",
+   "precio",
+   9.9,
+   14.5,
+   "",
+   "",
+   "Shampoo Savital Colágeno y Sábila (frasco 510 ml)",
+   "Con otro medio de pago: S/10.9",
+   "Billetera Sip",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://inkafarma.pe/producto/shampoo-savita-colageno-y-sabila/012363",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Billetera Sip",
+   "precio",
+   9.9,
+   14.5,
+   "",
+   "",
+   "Shampoo Savital Elixir de Romero Biotina y Sábila (frasco 510 ml)",
+   "Con otro medio de pago: S/10.9",
+   "Billetera Sip",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://inkafarma.pe/producto/shampoo-savital-elixir-de-romero-biotina-y-sabila/079872",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Billetera Sip",
+   "precio",
+   9.9,
+   14.5,
+   "",
+   "",
+   "Shampoo Savital Menta y Eucalipto (botella 510 ml)",
+   "Con otro medio de pago: S/10.9",
+   "Billetera Sip",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://inkafarma.pe/producto/shampoo-savital-menta-y-eucalipto/069844",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Billetera Sip",
+   "precio",
+   9.9,
+   14.9,
+   "",
+   "",
+   "Shampoo Sedal Zero Caspa 2 en 1 (frasco 340 ml)",
+   "Con otro medio de pago: S/10.7",
+   "Billetera Sip",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://inkafarma.pe/producto/shampoo-sedal-zero-caspa-2-en-1-frasco-340-ml/038392",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   10.7,
+   14.9,
+   "",
+   "",
+   "Shampoo Sedal Zero Caspa 2 en 1 (frasco 340 ml)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://inkafarma.pe/producto/shampoo-sedal-zero-caspa-2-en-1-frasco-340-ml/038392",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   10.9,
+   14.5,
+   "",
+   "",
+   "Shampoo Savital Colágeno y Sábila (frasco 510 ml)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://inkafarma.pe/producto/shampoo-savita-colageno-y-sabila/012363",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   10.9,
+   14.5,
+   "",
+   "",
+   "Shampoo Savital Elixir de Romero Biotina y Sábila (frasco 510 ml)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://inkafarma.pe/producto/shampoo-savital-elixir-de-romero-biotina-y-sabila/079872",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   10.9,
+   14.5,
+   "",
+   "",
+   "Shampoo Savital Menta y Eucalipto (botella 510 ml)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://inkafarma.pe/producto/shampoo-savital-menta-y-eucalipto/069844",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   109.9,
+   129.9,
+   "",
+   "",
+   "FotoUltra 100 Isdin Active Unify Fusión Fluid Color (frasco 50 ml)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Protector solar",
+    "url": "https://inkafarma.pe/producto/fotoultra-100-isdin-active-unify-fusion-fluid-colo/012237",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   109.9,
+   139.9,
+   "",
+   "",
+   "FotoUltra Spot Prevent Fusión Fluid SPF 100+ Isdin (frasco 50 ml)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Protector solar",
+    "url": "https://inkafarma.pe/producto/fotoultra-spot-prevent-fusion-fluid-spf-100-isdin/009562",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   109.9,
+   139.9,
+   "",
+   "",
+   "Fotoprotector Isdin FusionWater Magic Repair con Color SPF50 (frasco 50 ml)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Protector solar",
+    "url": "https://inkafarma.pe/producto/fotoprotector-isdin-fusionwater-magic-repair-spf50/074383",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   111.9,
+   152,
+   "",
+   "",
+   "Optimun Nutrition · Creatina Optimum Nutrition 300gr y scoop y antihumedad Monohidratada Micronizada y Portasuplementos (un 1 un)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Proteínas y creatina",
+    "url": "https://inkafarma.pe/producto/creatina-optimum-nutrition-300gr-y-scoop-y-antihumedad-monohidratada-micronizada-y-portasuplementos/1762523699693",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   116.9,
+   179.9,
+   "",
+   "",
+   "Lab Nutrition · Creatine Unflavored Polvo para Solución Oral (pote 500 gr)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Proteínas y creatina",
+    "url": "https://inkafarma.pe/producto/creatine-unflavored-polvo-para-solucion-oral/037896",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   12.8,
+   14.9,
+   "",
+   "",
+   "Shampoo Garnier Fructis Adiós Esponjado (frasco 350 ml)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://inkafarma.pe/producto/shampoo-garnier-fructis-adios-esponjado/080022",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   144.9,
+   229.8,
+   "",
+   "",
+   "Pack Fotoprotector Isdin Fusion Fluid (super pack)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Protector solar",
+    "url": "https://inkafarma.pe/producto/pack-fotoprotector-isdin-fusion-fluid/PACKDB3",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   146.6,
+   195.5,
+   "",
+   "",
+   "Omega 3 Cápsula Blanda Sunwarrior (frasco 60 un)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Vitaminas",
+    "url": "https://inkafarma.pe/producto/omega-3-capsula-blanda-sunwarrior/088206",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   159.8,
+   199.8,
+   "",
+   "",
+   "Pack Creatina Applied Nutrition 250gr 2 UN (super pack)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Proteínas y creatina",
+    "url": "https://inkafarma.pe/producto/pack-creatina-applied-nutrition-250gr-2-un/PACKNT577",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   16.5,
+   21.5,
+   "",
+   "",
+   "Shampoo Anti-Comezón Head & Shoulders Menta Extra Refrescante (botella 375 ml)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://inkafarma.pe/producto/shampoo-anti-comezon-head-shoulders/071474",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   16.5,
+   21.5,
+   "",
+   "",
+   "Shampoo Head & Shoulders Old Spice para Hombres (frasco 375 ml)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://inkafarma.pe/producto/shampoo-head-shoulders-old-spice-para-hombres/010945",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   169,
+   199.9,
+   "",
+   "",
+   "Omega 3 Fish Oil Nature's Truth - 250 cápsulas (un 1 un)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Vitaminas",
+    "url": "https://inkafarma.pe/producto/Omega-3-Fish-Oil-Nature's-Truth---250-cápsulas/1757699002561",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   176.8,
+   229.8,
+   "",
+   "",
+   "Pack 02 Fotoprotector Isdin Fusion Water Magic SPF50 (super pack)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Protector solar",
+    "url": "https://inkafarma.pe/producto/pack-02-fotoprotector-isdin-fusion-water-magic/PACKDB269",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   196,
+   280,
+   "",
+   "",
+   "Proteína Muscle Whey Musclen Sabor Fudgy Chocolate (pote 2 kg)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Proteínas y creatina",
+    "url": "https://inkafarma.pe/producto/supemento-proteico-muscle-whey-musclen-fudgy-chocolate/084505",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   196,
+   280,
+   "",
+   "",
+   "Suplemento Proteico Musclen Muscle Whey Sabor Creamy Vanilla (pote 2 kg)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Proteínas y creatina",
+    "url": "https://inkafarma.pe/producto/suplemento-proteico-musclen-muscle-whey-vanilla/084501",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   20.9,
+   25.9,
+   "",
+   "",
+   "Shampoo Efecto Keratina Elvive Dream Liso (frasco 370 ml)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://inkafarma.pe/producto/shampoo-efecto-keratina-elvive-dream-liso/078786",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   20.9,
+   25.9,
+   "",
+   "",
+   "Shampoo Elvive Hialurónico Pure 370 ML (frasco 370 ml)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://inkafarma.pe/producto/shampoo-hidra-purificante-elvive-hialuronico-pure/067620",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   216,
+   249.9,
+   "",
+   "",
+   "Applied Nutrition · ISO- XP 100% Proteína Isolatada Sabor Chocolate (bolsa 1000 gr)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Proteínas y creatina",
+    "url": "https://inkafarma.pe/producto/iso-xp-100-proteina-isolatada-sabor-chocolate/069091",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   247,
+   329,
+   "",
+   "",
+   "Lab Nutrition · 100% Hydrolyzed Whey Protein Isolate Milk Chocolate Polvo Oral (pote 907 gr)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Proteínas y creatina",
+    "url": "https://inkafarma.pe/producto/100-hydrolyzed-whey-protein-isolate-milk-chocolate/076933",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   247,
+   329,
+   "",
+   "",
+   "Lab Nutrition · 100% Hydrolyzed Whey Protein Isolate Vainilla Polvo Oral (pote 907 gr)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Proteínas y creatina",
+    "url": "https://inkafarma.pe/producto/100-hydrolyzed-whey-protein-isolate-vainilla/076932",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   31.9,
+   39.8,
+   "",
+   "",
+   "Pack Shampoo y Acondicionador Dove Bond Intense Repair (super pack)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://inkafarma.pe/producto/pack-shampoo-y-acondicionador-dove-bond-intense/PACKCP320",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   356.2,
+   399.9,
+   "",
+   "",
+   "Muscletech Nitro tech 100% Whey Gold Sabor vainilla (pote 2270 gr)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Proteínas y creatina",
+    "url": "https://inkafarma.pe/producto/muscletech-nitro-tech-100-whey-gold-sabor-vainilla/068497",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   356.2,
+   399.9,
+   "",
+   "",
+   "Muscletech Nitro tech Whey Gold Sabor chocolate (pote 2280 gr)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Proteínas y creatina",
+    "url": "https://inkafarma.pe/producto/muscletech-nitro-tech-whey-gold-sabor-chocolate/068498",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   36.9,
+   48.2,
+   "",
+   "",
+   "Pack Shampoo y Acondicionador Pantene Pro-V Colageno (super pack)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://inkafarma.pe/producto/pack-shampoo-y-acondionador-pantene-colageno/PACKCB04",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   37.4,
+   49.9,
+   "",
+   "",
+   "Demolitor Creatina Monohidratada con Maca Cápsulas (frasco 120 un)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Proteínas y creatina",
+    "url": "https://inkafarma.pe/producto/demolitor-creatina-monohidratada-con-maca-capsulas/067295",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   399,
+   590,
+   "",
+   "",
+   "Nordic Naturals Ultimate Omega 1280 mg - 180 soft gels (un 1 un)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Vitaminas",
+    "url": "https://inkafarma.pe/producto/nordic-naturals-ultimate-omega-1280-mg-180-soft-gels/1771264923342",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   399.9,
+   469.9,
+   "",
+   "",
+   "Applied Nutrition · ISO-XP Whey Protein Isolate Chocolate (pote 1800 gr)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Proteínas y creatina",
+    "url": "https://inkafarma.pe/producto/iso-xp-whey-protein-isolate-chocolate/070069",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   399.9,
+   469.9,
+   "",
+   "",
+   "Applied Nutrition · ISO-XP Whey Protein Isolate Vainilla (pote 1 kg)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Proteínas y creatina",
+    "url": "https://inkafarma.pe/producto/iso-xp-whey-protein-isolate-vainilla/070068",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   41.1,
+   54.9,
+   "",
+   "",
+   "Sunvit Fish Oil 1000 mg Cápsula Blanda (frasco 60 un)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Vitaminas",
+    "url": "https://inkafarma.pe/producto/sunvit-fish-oil-1000-mg-capsula-blanda/066626",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   46.8,
+   62.5,
+   "",
+   "",
+   "Sunvit Nat Omega 3-6-9 500mg Cápsulas blanda (frasco 90 un)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Vitaminas",
+    "url": "https://inkafarma.pe/producto/sunvit-nat-omega-3-500mg-capsulas-blanda/037840",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   477,
+   639,
+   "",
+   "",
+   "Lab Nutrition · Premium Whey Protein Polvo Sabor Vainilla (frasco 2580 gr)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Proteínas y creatina",
+    "url": "https://inkafarma.pe/producto/premium-whey-polvo-sabor-vainilla/029497",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   479.8,
+   569.8,
+   "",
+   "",
+   "Pack Applied Nutrition Iso XP Chocolate Dessert + Creatine Monohydrate (super pack)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Proteínas y creatina",
+    "url": "https://inkafarma.pe/producto/pack-iso-xp-chocolate-dessert-creatine-monohydrate/PACKNT566",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   49.5,
+   66,
+   "",
+   "",
+   "Aceite De Pescado 1000 mg MaxXomega 3 (caja 30 un)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Vitaminas",
+    "url": "https://inkafarma.pe/producto/aceite-de-pescado-1000-mg-maxxomega-3/006551",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   51.6,
+   68.9,
+   "",
+   "",
+   "Omega 3 + Vitamina E Drasanvi Cápsula Blanda (frasco 100 un)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Vitaminas",
+    "url": "https://inkafarma.pe/producto/omega-3-vitamina-e-capsula-blanda/085051",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   51.7,
+   69,
+   "",
+   "",
+   "Amazon Andes · Omega 3-6-9 Sacha Inchi Capsulas blandas (frasco 100 un)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Vitaminas",
+    "url": "https://inkafarma.pe/producto/omega-3-6-9-sacha-inchi-capsulas-blandas/068447",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   56.2,
+   75,
+   "",
+   "",
+   "Mason · Omega 3 Fish Oil Cápsulas Blandas (frasco 60 un)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Vitaminas",
+    "url": "https://inkafarma.pe/producto/omega-3-fish-oil-capsulas-blandas/017916",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   56.2,
+   75,
+   "",
+   "",
+   "Sacha Inchi Omega 3-6-9 Amazon Andes (frasco 60 un)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Vitaminas",
+    "url": "https://inkafarma.pe/producto/sacha-inchi-omega-3-6-9-amazon-andes-/034700",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   57.6,
+   76.9,
+   "",
+   "",
+   "Sunvit Fish Oil 1000 mg Cápsula Blanda (frasco 100 un)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Vitaminas",
+    "url": "https://inkafarma.pe/producto/sunvit-fish-oil-1000-mg-capsula-blanda/037803",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   65,
+   178,
+   "",
+   "",
+   "PACK X 02 - Creatina Universe nutrition 150 G - Creatina Monohidratada y Micronizada (un 1 un)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Proteínas y creatina",
+    "url": "https://inkafarma.pe/producto/pack-x-02-creatina-universe-nutrition-150-g-creatina-monohidratada-y-micronizada/1789062885713",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   79.5,
+   106,
+   "",
+   "",
+   "Newscience · Up Omega 3 Ultra Pure Cápsula Blanda (frasco 60 un)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Vitaminas",
+    "url": "https://inkafarma.pe/producto/up-omega-3-ultra-pure-capsula-blanda/084768",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   79.9,
+   97.8,
+   "",
+   "",
+   "Pack 02 Shampoo Head & Shoulders Anti-resequedad 1 LT (super pack)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://inkafarma.pe/producto/pack-02-shampoo-h-s-anti-resequedad-1lt/PACKCP318",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   79.9,
+   99.9,
+   "",
+   "",
+   "Applied Nutrition · Creatine Monohydrate 250g Polvo Oral (pote 250 gr)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Proteínas y creatina",
+    "url": "https://inkafarma.pe/producto/creatine-monohydrate-250g-polvo-oral/076939",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   89.9,
+   119.9,
+   "",
+   "",
+   "Demolitor Creatina Monohidratada con Maca Polvo (pote 500 gr)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Proteínas y creatina",
+    "url": "https://inkafarma.pe/producto/demolitor-creatina-monohidratada-con-maca-polvo/067294",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   93.9,
+   114.9,
+   "",
+   "",
+   "Fotoprotector ISDIN Fusion Water Magic SPF50 (frasco 50 ml)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Protector solar",
+    "url": "https://inkafarma.pe/producto/fotoprotector-isdin-fusion-water-magic-spf50/069106",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   99.9,
+   124.9,
+   "",
+   "",
+   "Fotoprotector Isdin FusionWater Light SPF50 (frasco 50 ml)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Protector solar",
+    "url": "https://inkafarma.pe/producto/fotoprotector-isdin-fusionwater-light-spf50/074413",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   99.9,
+   124.9,
+   "",
+   "",
+   "Fotoprotector Isdin Fusión Water Medium SPF50 (frasco 50 ml)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Protector solar",
+    "url": "https://inkafarma.pe/producto/fotoprotector-isdin-fusion-water-medium-spf50/073609",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   99.9,
+   124.9,
+   "",
+   "",
+   "Fotoprotector Isdin Fusión Water Pediatrics SPF50 (frasco 50 ml)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Protector solar",
+    "url": "https://inkafarma.pe/producto/fotoprotector-isdin-fusion-water-pediatrics-spf50/073610",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ]
+ ]
+}

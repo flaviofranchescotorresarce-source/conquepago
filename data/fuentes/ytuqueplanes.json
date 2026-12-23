@@ -1,6 +1,6 @@
 {
  "id": "ytuqueplanes",
- "leido": "2026-12-23T10:46",
+ "leido": "2026-12-23T12:02",
  "filas": [
   [
    "Amazonas",
@@ -3116,6 +3116,25 @@
     "canal": "WEB",
     "dest": "Ica",
     "url": "https://www.ytuqueplanes.com/ofertas/caballos-calma-y-serenity-lodge-1669"
+   }
+  ],
+  [
+   "Ica",
+   "Promo del local",
+   "precio",
+   595.0,
+   665.0,
+   "",
+   "",
+   "Ica Mágica: Desierto, Dromedarios y Mar · 3 días / 2 noches",
+   "La ofrece Viñas Travel Peru · mínimo 2 personas · pregunta si el precio es por persona · no dice hasta cuándo vale: confirma antes de pagar",
+   "Y tú qué planes",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "canal": "WEB",
+    "dest": "Ica",
+    "url": "https://www.ytuqueplanes.com/ofertas/ica-magica-desierto-dromedarios-y-mar-1828"
    }
   ],
   [

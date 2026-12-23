@@ -1,6 +1,6 @@
 {
  "id": "cuponidad",
- "leido": "2026-12-23T10:46",
+ "leido": "2026-12-23T12:02",
  "filas": [
   [
    "1click.pe",
@@ -7220,24 +7220,6 @@
    "Kairo Sushi Nikkei",
    "Cuponidad",
    "precio",
-   45.9,
-   0,
-   "",
-   "",
-   "60 Makis : 5 tablas de 12 piezas cada una a elección. Recojo o Delivery",
-   "Compra el cupón en Cuponidad · no vale en feriados",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "cat": "Sushi",
-    "url": "https://cuponidad.pe/60-makis-5-tablas-de-12-piezas-cada-una-a-eleccion-recojo-o-delivery-46373",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Kairo Sushi Nikkei",
-   "Cuponidad",
-   "precio",
    94.9,
    0,
    "",
@@ -11088,7 +11070,6 @@
    "Cuponidad",
    {
     "conf": "of",
-    "cat": "Varios",
     "url": "https://cuponidad.pe/taco-bellsuper-combo-con-taco-burrito-complemento-y-bebida-6-localescupon-movil-41766",
     "ciudad": "Lima"
    }

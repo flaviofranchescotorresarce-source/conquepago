@@ -1,6 +1,6 @@
 {
  "id": "nutripoint",
- "leido": "2026-12-23T10:46",
+ "leido": "2026-12-23T12:02",
  "filas": [
   [
    "NutriPoint",
@@ -16,6 +16,7 @@
    {
     "conf": "of",
     "canal": "A",
+    "prod": 1,
     "url": "https://www.nutripoint.com.pe/packx12-aminoenergy-hidratacion-355ml/p"
    }
   ],
@@ -33,6 +34,7 @@
    {
     "conf": "of",
     "canal": "A",
+    "prod": 1,
     "url": "https://www.nutripoint.com.pe/pack-melatonina-gomitas-nutricost-tiras-nasales-wayra/p"
    }
   ],
@@ -50,6 +52,7 @@
    {
     "conf": "of",
     "canal": "A",
+    "prod": 1,
     "url": "https://www.nutripoint.com.pe/pack-lipo6uc-60caps-cla-180caps/p"
    }
   ],
@@ -67,6 +70,7 @@
    {
     "conf": "of",
     "canal": "A",
+    "prod": 1,
     "url": "https://www.nutripoint.com.pe/creatina-500g-dymatize-geles-energeticos/p"
    }
   ],
@@ -84,6 +88,7 @@
    {
     "conf": "of",
     "canal": "A",
+    "prod": 1,
     "url": "https://www.nutripoint.com.pe/creatina-nutrex-300-omega3-180-windmill/p"
    }
   ],
@@ -101,6 +106,7 @@
    {
     "conf": "of",
     "canal": "A",
+    "prod": 1,
     "url": "https://www.nutripoint.com.pe/pack-x2-lipo6-intense-ultra-concentrate-60caps/p"
    }
   ],
@@ -118,6 +124,7 @@
    {
     "conf": "of",
     "canal": "A",
+    "prod": 1,
     "url": "https://www.nutripoint.com.pe/pack-duo-amino-energy-355ml/p"
    }
   ],
@@ -135,6 +142,7 @@
    {
     "conf": "of",
     "canal": "A",
+    "prod": 1,
     "url": "https://www.nutripoint.com.pe/pack-duo-gold-standard-protein-shake-optimum-nutrition/p"
    }
   ],
@@ -152,6 +160,7 @@
    {
     "conf": "of",
     "canal": "A",
+    "prod": 1,
     "url": "https://www.nutripoint.com.pe/whey-isolate-1-5lb-hot-blood-375g/p"
    }
   ],
@@ -169,6 +178,7 @@
    {
     "conf": "of",
     "canal": "A",
+    "prod": 1,
     "url": "https://www.nutripoint.com.pe/pack-carnivor-mass-bebible-shaker/p"
    }
   ],
@@ -186,6 +196,7 @@
    {
     "conf": "of",
     "canal": "A",
+    "prod": 1,
     "url": "https://www.nutripoint.com.pe/pack-x2-creatina-creapure-monohidratada-500g-dymatize/p"
    }
   ],
@@ -203,6 +214,7 @@
    {
     "conf": "of",
     "canal": "A",
+    "prod": 1,
     "url": "https://www.nutripoint.com.pe/pack-carnivor-beef-bebible-shaker/p"
    }
   ],
@@ -220,6 +232,7 @@
    {
     "conf": "of",
     "canal": "A",
+    "prod": 1,
     "url": "https://www.nutripoint.com.pe/pack-syntrax-goliath-12lb-creatina-300g-ultimate-nutrition/p"
    }
   ],
@@ -237,6 +250,7 @@
    {
     "conf": "of",
     "canal": "A",
+    "prod": 1,
     "url": "https://www.nutripoint.com.pe/pack-platinum-hydrowhey-3-61lb---creatina-nutrex-300g-|-masa-muscular/p"
    }
   ],
@@ -254,6 +268,7 @@
    {
     "conf": "of",
     "canal": "A",
+    "prod": 1,
     "url": "https://www.nutripoint.com.pe/dymatize-iso100-3lb-creatina-regalo/p"
    }
   ],
@@ -271,6 +286,7 @@
    {
     "conf": "of",
     "canal": "A",
+    "prod": 1,
     "url": "https://www.nutripoint.com.pe/pack-gold-standard-whey-5lb-creatina-300g-optimum-nutrition/p"
    }
   ],
@@ -288,6 +304,7 @@
    {
     "conf": "of",
     "canal": "A",
+    "prod": 1,
     "url": "https://www.nutripoint.com.pe/pack-gold-isolate-5lb-creatina-300g-on/p"
    }
   ],
@@ -305,6 +322,7 @@
    {
     "conf": "of",
     "canal": "A",
+    "prod": 1,
     "url": "https://www.nutripoint.com.pe/pack-x3-zinc-gluconate-50mg-b12-250mcg-d3-25mcg-windmill/p"
    }
   ]

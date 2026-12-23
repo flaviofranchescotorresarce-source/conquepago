@@ -1,6 +1,6 @@
 {
  "id": "cencosud",
- "leido": "2026-12-23T10:46",
+ "leido": "2026-12-23T12:02",
  "filas": [
   [
    "Aerolíneas",
@@ -558,7 +558,6 @@
    "Tarjeta Cencosud",
    {
     "conf": "of",
-    "cat": "Calzado",
     "como": "Usa el código CENCOSUD20",
     "url": "https://www.tarjetacencosud.pe/promotion/hush-puppies/"
    }
