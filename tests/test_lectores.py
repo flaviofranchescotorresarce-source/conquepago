@@ -125,7 +125,7 @@ class Lectores(unittest.TestCase):
                  '- KFC: 1 Krunchy BBQ a S/ 9.90 en KFC con Yape · S/ 9.90 (antes S/ 13.90) · Yape · hasta el 27 de diciembre · https://d/kfc\n'
                  '- Tambo: 2 Tortas A 7.90 Dic26 a S/ 7.90 en Tambo con Yape · S/ 7.90 (antes S/ 10.80) · Yape · hasta el 6 de enero · https://d/tambo\n'
                  "- Papa John's: 1 Pizza a S/ 11.90 en Papa John's con Plin · S/ 11.90 · Plin · hasta el 31 de diciembre · https://d/plin\n"
-                 '- El Tambo II: 1/4 Pollo a S/ 18.50 en El Tambo II con Yape · S/ 18.50 (antes S/ 28.90) · Yape · hasta el 27 de diciembre · https://d/dos\n'
+                 '- El Tambo II: No aplica feriados: 1/4 Pollo a S/ 18.50 en El Tambo II con Yape · S/ 18.50 (antes S/ 28.90) · Yape · hasta el 27 de diciembre · https://d/dos\n'
                  '# Ofertas online activas\n- Ripley: algo · S/ 1.00 · Yape · hasta el 1 de enero · https://d/no\n')
 
         def ficha(pasos, *condiciones):
@@ -142,7 +142,7 @@ class Lectores(unittest.TestCase):
         self.assertEqual((kfc[0], kfc[1], kfc[3], kfc[4], kfc[6], kfc[7]), ('KFC', 'Yape', 9.9, 13.9, '2026-12-27', '1 Krunchy BBQ'))
         self.assertEqual((kfc[10]['max'], kfc[10]['ciudad'], kfc[10]['conf']), (2, 'AQP,Cusco,Otras', 'rep'))
         self.assertEqual((tambo[6], tambo[7], tambo[10]['como']), ('2027-01-06', '2 Tortas', 'En caja, di el código YAP1MDIC26 y paga con Yape'))
-        self.assertEqual((dos[0], dos[10]['dias'], dos[10].get('ciudad', '')), ('El Tambo II', [1, 2, 3, 4, 5], ''))  # no es la tienda Tambo
+        self.assertEqual((dos[0], dos[7], dos[10]['dias'], dos[10].get('ciudad', '')), ('El Tambo II', '1/4 Pollo', [1, 2, 3, 4, 5], ''))  # no es la tienda Tambo
         self.assertIn('app Yape', dos[10]['como'])
 
     # ── tiendas ──

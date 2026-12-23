@@ -68,6 +68,17 @@
    "Es una promo exclusiva para pagar con Yape."
   ]
  },
+ "https://eldaterocuponero.com/promos/comida/yape-chilis-12-tostada-chips-2-gaseosas": {
+  "leida": "2026-12-23",
+  "pasos": "Ve a un local de Chili's: esta promo no se compra dentro de la app. Pide «½ Tostada Chips + 2 Gaseosas» en caja. Paga S/ 9.90 con Yape ahí mismo.",
+  "condiciones": [
+   "Se paga con Yape en la caja del local.",
+   "Válida en locales Chilis a nivel nacional para consumo en salón.",
+   "No aplica los domingos ni feriados y está sujeta a disponibilidad de cada establecimiento.",
+   "Tiene stock limitado: puede agotarse antes de la fecha de fin.",
+   "Es una promo exclusiva para pagar con Yape."
+  ]
+ },
  "https://eldaterocuponero.com/promos/comida/yape-chilis-no-aplica-feriados-12-tostada-chips-2-gaseosas": {
   "leida": "2026-12-23",
   "pasos": "Ve a un local de Chili's: esta promo no se compra dentro de la app. Pide «No aplica feriados: ½ Tostada Chips + 2 Gaseosas» en caja. Paga S/ 9.90 con Yape ahí mismo.",
@@ -76,6 +87,31 @@
    "No valido para feriados.",
    "Válida en locales Chilis a nivel nacional para consumo en salón.",
    "No aplica los domingos ni feriados y está sujeta a disponibilidad de cada establecimiento.",
+   "Tiene stock limitado: puede agotarse antes de la fecha de fin.",
+   "Es una promo exclusiva para pagar con Yape."
+  ]
+ },
+ "https://eldaterocuponero.com/promos/comida/yape-chinawok-1-arroz-chaufa": {
+  "leida": "2026-12-23",
+  "pasos": "Abre Yape, entra a Promos y busca Chinawok. Compra «1 Arroz Chaufa» pagando S/ 6.90 dentro de Yape. En «Mis compras» de Yape te sale el código y los pasos para canjearla. Ve al local de Chinawok y muestra ese código para recibir tu pedido.",
+  "condiciones": [
+   "Se compra en la app de Yape y se canjea en el local con el código.",
+   "Válido a Nivel Nacional excepto en Chinawok de Jesús María y local Aeropuerto.",
+   "Válida solo para consumo en salón.",
+   "No es válida para pedidos a través de terceros.",
+   "Tiene stock limitado: puede agotarse antes de la fecha de fin.",
+   "Es una promo exclusiva para pagar con Yape."
+  ]
+ },
+ "https://eldaterocuponero.com/promos/comida/yape-donde-walter-hijo-del-mostrito": {
+  "leida": "2026-12-23",
+  "pasos": "Abre Yape, entra a Promos y busca Donde Walter. Compra «Hijo Del Mostrito» pagando S/ 21.90 dentro de Yape. En «Mis compras» de Yape te sale el código y los pasos para canjearla. Ve al local de Donde Walter y muestra ese código para recibir tu pedido.",
+  "condiciones": [
+   "Se compra en la app de Yape y se canjea en el local con el código.",
+   "No válido feriados ni días festivos.",
+   "Si el cliente desea la promo para llevar, tendrá un recargo de S/2.",
+   "Incluye: 1/8 de Pollo, Papas Fritas y Arroz Chaufa Personal.",
+   "Elección…",
    "Tiene stock limitado: puede agotarse antes de la fecha de fin.",
    "Es una promo exclusiva para pagar con Yape."
   ]
@@ -210,6 +246,21 @@
    "Es una promo exclusiva para pagar con Yape."
   ]
  },
+ "https://eldaterocuponero.com/promos/comida/yape-norkys-1-4-pollo-papas-gaseosa-500-ml": {
+  "leida": "2026-12-23",
+  "pasos": "Abre Yape, entra a Promos y busca Norky's. Compra «1/4 Pollo + papas + gaseosa 500 ml» pagando S/ 22.90 dentro de Yape. En «Mis compras» de Yape te sale el código y los pasos para canjearla. Ve al local de Norky's y muestra ese código para recibir tu pedido.",
+  "condiciones": [
+   "Se compra en la app de Yape y se canjea en el local con el código.",
+   "Válida en restaurantes y autoservicios (patios de comida) a nivel nacional, excepto en Norkys La Rambla, Norkys Puno Patio, Norkys Mall Aventura Iquitos, Norkys Mega Villa El Salvador Rest, Norkys Mega Villa El Salvador Rest 2 y Norkys Express.",
+   "Presenta el código generado por Yape e indica que utilizarás la promoción antes del consumo; de lo contrario, se cobrará el precio regular vigente.",
+   "Presa y stock sujetos a disponibilidad de cada local.",
+   "Válida para consumo en salón y para llevar.",
+   "Imágenes referenciales.",
+   "No aplica para cambios ni devoluciones ni pedidos a través de terceros.",
+   "Tiene stock limitado: puede agotarse antes de la fecha de fin.",
+   "Es una promo exclusiva para pagar con Yape."
+  ]
+ },
  "https://eldaterocuponero.com/promos/comida/yape-oxxo-2-helados-cucharables-nestle": {
   "leida": "2026-12-23",
   "pasos": "Ve a un local de OXXO: esta promo no se compra dentro de la app. Pide «2 Helados Cucharables Nestlé» en caja. Paga S/ 9.99 con Yape ahí mismo.",
@@ -299,6 +350,18 @@
    "Es una promo exclusiva para pagar con Yape."
   ]
  },
+ "https://eldaterocuponero.com/promos/comida/yape-papa-johns-1-pizza-personal": {
+  "leida": "2026-12-23",
+  "pasos": "Abre Yape, entra a Promos y busca Papa John's. Compra «1 Pizza Personal» pagando S/ 5.90 dentro de Yape. En «Mis compras» de Yape te sale el código y los pasos para canjearla. Ve al local de Papa John's y muestra ese código para recibir tu pedido.",
+  "condiciones": [
+   "Se compra en la app de Yape y se canjea en el local con el código.",
+   "Adquiere la promoción en la sección Promos de Yape.",
+   "Válida a nivel nacional, excepto en el local del Aeropuerto y foodtrucks.",
+   "No es válida para pedidos a través de terceros.",
+   "Tiene stock limitado: puede agotarse antes de la fecha de fin.",
+   "Es una promo exclusiva para pagar con Yape."
+  ]
+ },
  "https://eldaterocuponero.com/promos/comida/yape-pikalo-1-4-pollo-a-la-lena-papas-bebida-personal": {
   "leida": "2026-12-23",
   "pasos": "Abre Yape, entra a Promos y busca Pikalo. Compra «1/4 Pollo A La Leña + Papas + Bebida Personal» pagando S/ 21.90 dentro de Yape. En «Mis compras» de Yape te sale el código y los pasos para canjearla. Ve al local de Pikalo y muestra ese código para recibir tu pedido.",
@@ -367,6 +430,18 @@
    "Es una promo exclusiva para pagar con Yape."
   ]
  },
+ "https://eldaterocuponero.com/promos/comida/yape-popeyes-1-pieza-de-pollo-1-papa-cajun-regular": {
+  "leida": "2026-12-23",
+  "pasos": "Abre Yape, entra a Promos y busca Popeyes. Compra «1 Pieza De Pollo + 1 Papa Cajún Regular» pagando S/ 7.90 dentro de Yape. En «Mis compras» de Yape te sale el código y los pasos para canjearla. Ve al local de Popeyes y muestra ese código para recibir tu pedido.",
+  "condiciones": [
+   "Se compra en la app de Yape y se canjea en el local con el código.",
+   "Adquiere la promoción en la sección Promos de Yape.",
+   "No es válida para pedidos a través de terceros.",
+   "No se permiten cambios ni devoluciones.",
+   "Tiene stock limitado: puede agotarse antes de la fecha de fin.",
+   "Es una promo exclusiva para pagar con Yape."
+  ]
+ },
  "https://eldaterocuponero.com/promos/comida/yape-popeyes-2-piezas-de-pollo-1-papa-cajun-regular-1-gaseosa-jr": {
   "leida": "2026-12-23",
   "pasos": "Ve a un local de Popeyes: esta promo no se compra dentro de la app. Pide «2 Piezas De Pollo + 1 Papa Cajún Regular + 1 Gaseosa Jr» en caja. Paga S/ 10.90 con Yape ahí mismo.",
@@ -387,6 +462,18 @@
    "Se paga con Yape en la caja del local.",
    "Válida a nivel nacional en establecimientos físicos de Popeyes.",
    "No se admite su uso para pedidos realizados mediante terceros.",
+   "Tiene stock limitado: puede agotarse antes de la fecha de fin.",
+   "Es una promo exclusiva para pagar con Yape."
+  ]
+ },
+ "https://eldaterocuponero.com/promos/comida/yape-rokys-1-4-pollo-papas-fritas-gaseosa-500-ml-de-lunes-a-sabados": {
+  "leida": "2026-12-23",
+  "pasos": "Abre Yape, entra a Promos y busca Roky's. Compra «1/4 Pollo + Papas Fritas + Gaseosa 500 Ml (De Lunes a Sabados)» pagando S/ 22.90 dentro de Yape. En «Mis compras» de Yape te sale el código y los pasos para canjearla. Ve al local de Roky's y muestra ese código para recibir tu pedido.",
+  "condiciones": [
+   "Se compra en la app de Yape y se canjea en el local con el código.",
+   "Por el contexto climático, nuestras papitas quizás puedan variar en textura, sabor y presentación.",
+   "Válido de lunes a sábado.",
+   "Exclusivo para llevar.",
    "Tiene stock limitado: puede agotarse antes de la fecha de fin.",
    "Es una promo exclusiva para pagar con Yape."
   ]

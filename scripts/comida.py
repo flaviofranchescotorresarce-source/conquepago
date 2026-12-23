@@ -43,6 +43,7 @@ def leer_marca(marca, sitio):
 DATERO = 'https://eldaterocuponero.com'
 PROMO_DATERO = re.compile(r'^- (.+?): (.+?) · S/ ([\d.,]+)(?: \(antes S/ ([\d.,]+)\))? · Yape · hasta (?:el )?([^·]+?) · (https://\S+)\s*$', re.M)
 COLA_DATERO = re.compile(r'(?:\s+a\s+S/\s*[\d.,]+)+(?:\s+c/u)?\s+en\s+.+?\s+con\s+Yape$', re.I)
+SIN_FERIADOS = re.compile(r'^no (?:aplica|v[aá]lid[ao])(?: (?:para|en))? feriados:\s*', re.I)  # ya va en las condiciones
 MARCA_INTERNA = re.compile(r'\s*(?:\b(?:a\s+)?(?:S/\s*)?\d+\.\d{2}\s*)?\bdic\d\d\b', re.I)  # «2 Tortas A 7.90 Dic26» → «2 Tortas»
 RELLENO_YAPE = re.compile(r'stock limitado|exclusiva para pagar con Yape|se paga con Yape|se compra en la app|im[aá]genes referenciales|'
                           r'cambios ni devoluciones|consulta la disponibilidad|secci[oó]n Promos|presenta el c[oó]digo|participantes|'
@@ -80,7 +81,7 @@ def leer_yape():
     for nombre, que, precio, antes, hasta, url in promos:
         ficha = fichas.get(url, {'pasos': '', 'condiciones': []})
         condiciones, cierre = ficha['condiciones'], fechas(hasta)
-        detalle = ' '.join(MARCA_INTERNA.sub(' ', COLA_DATERO.sub('', que)).split())
+        detalle = SIN_FERIADOS.sub('', ' '.join(MARCA_INTERNA.sub(' ', COLA_DATERO.sub('', que)).split()))
         local, cat = reconocer(nombre, detalle, 'restaurantes')
         codigo = codigo_de(' '.join(condiciones))
         como = ('Cómprala en la sección Promos de la app Yape y muestra el código en el local' if 'dentro de Yape' in ficha['pasos'] else
