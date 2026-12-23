@@ -24,9 +24,13 @@ Varias veces al día, GitHub Actions lee las páginas oficiales, copia los preci
 | Y tú qué planes (PROMPERÚ) | Paquetes, hoteles y tours de un día en todas las regiones; la agencia, la vigencia y el enlace salen de la ficha de cada oferta |
 | Cuponidad | Todos los cupones de sus siete categorías (la portada solo muestra algunos, y al azar) |
 | Cuponatic | Viajes, gastronomía, entretenimiento y los destacados de la portada. Belleza, salud, servicios y productos quedan fuera: casi la mitad anuncia rebajas sobre precios «normales» difíciles de creer (una limpieza dental de S/980 a S/25.90) |
-| Papa Johns y NutriPoint | Las promos de su tienda web |
+| Yape | Las promos de la sección Promos de su app, con código, días y ciudad. Las recopila cada día [El Datero Cuponero](https://eldaterocuponero.com), que publica su lista para que la lean otros programas; cada promo enlaza a su ficha |
+| Papa Johns, Bembos, Popeyes, Don Belisario y China Wok | Las promos de su web, incluidas las que piden el código YAPE |
+| Falabella (Saga), Oechsle, Inkafarma y Mifarma | Proteína, creatina, omega 3, shampoo e ISDIN; Falabella y Oechsle, también calzado. De cada tema, las de mayor rebaja. Separa el precio para todos del precio con tarjeta CMR o Billetera Sip |
+| Footloose y Hush Puppies | Su calzado rebajado, con las tallas que quedan |
+| NutriPoint | Las promos de su tienda web |
 | Telegram @concuponperu | Ofertas relámpago de hoy y ayer |
-| BBVA | **Bloquea a los programas automáticos.** Quedan los datos puestos a mano |
+| BBVA | **Bloquea a los programas automáticos.** Sus filas se ponen a mano en `data/base.json` |
 
 LATAM y Star Perú también bloquean a los programas automáticos: sus filas se editan a mano en `data/base.json`.
 
@@ -34,14 +38,16 @@ LATAM y Star Perú también bloquean a los programas automáticos: sus filas se 
 
 | Archivo | Para qué |
 |---|---|
-| `data/base.json` | Catálogo base. Las promos sin script (Yape, BCP, Scotiabank, operadores…) se editan a mano aquí |
+| `data/base.json` | Catálogo base. Las promos sin lector (BCP, BBVA, Scotiabank, operadores…) se editan a mano aquí |
 | `data/fuentes/*.json` | Lo último bueno que leyó cada script |
 | `data/estado.json` | Qué fuente respondió, cuál falló y cuántas filas quedaron fuera |
 | `data/locales.json` | Marcas que el catálogo ya conoce. Si agregas una, ponla también en `LOCALES` de `web/index.html` |
-| `data/fichas_*.json` | Fichas ya leídas de Caja Arequipa y de Y tú qué planes. Cada una se vuelve a abrir al mes, o a los 3 días si dice que ya venció, porque muchas se renuevan |
+| `data/fichas_*.json` | Fichas ya leídas de Caja Arequipa, Y tú qué planes y Yape. Cada una se vuelve a abrir al mes, o a los 3 días si dice que ya venció, porque muchas se renuevan |
 | `data/logos_bbva.json` | Tabla logo → marca para el PDF de BBVA |
 | `scripts/comun.py` | Cómo se entiende un texto: precios, topes, fechas, días, ciudad y categoría |
-| `scripts/fuentes.py` | Un lector por fuente |
+| `scripts/fuentes.py` | La lista de fuentes y los lectores de bancos y cuponeras |
+| `scripts/comida.py` | Las webs de las marcas de comida y Yape |
+| `scripts/tiendas.py` | Suplementos, cuidado personal y calzado |
 | `scripts/viajes.py` | Los lectores de vuelos, paquetes, tours y Diners |
 | `scripts/refrescar.py` | Corre los lectores y guarda solo lo que pasa los controles |
 | `scripts/build.py` | Une todo y aplica el freno de seguridad |
@@ -56,6 +62,8 @@ LATAM y Star Perú también bloquean a los programas automáticos: sus filas se 
 - Excepción: si 3 de los últimos 5 días traen una cantidad parecida (menos de 30 % de diferencia), esa pasa a ser la normal aunque sea menos de la mitad. Así una lectura inflada no congela la fuente para siempre.
 - Si una fuente falla, se mantienen sus datos anteriores y el reporte lo dice.
 - Si el catálogo quedaría con menos de 210 promos, no se publica nada y el workflow falla (GitHub te manda un correo).
+
+**Precios «antes» en tiendas.** En Falabella y Oechsle también venden terceros, y cada uno escribe su precio normal: algunos ponen el mismo para todo. La ficha dice quién vende; mira el precio final más que el porcentaje.
 
 **Precios de vuelos.** Las dos aerolíneas renuevan sus listas como máximo una vez al día, aunque aquí se lean seis veces. Además, JetSMART los publica sin tasas ni impuestos y SKY no aclara si los incluye: sirven para saber cuándo y a dónde sale barato, no como precio final.
 

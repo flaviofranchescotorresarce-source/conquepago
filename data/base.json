@@ -1,5 +1,5 @@
 {
- "nota": "Catálogo base. Las filas de programas sin scraper (Yape, BCP, Scotiabank, Falabella, operadores, etc.) se editan a mano aquí.",
+ "nota": "Catálogo base. Las filas de programas sin lector automático (BCP, BBVA, Scotiabank, operadores, etc.) se editan a mano aquí.",
  "filas": [
   [
    "Tambo",
@@ -1223,63 +1223,99 @@
    }
   ],
   [
-   "Papa Johns",
-   "Plin BBVA",
-   "precio",
-   8.9,
-   24.9,
-   "2026-07-01",
-   "2026-09-30",
-   "Pizza mediana hawaiana",
-   "QR Plin en POS · no web, app, call center ni delivery de terceros",
-   "Plin BBVA",
-   {
-    "conf": "rep"
-   }
-  ],
-  [
    "Bembos",
    "Plin BBVA",
    "precio",
    12.9,
-   18.9,
-   "2026-07-01",
-   "2026-09-30",
+   27.7,
+   "2026-10-01",
+   "2026-12-31",
    "Royal regular + papa regular + gaseosa",
-   "QR Plin en POS físico",
+   "QR Plin en POS físico · hasta agotar stock · texto de bbva.pe visto en el buscador el 23/12/2026",
    "Plin BBVA",
    {
-    "conf": "rep"
+    "conf": "rep",
+    "url": "https://www.bbva.pe/personas/servicios-digitales/plin/descuentos.html"
    }
   ],
   [
-   "Bembos",
+   "Papa Johns",
    "Plin BBVA",
    "precio",
-   19.9,
-   30.7,
-   "2026-07-01",
-   "2026-09-30",
-   "Cheese regular + papa regular + 4 nuggets",
-   "QR Plin en POS físico",
+   11.9,
+   24.9,
+   "2026-10-01",
+   "2026-12-31",
+   "Pizza mediana hawaiana",
+   "QR Plin en POS físico · hasta agotar stock · texto de bbva.pe visto en el buscador el 23/12/2026",
    "Plin BBVA",
    {
-    "conf": "rep"
+    "conf": "rep",
+    "url": "https://www.bbva.pe/personas/servicios-digitales/plin/descuentos.html"
+   }
+  ],
+  [
+   "Pizza Hut",
+   "Plin BBVA",
+   "precio",
+   10.5,
+   15.8,
+   "2026-10-01",
+   "2027-01-31",
+   "Pizza personal (americana, pepperoni o hawaiana) + gaseosa regular · no delivery",
+   "QR Plin en POS físico · hasta agotar stock · texto de bbva.pe visto en el buscador el 23/12/2026",
+   "Plin BBVA",
+   {
+    "conf": "rep",
+    "url": "https://www.bbva.pe/personas/servicios-digitales/plin/descuentos.html"
    }
   ],
   [
    "KFC",
    "Plin BBVA",
    "precio",
-   16.9,
-   26.4,
-   "2026-07-01",
-   "2026-09-30",
-   "2 piezas + 2 hot wings + papa regular",
-   "QR Plin en POS · no delivery ni autorápido",
+   29.9,
+   41.6,
+   "2026-10-01",
+   "2027-01-31",
+   "4 piezas de pollo + papa familiar",
+   "QR Plin en POS físico · hasta agotar stock · texto de bbva.pe visto en el buscador el 23/12/2026",
    "Plin BBVA",
    {
-    "conf": "rep"
+    "conf": "rep",
+    "url": "https://www.bbva.pe/personas/servicios-digitales/plin/descuentos.html"
+   }
+  ],
+  [
+   "China Wok",
+   "Plin BBVA",
+   "precio",
+   10.9,
+   18.8,
+   "2026-10-01",
+   "2026-12-31",
+   "1 Encájate + gaseosa junior + 1 wantán",
+   "QR Plin en POS físico · hasta agotar stock · texto de bbva.pe visto en el buscador el 23/12/2026",
+   "Plin BBVA",
+   {
+    "conf": "rep",
+    "url": "https://www.bbva.pe/personas/servicios-digitales/plin/descuentos.html"
+   }
+  ],
+  [
+   "Burger King",
+   "Plin BBVA",
+   "precio",
+   27.9,
+   49.4,
+   "2026-10-01",
+   "2027-01-31",
+   "1 Whopper Jr. + 1 King de Pollo + 2 papas regulares + 2 gaseosas regulares",
+   "QR Plin en POS físico · hasta agotar stock · texto de bbva.pe visto en el buscador el 23/12/2026",
+   "Plin BBVA",
+   {
+    "conf": "rep",
+    "url": "https://www.bbva.pe/personas/servicios-digitales/plin/descuentos.html"
    }
   ],
   [
@@ -1434,86 +1470,6 @@
    }
   ],
   [
-   "Chowking",
-   "Yape",
-   "precio",
-   13.9,
-   18.8,
-   "2026-07-01",
-   "2026-07-31",
-   "Chaufa de pollo + gaseosa 10 oz",
-   "Compra el cupón en la sección Promos de Yape",
-   "Yape",
-   {
-    "conf": "rep",
-    "como": "Compra el cupón en la app Yape y muéstralo en caja"
-   }
-  ],
-  [
-   "Burger King",
-   "Yape",
-   "precio",
-   19.9,
-   29.8,
-   "2026-07-01",
-   "2026-07-31",
-   "Combo Jr.",
-   "Cupón de la app Yape",
-   "Yape",
-   {
-    "conf": "rep",
-    "como": "Compra el cupón en la app Yape y muéstralo en caja"
-   }
-  ],
-  [
-   "Tambo",
-   "Yape",
-   "precio",
-   6.9,
-   8.4,
-   "2026-07-01",
-   "2026-07-31",
-   "2 empanadas especiales",
-   "Cupón de la app Yape",
-   "Yape",
-   {
-    "conf": "rep",
-    "como": "Compra el cupón en la app Yape y muéstralo en caja"
-   }
-  ],
-  [
-   "KFC",
-   "Yape",
-   "precio",
-   18.9,
-   22.2,
-   "2026-07-01",
-   "2026-07-31",
-   "Combo Konazo",
-   "Cupón de la app Yape",
-   "Yape",
-   {
-    "conf": "rep",
-    "como": "Compra el cupón en la app Yape y muéstralo en caja"
-   }
-  ],
-  [
-   "China Wok",
-   "Yape",
-   "precio",
-   49.9,
-   0,
-   "2026-07-01",
-   "2026-07-31",
-   "2 arroz chaufa de pollo + 2 medio potaje a elección + gaseosa 1 L",
-   "Usa el código YAPE al pedir",
-   "Yape",
-   {
-    "conf": "rep",
-    "como": "Ingresa el código YAPE y paga con Yape"
-   }
-  ],
-  [
    "Rappi",
    "Yape",
    "porcentaje",
@@ -1546,22 +1502,6 @@
      4
     ],
     "canal": "APP"
-   }
-  ],
-  [
-   "Bembos",
-   "Yape",
-   "precio",
-   20.9,
-   43.6,
-   "2026-07-01",
-   "2026-07-31",
-   "Dúo: clásica regular + cheese regular + 2 papas regulares",
-   "Cupón de la app Yape · la promo rota cada mes",
-   "Yape",
-   {
-    "conf": "rep",
-    "como": "Compra el cupón en la app Yape y muéstralo en caja"
    }
   ],
   [
@@ -2207,40 +2147,6 @@
    "Cuponidad",
    {
     "conf": "of"
-   }
-  ],
-  [
-   "Cineplanet",
-   "Yape",
-   "precio",
-   11.9,
-   35,
-   "2026-07-01",
-   "2026-07-31",
-   "Entrada 2D",
-   "No aplica a estrenos, funciones con restricción de edad ni formatos especiales (XD, DBOX)",
-   "Yape",
-   {
-    "conf": "rep",
-    "canal": "APP",
-    "como": "Compra el cupón en la sección Promos de la app Yape"
-   }
-  ],
-  [
-   "Cinemark",
-   "Yape",
-   "precio",
-   11.9,
-   30.9,
-   "2026-07-01",
-   "2026-07-31",
-   "Entrada 2D",
-   "No aplica a estrenos ni formatos especiales",
-   "Yape",
-   {
-    "conf": "rep",
-    "canal": "APP",
-    "como": "Compra el cupón en la sección Promos de la app Yape"
    }
   ],
   [
@@ -3909,54 +3815,6 @@
    }
   ],
   [
-   "Bembos",
-   "Tarjeta BBVA",
-   "precio",
-   24.9,
-   40.6,
-   "2026-07-01",
-   "2026-09-30",
-   "1 Royal regular + 1 Cheese regular + 2 papas regulares",
-   "Catálogo BBVA de provincias · tarjeta de crédito o débito",
-   "Tarjeta BBVA",
-   {
-    "conf": "of",
-    "ciudad": "AQP"
-   }
-  ],
-  [
-   "Bembos",
-   "Tarjeta BBVA",
-   "precio",
-   16.9,
-   24.8,
-   "2026-07-01",
-   "2026-09-30",
-   "1 A lo pobre mediana + 1 papa regular",
-   "Catálogo BBVA de provincias · tarjeta de crédito o débito",
-   "Tarjeta BBVA",
-   {
-    "conf": "of",
-    "ciudad": "AQP"
-   }
-  ],
-  [
-   "Dunkin",
-   "Tarjeta BBVA",
-   "precio",
-   31.9,
-   53.1,
-   "2026-07-01",
-   "2026-09-30",
-   "8 donuts clásicas",
-   "Catálogo BBVA de provincias",
-   "Tarjeta BBVA",
-   {
-    "conf": "of",
-    "ciudad": "AQP"
-   }
-  ],
-  [
    "KFC",
    "Tarjeta BBVA",
    "precio",
@@ -4085,38 +3943,6 @@
    }
   ],
   [
-   "Papa Johns",
-   "Tarjeta BBVA",
-   "precio",
-   39.9,
-   65.8,
-   "2026-07-01",
-   "2026-09-30",
-   "2 pizzas grandes (americana, pepperoni o hawaiana)",
-   "Marca deducida: el logo no se lee en el PDF — confírmala",
-   "Tarjeta BBVA",
-   {
-    "conf": "rep",
-    "ciudad": "AQP"
-   }
-  ],
-  [
-   "Pizza Hut",
-   "Tarjeta BBVA",
-   "precio",
-   39.9,
-   59.4,
-   "2026-07-01",
-   "2026-09-30",
-   "1 pizza familiar + 4 panes al ajo + 4 gaseosas 12 oz",
-   "Marca deducida por los panes al ajo — confírmala",
-   "Tarjeta BBVA",
-   {
-    "conf": "rep",
-    "ciudad": "AQP"
-   }
-  ],
-  [
    "Restaurantes BBVA Arequipa",
    "Tarjeta BBVA",
    "variable",
@@ -4130,117 +3956,6 @@
    {
     "conf": "of",
     "ciudad": "AQP"
-   }
-  ],
-  [
-   "Metro",
-   "Tarjeta BBVA",
-   "monto",
-   100,
-   0,
-   "2026-07-01",
-   "2026-07-31",
-   "Te devuelven S/100 por compras mayores a S/500",
-   "Tiendas físicas, metro.pe y app Metro · exige inscribirse antes en el formulario",
-   "Tarjeta BBVA",
-   {
-    "conf": "of",
-    "min": 500,
-    "ciudad": ""
-   }
-  ],
-  [
-   "Viajes con BBVA",
-   "Tarjeta BBVA",
-   "porcentaje",
-   45,
-   0,
-   "2026-05-01",
-   "2026-07-31",
-   "45 % en experiencias y viajes con el código BANCOBBVA",
-   "Hasta 6 pagos sin intereses",
-   "Tarjeta BBVA",
-   {
-    "conf": "of",
-    "como": "Ingresa el código BANCOBBVA al pagar"
-   }
-  ],
-  [
-   "Viajes con BBVA",
-   "Tarjeta BBVA",
-   "porcentaje",
-   20,
-   0,
-   "2026-01-05",
-   "2026-12-15",
-   "Hasta 20 % en pasajes con el cupón BBVA20",
-   "Catálogo BBVA de provincias",
-   "Tarjeta BBVA",
-   {
-    "conf": "of",
-    "como": "Ingresa el cupón BBVA20 al comprar el pasaje"
-   }
-  ],
-  [
-   "Viajes con BBVA",
-   "Tarjeta BBVA",
-   "porcentaje",
-   15,
-   0,
-   "2026-01-15",
-   "2026-11-30",
-   "15 % en pasajes nacionales con el cupón CDSBBVA",
-   "Catálogo BBVA de provincias",
-   "Tarjeta BBVA",
-   {
-    "conf": "of",
-    "como": "Ingresa el cupón CDSBBVA al comprar el pasaje"
-   }
-  ],
-  [
-   "Viajes con BBVA",
-   "Tarjeta BBVA",
-   "porcentaje",
-   10,
-   0,
-   "2026-02-01",
-   "2026-08-22",
-   "10 % + 10 % de cashback en pasajes con el cupón REDBBVA",
-   "El cashback va sobre el monto final · hasta 3 pagos sin intereses",
-   "Tarjeta BBVA",
-   {
-    "conf": "of",
-    "como": "Ingresa el cupón REDBBVA al comprar el pasaje"
-   }
-  ],
-  [
-   "Hoteles con BBVA",
-   "Tarjeta BBVA",
-   "porcentaje",
-   35,
-   0,
-   "2026-07-01",
-   "2026-09-30",
-   "Hasta 35 % en alojamiento",
-   "Catálogo BBVA de provincias · el hotel no se identifica en el PDF",
-   "Tarjeta BBVA",
-   {
-    "conf": "of"
-   }
-  ],
-  [
-   "Hoteles con BBVA",
-   "Tarjeta BBVA",
-   "porcentaje",
-   25,
-   0,
-   "2026-07-01",
-   "2026-09-30",
-   "25 % en una red de 28 hoteles",
-   "Hasta 12 pagos sin intereses",
-   "Tarjeta BBVA",
-   {
-    "conf": "of"
    }
   ],
   [
