@@ -436,7 +436,6 @@ dl.datos dd:last-of-type,dl.datos dt:last-of-type{border-bottom:none}
 
 <script>
 const DIAS=['Dom','Lun','Mar','Mié','Jue','Vie','Sáb'];
-const LUNVIE=[1,2,3,4,5];
 const MEDIOS=['Yape','Billetera Sip','Plin BBVA','Plin Interbank','Plin Scotiabank','Tarjeta BBVA','Tarjeta Interbank',
  'Tarjeta BCP','Cuenta sueldo BCP','Tarjeta Scotiabank','Cuenta sueldo Falabella','Tarjeta CMR Falabella','Diners Club',
  'App Rappi','Rappi Pro','App PedidosYa','PedidosYa Plus','App DiDi Food',
@@ -847,6 +846,12 @@ function pintarCats(){
 }
 
 /* ── etiquetas ── */
+/* tres días seguidos o más se dicen «lun a sáb»; si no, se nombran */
+function diasTxt(dias){
+  const o=ORDEN_SEMANA.filter(d=>dias.includes(d)),fin=o[o.length-1];
+  return o.length>2&&ORDEN_SEMANA.indexOf(fin)-ORDEN_SEMANA.indexOf(o[0])===o.length-1
+    ?`${DIAS[o[0]]} a ${DIAS[fin]}`.toLowerCase():'solo '+o.map(d=>DIAS[d]).join(', ');
+}
 function tags(p,e){
   const t=[],r=restan(p);
   const quedan=n=>n===1?'queda 1 día':'quedan '+n+' días';
@@ -856,7 +861,7 @@ function tags(p,e){
   else if(esTarifa(p)){}
   else if(r!=null&&r<=3)t.push(['urg',r<=0?'último día':quedan(r)]);
   else if(r!=null&&r<=10)t.push(['pronto',quedan(r)]);
-  if(p.dias&&p.dias.length)t.push(['dia',p.dias.length===5&&p.dias.every(d=>LUNVIE.includes(d))?'lun a vie':'solo '+p.dias.map(d=>DIAS[d]).join(', ')]);
+  if(p.dias&&p.dias.length)t.push(['dia',diasTxt(p.dias)]);
   if(p.hora)t.push(['dia',p.hora.toLowerCase()]);
   const vuelo=catDe(p)==='Vuelos';
   if(p.ciudad&&!(vuelo&&p.ciudad==='Otras'))t.push(['geo',(vuelo?'sale de ':'solo ')+ciudadTxt(p.ciudad)]);
