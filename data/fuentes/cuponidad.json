@@ -1,6 +1,6 @@
 {
  "id": "cuponidad",
- "leido": "2026-12-23T12:02",
+ "leido": "2026-12-23T16:19",
  "filas": [
   [
    "1click.pe",
@@ -3292,27 +3292,6 @@
      5
     ],
     "url": "https://cuponidad.pe/rodillera-deportiva-de-compresion-con-opcion-a-delivery-40824",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Cuponidad Entertaiment",
-   "Cuponidad",
-   "precio",
-   69.0,
-   200.0,
-   "",
-   "",
-   "Fiesta Blanca Año Nuevo 2027: Barra Libre con Jandy Feliz, Norlam y Los Rabanes en Lurín Live",
-   "Compra el cupón en Cuponidad",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "cat": "Shows y circo",
-    "dias": [
-     4
-    ],
-    "url": "https://cuponidad.pe/entrada-para-fiesta-blanca-ano-nuevo-con-jandy-feliz-norlam-los-rabanes-46393",
     "ciudad": "Lima"
    }
   ],
@@ -8861,6 +8840,32 @@
    }
   ],
   [
+   "Parque Acuatico Paraiso del Sur",
+   "Cuponidad",
+   "precio",
+   42.9,
+   70.0,
+   "",
+   "",
+   "PARAISO DEL SUR: Entrada general full day para Niño o Adulto LUNES A SABADOS",
+   "Compra el cupón en Cuponidad · no vale en feriados",
+   "Cuponidad",
+   {
+    "conf": "of",
+    "cat": "Parques y juegos",
+    "dias": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "url": "https://cuponidad.pe/paraiso-del-sur-entrada-general-full-day-para-nino-o-adulto-46394",
+    "ciudad": "Lima"
+   }
+  ],
+  [
    "Pasta Pronto",
    "Cuponidad",
    "precio",
@@ -8977,31 +8982,6 @@
      6
     ],
     "url": "https://cuponidad.pe/desayuno-buffet-navideno-en-piso-21-miraflores-46368",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Piso 21",
-   "Cuponidad",
-   "precio",
-   83.9,
-   0,
-   "",
-   "",
-   "Buffet Tea Time Navideño \"Sunset & Magic\" en Piso 21 , Miraflores",
-   "Compra el cupón en Cuponidad",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "cat": "Buffet",
-    "dias": [
-     1,
-     2,
-     3,
-     4,
-     5
-    ],
-    "url": "https://cuponidad.pe/buffet-tea-time-navideno-sunset-magic-en-piso-21-miraflores-46325",
     "ciudad": "Lima"
    }
   ],

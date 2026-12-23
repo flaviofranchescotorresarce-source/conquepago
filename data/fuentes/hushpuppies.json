@@ -1,6 +1,6 @@
 {
  "id": "hushpuppies",
- "leido": "2026-12-23T12:02",
+ "leido": "2026-12-23T16:19",
  "filas": [
   [
    "Hush Puppies",
@@ -105,6 +105,25 @@
    329.0,
    "",
    "",
+   "Mocasin Para Mujer Cuero Clov Marrón · tallas 38 a 40",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Calzado",
+    "url": "https://hushpuppies.pe/products/mocasin-para-mujer-cuero-clov-marron-hush-puppies",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Hush Puppies",
+   "Promo del local",
+   "precio",
+   131.6,
+   329.0,
+   "",
+   "",
    "Zapatilla Arenna I Mujer · tallas 35 a 40",
    "",
    "Tienda online",
@@ -162,7 +181,7 @@
    379.0,
    "",
    "",
-   "Zapatilla Bliss Sun Cuero Mujer · tallas 37 a 40",
+   "Zapatilla Bliss Sun Cuero Mujer · tallas 36 a 40",
    "",
    "Tienda online",
    {
@@ -283,25 +302,6 @@
     "conf": "of",
     "cat": "Calzado",
     "url": "https://hushpuppies.pe/products/zapatos-mujer-agnes-hush-puppies-hp21001113116-111",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Hush Puppies",
-   "Promo del local",
-   "precio",
-   179.6,
-   449.0,
-   "",
-   "",
-   "Zapatilla Melissa I Cuero Mujer · tallas 35 a 40",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Calzado",
-    "url": "https://hushpuppies.pe/products/zapatillas-mujer-melissa-i-hush-puppies-hp21001113461-n11",
     "canal": "WEB",
     "prod": 1
    }
@@ -447,7 +447,7 @@
    229.0,
    "",
    "",
-   "Zapatilla Gera Mujer · tallas 35, 37, 38",
+   "Zapatilla Gera Mujer · tallas 35, 37, 38, 39, 40",
    "",
    "Tienda online",
    {
