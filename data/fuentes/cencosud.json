@@ -1,6 +1,6 @@
 {
  "id": "cencosud",
- "leido": "2026-12-22T15:42",
+ "leido": "2026-12-23T00:55",
  "filas": [
   [
    "Aerolíneas",
@@ -885,39 +885,6 @@
     "cat": "Pizza",
     "ciudad": "Lima",
     "url": "https://www.tarjetacencosud.pe/promotion/mamma-tomato-2/"
-   }
-  ],
-  [
-   "Mercado Libre",
-   "Tarjeta Cencosud",
-   "monto",
-   120.0,
-   0,
-   "2026-12-12",
-   "2026-12-22",
-   "S/120 de descuento adicional",
-   "Pagando el total con tu Tarjeta Cencosud",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of",
-    "url": "https://www.tarjetacencosud.pe/promotion/mercado-libre-4/"
-   }
-  ],
-  [
-   "Mercado Libre",
-   "Tarjeta Cencosud",
-   "monto",
-   30.0,
-   0,
-   "2026-12-18",
-   "2026-12-22",
-   "S/30 de desct · Por compras desde S/149 en categorías seleccionadas: Juguetes, Moda y Suplementos",
-   "Pagando el total con tu Tarjeta Cencosud",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of",
-    "min": 149.0,
-    "url": "https://www.tarjetacencosud.pe/promotion/mercado-libre-5/"
    }
   ],
   [

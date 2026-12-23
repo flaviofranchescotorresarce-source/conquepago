@@ -1,6 +1,6 @@
 {
  "id": "ytuqueplanes",
- "leido": "2026-12-22T15:42",
+ "leido": "2026-12-23T00:55",
  "filas": [
   [
    "Amazonas",
@@ -6390,6 +6390,25 @@
    "San Martín",
    "Promo del local",
    "precio",
+   315.0,
+   350.0,
+   "",
+   "",
+   "Sauce, Paraíso Azul: Escápate a la Laguna Encantada · 2 días / 1 noche",
+   "La ofrece Selene Tours · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
+   "Y tú qué planes",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "canal": "WEB",
+    "dest": "San Martín",
+    "url": "https://www.ytuqueplanes.com/ofertas/sauce-paraiso-azul-escapate-a-la-laguna-encantada-1770"
+   }
+  ],
+  [
+   "San Martín",
+   "Promo del local",
+   "precio",
    360.0,
    440.0,
    "",
@@ -6403,6 +6422,25 @@
     "canal": "WEB",
     "dest": "San Martín",
     "url": "https://www.ytuqueplanes.com/ofertas/piscina-y-naturaleza-en-casabosque-1678"
+   }
+  ],
+  [
+   "San Martín",
+   "Promo del local",
+   "precio",
+   364.5,
+   405.0,
+   "",
+   "",
+   "Tarapoto Salvaje: Entre Cataratas y Paraísos Verdes · 3 días / 2 noches",
+   "La ofrece Selene Tours · mínimo 3 personas · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
+   "Y tú qué planes",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "canal": "WEB",
+    "dest": "San Martín",
+    "url": "https://www.ytuqueplanes.com/ofertas/tarapoto-salvaje-entre-cataratas-y-paraisos-verdes-1769"
    }
   ],
   [
@@ -6466,25 +6504,6 @@
    "San Martín",
    "Promo del local",
    "precio",
-   513.0,
-   570.0,
-   "",
-   "2026-12-31",
-   "Tarapoto Mágico · 4 días / 3 noches",
-   "La ofrece Pura Selva Tours · pregunta si el precio es por persona · no vale en feriados",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "San Martín",
-    "url": "https://www.ytuqueplanes.com/ofertas/tarapoto-magico-1612"
-   }
-  ],
-  [
-   "San Martín",
-   "Promo del local",
-   "precio",
    545.0,
    765.0,
    "",
@@ -6523,6 +6542,25 @@
    "San Martín",
    "Promo del local",
    "precio",
+   666.0,
+   740.0,
+   "",
+   "",
+   "Alto Mayo fascinante: entre aguas cristalinas y tradiciones · 3 días / 2 noches",
+   "La ofrece Selene Tours · mínimo 3 personas · pregunta si el precio es por persona · no dice hasta cuándo vale: confirma antes de pagar",
+   "Y tú qué planes",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "canal": "WEB",
+    "dest": "San Martín",
+    "url": "https://www.ytuqueplanes.com/ofertas/alto-mayo-fascinante-entre-aguas-cristalinas-y-tradiciones-1768"
+   }
+  ],
+  [
+   "San Martín",
+   "Promo del local",
+   "precio",
    690.0,
    768.0,
    "",
@@ -6536,25 +6574,6 @@
     "canal": "WEB",
     "dest": "San Martín",
     "url": "https://www.ytuqueplanes.com/ofertas/desconexion-profunda-apu-samay-155"
-   }
-  ],
-  [
-   "Tacna",
-   "Promo del local",
-   "precio",
-   100.0,
-   150.0,
-   "",
-   "",
-   "Aventura Andina · día completo",
-   "La ofrece Descumbre operador de turismo · mínimo 4 personas · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Tacna",
-    "url": "https://www.ytuqueplanes.com/ofertas/aventura-andina--47"
    }
   ],
   [

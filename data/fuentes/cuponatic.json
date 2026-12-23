@@ -1,6 +1,6 @@
 {
  "id": "cuponatic",
- "leido": "2026-12-22T15:42",
+ "leido": "2026-12-23T00:55",
  "filas": [
   [
    "A Mar Cevichería",
@@ -71,6 +71,24 @@
     "conf": "of",
     "cat": "Parques y juegos",
     "url": "https://www.cuponatic.com.pe/descuento/vive-el-sunset-en-el-mar-2-horas-de-paddle-en-agua-dulce?m=entretenimiento&id_descuento=119162",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Antonella Salon & Spa",
+   "Cuponatic",
+   "precio",
+   39.9,
+   100.0,
+   "",
+   "",
+   "Lifting/Rizado de Pestañas + Planchado + Depilación de Ceja",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Belleza y bienestar",
+    "url": "https://www.cuponatic.com.pe/descuento/lifting-rizado-de-pestanas-planchado-depilacion-de-ceja?id_descuento=120228",
     "ciudad": "Lima"
    }
   ],
@@ -327,6 +345,24 @@
    }
   ],
   [
+   "Bonita lash & nails",
+   "Cuponatic",
+   "precio",
+   59.0,
+   100.0,
+   "",
+   "",
+   "Uñas softgel + cualquier punta + Pedrería + 1 flor 3D y más",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Otros",
+    "url": "https://www.cuponatic.com.pe/descuento/unas-softgel-cualquier-punta-pedreria-1-flor-3d-y-mas?id_descuento=120416",
+    "ciudad": "Lima"
+   }
+  ],
+  [
    "Brasas San Miguel",
    "Cuponatic",
    "precio",
@@ -396,6 +432,24 @@
     "cat": "Hospedaje",
     "dest": "Pasco",
     "url": "https://www.cuponatic.com.pe/descuento/noche-para-2-desayuno-jacuzzi-en-oxapampa?m=viajes-y-turismo&id_descuento=119729"
+   }
+  ],
+  [
+   "Caprimania",
+   "Cuponatic",
+   "precio",
+   49.99,
+   0,
+   "",
+   "",
+   "Lifting de Pestañas o Laminado de Cejas + Facial Essence",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Belleza y bienestar",
+    "url": "https://www.cuponatic.com.pe/descuento/lifting-de-pestanas-o-laminado-de-cejas-facial-essence?id_descuento=120583",
+    "ciudad": "Lima"
    }
   ],
   [
@@ -1470,6 +1524,24 @@
    }
   ],
   [
+   "D´Gios Pastelería",
+   "Cuponatic",
+   "precio",
+   64.9,
+   80.0,
+   "",
+   "",
+   "Alfajores Personalizados para Celebraciones Especiales",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Café y dulces",
+    "url": "https://www.cuponatic.com.pe/descuento/alfajores-personalizados-para-celebraciones-especiales?m=gastronomia&id_descuento=111461",
+    "ciudad": "Lima"
+   }
+  ],
+  [
    "Ecogranjita",
    "Cuponatic",
    "precio",
@@ -1842,6 +1914,42 @@
     "conf": "of",
     "cat": "Parques y juegos",
     "url": "https://www.cuponatic.com.pe/descuento/120-minutos-para-jugar-y-divertirte-en-futbol-fest-x?m=entretenimiento&id_descuento=120606",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Ginay Peru",
+   "Cuponatic",
+   "precio",
+   65.0,
+   89.0,
+   "",
+   "",
+   "Rizador de Cabello Kemei de 9mm",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Otros",
+    "url": "https://www.cuponatic.com.pe/descuento/rizador-de-cabello-kemei-de-9mm?id_descuento=120587",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Giosol Wellness",
+   "Cuponatic",
+   "precio",
+   169.0,
+   250.0,
+   "",
+   "",
+   "Friends Day Spa: 90 minutos de Masajes + Copa de Vino y Más",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Belleza y bienestar",
+    "url": "https://www.cuponatic.com.pe/descuento/friends-day-spa-90-minutos-de-masajes-copa-de-vino-y-mas?id_descuento=119282",
     "ciudad": "Lima"
    }
   ],
@@ -2691,24 +2799,6 @@
    }
   ],
   [
-   "Joyería Marca",
-   "Cuponatic",
-   "precio",
-   139.0,
-   500.0,
-   "",
-   "",
-   "¿Todo Listo Para el Sí? ¡Anillo de Compromiso!",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "cat": "Joyas y accesorios",
-    "url": "https://www.cuponatic.com.pe/descuento/todo-listo-para-el-si-anillo-de-compromiso?id_descuento=118873",
-    "ciudad": "Lima"
-   }
-  ],
-  [
    "Jump Spot",
    "Cuponatic",
    "precio",
@@ -2779,6 +2869,24 @@
    }
   ],
   [
+   "Kantha Karaoke",
+   "Cuponatic",
+   "precio",
+   140.0,
+   300.0,
+   "",
+   "",
+   "4 horas - Box Privado de Karaoke,de 1 hasta 13 Personas",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Parques y juegos",
+    "url": "https://www.cuponatic.com.pe/descuento/4-horas-box-privado-de-karaoke-de-1-hasta-13-personas?m=entretenimiento&id_descuento=119591",
+    "ciudad": "Lima"
+   }
+  ],
+  [
    "Kanuwa Fusion",
    "Cuponatic",
    "precio",
@@ -2811,6 +2919,42 @@
     "conf": "of",
     "cat": "Sushi",
     "url": "https://www.cuponatic.com.pe/descuento/desde-40-cortes-de-makis-alitas-bebidas-en-kanuwa?m=gastronomia&id_descuento=120317",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Kitmania",
+   "Cuponatic",
+   "precio",
+   39.9,
+   45.0,
+   "",
+   "",
+   "Portavaso de Reno en Bambú: ¡Regalo Unico Hoy! Pide el Tuyo.",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Hogar y regalos",
+    "url": "https://www.cuponatic.com.pe/descuento/portavaso-de-reno-en-bambu-regalo-unico-hoy-pide-el-tuyo?id_descuento=120609",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Kondos",
+   "Cuponatic",
+   "precio",
+   18.9,
+   27.0,
+   "",
+   "",
+   "¡Kondos Chup’s – Pack de Cocteles Congelados para Compartir!",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Restobar",
+    "url": "https://www.cuponatic.com.pe/descuento/kondos-chup-s-pack-de-cocteles-congelados-para-compartir?m=entretenimiento&id_descuento=118715",
     "ciudad": "Lima"
    }
   ],
@@ -3588,6 +3732,24 @@
    }
   ],
   [
+   "Los Angeles Salón",
+   "Cuponatic",
+   "precio",
+   99.9,
+   180.0,
+   "",
+   "",
+   "Laceado con Keratina + Planchado + Corte puntas",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Otros",
+    "url": "https://www.cuponatic.com.pe/descuento/laceado-con-keratina-planchado-corte-puntas?id_descuento=119730",
+    "ciudad": "Lima"
+   }
+  ],
+  [
    "Los toboganes de Sta Ana",
    "Cuponatic",
    "precio",
@@ -3892,20 +4054,20 @@
    }
   ],
   [
-   "NAIA hoteles",
+   "Mullertsalon",
    "Cuponatic",
    "precio",
-   34.9,
-   40.0,
+   79.0,
+   105.0,
    "",
-   "2026-12-23",
-   "BUFFET TEA TIME NAVIDEÑO en NAIA Hoteles Miraflores",
-   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "",
+   "¡Look y Estilo! Corte Mariposa + Cepillado y Sérum de Brillo",
+   "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
     "conf": "of",
-    "cat": "Buffet",
-    "url": "https://www.cuponatic.com.pe/descuento/buffet-tea-time-navideno-en-naia-hoteles-miraflores?m=gastronomia&id_descuento=120564",
+    "cat": "Otros",
+    "url": "https://www.cuponatic.com.pe/descuento/look-y-estilo-corte-mariposa-cepillado-y-serum-de-brillo?id_descuento=120439",
     "ciudad": "Lima"
    }
   ],
@@ -4230,24 +4392,6 @@
    }
   ],
   [
-   "Revisiones Técnicas Abc - Ate",
-   "Cuponatic",
-   "precio",
-   69.0,
-   130.0,
-   "",
-   "",
-   "Revisión Técnica para Auto ó Camioneta Categoría M1",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "cat": "Auto",
-    "url": "https://www.cuponatic.com.pe/descuento/revision-tecnica-para-auto-o-camioneta-categoria-m1?id_descuento=120567",
-    "ciudad": "Lima"
-   }
-  ],
-  [
    "Rf Karting Asia",
    "Cuponatic",
    "precio",
@@ -4369,6 +4513,24 @@
     "conf": "of",
     "cat": "Parques y juegos",
     "url": "https://www.cuponatic.com.pe/descuento/apunta-y-dispara-clases-de-tiro-en-safari-ranch?m=entretenimiento&id_descuento=92517",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Salón Spa Zully",
+   "Cuponatic",
+   "precio",
+   95.0,
+   130.0,
+   "",
+   "",
+   "Extensión Pestañas Semi Poblada + Planchado de Cejas y Más",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Belleza y bienestar",
+    "url": "https://www.cuponatic.com.pe/descuento/extension-pestanas-semi-poblada-planchado-de-cejas-y-mas?id_descuento=120169",
     "ciudad": "Lima"
    }
   ],
@@ -4535,6 +4697,22 @@
    }
   ],
   [
+   "Soho.color",
+   "Cuponatic",
+   "precio",
+   99.9,
+   140.0,
+   "",
+   "",
+   "Valido Todas las Sedes: Alisado Brasilero y Más en SohoColor",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "url": "https://www.cuponatic.com.pe/descuento/valido-todas-las-sedes-alisado-brasilero-y-mas-en-sohocolor?id_descuento=119548"
+   }
+  ],
+  [
    "Stacion Chips",
    "Cuponatic",
    "precio",
@@ -4567,6 +4745,24 @@
     "conf": "of",
     "cat": "Shows y circo",
     "url": "https://www.cuponatic.com.pe/descuento/monaco-gold-ano-nuevo-2027-barra-libre-calore-djs-y-show?m=entretenimiento&id_descuento=120645",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Studio Fotográfico Karina García",
+   "Cuponatic",
+   "precio",
+   29.9,
+   50.0,
+   "",
+   "",
+   "Sesión Fotográfica para niños en Karina García",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Otros",
+    "url": "https://www.cuponatic.com.pe/descuento/sesion-fotografica-para-ninos-en-karina-garcia?id_descuento=120105",
     "ciudad": "Lima"
    }
   ],
@@ -4697,20 +4893,20 @@
    }
   ],
   [
-   "Therapy Spa",
+   "Terranova Restobar",
    "Cuponatic",
    "precio",
-   99.0,
-   189.0,
+   59.0,
+   95.0,
    "",
    "",
-   "¡Renuevate! Día de SPA para 02 - THERAPY SPA",
+   "2 Club Sandwich + 2 Frozen a Elección y Más",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
     "conf": "of",
-    "cat": "Belleza y bienestar",
-    "url": "https://www.cuponatic.com.pe/descuento/renuevate-dia-de-spa-para-02-therapy-spa?id_descuento=102387",
+    "cat": "Sándwich",
+    "url": "https://www.cuponatic.com.pe/descuento/2-club-sandwich-2-frozen-a-eleccion-y-mas?m=gastronomia&id_descuento=119602",
     "ciudad": "Lima"
    }
   ],

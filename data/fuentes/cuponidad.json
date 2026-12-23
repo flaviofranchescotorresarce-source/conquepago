@@ -1,6 +1,6 @@
 {
  "id": "cuponidad",
- "leido": "2026-12-22T15:42",
+ "leido": "2026-12-23T00:55",
  "filas": [
   [
    "1click.pe",
@@ -8624,31 +8624,6 @@
      5
     ],
     "url": "https://cuponidad.pe/mundo-pelotas-entrada-60-120-o-ilimitada-46190",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Naia Hotel",
-   "Cuponidad",
-   "precio",
-   34.9,
-   0,
-   "2026-11-17",
-   "",
-   "Buffet Tea Time Navideño: a partir del 17 de Noviembre para niño o adulto disponible de lunes a viernes.",
-   "Compra el cupón en Cuponidad · no vale en feriados",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "cat": "Buffet",
-    "dias": [
-     1,
-     2,
-     3,
-     4,
-     5
-    ],
-    "url": "https://cuponidad.pe/buffet-tea-time-navideno-en-naia-hoteles-miraflores-46295",
     "ciudad": "Lima"
    }
   ],
