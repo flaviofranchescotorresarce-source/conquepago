@@ -1,6 +1,6 @@
 {
  "id": "oechsle",
- "leido": "2026-12-24T10:40",
+ "leido": "2026-12-24T16:16",
  "filas": [
   [
    "Oechsle",
@@ -656,25 +656,6 @@
    68.0,
    "",
    "",
-   "Pack Babosa Aloe Vera Shampoo + Acondicionador 325ml - Skala Expert",
-   "Lo vende Dermamax dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Shampoo y cabello",
-    "url": "https://www.oechsle.pe/pack-babosa-aloe-vera-shampoo-acondicionador-325ml-skala-expert-1001575628/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
-   38.0,
-   68.0,
-   "",
-   "",
    "Pack Divino Potão Shampoo + Acondicionador 325ml - Skala Expert",
    "Lo vende Dermamax dentro de oechsle.pe, que pone el precio de antes",
    "Tienda online",
@@ -682,25 +663,6 @@
     "conf": "of",
     "cat": "Shampoo y cabello",
     "url": "https://www.oechsle.pe/pack-divino-potao-shampoo-acondicionador-325ml-skala-expert-1001577111/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
-   38.0,
-   78.0,
-   "",
-   "",
-   "Shampoo Color Therapy Efecto Anti Naranja 250 ml- KATIVA",
-   "Lo vende Dermamax dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Shampoo y cabello",
-    "url": "https://www.oechsle.pe/shampoo-color-therapy-efecto-anti-naranja-355-ml-kativa-1001576306/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -862,6 +824,25 @@
    "Promo del local",
    "precio",
    49.9,
+   70.0,
+   "",
+   "",
+   "Shampoo Matizador- Cabellos Grises Rubios o decolorados KUUL",
+   "Lo vende Danjel dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://www.oechsle.pe/shampoo-matizador--cabellos-grises-rubios-o-decolorados--kuul-1002022667/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
+   49.9,
    79.9,
    "",
    "",
@@ -885,12 +866,12 @@
    "",
    "",
    "Excalvo Shampoo Aceite De Romero Cebolla Morada 200 ml",
-   "Lo vende Urban Jc dentro de oechsle.pe, que pone el precio de antes",
+   "Lo vende Aswan dentro de oechsle.pe, que pone el precio de antes",
    "Tienda online",
    {
     "conf": "of",
     "cat": "Shampoo y cabello",
-    "url": "https://www.oechsle.pe/excalvo-shampoo-aceite-de-romero-cebolla-morada-200-ml-1001981991/p",
+    "url": "https://www.oechsle.pe/excalvo-shampoo-aceite-de-romero-cebolla-morada-200-ml-1001981755/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -1062,6 +1043,25 @@
     "conf": "of",
     "cat": "Piel y belleza",
     "url": "https://www.oechsle.pe/locion-corporal-isdin-baby-naturals-frasco-400-ml-1000207646/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
+   75.0,
+   105.0,
+   "",
+   "",
+   "Pack 2 Romero Shampoo + Acondicionador 400Ml - Herbal Essences",
+   "Lo vende Aswan dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://www.oechsle.pe/pack-2-romero-shampoo-acondicionador-400ml-herbal-essences-1001152753/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -1271,25 +1271,6 @@
     "conf": "of",
     "cat": "Protector solar",
     "url": "https://www.oechsle.pe/fotoprotector-isdin-extrem-fusion-fluido-ultraligero-spf-50-piel-normal-a-seca-tubo-50-ml-1000207668/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
-   9.98,
-   19.95,
-   "",
-   "",
-   "Sandalias De Playa Hypnotic Mujer Bar · ['38']",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Calzado",
-    "url": "https://www.oechsle.pe/sandalias-de-playa-hypnotic-mujer-bar-verde-2920261/p",
     "canal": "WEB",
     "prod": 1
    }

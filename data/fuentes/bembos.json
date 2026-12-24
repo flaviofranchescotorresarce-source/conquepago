@@ -1,6 +1,6 @@
 {
  "id": "bembos",
- "leido": "2026-12-24T10:40",
+ "leido": "2026-12-24T16:16",
  "filas": [
   [
    "Bembos",
@@ -145,6 +145,23 @@
    "Bembos",
    "Web/app de la marca",
    "precio",
+   17.9,
+   28.8,
+   "",
+   "",
+   "Promo Doble Queso Tocino S/G: 1 Doble queso tocino reg + 1 papa reg",
+   "Promo de la web y app de Bembos",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.bembos.com.pe/promo-doble-queso-tocino-s-g"
+   }
+  ],
+  [
+   "Bembos",
+   "Web/app de la marca",
+   "precio",
    18.9,
    40.6,
    "",
@@ -214,23 +231,6 @@
    "Web/app de la marca",
    "precio",
    19.9,
-   43.6,
-   "",
-   "",
-   "Dúo Bembástico: 2 Queso tocinos regulares, 2 papas regulares.",
-   "Promo de la web y app de Bembos",
-   "Web/app de la marca",
-   {
-    "conf": "of",
-    "canal": "A",
-    "url": "https://www.bembos.com.pe/duo-bembastico"
-   }
-  ],
-  [
-   "Bembos",
-   "Web/app de la marca",
-   "precio",
-   19.9,
    45.6,
    "",
    "",
@@ -241,6 +241,23 @@
     "conf": "of",
     "canal": "A",
     "url": "https://www.bembos.com.pe/duo-imperdible"
+   }
+  ],
+  [
+   "Bembos",
+   "Web/app de la marca",
+   "precio",
+   22.9,
+   49.6,
+   "",
+   "",
+   "Duo Sabroso S/G: 2 A lo pobre regular + 2 papas regulares",
+   "Promo de la web y app de Bembos",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.bembos.com.pe/duo-sabroso-s-g"
    }
   ],
   [
@@ -353,6 +370,23 @@
    "Bembos",
    "Web/app de la marca",
    "precio",
+   36.9,
+   69.4,
+   "",
+   "",
+   "Trio Futbolero S/G: 1 Queso tocino reg + 2 Cheese reg + 3 papas reg",
+   "Promo de la web y app de Bembos",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.bembos.com.pe/trio-futbolero-s-g"
+   }
+  ],
+  [
+   "Bembos",
+   "Web/app de la marca",
+   "precio",
    39.9,
    71.4,
    "",
@@ -364,6 +398,23 @@
     "conf": "of",
     "canal": "A",
     "url": "https://www.bembos.com.pe/combo-trio"
+   }
+  ],
+  [
+   "Bembos",
+   "Web/app de la marca",
+   "precio",
+   41.9,
+   87.2,
+   "",
+   "",
+   "Familiar Perfecto S/G: 2 Clásicas reg + 2 Cheese reg + 4 papas reg",
+   "Promo de la web y app de Bembos",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.bembos.com.pe/familiar-perfecto-s-g"
    }
   ],
   [

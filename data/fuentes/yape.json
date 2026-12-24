@@ -1,6 +1,6 @@
 {
  "id": "yape",
- "leido": "2026-12-24T10:40",
+ "leido": "2026-12-24T16:16",
  "filas": [
   [
    "Bembos",
@@ -212,6 +212,31 @@
    "El Tambo II",
    "Yape",
    "precio",
+   18.5,
+   28.9,
+   "",
+   "2026-12-27",
+   "No valido Feriado: 1/4 Pollo A La Leña + Papas Fritas",
+   "No aplica en feriados · Aplica en los locales de Fridays Lima, Arequipa y Cusco · No aplica para el local de Real Plaza Piura · Válido para redimir de lunes a viernes",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "Cómprala en la sección Promos de la app Yape y muestra el código en el local",
+    "cat": "Pollo a la brasa",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-el-tambo-ii-no-valido-feriado-1-4-pollo-a-la-lena-papas-fritas",
+    "dias": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  ],
+  [
+   "El Tambo II",
+   "Yape",
+   "precio",
    29.9,
    40.0,
    "",
@@ -224,6 +249,24 @@
     "como": "Cómprala en la sección Promos de la app Yape y muestra el código en el local",
     "cat": "Pollo a la brasa",
     "url": "https://eldaterocuponero.com/promos/comida/yape-el-tambo-ii-duo-a-la-lena-1-2-pollo-papas-fritas-2-gaseosas-600-ml"
+   }
+  ],
+  [
+   "El Tambo II",
+   "Yape",
+   "precio",
+   29.9,
+   40.0,
+   "",
+   "2026-12-27",
+   "No valido Feriado: Dúo A La Leña: 1/2 Pollo + Papas Fritas + 2 Gaseosas 600 Ml",
+   "No aplica en feriados · Stock sujeto a la disponibilidad de cada establecimiento al momento del canje del producto/servicio · El detalle del producto/servicio ofrecido se indica en la descripción de",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "Cómprala en la sección Promos de la app Yape y muestra el código en el local",
+    "cat": "Pollo a la brasa",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-el-tambo-ii-no-valido-feriado-duo-a-la-lena-1-2-pollo-papas-fritas-2-gaseosas-600-ml"
    }
   ],
   [

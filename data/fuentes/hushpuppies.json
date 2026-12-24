@@ -1,6 +1,6 @@
 {
  "id": "hushpuppies",
- "leido": "2026-12-24T10:40",
+ "leido": "2026-12-24T16:16",
  "filas": [
   [
    "Hush Puppies",
@@ -234,6 +234,25 @@
    "Hush Puppies",
    "Promo del local",
    "precio",
+   167.6,
+   419.0,
+   "",
+   "",
+   "Zapatilla Micaela I Cuero Mujer · tallas 38 a 40",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Calzado",
+    "url": "https://hushpuppies.pe/products/zapatillas-mujer-micaela-i-hush-puppies-hp21001113459-boh",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Hush Puppies",
+   "Promo del local",
+   "precio",
    171.6,
    429.0,
    "",
@@ -321,25 +340,6 @@
     "conf": "of",
     "cat": "Calzado",
     "url": "https://hushpuppies.pe/products/zapatillas-mujer-melissa-i-hush-puppies-hp21001113461-n11",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Hush Puppies",
-   "Promo del local",
-   "precio",
-   183.6,
-   459.0,
-   "",
-   "",
-   "Mocasin Salone Cuero Mujer · tallas 36, 39, 40",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Calzado",
-    "url": "https://hushpuppies.pe/products/mocasines-mujer-salone-hush-puppies-hp202011249121-111",
     "canal": "WEB",
     "prod": 1
    }

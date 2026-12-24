@@ -1,6 +1,6 @@
 {
  "id": "nutripoint",
- "leido": "2026-12-24T10:40",
+ "leido": "2026-12-24T16:16",
  "filas": [
   [
    "NutriPoint",
@@ -168,6 +168,24 @@
    "NutriPoint",
    "Promo del local",
    "precio",
+   259.0,
+   408.0,
+   "",
+   "",
+   "Pack creatina on (300g+600g) + gift card s/ 50",
+   "Precio de la tienda web de NutriPoint",
+   "Promo del local",
+   {
+    "conf": "of",
+    "canal": "A",
+    "prod": 1,
+    "url": "https://www.nutripoint.com.pe/pack-creatina-on-300g-600g-giftcard-50soles/p"
+   }
+  ],
+  [
+   "NutriPoint",
+   "Promo del local",
+   "precio",
    265.0,
    304.0,
    "",
@@ -234,6 +252,24 @@
     "canal": "A",
     "prod": 1,
     "url": "https://www.nutripoint.com.pe/pack-syntrax-goliath-12lb-creatina-300g-ultimate-nutrition/p"
+   }
+  ],
+  [
+   "NutriPoint",
+   "Promo del local",
+   "precio",
+   349.0,
+   448.0,
+   "",
+   "",
+   "Definición y rendimiento | pack proteína isofit 2 lb + creatina 600g on",
+   "Precio de la tienda web de NutriPoint",
+   "Promo del local",
+   {
+    "conf": "of",
+    "canal": "A",
+    "prod": 1,
+    "url": "https://www.nutripoint.com.pe/pack-isofit-2lb-creatina-600g-on/p"
    }
   ],
   [

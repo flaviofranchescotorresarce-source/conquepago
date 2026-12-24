@@ -1,6 +1,6 @@
 {
  "id": "cuponatic",
- "leido": "2026-12-24T10:40",
+ "leido": "2026-12-24T16:16",
  "filas": [
   [
    "A Mar Cevichería",
@@ -36,6 +36,24 @@
     "cat": "Hospedaje",
     "dest": "Lima",
     "url": "https://www.cuponatic.com.pe/descuento/noche-romantica-para-02-en-aku-hotel-4-estrellas?m=viajes-y-turismo&id_descuento=99324"
+   }
+  ],
+  [
+   "Alamar Perú",
+   "Cuponatic",
+   "precio",
+   1390.0,
+   1400.0,
+   "",
+   "",
+   "Paseo en Yate Isla San Lorenzo hasta 15 Personas",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "dest": "Lima",
+    "url": "https://www.cuponatic.com.pe/descuento/paseo-en-yate-isla-san-lorenzo-hasta-15-personas?m=entretenimiento&id_descuento=120669"
    }
   ],
   [
@@ -1755,6 +1773,24 @@
    }
   ],
   [
+   "Essenza Massage",
+   "Cuponatic",
+   "precio",
+   130.0,
+   200.0,
+   "",
+   "",
+   "Para 2: Masaje Relajante + Reflexología + Copa Vino",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Belleza y bienestar",
+    "url": "https://www.cuponatic.com.pe/descuento/para-2-masaje-relajante-reflexologia-copa-vino?id_descuento=111517",
+    "ciudad": "Lima"
+   }
+  ],
+  [
    "Euro Karts",
    "Cuponatic",
    "precio",
@@ -2057,24 +2093,6 @@
     "conf": "of",
     "cat": "Parques y juegos",
     "url": "https://www.cuponatic.com.pe/descuento/estimulacion-temprana-al-aire-libre-ven-y-juega-con-tu-bebe?m=entretenimiento&id_descuento=110804",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Hadas Spa",
-   "Cuponatic",
-   "precio",
-   149.9,
-   500.0,
-   "",
-   "",
-   "2x1 90 Minutos: Masaje Relajante + Limpieza Facial Profunda",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "cat": "Belleza y bienestar",
-    "url": "https://www.cuponatic.com.pe/descuento/2x1-90-minutos-masaje-relajante-limpieza-facial-profunda?id_descuento=118241",
     "ciudad": "Lima"
    }
   ],

@@ -1,6 +1,6 @@
 {
  "id": "mifarma",
- "leido": "2026-12-24T10:40",
+ "leido": "2026-12-24T16:16",
  "filas": [
   [
    "Mifarma",
@@ -30,7 +30,7 @@
    "",
    "",
    "Baño y Shampoo Eucerin Baby (frasco 400 ml)",
-   "Con otro medio de pago: S/119.8",
+   "Con otro medio de pago: S/119.9",
    "Billetera Sip",
    {
     "conf": "of",
@@ -367,6 +367,44 @@
    "Mifarma",
    "Billetera Sip",
    "precio",
+   485.6,
+   639,
+   "",
+   "",
+   "Lab Nutrition · Premium Whey Protein Polvo Sabor Chocolate (frasco 2540 gr)",
+   "Con otro medio de pago: S/511.2",
+   "Billetera Sip",
+   {
+    "conf": "of",
+    "cat": "Proteínas y creatina",
+    "url": "https://www.mifarma.com.pe/producto/premium-whey-polvo-sabor-chocolate/029496",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Mifarma",
+   "Billetera Sip",
+   "precio",
+   485.6,
+   639,
+   "",
+   "",
+   "Lab Nutrition · Premium Whey Protein Polvo Sabor Vainilla (frasco 2580 gr)",
+   "Con otro medio de pago: S/511.2",
+   "Billetera Sip",
+   {
+    "conf": "of",
+    "cat": "Proteínas y creatina",
+    "url": "https://www.mifarma.com.pe/producto/premium-whey-polvo-sabor-vainilla/029497",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Mifarma",
+   "Billetera Sip",
+   "precio",
    49,
    68.9,
    "",
@@ -614,7 +652,7 @@
    "Mifarma",
    "Promo del local",
    "precio",
-   119.8,
+   119.9,
    141,
    "",
    "",
@@ -823,44 +861,6 @@
    "Mifarma",
    "Promo del local",
    "precio",
-   247,
-   329,
-   "",
-   "",
-   "Lab Nutrition · 100% Hydrolyzed Whey Protein Isolate Milk Chocolate Polvo Oral (pote 907 gr)",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Proteínas y creatina",
-    "url": "https://www.mifarma.com.pe/producto/100-hydrolyzed-whey-protein-isolate-milk-chocolate/076933",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Mifarma",
-   "Promo del local",
-   "precio",
-   247,
-   329,
-   "",
-   "",
-   "Lab Nutrition · 100% Hydrolyzed Whey Protein Isolate Vainilla Polvo Oral (pote 907 gr)",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Proteínas y creatina",
-    "url": "https://www.mifarma.com.pe/producto/100-hydrolyzed-whey-protein-isolate-vainilla/076932",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Mifarma",
-   "Promo del local",
-   "precio",
    291.6,
    344.7,
    "",
@@ -1032,25 +1032,6 @@
    "Mifarma",
    "Promo del local",
    "precio",
-   477,
-   639,
-   "",
-   "",
-   "Lab Nutrition · Premium Whey Protein Polvo Sabor Vainilla (frasco 2580 gr)",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Proteínas y creatina",
-    "url": "https://www.mifarma.com.pe/producto/premium-whey-polvo-sabor-vainilla/029497",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Mifarma",
-   "Promo del local",
-   "precio",
    51.6,
    68.9,
    "",
@@ -1081,6 +1062,44 @@
     "conf": "of",
     "cat": "Vitaminas",
     "url": "https://www.mifarma.com.pe/producto/omega-3-6-9-sacha-inchi-capsulas-blandas/068447",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Mifarma",
+   "Promo del local",
+   "precio",
+   511.2,
+   639,
+   "",
+   "",
+   "Lab Nutrition · Premium Whey Protein Polvo Sabor Chocolate (frasco 2540 gr)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Proteínas y creatina",
+    "url": "https://www.mifarma.com.pe/producto/premium-whey-polvo-sabor-chocolate/029496",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Mifarma",
+   "Promo del local",
+   "precio",
+   511.2,
+   639,
+   "",
+   "",
+   "Lab Nutrition · Premium Whey Protein Polvo Sabor Vainilla (frasco 2580 gr)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Proteínas y creatina",
+    "url": "https://www.mifarma.com.pe/producto/premium-whey-polvo-sabor-vainilla/029497",
     "canal": "WEB",
     "prod": 1
    }
@@ -1271,25 +1290,6 @@
     "conf": "of",
     "cat": "Proteínas y creatina",
     "url": "https://www.mifarma.com.pe/producto/creatina-monohidratada-creapure-sin-polvo-oral/088190",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Mifarma",
-   "Promo del local",
-   "precio",
-   93.9,
-   114.9,
-   "",
-   "",
-   "Fotoprotector ISDIN Fusion Water Magic SPF50 (frasco 50 ml)",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Protector solar",
-    "url": "https://www.mifarma.com.pe/producto/fotoprotector-isdin-fusion-water-magic-spf50/069106",
     "canal": "WEB",
     "prod": 1
    }
