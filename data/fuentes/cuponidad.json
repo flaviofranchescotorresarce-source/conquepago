@@ -1,6 +1,6 @@
 {
  "id": "cuponidad",
- "leido": "2026-12-23T16:19",
+ "leido": "2026-12-24T00:58",
  "filas": [
   [
    "1click.pe",
@@ -3180,6 +3180,23 @@
    {
     "conf": "of",
     "url": "https://cuponidad.pe/coney-park-coney-active-paga-s2890-y-juega-por-1-hora-42084"
+   }
+  ],
+  [
+   "Coney Park",
+   "Cuponidad",
+   "precio",
+   59.9,
+   150.0,
+   "",
+   "",
+   "Coney Park: Paga 59.90 soles y juega por 150. Lunes a Domingo ¡Cupón movil!",
+   "Compra el cupón en Cuponidad · no vale en feriados",
+   "Cuponidad",
+   {
+    "conf": "of",
+    "url": "https://cuponidad.pe/coney-park-paga-5990-y-juega-por-150-45715",
+    "ciudad": "Lima"
    }
   ],
   [
@@ -9693,7 +9710,7 @@
    0,
    "",
    "",
-   "Rally Kart: 10, 16 ó 30 vueltas en sus locales de Jockey Plaza, Open Plaza La Marina, Bellavista, Mall Plaza Comas",
+   "Rally Kart: 10, 16 ó 30 vueltas en sus locales de Jockey Plaza, Open Plaza La Marina, Mall Plaza Comas",
    "Compra el cupón en Cuponidad · no vale en feriados",
    "Cuponidad",
    {
@@ -10375,7 +10392,7 @@
    "Cuponidad",
    "precio",
    89.9,
-   99.0,
+   0,
    "",
    "",
    "Buffet Parrilla: Carnes + Salad Bar + bebida. Todas las sedes",

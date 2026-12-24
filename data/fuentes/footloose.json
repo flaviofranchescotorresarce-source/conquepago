@@ -1,6 +1,6 @@
 {
  "id": "footloose",
- "leido": "2026-12-23T16:19",
+ "leido": "2026-12-24T00:58",
  "filas": [
   [
    "Footloose",
@@ -10,32 +10,13 @@
    129.9,
    "",
    "",
-   "Zapatos Casuales Footloose Mujeres Ftl-Yq00042 · tallas 35 a 38",
+   "Zapatos Casuales Footloose Mujeres Ftl-Yq00042 · tallas 35 a 40",
    "",
    "Tienda online",
    {
     "conf": "of",
     "cat": "Calzado",
     "url": "https://www.footloose.pe/zapatos-casuales-footloose-mujeres-ftl-yq00042/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Footloose",
-   "Promo del local",
-   "precio",
-   38.9,
-   129.9,
-   "",
-   "",
-   "Zapatos Footloose Mujeres Ftl-Oz00009 · tallas 35 a 40",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Calzado",
-    "url": "https://www.footloose.pe/zapatos-casuales-footloose-mujeres-ftl-oz00009/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -181,6 +162,25 @@
    149.9,
    "",
    "",
+   "Zapatos De Vestir Footloose Kids Niños Ftk-Cd00010 · tallas 35, 37, 39",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Calzado",
+    "url": "https://www.footloose.pe/zapatos-de-vestir-footloose-kids-junior-ftk-cd00010/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Footloose",
+   "Promo del local",
+   "precio",
+   44.9,
+   149.9,
+   "",
+   "",
    "Zapatos De Vestir Footloose Mujeres Ftl-Rs00088 · tallas 35 a 38",
    "",
    "Tienda online",
@@ -188,6 +188,25 @@
     "conf": "of",
     "cat": "Calzado",
     "url": "https://www.footloose.pe/zapatos-de-vestir-footloose-mujeres-ftl-rs00088-1/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Footloose",
+   "Promo del local",
+   "precio",
+   47.9,
+   159.9,
+   "",
+   "",
+   "Sandalias Casuales Footloose Mujeres Ftl-Rs00101 · tallas 36 a 39",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Calzado",
+    "url": "https://www.footloose.pe/sandalias-casuales-footloose-mujeres-ftl-rs00101/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -302,6 +321,25 @@
     "conf": "of",
     "cat": "Calzado",
     "url": "https://www.footloose.pe/mocasines-casuales-renzo-renzini-hombres-rrz-de00005/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Footloose",
+   "Promo del local",
+   "precio",
+   64.9,
+   129.9,
+   "",
+   "",
+   "Zapatos Footloose Mujeres Ftl-Oz00009 · tallas 35 a 40",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Calzado",
+    "url": "https://www.footloose.pe/zapatos-casuales-footloose-mujeres-ftl-oz00009/p",
     "canal": "WEB",
     "prod": 1
    }

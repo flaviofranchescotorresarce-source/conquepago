@@ -1,6 +1,6 @@
 {
  "id": "cuponatic",
- "leido": "2026-12-23T16:19",
+ "leido": "2026-12-24T00:58",
  "filas": [
   [
    "A Mar Cevichería",
@@ -2044,6 +2044,24 @@
    }
   ],
   [
+   "Hadas Spa",
+   "Cuponatic",
+   "precio",
+   149.9,
+   500.0,
+   "",
+   "",
+   "2x1 90 Minutos: Masaje Relajante + Limpieza Facial Profunda",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Belleza y bienestar",
+    "url": "https://www.cuponatic.com.pe/descuento/2x1-90-minutos-masaje-relajante-limpieza-facial-profunda?id_descuento=118241",
+    "ciudad": "Lima"
+   }
+  ],
+  [
    "Hana Amazon - Nikkei",
    "Cuponatic",
    "precio",
@@ -4050,24 +4068,6 @@
    }
   ],
   [
-   "Pizzarte",
-   "Cuponatic",
-   "precio",
-   55.9,
-   100.0,
-   "",
-   "2027-03-31",
-   "Pizza Familiar 2 Sabores en Pizzarte",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "cat": "Pizza",
-    "url": "https://www.cuponatic.com.pe/descuento/pizza-familiar-2-sabores-en-pizzarte?m=gastronomia&id_descuento=114370",
-    "ciudad": "Lima"
-   }
-  ],
-  [
    "Qallwa Asia / Chincha / Casma",
    "Cuponatic",
    "precio",
@@ -4733,6 +4733,24 @@
    }
   ],
   [
+   "Therapy Spa",
+   "Cuponatic",
+   "precio",
+   99.0,
+   189.0,
+   "",
+   "",
+   "¡Renuevate! Día de SPA para 02 - THERAPY SPA",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Belleza y bienestar",
+    "url": "https://www.cuponatic.com.pe/descuento/renuevate-dia-de-spa-para-02-therapy-spa?id_descuento=102387",
+    "ciudad": "Lima"
+   }
+  ],
+  [
    "Tour nocturno baquijano",
    "Cuponatic",
    "precio",
@@ -4877,20 +4895,20 @@
    }
   ],
   [
-   "Yakupark Adventure",
+   "Yakupark Los Organos",
    "Cuponatic",
    "precio",
-   44.9,
-   50.0,
+   55.0,
+   60.0,
    "",
    "",
-   "45 o 90 Minutos de Diversión En Yakupark - PARACAS",
+   "60 o 120 Minutos o Full Day en Yakupark - TARAPOTO",
    "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
    "Cuponatic",
    {
     "conf": "of",
     "cat": "Parques y juegos",
-    "url": "https://www.cuponatic.com.pe/descuento/45-o-90-minutos-de-diversion-en-yakupark-paracas?m=entretenimiento&id_descuento=112923",
+    "url": "https://www.cuponatic.com.pe/descuento/60-o-120-minutos-o-full-day-en-yakupark-tarapoto?m=entretenimiento&id_descuento=120676",
     "ciudad": "Otras"
    }
   ],

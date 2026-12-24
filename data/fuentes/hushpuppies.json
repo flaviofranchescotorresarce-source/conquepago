@@ -1,6 +1,6 @@
 {
  "id": "hushpuppies",
- "leido": "2026-12-23T16:19",
+ "leido": "2026-12-24T00:58",
  "filas": [
   [
    "Hush Puppies",
@@ -276,7 +276,7 @@
    449.0,
    "",
    "",
-   "Botin Alvania Cuero Mujer · tallas 35 a 40",
+   "Botin Alvania Cuero Mujer · tallas 35, 36, 37, 39, 40",
    "",
    "Tienda online",
    {
@@ -302,6 +302,25 @@
     "conf": "of",
     "cat": "Calzado",
     "url": "https://hushpuppies.pe/products/zapatos-mujer-agnes-hush-puppies-hp21001113116-111",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Hush Puppies",
+   "Promo del local",
+   "precio",
+   179.6,
+   449.0,
+   "",
+   "",
+   "Zapatilla Melissa I Cuero Mujer · tallas 35 a 40",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Calzado",
+    "url": "https://hushpuppies.pe/products/zapatillas-mujer-melissa-i-hush-puppies-hp21001113461-n11",
     "canal": "WEB",
     "prod": 1
    }
@@ -359,25 +378,6 @@
     "conf": "of",
     "cat": "Calzado",
     "url": "https://hushpuppies.pe/products/bota-mujer-ribek-hush-puppies-hp202011249252-111",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Hush Puppies",
-   "Promo del local",
-   "precio",
-   71.6,
-   179.0,
-   "",
-   "",
-   "Ballerina Eiffel Nina · tallas 26, 28, 29",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Calzado",
-    "url": "https://hushpuppies.pe/products/ballerinas-nina-eiffel-hush-puppies-hp91101111-i69",
     "canal": "WEB",
     "prod": 1
    }

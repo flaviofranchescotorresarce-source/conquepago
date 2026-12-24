@@ -1,13 +1,13 @@
 {
  "id": "ytuqueplanes",
- "leido": "2026-12-23T16:19",
+ "leido": "2026-12-24T00:58",
  "filas": [
   [
    "Amazonas",
    "Promo del local",
    "precio",
-   1300.0,
-   1500.0,
+   1380.0,
+   1587.0,
    "",
    "",
    "Chachapoyas y Gocta Lodge · 5 días / 4 noches",
@@ -101,25 +101,6 @@
    "Amazonas",
    "Promo del local",
    "precio",
-   600.0,
-   680.0,
-   "",
-   "",
-   "Chachapoyas Deslumbrante · 4 días / 3 noches",
-   "La ofrece Viajes Chachapoyas · mínimo 2 personas · pregunta si el precio es por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Amazonas",
-    "url": "https://www.ytuqueplanes.com/ofertas/chachapoyas-deslumbrante975518453"
-   }
-  ],
-  [
-   "Amazonas",
-   "Promo del local",
-   "precio",
    650.0,
    780.0,
    "",
@@ -133,6 +114,25 @@
     "canal": "WEB",
     "dest": "Amazonas",
     "url": "https://www.ytuqueplanes.com/ofertas/chachapoyas-inolvidable-2097693032"
+   }
+  ],
+  [
+   "Amazonas",
+   "Promo del local",
+   "precio",
+   650.0,
+   792.0,
+   "",
+   "",
+   "Chachapoyas Deslumbrante · 4 días / 3 noches",
+   "La ofrece Viajes Chachapoyas · mínimo 2 personas · pregunta si el precio es por persona · no dice hasta cuándo vale: confirma antes de pagar",
+   "Y tú qué planes",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "canal": "WEB",
+    "dest": "Amazonas",
+    "url": "https://www.ytuqueplanes.com/ofertas/chachapoyas-deslumbrante975518453"
    }
   ],
   [

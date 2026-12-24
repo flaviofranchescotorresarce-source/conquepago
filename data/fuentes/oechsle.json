@@ -1,6 +1,6 @@
 {
  "id": "oechsle",
- "leido": "2026-12-23T16:19",
+ "leido": "2026-12-24T00:58",
  "filas": [
   [
    "Oechsle",
@@ -29,25 +29,6 @@
    169.0,
    "",
    "",
-   "Aceite de pescado - Fish Oil Omega 3 Nutrabio - 150 cápsulas + Portaproteina",
-   "Lo vende Luc Nutrition dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Vitaminas",
-    "url": "https://www.oechsle.pe/aceite-de-pescado---fish-oil-omega-3-nutrabio---150-capsulas---portaproteina-1002068325/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
-   104.0,
-   169.0,
-   "",
-   "",
    "PACK X 02 - Creatina Myprotein 250 G - Creatina Monohidratada + Straps",
    "Lo vende Luc Nutrition dentro de oechsle.pe, que pone el precio de antes",
    "Tienda online",
@@ -55,44 +36,6 @@
     "conf": "of",
     "cat": "Proteínas y creatina",
     "url": "https://www.oechsle.pe/pack-x-02---creatina-myprotein-250-g---creatina-monohidratada---straps-1002008506/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
-   105.6,
-   124.9,
-   "",
-   "",
-   "Fotoprotector Isdin Fusión Water Medium SPF50",
-   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Protector solar",
-    "url": "https://www.oechsle.pe/fotoprotector-isdin-fusion-water-medium-spf50-1000958487/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
-   105.6,
-   124.9,
-   "",
-   "",
-   "Fotoprotector Isdin Fusión Water Pediatrics SPF50",
-   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Protector solar",
-    "url": "https://www.oechsle.pe/fotoprotector-isdin-fusion-water-pediatrics-spf50-1000958483/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -139,17 +82,55 @@
    "Oechsle",
    "Promo del local",
    "precio",
-   109.8,
-   129.9,
+   109.9,
+   139.9,
    "",
    "",
-   "Fotoprotector Isdin Fusión Water Alcaraz SPF50",
+   "FotoUltra Spot Prevent Fusión Fluid SPF 100+ Isdin - Frasco 50 ML",
    "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
    "Tienda online",
    {
     "conf": "of",
     "cat": "Protector solar",
-    "url": "https://www.oechsle.pe/fotoprotector-isdin-fusion-water-alcaraz-spf50-1000958804/p",
+    "url": "https://www.oechsle.pe/fotoultra-spot-prevent-fusion-fluid-spf-100-isdin-frasco-50-ml-1000207875/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
+   109.9,
+   139.9,
+   "",
+   "",
+   "Fotoultra Isdin Redness SPF50",
+   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Protector solar",
+    "url": "https://www.oechsle.pe/fotoultra-isdin-redness-spf50-1000958489/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
+   109.9,
+   139.9,
+   "",
+   "",
+   "Fotoultra100 Isdin Previene Manchas Solares SPF50",
+   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Protector solar",
+    "url": "https://www.oechsle.pe/fotoultra100-isdin-previene-manchas-solares-spf50-1000958454/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -253,25 +234,6 @@
    "Oechsle",
    "Promo del local",
    "precio",
-   139.0,
-   229.0,
-   "",
-   "",
-   "PACK X 02 - Omega 3 Yava Labs 1000 mg Fish Oil - 90 Cápsulas",
-   "Lo vende Luc Nutrition dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Vitaminas",
-    "url": "https://www.oechsle.pe/pack-x-02---omega-3-yava-labs-1000-mg-fish-oil---90-capsulas-1002068186/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
    139.3,
    199.0,
    "",
@@ -348,25 +310,6 @@
    "Oechsle",
    "Promo del local",
    "precio",
-   163.9,
-   204.9,
-   "",
-   "",
-   "Concentrado Hialurónico ISDIN Isdinceutics - Frasco 30 ML",
-   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Piel y belleza",
-    "url": "https://www.oechsle.pe/concentrado-hialuronico-isdin-isdinceutics-frasco-30-ml-1000207909/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
    169.0,
    260.0,
    "",
@@ -405,6 +348,25 @@
    "Oechsle",
    "Promo del local",
    "precio",
+   179.0,
+   299.0,
+   "",
+   "",
+   "Omega 3 - Babys Dha Nordic Naturals 60 ML - Made In Usa sin Sabor",
+   "Lo vende Feligna Store dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Vitaminas",
+    "url": "https://www.oechsle.pe/omega-3---babys-dha-nordic-naturals-60-ml---made-in-usa-sin-sabor-1002150569/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
    199.0,
    348.0,
    "",
@@ -416,6 +378,25 @@
     "conf": "of",
     "cat": "Shampoo y cabello",
     "url": "https://www.oechsle.pe/shampoo-uno-mascara-anabolizante-la-brasiliana-1000841445/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
+   199.9,
+   279.9,
+   "",
+   "",
+   "Serum Isdinceutics Melaclear Advanced",
+   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Piel y belleza",
+    "url": "https://www.oechsle.pe/serum-isdinceutics-melaclear-advanced-1000850778/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -443,36 +424,17 @@
    "Oechsle",
    "Promo del local",
    "precio",
-   209.0,
-   309.0,
+   219.0,
+   349.0,
    "",
    "",
-   "Proteina Elite Whey 2 LB DYMATIZE - Gourmet Vainilla",
-   "Lo vende Luc Nutrition dentro de oechsle.pe, que pone el precio de antes",
+   "Omega 3 Childrens Xtra Dha y Epa para Niños Nordic Naturals 880 Mg X 60 ML",
+   "Lo vende Feligna Store dentro de oechsle.pe, que pone el precio de antes",
    "Tienda online",
    {
     "conf": "of",
-    "cat": "Proteínas y creatina",
-    "url": "https://www.oechsle.pe/proteina-elite-whey-2-lb-dymatize---gourmet-vainilla-1002007747/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
-   214.6,
-   279.9,
-   "",
-   "",
-   "Serum Isdinceutics Melaclear Advanced",
-   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Piel y belleza",
-    "url": "https://www.oechsle.pe/serum-isdinceutics-melaclear-advanced-1000850778/p",
+    "cat": "Vitaminas",
+    "url": "https://www.oechsle.pe/omega-3-childrens-xtra-dha-y-epa-para-niños-nordic-naturals-880-mg-x-60-ml-1002150567/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -500,17 +462,17 @@
    "Oechsle",
    "Promo del local",
    "precio",
-   239.0,
-   349.0,
+   245.0,
+   399.0,
    "",
    "",
-   "Sports Research Triple Strength Omega -3 Fish Oil 1250 mg - 150 Softgels",
-   "Lo vende Zarcexshop dentro de oechsle.pe, que pone el precio de antes",
+   "Ultimate Omega 3 Teen Nordic Naturals 60 Softgels Sabor Fresa",
+   "Lo vende Feligna Store dentro de oechsle.pe, que pone el precio de antes",
    "Tienda online",
    {
     "conf": "of",
     "cat": "Vitaminas",
-    "url": "https://www.oechsle.pe/sports-research-triple-strength-omega--3-fish-oil-1250-mg---150-softgels-1001997287/p",
+    "url": "https://www.oechsle.pe/ultimate-omega-3-teen-nordic-naturals-60-softgels-sabor-fresa-1002150570/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -644,25 +606,6 @@
     "conf": "of",
     "cat": "Calzado",
     "url": "https://www.oechsle.pe/botas-cat-para-hombre-marron-cuero-2535972/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
-   329.9,
-   599.9,
-   "",
-   "",
-   "Botines Cat Hombre Disrupt Camel",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Calzado",
-    "url": "https://www.oechsle.pe/botines-cat-hombre-disrupt-camel-3206551/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -899,6 +842,25 @@
    "Oechsle",
    "Promo del local",
    "precio",
+   482.9,
+   708.0,
+   "",
+   "",
+   "Ultimate Nutrition · Combo Proteína Prostar 100% Whey Chocolate 5 lb + Creatina Ultimate 300 g",
+   "Lo vende Nutrisender dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Proteínas y creatina",
+    "url": "https://www.oechsle.pe/combo-proteina-prostar-100--whey-chocolate-5-lb---creatina-ultimate-300-g-1002119861/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
    49.9,
    79.9,
    "",
@@ -923,12 +885,12 @@
    "",
    "",
    "Excalvo Shampoo Aceite De Romero Cebolla Morada 200 ml",
-   "Lo vende Aswan dentro de oechsle.pe, que pone el precio de antes",
+   "Lo vende Urban Jc dentro de oechsle.pe, que pone el precio de antes",
    "Tienda online",
    {
     "conf": "of",
     "cat": "Shampoo y cabello",
-    "url": "https://www.oechsle.pe/excalvo-shampoo-aceite-de-romero-cebolla-morada-200-ml-1001981755/p",
+    "url": "https://www.oechsle.pe/excalvo-shampoo-aceite-de-romero-cebolla-morada-200-ml-1001981991/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -1089,25 +1051,6 @@
    "Oechsle",
    "Promo del local",
    "precio",
-   70.7,
-   84.9,
-   "",
-   "",
-   "Loción Corporal ISDIN Baby Naturals - Frasco 400 ML",
-   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Piel y belleza",
-    "url": "https://www.oechsle.pe/locion-corporal-isdin-baby-naturals-frasco-400-ml-1000207646/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
    75.0,
    180.0,
    "",
@@ -1223,6 +1166,25 @@
    "Promo del local",
    "precio",
    79.9,
+   124.9,
+   "",
+   "",
+   "Fotoprotector Isdin Hydrolotion SPF 50 - Frasco 200 Ml",
+   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Protector solar",
+    "url": "https://www.oechsle.pe/fotoprotector-isdin-hydrolotion-spf-50-frasco-200-ml-1000224366/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
+   79.9,
    209.0,
    "",
    "",
@@ -1290,6 +1252,25 @@
     "conf": "of",
     "cat": "Calzado",
     "url": "https://www.oechsle.pe/botines-urbanas-ninos-ocean-pacific-nadir-g25q4-blanco-1001594097/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
+   89.9,
+   114.9,
+   "",
+   "",
+   "Fotoprotector Isdin Extrem Fusion Fluido Ultraligero SPF 50+ Piel Normal a Seca - Tubo 50 ML",
+   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Protector solar",
+    "url": "https://www.oechsle.pe/fotoprotector-isdin-extrem-fusion-fluido-ultraligero-spf-50-piel-normal-a-seca-tubo-50-ml-1000207668/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -1385,6 +1366,44 @@
     "conf": "of",
     "cat": "Proteínas y creatina",
     "url": "https://www.oechsle.pe/soja-complex-1-5-kg-proteina-de-soja---chocolate---creatina-universe-nutrition-150-g-1002008896/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
+   99.9,
+   124.9,
+   "",
+   "",
+   "Fotoprotector Isdin Fusión Water Medium SPF50",
+   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Protector solar",
+    "url": "https://www.oechsle.pe/fotoprotector-isdin-fusion-water-medium-spf50-1000958487/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
+   99.9,
+   124.9,
+   "",
+   "",
+   "Fotoprotector Isdin Fusión Water Pediatrics SPF50",
+   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Protector solar",
+    "url": "https://www.oechsle.pe/fotoprotector-isdin-fusion-water-pediatrics-spf50-1000958483/p",
     "canal": "WEB",
     "prod": 1
    }

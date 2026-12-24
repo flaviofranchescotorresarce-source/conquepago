@@ -1,6 +1,6 @@
 {
  "id": "papajohns",
- "leido": "2026-12-23T16:19",
+ "leido": "2026-12-24T00:58",
  "filas": [
   [
    "Papa Johns",
@@ -281,6 +281,23 @@
    "Papa Johns",
    "Web/app de la marca",
    "precio",
+   49.9,
+   99.7,
+   "",
+   "",
+   "Dúo Grande con Gaseosa: 2 Pizzas grandes clásicas + 1 Gaseosa 1L (gratis)",
+   "Promo de la web y app de Papa Johns",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.papajohns.com.pe/duo-grande-con-gaseosa"
+   }
+  ],
+  [
+   "Papa Johns",
+   "Web/app de la marca",
+   "precio",
    54.9,
    99.7,
    "",
@@ -316,6 +333,23 @@
    "Web/app de la marca",
    "precio",
    59.9,
+   119.7,
+   "",
+   "",
+   "Dúo Familiar con Gaseosa: 2 Pizzas familiares clásicas + 1 Gaseosa 1L (gratis)",
+   "Promo de la web y app de Papa Johns",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.papajohns.com.pe/duo-familiar-con-gaseosa"
+   }
+  ],
+  [
+   "Papa Johns",
+   "Web/app de la marca",
+   "precio",
+   59.9,
    81.7,
    "",
    "",
@@ -326,6 +360,23 @@
     "conf": "of",
     "canal": "A",
     "url": "https://www.papajohns.com.pe/combo-superfamiliar-navideno"
+   }
+  ],
+  [
+   "Papa Johns",
+   "Web/app de la marca",
+   "precio",
+   69.9,
+   157.7,
+   "",
+   "",
+   "Dúo Familiar con Grande: 2 Pizzas familiares clásicas + 1 grande clásica (gratis)",
+   "Promo de la web y app de Papa Johns",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.papajohns.com.pe/duo-familiar-con-grande"
    }
   ],
   [

@@ -1,6 +1,6 @@
 {
  "id": "caja_arequipa",
- "leido": "2026-12-23T16:19",
+ "leido": "2026-12-24T00:58",
  "filas": [
   [
    "Alfa",
@@ -332,6 +332,30 @@
      4,
      5,
      6
+    ]
+   }
+  ],
+  [
+   "Mr. Sushi",
+   "Tarjeta Caja Arequipa",
+   "precio",
+   29.9,
+   0,
+   "",
+   "2027-05-01",
+   "15 rolls (3 sabores) + 3 gyosas + 1 vaso de chicha a S/29.90",
+   "Promoción válida de lunes a viernes, exclusivamente para consumo en salón y pagos realizados con tarjeta de débito VISA de Caja Arequipa · Válido de 12:30pm a 9:30pm. · Limitado a un máximo de dos…",
+   "Tarjeta Caja Arequipa",
+   {
+    "conf": "of",
+    "ciudad": "AQP",
+    "url": "https://www.cajaarequipa.pe/programa-de-beneficios/alquiler-de-espacios-corporativos/mr-sushi-2/",
+    "dias": [
+     1,
+     2,
+     3,
+     4,
+     5
     ]
    }
   ],

@@ -1,6 +1,6 @@
 {
  "id": "bembos",
- "leido": "2026-12-23T16:19",
+ "leido": "2026-12-24T00:58",
  "filas": [
   [
    "Bembos",
@@ -258,6 +258,27 @@
     "conf": "of",
     "canal": "A",
     "url": "https://www.bembos.com.pe/duo-queso-tocino"
+   }
+  ],
+  [
+   "Bembos",
+   "Web/app de la marca",
+   "precio",
+   25.9,
+   53.6,
+   "",
+   "",
+   "Martes y Jueves: 1 Queso Tocino regular, 1 Cheese regular, 2 papas regulares, Nuggets x4",
+   "Promo de la web y app de Bembos",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "dias": [
+     2,
+     4
+    ],
+    "canal": "A",
+    "url": "https://www.bembos.com.pe/martes-y-jueves"
    }
   ],
   [

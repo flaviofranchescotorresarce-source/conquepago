@@ -1,6 +1,6 @@
 {
  "id": "donbelisario",
- "leido": "2026-12-23T16:19",
+ "leido": "2026-12-24T00:58",
  "filas": [
   [
    "Don Belisario",
@@ -23,6 +23,23 @@
    "Don Belisario",
    "Web/app de la marca",
    "precio",
+   16.9,
+   28.9,
+   "",
+   "",
+   "Arma tu 1/4: 1/4 pollo a la brasa, escoge tu guarnición menú a elección, salsas.",
+   "Promo de la web y app de Don Belisario",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.donbelisario.com.pe/arma-tu-cuarto-pollo"
+   }
+  ],
+  [
+   "Don Belisario",
+   "Web/app de la marca",
+   "precio",
    17.9,
    25.9,
    "",
@@ -34,27 +51,6 @@
     "conf": "of",
     "canal": "A",
     "url": "https://www.donbelisario.com.pe/promo-personal"
-   }
-  ],
-  [
-   "Don Belisario",
-   "Web/app de la marca",
-   "precio",
-   19.9,
-   34.9,
-   "",
-   "",
-   "Lunes y Miércoles de Mostrito: 1/4 de pollo a la brasa + papas fritas + arroz chaufa + salsas. Presa bajo disponibilidad.",
-   "Promo de la web y app de Don Belisario",
-   "Web/app de la marca",
-   {
-    "conf": "of",
-    "dias": [
-     1,
-     3
-    ],
-    "canal": "A",
-    "url": "https://www.donbelisario.com.pe/lunes-y-miercoles-de-mostrito"
    }
   ],
   [
@@ -129,20 +125,17 @@
    "Don Belisario",
    "Web/app de la marca",
    "precio",
-   29.9,
-   63.7,
+   30.9,
+   57.9,
    "",
    "",
-   "Miércoles de Brasa: 1/2 pollo a la brasa + 1 papas fritas med + 2 gaseosa 500ml + salsas",
+   "Arma tu 1/2: 1/2 pollo a la brasa, escoge tu guarnición mediana a elección, salsas.",
    "Promo de la web y app de Don Belisario",
    "Web/app de la marca",
    {
     "conf": "of",
-    "dias": [
-     3
-    ],
     "canal": "A",
-    "url": "https://www.donbelisario.com.pe/miercoles-de-brasa"
+    "url": "https://www.donbelisario.com.pe/arma-tu-medio-pollo"
    }
   ],
   [
