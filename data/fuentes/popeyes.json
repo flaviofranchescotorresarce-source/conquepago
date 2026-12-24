@@ -1,6 +1,6 @@
 {
  "id": "popeyes",
- "leido": "2026-12-24T00:58",
+ "leido": "2026-12-24T10:40",
  "filas": [
   [
    "Popeyes",
@@ -69,26 +69,6 @@
     "conf": "of",
     "canal": "A",
     "url": "https://www.popeyes.com.pe/divino-pollo-7-piezas"
-   }
-  ],
-  [
-   "Popeyes",
-   "Web/app de la marca",
-   "precio",
-   39.9,
-   108.8,
-   "",
-   "",
-   "Miércoles de Popeyes: Llevate 12 piezas de pollo crujiente, No incluye salsas. Agrega +8 soles 1 papa familiar. Válido solo los miércoles.",
-   "Promo de la web y app de Popeyes",
-   "Web/app de la marca",
-   {
-    "conf": "of",
-    "dias": [
-     3
-    ],
-    "canal": "A",
-    "url": "https://www.popeyes.com.pe/miercoles-de-popeyes"
    }
   ],
   [

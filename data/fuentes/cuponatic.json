@@ -1,6 +1,6 @@
 {
  "id": "cuponatic",
- "leido": "2026-12-24T00:58",
+ "leido": "2026-12-24T10:40",
  "filas": [
   [
    "A Mar Cevichería",
@@ -216,6 +216,23 @@
     "cat": "Hospedaje",
     "dest": "Extranjero",
     "url": "https://www.cuponatic.com.pe/descuento/turquia-8d-7n-4-destinos-vuelo-interno-y-paseo-en-barco?m=viajes-y-turismo&id_descuento=120469"
+   }
+  ],
+  [
+   "Aventuras Beduinas",
+   "Cuponatic",
+   "precio",
+   399.0,
+   450.0,
+   "",
+   "",
+   "El Cairo 1 día: Guiza, Esfinge, Museo y Traslados Ida/Vuelta",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "url": "https://www.cuponatic.com.pe/descuento/el-cairo-1-dia-guiza-esfinge-museo-y-traslados-ida-vuelta?m=viajes-y-turismo&id_descuento=120671"
    }
   ],
   [
@@ -3966,23 +3983,6 @@
    "Oshi",
    "Cuponatic",
    "precio",
-   39.9,
-   0,
-   "",
-   "",
-   "Barra Libre Clásica: Makis Ilimitados + Bebida y Más",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "url": "https://www.cuponatic.com.pe/descuento/barra-libre-clasica-makis-ilimitados-bebida-y-mas?m=gastronomia&id_descuento=119328",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Oshi",
-   "Cuponatic",
-   "precio",
    49.9,
    0,
    "",
@@ -4657,42 +4657,6 @@
     "conf": "of",
     "cat": "Parques y juegos",
     "url": "https://www.cuponatic.com.pe/descuento/gelsoft-extremo-balas-ilimitadas-4-operaciones?m=entretenimiento&id_descuento=119363",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Terranova Restobar",
-   "Cuponatic",
-   "precio",
-   49.9,
-   55.9,
-   "",
-   "",
-   "2 Hamburguesas a Elección + 1 Jarra de Refresco y Más",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "cat": "Hamburguesa",
-    "url": "https://www.cuponatic.com.pe/descuento/2-hamburguesas-a-eleccion-1-jarra-de-refresco-y-mas?m=gastronomia&id_descuento=119600",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Terranova Restobar",
-   "Cuponatic",
-   "precio",
-   59.0,
-   85.0,
-   "",
-   "",
-   "¡PARA 2! Desayuno: 1 Waffle + 1 Crepe + 2 Smoothies",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "cat": "Café y dulces",
-    "url": "https://www.cuponatic.com.pe/descuento/para-2-desayuno-1-waffle-1-crepe-2-smoothies?m=gastronomia&id_descuento=119598",
     "ciudad": "Lima"
    }
   ],

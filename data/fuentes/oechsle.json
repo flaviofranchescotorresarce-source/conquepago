@@ -1,6 +1,6 @@
 {
  "id": "oechsle",
- "leido": "2026-12-24T00:58",
+ "leido": "2026-12-24T10:40",
  "filas": [
   [
    "Oechsle",
@@ -1051,6 +1051,25 @@
    "Oechsle",
    "Promo del local",
    "precio",
+   70.7,
+   84.9,
+   "",
+   "",
+   "Loción Corporal ISDIN Baby Naturals - Frasco 400 ML",
+   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Piel y belleza",
+    "url": "https://www.oechsle.pe/locion-corporal-isdin-baby-naturals-frasco-400-ml-1000207646/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
    75.0,
    180.0,
    "",
@@ -1157,25 +1176,6 @@
     "conf": "of",
     "cat": "Proteínas y creatina",
     "url": "https://www.oechsle.pe/proteina-whey-nitrotech-whey-gold-5-lbs-vainilla-muscletech-pack-x2-1002120741/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
-   79.9,
-   124.9,
-   "",
-   "",
-   "Fotoprotector Isdin Hydrolotion SPF 50 - Frasco 200 Ml",
-   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Protector solar",
-    "url": "https://www.oechsle.pe/fotoprotector-isdin-hydrolotion-spf-50-frasco-200-ml-1000224366/p",
     "canal": "WEB",
     "prod": 1
    }

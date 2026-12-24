@@ -1,31 +1,12 @@
 {
  "id": "footloose",
- "leido": "2026-12-24T00:58",
+ "leido": "2026-12-24T10:40",
  "filas": [
   [
    "Footloose",
    "Promo del local",
    "precio",
-   38.9,
-   129.9,
-   "",
-   "",
-   "Zapatos Casuales Footloose Mujeres Ftl-Yq00042 · tallas 35 a 40",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Calzado",
-    "url": "https://www.footloose.pe/zapatos-casuales-footloose-mujeres-ftl-yq00042/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Footloose",
-   "Promo del local",
-   "precio",
-   39.9,
+   41.9,
    139.9,
    "",
    "",
@@ -44,36 +25,17 @@
    "Footloose",
    "Promo del local",
    "precio",
-   39.9,
-   159.9,
+   44.9,
+   149.9,
    "",
    "",
-   "Zapatillas Deportivas R18 Pre Escolar R18K-Xw0057 · tallas 28 a 30",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Calzado",
-    "url": "https://www.footloose.pe/zapatillas-deportivas-r18-pre-escolar-r18k-xw0057/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Footloose",
-   "Promo del local",
-   "precio",
-   41.9,
-   139.9,
-   "",
-   "",
-   "Zapatos de Vestir Footloose Mujeres Ftl-Nw00023 · tallas 35 a 38",
+   "Botines Casuales Footloose Kids Niñas Ftk-Im00020 · tallas 28 a 34",
    "",
    "Tienda online",
    {
     "conf": "of",
     "cat": "Calzado",
-    "url": "https://www.footloose.pe/zapatos-de-vestir-footloose-mujeres-ftl-nw00023/p",
+    "url": "https://www.footloose.pe/botines-casuales-footloose-kids-pre-escolar-ftk-im00020-1/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -86,13 +48,13 @@
    149.9,
    "",
    "",
-   "Sandalias Casuales Footloose Mujeres Ftl-Nw00021 · tallas 35 a 39",
+   "Botines Casuales Footloose Kids Niñas Ftk-Im0016 · tallas 28 a 34",
    "",
    "Tienda online",
    {
     "conf": "of",
     "cat": "Calzado",
-    "url": "https://www.footloose.pe/sandalias-casuales-footloose-mujeres-ftl-nw00021/p",
+    "url": "https://www.footloose.pe/botines-casuales-footloose-kids-pre-escolar-ftk-im0016/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -177,17 +139,17 @@
    "Footloose",
    "Promo del local",
    "precio",
-   44.9,
-   149.9,
+   47.9,
+   159.9,
    "",
    "",
-   "Zapatos De Vestir Footloose Mujeres Ftl-Rs00088 · tallas 35 a 38",
+   "Botines Casuales Footloose Kids Niñas Ftk-Im00021 · tallas 28 a 34",
    "",
    "Tienda online",
    {
     "conf": "of",
     "cat": "Calzado",
-    "url": "https://www.footloose.pe/zapatos-de-vestir-footloose-mujeres-ftl-rs00088-1/p",
+    "url": "https://www.footloose.pe/botines-casuales-footloose-kids-pre-escolar-ftk-im00021-1/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -200,13 +162,51 @@
    159.9,
    "",
    "",
-   "Sandalias Casuales Footloose Mujeres Ftl-Rs00101 · tallas 36 a 39",
+   "Botines Casuales Footloose Kids Niñas Ftk-Im00022 · tallas 28 a 34",
    "",
    "Tienda online",
    {
     "conf": "of",
     "cat": "Calzado",
-    "url": "https://www.footloose.pe/sandalias-casuales-footloose-mujeres-ftl-rs00101/p",
+    "url": "https://www.footloose.pe/botines-casuales-footloose-kids-pre-escolar-ftk-im00022-1/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Footloose",
+   "Promo del local",
+   "precio",
+   47.9,
+   159.9,
+   "",
+   "",
+   "Botines Casuales Footloose Kids Niñas Ftk-Im0015 · tallas 28 a 34",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Calzado",
+    "url": "https://www.footloose.pe/botines-casual-footloose-kids-ninas-ftk-im0015-sintetico/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Footloose",
+   "Promo del local",
+   "precio",
+   47.9,
+   159.9,
+   "",
+   "",
+   "Zapatillas Urbanas R18 Niñas R18K-Cd00037 · tallas 22 a 27",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Calzado",
+    "url": "https://www.footloose.pe/zapatillas-urbanas-r18-infante-r18k-cd00037/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -276,25 +276,6 @@
    169.9,
    "",
    "",
-   "Zapatillas Urbanas Pre Escolar Unisex R18 Supernova · tallas 28, 29, 31, 32, 33, 34",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Calzado",
-    "url": "https://www.footloose.pe/zapatillas-urbanas-r18-pre-escolar-r18k-wt00002-supernova/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Footloose",
-   "Promo del local",
-   "precio",
-   50.9,
-   169.9,
-   "",
-   "",
    "Zapatillas Urbanas R18 Infante R18K-Qy0039 · tallas 22, 23, 24, 26, 27",
    "",
    "Tienda online",
@@ -310,36 +291,17 @@
    "Footloose",
    "Promo del local",
    "precio",
-   56.9,
-   189.9,
+   52.9,
+   209.9,
    "",
    "",
-   "Mocasines Casuales Renzo Renzini Hombres Rrz-De00005 · tallas 39 a 44",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Calzado",
-    "url": "https://www.footloose.pe/mocasines-casuales-renzo-renzini-hombres-rrz-de00005/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Footloose",
-   "Promo del local",
-   "precio",
-   64.9,
-   129.9,
-   "",
-   "",
-   "Zapatos Footloose Mujeres Ftl-Oz00009 · tallas 35 a 40",
+   "Zapatillas Urbanas Junior Niño R18 Aeroblast · tallas 35 a 39",
    "",
    "Tienda online",
    {
     "conf": "of",
     "cat": "Calzado",
-    "url": "https://www.footloose.pe/zapatos-casuales-footloose-mujeres-ftl-oz00009/p",
+    "url": "https://www.footloose.pe/zapatillas-urbanas-r18-junior-r18k-ad00006-aeroblast-2/p",
     "canal": "WEB",
     "prod": 1
    }

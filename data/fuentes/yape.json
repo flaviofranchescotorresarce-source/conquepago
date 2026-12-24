@@ -1,6 +1,6 @@
 {
  "id": "yape",
- "leido": "2026-12-23T16:19",
+ "leido": "2026-12-24T10:40",
  "filas": [
   [
    "Bembos",
@@ -114,12 +114,12 @@
    "",
    "2026-12-27",
    "½ Tostada Chips + 2 Gaseosas",
-   "No valido para feriados · Válida en locales Chilis a nivel nacional para consumo en salón · No aplica los domingos ni feriados y está sujeta a disponibilidad de cada establecimiento",
+   "Válida en locales Chilis a nivel nacional para consumo en salón · No aplica los domingos ni feriados y está sujeta a disponibilidad de cada establecimiento",
    "Yape",
    {
     "conf": "rep",
     "como": "Pídela en caja y paga con Yape",
-    "url": "https://eldaterocuponero.com/promos/comida/yape-chilis-no-aplica-feriados-12-tostada-chips-2-gaseosas",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-chilis-12-tostada-chips-2-gaseosas",
     "dias": [
      1,
      2,
@@ -156,13 +156,13 @@
    "",
    "2026-12-27",
    "Hijo Del Mostrito",
-   "No valido para feriados · No válido feriados ni días festivos · Si el cliente desea la promo para llevar, tendrá un recargo de S/2 · Incluye: 1/8 de Pollo, Papas Fritas y Arroz Chaufa Personal…",
+   "No válido feriados ni días festivos · Si el cliente desea la promo para llevar, tendrá un recargo de S/2 · Incluye: 1/8 de Pollo, Papas Fritas y Arroz Chaufa Personal · Elección…",
    "Yape",
    {
     "conf": "rep",
     "como": "Cómprala en la sección Promos de la app Yape y muestra el código en el local",
     "cat": "Varios",
-    "url": "https://eldaterocuponero.com/promos/comida/yape-donde-walter-no-aplica-feriados-hijo-del-mostrito"
+    "url": "https://eldaterocuponero.com/promos/comida/yape-donde-walter-hijo-del-mostrito"
    }
   ],
   [
@@ -427,6 +427,23 @@
    "OXXO",
    "Yape",
    "precio",
+   5.9,
+   7.98,
+   "",
+   "2026-12-27",
+   "Los Cuates De 100 g",
+   "",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "Pídela en caja y paga con Yape",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-oxxo-los-cuates-de-100-g"
+   }
+  ],
+  [
+   "OXXO",
+   "Yape",
+   "precio",
    8.9,
    15.8,
    "",
@@ -636,31 +653,6 @@
     "conf": "rep",
     "como": "Cómprala en la sección Promos de la app Yape y muestra el código en el local",
     "url": "https://eldaterocuponero.com/promos/comida/yape-popeyes-1-pieza-de-pollo-1-papa-cajun-regular"
-   }
-  ],
-  [
-   "Roky’s",
-   "Yape",
-   "precio",
-   22.9,
-   29.9,
-   "",
-   "2026-12-26",
-   "1/4 Pollo + Papas Fritas + Gaseosa 500 Ml (De Lunes a Sabados)",
-   "Por el contexto climático, nuestras papitas quizás puedan variar en textura, sabor y presentación · Válido de lunes a sábado · Exclusivo para llevar",
-   "Yape",
-   {
-    "conf": "rep",
-    "como": "Cómprala en la sección Promos de la app Yape y muestra el código en el local",
-    "url": "https://eldaterocuponero.com/promos/comida/yape-rokys-1-4-pollo-papas-fritas-gaseosa-500-ml-de-lunes-a-sabados",
-    "dias": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6
-    ]
    }
   ],
   [
