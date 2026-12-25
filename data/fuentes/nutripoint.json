@@ -1,6 +1,6 @@
 {
  "id": "nutripoint",
- "leido": "2026-12-25T00:54",
+ "leido": "2026-12-25T10:42",
  "filas": [
   [
    "NutriPoint",
@@ -204,24 +204,6 @@
    "NutriPoint",
    "Promo del local",
    "precio",
-   268.0,
-   418.0,
-   "",
-   "",
-   "Pack 2x creatina 500g - dymatize",
-   "Precio de la tienda web de NutriPoint",
-   "Promo del local",
-   {
-    "conf": "of",
-    "canal": "A",
-    "prod": 1,
-    "url": "https://www.nutripoint.com.pe/pack-x2-creatina-creapure-monohidratada-500g-dymatize/p"
-   }
-  ],
-  [
-   "NutriPoint",
-   "Promo del local",
-   "precio",
    309.0,
    354.0,
    "",
@@ -342,24 +324,6 @@
     "canal": "A",
     "prod": 1,
     "url": "https://www.nutripoint.com.pe/pack-gold-isolate-5lb-creatina-300g-on/p"
-   }
-  ],
-  [
-   "NutriPoint",
-   "Promo del local",
-   "precio",
-   99.0,
-   127.0,
-   "",
-   "",
-   "Pack x3 - zinc gluconate 50 mg + b12 - 250 mcg+ d-3 - 25mcg - windmill",
-   "Precio de la tienda web de NutriPoint",
-   "Promo del local",
-   {
-    "conf": "of",
-    "canal": "A",
-    "prod": 1,
-    "url": "https://www.nutripoint.com.pe/pack-x3-zinc-gluconate-50mg-b12-250mcg-d3-25mcg-windmill/p"
    }
   ]
  ]

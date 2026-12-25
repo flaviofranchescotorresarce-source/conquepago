@@ -1,7 +1,24 @@
 {
  "id": "yape",
- "leido": "2026-12-24T16:16",
+ "leido": "2026-12-25T10:42",
  "filas": [
+  [
+   "Bembos",
+   "Yape",
+   "precio",
+   10.9,
+   21.8,
+   "",
+   "2026-12-25",
+   "Viernes De Bembos: Queso Tocino + Papa Regular",
+   "",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "Cómprala en la sección Promos de la app Yape y muestra el código en el local",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-bembos-viernes-de-bembos-queso-tocino-papa-regular"
+   }
+  ],
   [
    "Bembos",
    "Yape",
@@ -134,6 +151,23 @@
    "China Wok",
    "Yape",
    "precio",
+   13.9,
+   24.9,
+   "",
+   "2026-12-27",
+   "1 Mostrazo Filete",
+   "Promoción válida a nivel nacional, excepto en los locales del Aeropuerto y Jesús María · Válida solo para consumo en salón",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "Cómprala en la sección Promos de la app Yape y muestra el código en el local",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-chinawok-1-mostrazo-filete"
+   }
+  ],
+  [
+   "China Wok",
+   "Yape",
+   "precio",
    6.9,
    15.9,
    "",
@@ -191,31 +225,6 @@
    28.9,
    "",
    "2026-12-27",
-   "1/4 Pollo A La Leña + Papas Fritas",
-   "No aplica para el local de Flora Tristán · Válida para consumo en salón y/o para llevar; no es válida para delivery · Válida de lunes a viernes de 12:00 p.m · a 10:00 p.m, y fi…",
-   "Yape",
-   {
-    "conf": "rep",
-    "como": "Cómprala en la sección Promos de la app Yape y muestra el código en el local",
-    "cat": "Pollo a la brasa",
-    "url": "https://eldaterocuponero.com/promos/comida/yape-el-tambo-ii-1-4-pollo-a-la-lena-papas-fritas",
-    "dias": [
-     1,
-     2,
-     3,
-     4,
-     5
-    ]
-   }
-  ],
-  [
-   "El Tambo II",
-   "Yape",
-   "precio",
-   18.5,
-   28.9,
-   "",
-   "2026-12-27",
    "No valido Feriado: 1/4 Pollo A La Leña + Papas Fritas",
    "No aplica en feriados · Aplica en los locales de Fridays Lima, Arequipa y Cusco · No aplica para el local de Real Plaza Piura · Válido para redimir de lunes a viernes",
    "Yape",
@@ -231,24 +240,6 @@
      4,
      5
     ]
-   }
-  ],
-  [
-   "El Tambo II",
-   "Yape",
-   "precio",
-   29.9,
-   40.0,
-   "",
-   "2026-12-27",
-   "Dúo A La Leña: 1/2 Pollo + Papas Fritas + 2 Gaseosas 600 Ml",
-   "",
-   "Yape",
-   {
-    "conf": "rep",
-    "como": "Cómprala en la sección Promos de la app Yape y muestra el código en el local",
-    "cat": "Pollo a la brasa",
-    "url": "https://eldaterocuponero.com/promos/comida/yape-el-tambo-ii-duo-a-la-lena-1-2-pollo-papas-fritas-2-gaseosas-600-ml"
    }
   ],
   [
@@ -284,41 +275,6 @@
     "conf": "rep",
     "como": "Cómprala en la sección Promos de la app Yape y muestra el código en el local",
     "url": "https://eldaterocuponero.com/promos/comida/yape-kfc-1-krunchy-1-papa-regular"
-   }
-  ],
-  [
-   "KFC",
-   "Yape",
-   "precio",
-   11.5,
-   16.7,
-   "",
-   "2026-12-27",
-   "4 Nuggets + 1 papa regular",
-   "Válido en locales de KFC a nivel nacional, excepto KFC del Aeropuerto Jorge Chávez, únicamente para consumo en salón y para llevar · No aplica en delivery, Auto Rápido, kioscos digitales ni recojo…",
-   "Yape",
-   {
-    "conf": "rep",
-    "como": "Cómprala en la sección Promos de la app Yape y muestra el código en el local",
-    "url": "https://eldaterocuponero.com/promos/comida/yape-kfc-4-nuggets-1-papa-regular"
-   }
-  ],
-  [
-   "KFC",
-   "Yape",
-   "precio",
-   9.9,
-   13.9,
-   "",
-   "2026-12-27",
-   "1 Krunchy BBQ",
-   "Válido para Consumo en Salon · No Válido para Canal Online · Máximo 2 promociones por usuario al día · No Valido en Local Aeropuerto Jorge Chavez, Cajamarca, Huánuco, Pucallpa, Tumbes e Iquitos",
-   "Yape",
-   {
-    "conf": "rep",
-    "como": "Pídela en caja y paga con Yape",
-    "url": "https://eldaterocuponero.com/promos/comida/yape-kfc-1-krunchy-bbq",
-    "max": 2
    }
   ],
   [
@@ -591,23 +547,6 @@
    "Pizza Hut",
    "Yape",
    "precio",
-   14.9,
-   20.9,
-   "",
-   "2026-12-27",
-   "¡Yape Boom! 1 Pizza Mediana + Topping a Eleccion",
-   "Masa y sabor sujetos a disponibilidad de la tienda · No aplica para dos sabores en una sola pizza ni para masa Hut Cheese · Indica el código VCDYAPEMAR2PH al canjear · No aplica para pedidos de…",
-   "Yape",
-   {
-    "conf": "rep",
-    "como": "Cómprala en la sección Promos de la app Yape y muestra el código en el local",
-    "url": "https://eldaterocuponero.com/promos/comida/yape-pizza-hut-yape-boom-1-pizza-mediana-topping-a-eleccion"
-   }
-  ],
-  [
-   "Pizza Hut",
-   "Yape",
-   "precio",
    7.9,
    13.8,
    "",
@@ -662,6 +601,24 @@
     "conf": "rep",
     "como": "Pídela en caja y paga con Yape",
     "url": "https://eldaterocuponero.com/promos/comida/yape-popeyes-1-chicken-roll-2-nuggets-1-papa-cajun-regular"
+   }
+  ],
+  [
+   "Popeyes",
+   "Yape",
+   "precio",
+   14.9,
+   25.9,
+   "",
+   "2026-12-25",
+   "Max Chicken Wrap Original, Bbq O Sweet Chili + 1 Papa Cajún Regular",
+   "Máximo 3 promociones por yapero",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "Pídela en caja y paga con Yape",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-popeyes-max-chicken-wrap-original-bbq-o-sweet-chili-1-papa-cajun-regular",
+    "max": 3
    }
   ],
   [
@@ -842,6 +799,23 @@
    "Tambo",
    "Yape",
    "precio",
+   14.9,
+   22.1,
+   "",
+   "2026-12-27",
+   "5 Empanadas Clasicas (Pollo/Carne) + 1 Gaseosa De 1 Lt",
+   "",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "En caja, di el código YAP1DDIC26 y paga con Yape",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-tambo-5-empanadas-clasicas-pollo-carne-1-gaseosa-de-1-lt"
+   }
+  ],
+  [
+   "Tambo",
+   "Yape",
+   "precio",
    15.9,
    22.77,
    "",
@@ -922,6 +896,28 @@
     "conf": "rep",
     "como": "En caja, di el código YAP1RDIC26 y paga con Yape",
     "url": "https://eldaterocuponero.com/promos/comida/yape-tambo-1-triple-de-jamon-queso-y-pollo-tambo-1-gaseosa-ik-cc-300ml-a-s-5-99"
+   }
+  ],
+  [
+   "Tambo",
+   "Yape",
+   "precio",
+   6.99,
+   9.98,
+   "",
+   "2026-12-27",
+   "2 Empanadas Especiales",
+   "Promoción válida de Viernes a Domingo",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "En caja, di el código YAP2FDIC16 y paga con Yape",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-tambo-2-empanadas-especiales",
+    "dias": [
+     0,
+     5,
+     6
+    ]
    }
   ],
   [

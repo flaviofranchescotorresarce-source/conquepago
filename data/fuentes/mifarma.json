@@ -1,6 +1,6 @@
 {
  "id": "mifarma",
- "leido": "2026-12-25T00:54",
+ "leido": "2026-12-25T10:42",
  "filas": [
   [
    "Mifarma",
@@ -36,25 +36,6 @@
     "conf": "of",
     "cat": "Shampoo y cabello",
     "url": "https://www.mifarma.com.pe/producto/bano-y-shampoo-eucerin-baby-para-piel-sensible/010767",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Mifarma",
-   "Billetera Sip",
-   "precio",
-   139.2,
-   195.5,
-   "",
-   "",
-   "Omega 3 Cápsula Blanda Sunwarrior (frasco 60 un)",
-   "Con otro medio de pago: S/146.6",
-   "Billetera Sip",
-   {
-    "conf": "of",
-    "cat": "Vitaminas",
-    "url": "https://www.mifarma.com.pe/producto/omega-3-capsula-blanda-sunwarrior/088206",
     "canal": "WEB",
     "prod": 1
    }
@@ -329,88 +310,12 @@
    "Mifarma",
    "Billetera Sip",
    "precio",
-   39,
-   54.9,
-   "",
-   "",
-   "Sunvit Fish Oil 1000 mg Cápsula Blanda (frasco 60 un)",
-   "Con otro medio de pago: S/41.1",
-   "Billetera Sip",
-   {
-    "conf": "of",
-    "cat": "Vitaminas",
-    "url": "https://www.mifarma.com.pe/producto/sunvit-fish-oil-1000-mg-capsula-blanda/066626",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Mifarma",
-   "Billetera Sip",
-   "precio",
-   44.4,
-   62.5,
-   "",
-   "",
-   "Sunvit Nat Omega 3-6-9 500mg Cápsulas blanda (frasco 90 un)",
-   "Con otro medio de pago: S/46.8",
-   "Billetera Sip",
-   {
-    "conf": "of",
-    "cat": "Vitaminas",
-    "url": "https://www.mifarma.com.pe/producto/sunvit-nat-omega-3-500mg-capsulas-blanda/037840",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Mifarma",
-   "Billetera Sip",
-   "precio",
-   49,
-   68.9,
-   "",
-   "",
-   "Omega 3 + Vitamina E Drasanvi Cápsula Blanda (frasco 100 un)",
-   "Con otro medio de pago: S/51.6",
-   "Billetera Sip",
-   {
-    "conf": "of",
-    "cat": "Vitaminas",
-    "url": "https://www.mifarma.com.pe/producto/omega-3-vitamina-e-capsula-blanda/085051",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Mifarma",
-   "Billetera Sip",
-   "precio",
-   49.1,
-   69,
-   "",
-   "",
-   "Amazon Andes · Omega 3-6-9 Sacha Inchi Capsulas blandas (frasco 100 un)",
-   "Con otro medio de pago: S/51.7",
-   "Billetera Sip",
-   {
-    "conf": "of",
-    "cat": "Vitaminas",
-    "url": "https://www.mifarma.com.pe/producto/omega-3-6-9-sacha-inchi-capsulas-blandas/068447",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Mifarma",
-   "Billetera Sip",
-   "precio",
-   53.3,
+   57,
    75,
    "",
    "",
    "Mason · Omega 3 Fish Oil Cápsulas Blandas (frasco 60 un)",
-   "Con otro medio de pago: S/56.2",
+   "Con otro medio de pago: S/60",
    "Billetera Sip",
    {
     "conf": "of",
@@ -424,31 +329,12 @@
    "Mifarma",
    "Billetera Sip",
    "precio",
-   53.3,
-   75,
-   "",
-   "",
-   "Sacha Inchi Omega 3-6-9 Amazon Andes (frasco 60 un)",
-   "Con otro medio de pago: S/56.2",
-   "Billetera Sip",
-   {
-    "conf": "of",
-    "cat": "Vitaminas",
-    "url": "https://www.mifarma.com.pe/producto/sacha-inchi-omega-3-6-9-amazon-andes-/034700",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Mifarma",
-   "Billetera Sip",
-   "precio",
-   54.7,
+   59.7,
    76.9,
    "",
    "",
    "Sunvit Fish Oil 1000 mg Cápsula Blanda (frasco 100 un)",
-   "Con otro medio de pago: S/57.6",
+   "Con otro medio de pago: S/62.9",
    "Billetera Sip",
    {
     "conf": "of",
@@ -644,25 +530,6 @@
     "conf": "of",
     "cat": "Shampoo y cabello",
     "url": "https://www.mifarma.com.pe/producto/shampoo-anticaida-ducray-anaphase/085493",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Mifarma",
-   "Promo del local",
-   "precio",
-   146.6,
-   195.5,
-   "",
-   "",
-   "Omega 3 Cápsula Blanda Sunwarrior (frasco 60 un)",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Vitaminas",
-    "url": "https://www.mifarma.com.pe/producto/omega-3-capsula-blanda-sunwarrior/088206",
     "canal": "WEB",
     "prod": 1
    }
@@ -994,44 +861,6 @@
    "Mifarma",
    "Promo del local",
    "precio",
-   41.1,
-   54.9,
-   "",
-   "",
-   "Sunvit Fish Oil 1000 mg Cápsula Blanda (frasco 60 un)",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Vitaminas",
-    "url": "https://www.mifarma.com.pe/producto/sunvit-fish-oil-1000-mg-capsula-blanda/066626",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Mifarma",
-   "Promo del local",
-   "precio",
-   46.8,
-   62.5,
-   "",
-   "",
-   "Sunvit Nat Omega 3-6-9 500mg Cápsulas blanda (frasco 90 un)",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Vitaminas",
-    "url": "https://www.mifarma.com.pe/producto/sunvit-nat-omega-3-500mg-capsulas-blanda/037840",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Mifarma",
-   "Promo del local",
-   "precio",
    477,
    639,
    "",
@@ -1051,45 +880,7 @@
    "Mifarma",
    "Promo del local",
    "precio",
-   51.6,
-   68.9,
-   "",
-   "",
-   "Omega 3 + Vitamina E Drasanvi Cápsula Blanda (frasco 100 un)",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Vitaminas",
-    "url": "https://www.mifarma.com.pe/producto/omega-3-vitamina-e-capsula-blanda/085051",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Mifarma",
-   "Promo del local",
-   "precio",
-   51.7,
-   69,
-   "",
-   "",
-   "Amazon Andes · Omega 3-6-9 Sacha Inchi Capsulas blandas (frasco 100 un)",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Vitaminas",
-    "url": "https://www.mifarma.com.pe/producto/omega-3-6-9-sacha-inchi-capsulas-blandas/068447",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Mifarma",
-   "Promo del local",
-   "precio",
-   56.2,
+   60,
    75,
    "",
    "",
@@ -1108,26 +899,7 @@
    "Mifarma",
    "Promo del local",
    "precio",
-   56.2,
-   75,
-   "",
-   "",
-   "Sacha Inchi Omega 3-6-9 Amazon Andes (frasco 60 un)",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Vitaminas",
-    "url": "https://www.mifarma.com.pe/producto/sacha-inchi-omega-3-6-9-amazon-andes-/034700",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Mifarma",
-   "Promo del local",
-   "precio",
-   57.6,
+   62.9,
    76.9,
    "",
    "",
