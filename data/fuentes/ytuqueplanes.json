@@ -1,6 +1,6 @@
 {
  "id": "ytuqueplanes",
- "leido": "2026-12-24T16:16",
+ "leido": "2026-12-25T00:54",
  "filas": [
   [
    "Amazonas",
@@ -5763,25 +5763,6 @@
    "Piura",
    "Promo del local",
    "precio",
-   280.0,
-   320.0,
-   "",
-   "",
-   "Bautizo sub marino con Snuba en los Órganos · medio día",
-   "La ofrece Tour National Vip · pregunta si el precio es por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Piura",
-    "url": "https://www.ytuqueplanes.com/ofertas/bautizo-sub-marino-con-snuba-en-los-organos--36"
-   }
-  ],
-  [
-   "Piura",
-   "Promo del local",
-   "precio",
    299.0,
    340.0,
    "",
@@ -6333,25 +6314,6 @@
    "San Martín",
    "Promo del local",
    "precio",
-   180.0,
-   220.0,
-   "",
-   "",
-   "Escapada tropical en CasaBosque · 1 noche",
-   "La ofrece CasaBosque · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Hospedaje",
-    "canal": "WEB",
-    "dest": "San Martín",
-    "url": "https://www.ytuqueplanes.com/ofertas/piscina-y-naturaleza-en-casabosque-1677"
-   }
-  ],
-  [
-   "San Martín",
-   "Promo del local",
-   "precio",
    199.0,
    266.0,
    "",
@@ -6428,25 +6390,6 @@
    "San Martín",
    "Promo del local",
    "precio",
-   360.0,
-   440.0,
-   "",
-   "",
-   "Piscina y naturaleza en Casa Bosque · 2 noches",
-   "La ofrece CasaBosque · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Hospedaje",
-    "canal": "WEB",
-    "dest": "San Martín",
-    "url": "https://www.ytuqueplanes.com/ofertas/piscina-y-naturaleza-en-casabosque-1678"
-   }
-  ],
-  [
-   "San Martín",
-   "Promo del local",
-   "precio",
    364.5,
    405.0,
    "",
@@ -6517,25 +6460,6 @@
     "canal": "WEB",
     "dest": "San Martín",
     "url": "https://www.ytuqueplanes.com/ofertas/tarapoto-selva-y-naturaleza-2036202956a718f5e3-ecdf-41c5-b887-228917e92d33"
-   }
-  ],
-  [
-   "San Martín",
-   "Promo del local",
-   "precio",
-   545.0,
-   765.0,
-   "",
-   "",
-   "Tarapoto Maravilloso · 4 días / 3 noches",
-   "La ofrece Shilcayo Travel Tours · mínimo 2 personas · pregunta si el precio es por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "San Martín",
-    "url": "https://www.ytuqueplanes.com/ofertas/tarapoto-maravilloso-1724"
    }
   ],
   [

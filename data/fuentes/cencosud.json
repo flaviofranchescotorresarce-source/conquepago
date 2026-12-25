@@ -1,6 +1,6 @@
 {
  "id": "cencosud",
- "leido": "2026-12-24T16:16",
+ "leido": "2026-12-25T00:54",
  "filas": [
   [
    "Aerolíneas",
@@ -1121,38 +1121,6 @@
    "Metro",
    "Tarjeta Cencosud",
    "porcentaje",
-   30,
-   0,
-   "2026-12-01",
-   "2026-12-24",
-   "Hasta 30% desct. Adicional en Juguetes",
-   "Pagando el total con tu Tarjeta Cencosud",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of",
-    "url": "https://www.tarjetacencosud.pe/promotion/metro-juguetes-3/"
-   }
-  ],
-  [
-   "Metro",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   30,
-   0,
-   "2026-12-01",
-   "2026-12-24",
-   "Hasta 30% desct. Adicional · en juguetes · En Metro Almacén",
-   "Pagando el total con tu Tarjeta Cencosud",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of",
-    "url": "https://www.tarjetacencosud.pe/promotion/metro-almacen-juguetes/"
-   }
-  ],
-  [
-   "Metro",
-   "Tarjeta Cencosud",
-   "porcentaje",
    5,
    0,
    "",
@@ -2055,22 +2023,6 @@
    "Wong",
    "Tarjeta Cencosud",
    "porcentaje",
-   15,
-   0,
-   "2026-11-23",
-   "2026-12-24",
-   "Complementos y horneados navideños 15% dsct adicional",
-   "Pagando el total con tu Tarjeta Cencosud",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of",
-    "url": "https://www.tarjetacencosud.pe/promotion/wong-complementos-y-horneados-navidenos/"
-   }
-  ],
-  [
-   "Wong",
-   "Tarjeta Cencosud",
-   "porcentaje",
    20,
    0,
    "",
@@ -2106,22 +2058,6 @@
      6
     ],
     "url": "https://www.tarjetacencosud.pe/promotion/wong-fds-licores/"
-   }
-  ],
-  [
-   "Wong",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   30,
-   0,
-   "2026-12-01",
-   "2026-12-24",
-   "Hasta 30% desct. adicional · Wong Juguetes",
-   "Pagando el total con tu Tarjeta Cencosud",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of",
-    "url": "https://www.tarjetacencosud.pe/promotion/wong-juguetes-2/"
    }
   ],
   [

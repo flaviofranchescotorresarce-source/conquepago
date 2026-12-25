@@ -1,6 +1,6 @@
 {
  "id": "donbelisario",
- "leido": "2026-12-24T16:16",
+ "leido": "2026-12-25T00:54",
  "filas": [
   [
    "Don Belisario",
@@ -17,23 +17,6 @@
     "conf": "of",
     "canal": "A",
     "url": "https://www.donbelisario.com.pe/mega-pollero"
-   }
-  ],
-  [
-   "Don Belisario",
-   "Web/app de la marca",
-   "precio",
-   16.9,
-   28.9,
-   "",
-   "",
-   "Arma tu 1/4: 1/4 pollo a la brasa, escoge tu guarnición menú a elección, salsas.",
-   "Promo de la web y app de Don Belisario",
-   "Web/app de la marca",
-   {
-    "conf": "of",
-    "canal": "A",
-    "url": "https://www.donbelisario.com.pe/arma-tu-cuarto-pollo"
    }
   ],
   [
@@ -125,23 +108,6 @@
    "Don Belisario",
    "Web/app de la marca",
    "precio",
-   30.9,
-   57.9,
-   "",
-   "",
-   "Arma tu 1/2: 1/2 pollo a la brasa, escoge tu guarnición mediana a elección, salsas.",
-   "Promo de la web y app de Don Belisario",
-   "Web/app de la marca",
-   {
-    "conf": "of",
-    "canal": "A",
-    "url": "https://www.donbelisario.com.pe/arma-tu-medio-pollo"
-   }
-  ],
-  [
-   "Don Belisario",
-   "Web/app de la marca",
-   "precio",
    39.9,
    62.9,
    "",
@@ -153,6 +119,23 @@
     "conf": "of",
     "canal": "A",
     "url": "https://www.donbelisario.com.pe/duo-de-locura"
+   }
+  ],
+  [
+   "Don Belisario",
+   "Web/app de la marca",
+   "precio",
+   40.9,
+   62.9,
+   "",
+   "",
+   "Combo 1/2 Clásico: 1/2 pollo a la brasa + papas fritas + 2 bot. gaseosa + salsas.",
+   "Promo de la web y app de Don Belisario",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.donbelisario.com.pe/combo-medio-clasico"
    }
   ],
   [
@@ -204,6 +187,23 @@
     "conf": "of",
     "canal": "A",
     "url": "https://www.donbelisario.com.pe/combo-familiar"
+   }
+  ],
+  [
+   "Don Belisario",
+   "Web/app de la marca",
+   "precio",
+   79.9,
+   109.9,
+   "",
+   "",
+   "Promo Web 1: 1 Pollo Brasa Don Beli, 1 Papa Crocantita Familiar, 1 Ensalada Fresca Familiar, 1 Gaseosa 1.5L, Salsas",
+   "Promo de la web y app de Don Belisario",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.donbelisario.com.pe/promo-web-1"
    }
   ],
   [

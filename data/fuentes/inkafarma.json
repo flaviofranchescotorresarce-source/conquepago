@@ -1,7 +1,26 @@
 {
  "id": "inkafarma",
- "leido": "2026-12-24T16:16",
+ "leido": "2026-12-25T00:54",
  "filas": [
+  [
+   "Inkafarma",
+   "Billetera Sip",
+   "precio",
+   11.4,
+   14.9,
+   "",
+   "",
+   "Shampoo Garnier Fructis Adiós Esponjado (frasco 350 ml)",
+   "Con otro medio de pago: S/12.9",
+   "Billetera Sip",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://inkafarma.pe/producto/shampoo-garnier-fructis-adios-esponjado/080022",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
   [
    "Inkafarma",
    "Billetera Sip",
@@ -17,25 +36,6 @@
     "conf": "of",
     "cat": "Proteínas y creatina",
     "url": "https://inkafarma.pe/producto/creatine-unflavored-polvo-para-solucion-oral/037896",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Billetera Sip",
-   "precio",
-   12.9,
-   15.9,
-   "",
-   "",
-   "Shampoo NutriBela15 Biokeratina (frasco 400 un)",
-   "Con otro medio de pago: S/13.9",
-   "Billetera Sip",
-   {
-    "conf": "of",
-    "cat": "Shampoo y cabello",
-    "url": "https://inkafarma.pe/producto/shampoo-nutribela15-biokeratina/072902",
     "canal": "WEB",
     "prod": 1
    }
@@ -93,6 +93,25 @@
     "conf": "of",
     "cat": "Protector solar",
     "url": "https://inkafarma.pe/producto/pack-02-fotoprotector-isdin-fusion-water-magic/PACKDB269",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Billetera Sip",
+   "precio",
+   18.9,
+   24.1,
+   "",
+   "",
+   "Shampoo Pantene Pro-V Bambú Nutre & Crece (frasco 400 ml)",
+   "Con otro medio de pago: S/19.9",
+   "Billetera Sip",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://inkafarma.pe/producto/shampoo-pantene-pro-v-bambu-nutre-crece-400-ml/032995",
     "canal": "WEB",
     "prod": 1
    }
@@ -162,6 +181,25 @@
    25.9,
    "",
    "",
+   "Shampoo Elvive Color Vive Para Cabello Teñido (frasco 370 ml)",
+   "Con otro medio de pago: S/20.5",
+   "Billetera Sip",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://inkafarma.pe/producto/shampoo-color-vive-elvive-370-ml/036185",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Billetera Sip",
+   "precio",
+   19.9,
+   25.9,
+   "",
+   "",
    "Shampoo Elvive Hialurónico Pure 370 ML (frasco 370 ml)",
    "Con otro medio de pago: S/20.9",
    "Billetera Sip",
@@ -188,25 +226,6 @@
     "conf": "of",
     "cat": "Proteínas y creatina",
     "url": "https://inkafarma.pe/producto/iso-xp-100-proteina-isolatada-sabor-chocolate/069091",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Billetera Sip",
-   "precio",
-   29.9,
-   39.8,
-   "",
-   "",
-   "Pack Shampoo y Acondicionador Dove Bond Intense Repair (super pack)",
-   "Con otro medio de pago: S/31.9",
-   "Billetera Sip",
-   {
-    "conf": "of",
-    "cat": "Shampoo y cabello",
-    "url": "https://inkafarma.pe/producto/pack-shampoo-y-acondicionador-dove-bond-intense/PACKCP320",
     "canal": "WEB",
     "prod": 1
    }
@@ -378,25 +397,6 @@
     "conf": "of",
     "cat": "Vitaminas",
     "url": "https://inkafarma.pe/producto/sunvit-fish-oil-1000-mg-capsula-blanda/037803",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Billetera Sip",
-   "precio",
-   74.9,
-   97.8,
-   "",
-   "",
-   "Pack 02 Shampoo Head & Shoulders Anti-resequedad 1 LT (super pack)",
-   "Con otro medio de pago: S/79.9",
-   "Billetera Sip",
-   {
-    "conf": "of",
-    "cat": "Shampoo y cabello",
-    "url": "https://inkafarma.pe/producto/pack-02-shampoo-h-s-anti-resequedad-1lt/PACKCP318",
     "canal": "WEB",
     "prod": 1
    }
@@ -633,6 +633,25 @@
    "Inkafarma",
    "Promo del local",
    "precio",
+   109.9,
+   139.9,
+   "",
+   "",
+   "Fotoprotector Isdin FusionWater Magic Repair con Color SPF50 (frasco 50 ml)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Protector solar",
+    "url": "https://inkafarma.pe/producto/fotoprotector-isdin-fusionwater-magic-repair-spf50/074383",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
    111.9,
    152,
    "",
@@ -671,17 +690,17 @@
    "Inkafarma",
    "Promo del local",
    "precio",
-   13.9,
-   15.9,
+   12.9,
+   14.9,
    "",
    "",
-   "Shampoo NutriBela15 Biokeratina (frasco 400 un)",
+   "Shampoo Garnier Fructis Adiós Esponjado (frasco 350 ml)",
    "",
    "Tienda online",
    {
     "conf": "of",
     "cat": "Shampoo y cabello",
-    "url": "https://inkafarma.pe/producto/shampoo-nutribela15-biokeratina/072902",
+    "url": "https://inkafarma.pe/producto/shampoo-garnier-fructis-adios-esponjado/080022",
     "canal": "WEB",
     "prod": 1
    }
@@ -732,13 +751,13 @@
    21.5,
    "",
    "",
-   "Shampoo 2en1 Head & Shoulders Limpieza Renovadora (frasco 375 ml)",
+   "Shampoo Anti-Comezón Head & Shoulders Menta Extra Refrescante (botella 375 ml)",
    "",
    "Tienda online",
    {
     "conf": "of",
     "cat": "Shampoo y cabello",
-    "url": "https://inkafarma.pe/producto/2en1-head-shoulders-limpieza-renovadora/010942",
+    "url": "https://inkafarma.pe/producto/shampoo-anti-comezon-head-shoulders/071474",
     "canal": "WEB",
     "prod": 1
    }
@@ -751,13 +770,13 @@
    21.5,
    "",
    "",
-   "Shampoo Anti-Comezón Head & Shoulders Menta Extra Refrescante (botella 375 ml)",
+   "Shampoo Head & Shoulders Old Spice para Hombres (frasco 375 ml)",
    "",
    "Tienda online",
    {
     "conf": "of",
     "cat": "Shampoo y cabello",
-    "url": "https://inkafarma.pe/producto/shampoo-anti-comezon-head-shoulders/071474",
+    "url": "https://inkafarma.pe/producto/shampoo-head-shoulders-old-spice-para-hombres/010945",
     "canal": "WEB",
     "prod": 1
    }
@@ -804,6 +823,25 @@
    "Inkafarma",
    "Promo del local",
    "precio",
+   19.9,
+   24.1,
+   "",
+   "",
+   "Shampoo Pantene Pro-V Bambú Nutre & Crece (frasco 400 ml)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://inkafarma.pe/producto/shampoo-pantene-pro-v-bambu-nutre-crece-400-ml/032995",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
    196,
    280,
    "",
@@ -834,6 +872,25 @@
     "conf": "of",
     "cat": "Proteínas y creatina",
     "url": "https://inkafarma.pe/producto/suplemento-proteico-musclen-muscle-whey-vanilla/084501",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   20.5,
+   25.9,
+   "",
+   "",
+   "Shampoo Elvive Color Vive Para Cabello Teñido (frasco 370 ml)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://inkafarma.pe/producto/shampoo-color-vive-elvive-370-ml/036185",
     "canal": "WEB",
     "prod": 1
    }
@@ -929,25 +986,6 @@
     "conf": "of",
     "cat": "Proteínas y creatina",
     "url": "https://inkafarma.pe/producto/100-hydrolyzed-whey-protein-isolate-vainilla/076932",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Promo del local",
-   "precio",
-   31.9,
-   39.8,
-   "",
-   "",
-   "Pack Shampoo y Acondicionador Dove Bond Intense Repair (super pack)",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Shampoo y cabello",
-    "url": "https://inkafarma.pe/producto/pack-shampoo-y-acondicionador-dove-bond-intense/PACKCP320",
     "canal": "WEB",
     "prod": 1
    }
@@ -1195,25 +1233,6 @@
     "conf": "of",
     "cat": "Piel y belleza",
     "url": "https://inkafarma.pe/producto/gel-shampoo-isdin-baby-naturals-400-ml/034573",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Promo del local",
-   "precio",
-   79.9,
-   97.8,
-   "",
-   "",
-   "Pack 02 Shampoo Head & Shoulders Anti-resequedad 1 LT (super pack)",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Shampoo y cabello",
-    "url": "https://inkafarma.pe/producto/pack-02-shampoo-h-s-anti-resequedad-1lt/PACKCP318",
     "canal": "WEB",
     "prod": 1
    }

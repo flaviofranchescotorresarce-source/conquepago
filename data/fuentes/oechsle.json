@@ -1,6 +1,6 @@
 {
  "id": "oechsle",
- "leido": "2026-12-24T16:16",
+ "leido": "2026-12-25T00:54",
  "filas": [
   [
    "Oechsle",
@@ -500,25 +500,6 @@
    "Oechsle",
    "Promo del local",
    "precio",
-   266.9,
-   478.0,
-   "",
-   "",
-   "Combo Creatina Dorian Yates 1 kg y BCAA Mutant Hardcore Sandía",
-   "Lo vende Nutrisender dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Proteínas y creatina",
-    "url": "https://www.oechsle.pe/combo-creatina-dorian-yates-1-kg---bcaa-mutant-9-7-sandia-1002119960/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
    269.0,
    509.0,
    "",
@@ -595,6 +576,25 @@
    "Oechsle",
    "Promo del local",
    "precio",
+   329.0,
+   609.0,
+   "",
+   "",
+   "Proteina Shadowhey 2 KG - Vainilla + Creatina Dorian Yates 300 G",
+   "Lo vende Luc Nutrition dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Proteínas y creatina",
+    "url": "https://www.oechsle.pe/proteina-shadowhey-2-kg---vainilla---creatina-dorian-yates-300-g-1002067651/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
    329.9,
    559.9,
    "",
@@ -656,6 +656,25 @@
    68.0,
    "",
    "",
+   "Pack Babosa Aloe Vera Shampoo + Acondicionador 325ml - Skala Expert",
+   "Lo vende Dermamax dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://www.oechsle.pe/pack-babosa-aloe-vera-shampoo-acondicionador-325ml-skala-expert-1001575628/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
+   38.0,
+   68.0,
+   "",
+   "",
    "Pack Divino Potão Shampoo + Acondicionador 325ml - Skala Expert",
    "Lo vende Dermamax dentro de oechsle.pe, que pone el precio de antes",
    "Tienda online",
@@ -663,6 +682,25 @@
     "conf": "of",
     "cat": "Shampoo y cabello",
     "url": "https://www.oechsle.pe/pack-divino-potao-shampoo-acondicionador-325ml-skala-expert-1001577111/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
+   38.0,
+   78.0,
+   "",
+   "",
+   "Shampoo Color Therapy Efecto Anti Naranja 250 ml- KATIVA",
+   "Lo vende Dermamax dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://www.oechsle.pe/shampoo-color-therapy-efecto-anti-naranja-355-ml-kativa-1001576306/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -720,6 +758,25 @@
     "conf": "of",
     "cat": "Calzado",
     "url": "https://www.oechsle.pe/sandalias-universitario-hombre-negro-2rdu6000002-3236085/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
+   39.0,
+   99.0,
+   "",
+   "",
+   "Creatina Universe nutrition 150 G - Creatina Monohidratada y Micronizada + Portaproteina",
+   "Lo vende Luc Nutrition dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Proteínas y creatina",
+    "url": "https://www.oechsle.pe/creatina-universe-nutrition-150-g---creatina-monohidratada-y-micronizada---portaproteina-1002008016/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -804,36 +861,17 @@
    "Oechsle",
    "Promo del local",
    "precio",
-   482.9,
-   708.0,
+   477.9,
+   638.0,
    "",
    "",
-   "Ultimate Nutrition · Combo Proteína Prostar 100% Whey Chocolate 5 lb + Creatina Ultimate 300 g",
+   "Nature's Best · Combo Proteína Isopure Chocolate 3 lb + Creatina Ultimate 300 g",
    "Lo vende Nutrisender dentro de oechsle.pe, que pone el precio de antes",
    "Tienda online",
    {
     "conf": "of",
     "cat": "Proteínas y creatina",
-    "url": "https://www.oechsle.pe/combo-proteina-prostar-100--whey-chocolate-5-lb---creatina-ultimate-300-g-1002119861/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
-   49.9,
-   70.0,
-   "",
-   "",
-   "Shampoo Matizador- Cabellos Grises Rubios o decolorados KUUL",
-   "Lo vende Danjel dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Shampoo y cabello",
-    "url": "https://www.oechsle.pe/shampoo-matizador--cabellos-grises-rubios-o-decolorados--kuul-1002022667/p",
+    "url": "https://www.oechsle.pe/combo-proteina-isopure-chocolate-3-lb---creatina-ultimate-300-g-1002120722/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -866,12 +904,12 @@
    "",
    "",
    "Excalvo Shampoo Aceite De Romero Cebolla Morada 200 ml",
-   "Lo vende Aswan dentro de oechsle.pe, que pone el precio de antes",
+   "Lo vende Dermamax dentro de oechsle.pe, que pone el precio de antes",
    "Tienda online",
    {
     "conf": "of",
     "cat": "Shampoo y cabello",
-    "url": "https://www.oechsle.pe/excalvo-shampoo-aceite-de-romero-cebolla-morada-200-ml-1001981755/p",
+    "url": "https://www.oechsle.pe/excalvo-shampoo-aceite-de-romero-cebolla-morada-200-ml-1001981967/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -1036,32 +1074,13 @@
    84.9,
    "",
    "",
-   "Loción Corporal ISDIN Baby Naturals - Frasco 400 ML",
+   "Gel Shampoo ISDIN Baby Naturals - Frasco 400 ML",
    "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
    "Tienda online",
    {
     "conf": "of",
     "cat": "Piel y belleza",
-    "url": "https://www.oechsle.pe/locion-corporal-isdin-baby-naturals-frasco-400-ml-1000207646/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
-   75.0,
-   105.0,
-   "",
-   "",
-   "Pack 2 Romero Shampoo + Acondicionador 400Ml - Herbal Essences",
-   "Lo vende Aswan dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Shampoo y cabello",
-    "url": "https://www.oechsle.pe/pack-2-romero-shampoo-acondicionador-400ml-herbal-essences-1001152753/p",
+    "url": "https://www.oechsle.pe/gel-shampoo-isdin-baby-naturals-frasco-400-ml-1000207001/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -1328,25 +1347,6 @@
     "conf": "of",
     "cat": "Protector solar",
     "url": "https://www.oechsle.pe/fotoprotector-isdin-fusion-water-magic-spf50-1000818706/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
-   94.0,
-   129.0,
-   "",
-   "",
-   "Soja Complex 1.5 KG Proteina de Soja - Chocolate + Creatina Universe Nutrition 150 g",
-   "Lo vende Luc Nutrition dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Proteínas y creatina",
-    "url": "https://www.oechsle.pe/soja-complex-1-5-kg-proteina-de-soja---chocolate---creatina-universe-nutrition-150-g-1002008896/p",
     "canal": "WEB",
     "prod": 1
    }
