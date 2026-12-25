@@ -1,6 +1,6 @@
 {
  "id": "cuponidad",
- "leido": "2026-12-25T10:42",
+ "leido": "2026-12-25T16:18",
  "filas": [
   [
    "1click.pe",
@@ -3187,7 +3187,7 @@
    "Cuponidad",
    "precio",
    59.9,
-   150.0,
+   0,
    "",
    "",
    "Coney Park: Paga 59.90 soles y juega por 150. Lunes a Domingo ¡Cupón movil!",
@@ -7012,7 +7012,7 @@
    "Cuponidad",
    "precio",
    40.0,
-   0,
+   74.0,
    "",
    "",
    "Pulsera Full Pass de 60 minutos + 3 juegos interactivos + Garra humana. Válido para adulto o niño",
@@ -8836,7 +8836,7 @@
    "Cuponidad",
    "precio",
    95.0,
-   139.0,
+   0,
    "",
    "",
    "Caja de 6 panetones BIMBO® Premium, presentación en bolsa ziploc (900 grs), recojo en SAN ISIDRO",
@@ -10392,7 +10392,7 @@
    "Cuponidad",
    "precio",
    89.9,
-   0,
+   99.0,
    "",
    "",
    "Buffet Parrilla: Carnes + Salad Bar + bebida. Todas las sedes",

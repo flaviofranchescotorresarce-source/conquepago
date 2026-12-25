@@ -1,7 +1,28 @@
 {
  "id": "jetsmart",
- "leido": "2026-12-25T10:42",
+ "leido": "2026-12-25T16:18",
  "filas": [
+  [
+   "JetSMART",
+   "Promo del local",
+   "precio",
+   1049.0,
+   0,
+   "",
+   "2026-12-29",
+   "Cusco → Quito · solo ida",
+   "Sale el 29 dic 2026 · no incluye tasas ni impuestos: el total sube al pagar",
+   "JetSMART",
+   {
+    "conf": "of",
+    "cat": "Vuelos",
+    "canal": "WEB",
+    "ciudad": "Cusco",
+    "dest": "Extranjero",
+    "tc": 3.492,
+    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-cusco"
+   }
+  ],
   [
    "JetSMART",
    "Promo del local",
@@ -9,9 +30,30 @@
    105.0,
    0,
    "",
-   "2027-05-05",
+   "2027-04-16",
+   "Lima → Cusco · solo ida",
+   "Sale el 10, 14 y 16 abr 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "JetSMART",
+   {
+    "conf": "of",
+    "cat": "Vuelos",
+    "canal": "WEB",
+    "ciudad": "Lima",
+    "dest": "Cusco",
+    "tc": 3.48,
+    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-nacionales-peru"
+   }
+  ],
+  [
+   "JetSMART",
+   "Promo del local",
+   "precio",
+   105.0,
+   0,
+   "",
+   "2027-06-14",
    "Cusco → Lima · solo ida",
-   "Sale el 19 y 27 ene, 4 y 5 feb, 30 abr, 5 may 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "Sale el 1 y 28 may, 14 jun 2027 · no incluye tasas ni impuestos: el total sube al pagar",
    "JetSMART",
    {
     "conf": "of",
@@ -27,40 +69,19 @@
    "JetSMART",
    "Promo del local",
    "precio",
-   105.0,
+   112.0,
    0,
    "",
-   "2027-06-28",
-   "Lima → Cusco · solo ida",
-   "Sale el 23 y 27 ene, 10, 14, 16 y 30 abr 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "2027-04-14",
+   "Lima → Arequipa · solo ida",
+   "Sale el 10, 12 y 14 abr 2027 · no incluye tasas ni impuestos: el total sube al pagar",
    "JetSMART",
    {
     "conf": "of",
     "cat": "Vuelos",
     "canal": "WEB",
     "ciudad": "Lima",
-    "dest": "Cusco",
-    "tc": 3.483,
-    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima"
-   }
-  ],
-  [
-   "JetSMART",
-   "Promo del local",
-   "precio",
-   112.0,
-   0,
-   "",
-   "2027-04-09",
-   "Arequipa → Lima · solo ida",
-   "Sale el 1 y 5 feb, 9 abr 2027 · no incluye tasas ni impuestos: el total sube al pagar",
-   "JetSMART",
-   {
-    "conf": "of",
-    "cat": "Vuelos",
-    "canal": "WEB",
-    "ciudad": "AQP",
-    "dest": "Lima",
+    "dest": "Arequipa",
     "tc": 3.48,
     "url": "https://jetsmart.com/ofertas/es-pe/vuelos-nacionales-peru"
    }
@@ -72,18 +93,18 @@
    112.0,
    0,
    "",
-   "2027-04-14",
-   "Lima → Arequipa · solo ida",
-   "Sale el 25, 26 y 28 ene, 3 mar, 14 abr 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "2027-05-28",
+   "Arequipa → Lima · solo ida",
+   "Sale el 23, 25 y 28 may 2027 · no incluye tasas ni impuestos: el total sube al pagar",
    "JetSMART",
    {
     "conf": "of",
     "cat": "Vuelos",
     "canal": "WEB",
-    "ciudad": "Lima",
-    "dest": "Arequipa",
-    "tc": 3.483,
-    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima"
+    "ciudad": "AQP",
+    "dest": "Lima",
+    "tc": 3.48,
+    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-nacionales-peru"
    }
   ],
   [
@@ -111,7 +132,28 @@
    "JetSMART",
    "Promo del local",
    "precio",
-   227.0,
+   151.0,
+   0,
+   "",
+   "2027-01-06",
+   "Lima → Piura · solo ida",
+   "Sale el 6 ene 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "JetSMART",
+   {
+    "conf": "of",
+    "cat": "Vuelos",
+    "canal": "WEB",
+    "ciudad": "Lima",
+    "dest": "Piura",
+    "tc": 3.492,
+    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima"
+   }
+  ],
+  [
+   "JetSMART",
+   "Promo del local",
+   "precio",
+   228.0,
    0,
    "",
    "2027-02-17",
@@ -124,7 +166,7 @@
     "canal": "WEB",
     "ciudad": "Lima",
     "dest": "Extranjero",
-    "tc": 3.48,
+    "tc": 3.492,
     "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima"
    }
   ],
@@ -132,12 +174,12 @@
    "JetSMART",
    "Promo del local",
    "precio",
-   269.0,
+   270.0,
    0,
    "",
-   "2027-03-14",
+   "2027-03-20",
    "Lima → Medellín · solo ida",
-   "Sale el 14 mar 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "Sale el 20 mar 2027 · no incluye tasas ni impuestos: el total sube al pagar",
    "JetSMART",
    {
     "conf": "of",
@@ -145,7 +187,7 @@
     "canal": "WEB",
     "ciudad": "Lima",
     "dest": "Extranjero",
-    "tc": 3.48,
+    "tc": 3.492,
     "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima"
    }
   ],
@@ -156,9 +198,9 @@
    286.0,
    0,
    "",
-   "2027-05-18",
+   "2027-03-30",
    "Lima → Cartagena · solo ida",
-   "Sale el 18 may 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "Sale el 30 mar 2027 · no incluye tasas ni impuestos: el total sube al pagar",
    "JetSMART",
    {
     "conf": "of",
@@ -166,7 +208,7 @@
     "canal": "WEB",
     "ciudad": "Lima",
     "dest": "Extranjero",
-    "tc": 3.48,
+    "tc": 3.492,
     "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima"
    }
   ],
@@ -195,33 +237,54 @@
    "JetSMART",
    "Promo del local",
    "precio",
-   310.0,
+   294.0,
    0,
    "",
-   "2027-03-19",
-   "Lima → Santiago · solo ida",
-   "Sale el 19 mar 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "2027-01-16",
+   "Cusco → Chiclayo · solo ida",
+   "Sale el 16 ene 2027 · no incluye tasas ni impuestos: el total sube al pagar",
    "JetSMART",
    {
     "conf": "of",
     "cat": "Vuelos",
     "canal": "WEB",
-    "ciudad": "Lima",
-    "dest": "Extranjero",
-    "tc": 3.48,
-    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima"
+    "ciudad": "Cusco",
+    "dest": "Lambayeque",
+    "tc": 3.492,
+    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-cusco"
    }
   ],
   [
    "JetSMART",
    "Promo del local",
    "precio",
-   311.0,
+   298.0,
    0,
    "",
-   "2027-02-13",
+   "2027-07-10",
+   "Cusco → Tarapoto · solo ida",
+   "Sale el 10 jul 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "JetSMART",
+   {
+    "conf": "of",
+    "cat": "Vuelos",
+    "canal": "WEB",
+    "ciudad": "Cusco",
+    "dest": "San Martín",
+    "tc": 3.492,
+    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-cusco"
+   }
+  ],
+  [
+   "JetSMART",
+   "Promo del local",
+   "precio",
+   308.0,
+   0,
+   "",
+   "2027-02-20",
    "Arequipa → Tarapoto · solo ida",
-   "Sale el 13 feb 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "Sale el 20 feb 2027 · no incluye tasas ni impuestos: el total sube al pagar",
    "JetSMART",
    {
     "conf": "of",
@@ -240,18 +303,18 @@
    311.0,
    0,
    "",
-   "2027-02-20",
-   "Arequipa → Piura · solo ida",
-   "Sale el 20 feb 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "2027-09-16",
+   "Lima → Santiago · solo ida",
+   "Sale el 16 set 2027 · no incluye tasas ni impuestos: el total sube al pagar",
    "JetSMART",
    {
     "conf": "of",
     "cat": "Vuelos",
     "canal": "WEB",
-    "ciudad": "AQP",
-    "dest": "Piura",
+    "ciudad": "Lima",
+    "dest": "Extranjero",
     "tc": 3.492,
-    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-arequipa"
+    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima"
    }
   ],
   [
@@ -279,33 +342,12 @@
    "JetSMART",
    "Promo del local",
    "precio",
-   320.0,
+   345.0,
    0,
    "",
-   "2027-02-23",
-   "Lima → Santa Marta · solo ida",
-   "Sale el 23 feb 2027 · no incluye tasas ni impuestos: el total sube al pagar",
-   "JetSMART",
-   {
-    "conf": "of",
-    "cat": "Vuelos",
-    "canal": "WEB",
-    "ciudad": "Lima",
-    "dest": "Extranjero",
-    "tc": 3.48,
-    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima"
-   }
-  ],
-  [
-   "JetSMART",
-   "Promo del local",
-   "precio",
-   323.0,
-   0,
-   "",
-   "2027-03-13",
+   "2027-02-17",
    "Lima → Bogotá · solo ida",
-   "Sale el 13 mar 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "Sale el 17 feb 2027 · no incluye tasas ni impuestos: el total sube al pagar",
    "JetSMART",
    {
     "conf": "of",
@@ -313,7 +355,7 @@
     "canal": "WEB",
     "ciudad": "Lima",
     "dest": "Extranjero",
-    "tc": 3.483,
+    "tc": 3.492,
     "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima"
    }
   ],
@@ -321,33 +363,12 @@
    "JetSMART",
    "Promo del local",
    "precio",
-   376.0,
+   354.0,
    0,
    "",
-   "2027-04-16",
-   "Lima → Buenos Aires · solo ida",
-   "Sale el 13 y 16 abr 2027 · no incluye tasas ni impuestos: el total sube al pagar",
-   "JetSMART",
-   {
-    "conf": "of",
-    "cat": "Vuelos",
-    "canal": "WEB",
-    "ciudad": "Lima",
-    "dest": "Extranjero",
-    "tc": 3.48,
-    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima"
-   }
-  ],
-  [
-   "JetSMART",
-   "Promo del local",
-   "precio",
-   399.0,
-   0,
-   "",
-   "2026-12-28",
+   "2026-12-26",
    "Cusco → Piura · solo ida",
-   "Sale el 28 dic 2026 · no incluye tasas ni impuestos: el total sube al pagar",
+   "Sale el 26 dic 2026 · no incluye tasas ni impuestos: el total sube al pagar",
    "JetSMART",
    {
     "conf": "of",
@@ -363,42 +384,21 @@
    "JetSMART",
    "Promo del local",
    "precio",
-   402.0,
+   378.0,
    0,
    "",
-   "2027-01-07",
-   "Cusco → Chiclayo · solo ida",
-   "Sale el 7 ene 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "2027-04-15",
+   "Lima → Buenos Aires · solo ida",
+   "Sale el 15 abr 2027 · no incluye tasas ni impuestos: el total sube al pagar",
    "JetSMART",
    {
     "conf": "of",
     "cat": "Vuelos",
     "canal": "WEB",
-    "ciudad": "Cusco",
-    "dest": "Lambayeque",
+    "ciudad": "Lima",
+    "dest": "Extranjero",
     "tc": 3.492,
-    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-cusco"
-   }
-  ],
-  [
-   "JetSMART",
-   "Promo del local",
-   "precio",
-   409.0,
-   0,
-   "",
-   "2027-01-11",
-   "Cusco → Tarapoto · solo ida",
-   "Sale el 11 ene 2027 · no incluye tasas ni impuestos: el total sube al pagar",
-   "JetSMART",
-   {
-    "conf": "of",
-    "cat": "Vuelos",
-    "canal": "WEB",
-    "ciudad": "Cusco",
-    "dest": "San Martín",
-    "tc": 3.492,
-    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-cusco"
+    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima"
    }
   ],
   [
@@ -408,9 +408,9 @@
    422.0,
    0,
    "",
-   "2027-05-06",
-   "Lima → Mendoza · solo ida",
-   "Sale el 6 may 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "2027-01-09",
+   "Lima → Concepción · solo ida",
+   "Sale el 9 ene 2027 · no incluye tasas ni impuestos: el total sube al pagar",
    "JetSMART",
    {
     "conf": "of",
@@ -418,7 +418,7 @@
     "canal": "WEB",
     "ciudad": "Lima",
     "dest": "Extranjero",
-    "tc": 3.48,
+    "tc": 3.492,
     "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima"
    }
   ],
@@ -426,21 +426,21 @@
    "JetSMART",
    "Promo del local",
    "precio",
-   446.0,
+   441.0,
    0,
    "",
-   "2027-01-24",
-   "Lima → Cali · solo ida",
-   "Sale el 24 ene 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "2027-01-06",
+   "Arequipa → Piura · solo ida",
+   "Sale el 6 ene 2027 · no incluye tasas ni impuestos: el total sube al pagar",
    "JetSMART",
    {
     "conf": "of",
     "cat": "Vuelos",
     "canal": "WEB",
-    "ciudad": "Lima",
-    "dest": "Extranjero",
-    "tc": 3.483,
-    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima"
+    "ciudad": "AQP",
+    "dest": "Piura",
+    "tc": 3.492,
+    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-arequipa"
    }
   ],
   [
@@ -489,7 +489,70 @@
    "JetSMART",
    "Promo del local",
    "precio",
-   554.0,
+   523.0,
+   0,
+   "",
+   "2027-02-04",
+   "Lima → Barranquilla · solo ida",
+   "Sale el 4 feb 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "JetSMART",
+   {
+    "conf": "of",
+    "cat": "Vuelos",
+    "canal": "WEB",
+    "ciudad": "Lima",
+    "dest": "Extranjero",
+    "tc": 3.492,
+    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima"
+   }
+  ],
+  [
+   "JetSMART",
+   "Promo del local",
+   "precio",
+   536.0,
+   0,
+   "",
+   "2027-02-01",
+   "Cusco → Cartagena · solo ida",
+   "Sale el 1 feb 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "JetSMART",
+   {
+    "conf": "of",
+    "cat": "Vuelos",
+    "canal": "WEB",
+    "ciudad": "Cusco",
+    "dest": "Extranjero",
+    "tc": 3.492,
+    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-cusco"
+   }
+  ],
+  [
+   "JetSMART",
+   "Promo del local",
+   "precio",
+   539.0,
+   0,
+   "",
+   "2027-05-20",
+   "Lima → Mendoza · solo ida",
+   "Sale el 20 may 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "JetSMART",
+   {
+    "conf": "of",
+    "cat": "Vuelos",
+    "canal": "WEB",
+    "ciudad": "Lima",
+    "dest": "Extranjero",
+    "tc": 3.492,
+    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima"
+   }
+  ],
+  [
+   "JetSMART",
+   "Promo del local",
+   "precio",
+   556.0,
    0,
    "",
    "2027-02-22",
@@ -502,7 +565,7 @@
     "canal": "WEB",
     "ciudad": "Lima",
     "dest": "Extranjero",
-    "tc": 3.48,
+    "tc": 3.492,
     "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima"
    }
   ],
@@ -534,9 +597,9 @@
    67.0,
    0,
    "",
-   "2027-08-13",
+   "2027-08-04",
    "Arequipa → Cusco · solo ida",
-   "Sale el 23 ene, 17 feb, 13 jun, 13 ago 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "Sale el 13 jun, 4 ago 2027 · no incluye tasas ni impuestos: el total sube al pagar",
    "JetSMART",
    {
     "conf": "of",
@@ -552,12 +615,33 @@
    "JetSMART",
    "Promo del local",
    "precio",
-   742.0,
+   717.0,
    0,
    "",
-   "2027-06-06",
-   "Lima → Río de Janeiro · solo ida",
-   "Sale el 24 mar, 6 jun 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "2027-01-09",
+   "Arequipa → Buenos Aires · solo ida",
+   "Sale el 9 ene 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "JetSMART",
+   {
+    "conf": "of",
+    "cat": "Vuelos",
+    "canal": "WEB",
+    "ciudad": "AQP",
+    "dest": "Extranjero",
+    "tc": 3.492,
+    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-arequipa"
+   }
+  ],
+  [
+   "JetSMART",
+   "Promo del local",
+   "precio",
+   759.0,
+   0,
+   "",
+   "2026-12-31",
+   "Lima → Isla San Andrés · solo ida",
+   "Sale el 31 dic 2026 · no incluye tasas ni impuestos: el total sube al pagar",
    "JetSMART",
    {
     "conf": "of",
@@ -565,7 +649,7 @@
     "canal": "WEB",
     "ciudad": "Lima",
     "dest": "Extranjero",
-    "tc": 3.483,
+    "tc": 3.492,
     "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima"
    }
   ],
@@ -573,62 +657,20 @@
    "JetSMART",
    "Promo del local",
    "precio",
-   84.0,
+   815.0,
    0,
    "",
-   "2027-01-31",
-   "Cajamarca → Lima · solo ida",
-   "Sale el 19, 27 y 31 ene 2027 · no incluye tasas ni impuestos: el total sube al pagar",
-   "JetSMART",
-   {
-    "conf": "of",
-    "cat": "Vuelos",
-    "canal": "WEB",
-    "ciudad": "Otras",
-    "dest": "Lima",
-    "tc": 3.48,
-    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-nacionales-peru"
-   }
-  ],
-  [
-   "JetSMART",
-   "Promo del local",
-   "precio",
-   84.0,
-   0,
-   "",
-   "2027-04-10",
-   "Chiclayo → Lima · solo ida",
-   "Sale el 26 mar, 9 y 10 abr 2027 · no incluye tasas ni impuestos: el total sube al pagar",
-   "JetSMART",
-   {
-    "conf": "of",
-    "cat": "Vuelos",
-    "canal": "WEB",
-    "ciudad": "Otras",
-    "dest": "Lima",
-    "tc": 3.48,
-    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-nacionales-peru"
-   }
-  ],
-  [
-   "JetSMART",
-   "Promo del local",
-   "precio",
-   84.0,
-   0,
-   "",
-   "2027-05-12",
-   "Lima → Chiclayo · solo ida",
-   "Sale el 10, 12 y 27 ene, 1 feb, 14 y 16 abr 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "2027-04-15",
+   "Lima → Río de Janeiro · solo ida",
+   "Sale el 15 abr 2027 · no incluye tasas ni impuestos: el total sube al pagar",
    "JetSMART",
    {
     "conf": "of",
     "cat": "Vuelos",
     "canal": "WEB",
     "ciudad": "Lima",
-    "dest": "Lambayeque",
-    "tc": 3.48,
+    "dest": "Extranjero",
+    "tc": 3.492,
     "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima"
    }
   ],
@@ -639,9 +681,30 @@
    84.0,
    0,
    "",
-   "2027-05-20",
+   "2027-03-20",
+   "Chiclayo → Lima · solo ida",
+   "Sale el 1 y 19 feb, 20 mar 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "JetSMART",
+   {
+    "conf": "of",
+    "cat": "Vuelos",
+    "canal": "WEB",
+    "ciudad": "Otras",
+    "dest": "Lima",
+    "tc": 3.48,
+    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-nacionales-peru"
+   }
+  ],
+  [
+   "JetSMART",
+   "Promo del local",
+   "precio",
+   84.0,
+   0,
+   "",
+   "2027-04-21",
    "Lima → Cajamarca · solo ida",
-   "Sale el 13, 19 y 27 ene, 11 y 17 abr, 20 may 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "Sale el 13, 19 y 21 ene, 14 y 21 abr 2027 · no incluye tasas ni impuestos: el total sube al pagar",
    "JetSMART",
    {
     "conf": "of",
@@ -650,7 +713,49 @@
     "ciudad": "Lima",
     "dest": "Cajamarca",
     "tc": 3.48,
-    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima"
+    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-nacionales-peru"
+   }
+  ],
+  [
+   "JetSMART",
+   "Promo del local",
+   "precio",
+   84.0,
+   0,
+   "",
+   "2027-05-24",
+   "Lima → Chiclayo · solo ida",
+   "Sale el 21 y 22 abr, 14, 22, 23 y 24 may 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "JetSMART",
+   {
+    "conf": "of",
+    "cat": "Vuelos",
+    "canal": "WEB",
+    "ciudad": "Lima",
+    "dest": "Lambayeque",
+    "tc": 3.48,
+    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-nacionales-peru"
+   }
+  ],
+  [
+   "JetSMART",
+   "Promo del local",
+   "precio",
+   84.0,
+   0,
+   "",
+   "2027-06-02",
+   "Cajamarca → Lima · solo ida",
+   "Sale el 24 y 27 may, 2 jun 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "JetSMART",
+   {
+    "conf": "of",
+    "cat": "Vuelos",
+    "canal": "WEB",
+    "ciudad": "Otras",
+    "dest": "Lima",
+    "tc": 3.48,
+    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-nacionales-peru"
    }
   ],
   [
@@ -660,9 +765,9 @@
    94.0,
    0,
    "",
-   "2027-04-20",
+   "2027-05-09",
    "Lima → Tarapoto · solo ida",
-   "Sale el 28, 29 y 31 ene, 2 y 26 feb, 12 abr 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "Sale el 31 ene, 6 y 9 may 2027 · no incluye tasas ni impuestos: el total sube al pagar",
    "JetSMART",
    {
     "conf": "of",
@@ -671,28 +776,7 @@
     "ciudad": "Lima",
     "dest": "San Martín",
     "tc": 3.48,
-    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima"
-   }
-  ],
-  [
-   "JetSMART",
-   "Promo del local",
-   "precio",
-   98.0,
-   0,
-   "",
-   "2027-03-14",
-   "Lima → Piura · solo ida",
-   "Sale el 14 mar 2027 · no incluye tasas ni impuestos: el total sube al pagar",
-   "JetSMART",
-   {
-    "conf": "of",
-    "cat": "Vuelos",
-    "canal": "WEB",
-    "ciudad": "Lima",
-    "dest": "Piura",
-    "tc": 3.483,
-    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima"
+    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-nacionales-peru"
    }
   ]
  ]

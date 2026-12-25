@@ -1,6 +1,6 @@
 {
  "id": "inkafarma",
- "leido": "2026-12-25T10:42",
+ "leido": "2026-12-25T16:18",
  "filas": [
   [
    "Inkafarma",
@@ -106,7 +106,7 @@
    "",
    "",
    "Shampoo Pantene Pro-V Bambú Nutre & Crece (frasco 400 ml)",
-   "Con otro medio de pago: S/19.9",
+   "Con otro medio de pago: S/20.9",
    "Billetera Sip",
    {
     "conf": "of",
@@ -182,7 +182,7 @@
    "",
    "",
    "Shampoo Elvive Color Vive Para Cabello Teñido (frasco 370 ml)",
-   "Con otro medio de pago: S/20.5",
+   "Con otro medio de pago: S/20.9",
    "Billetera Sip",
    {
     "conf": "of",
@@ -367,6 +367,44 @@
    "Inkafarma",
    "Billetera Sip",
    "precio",
+   485.6,
+   639,
+   "",
+   "",
+   "Lab Nutrition · Premium Whey Protein Polvo Sabor Chocolate (frasco 2540 gr)",
+   "Con otro medio de pago: S/511.2",
+   "Billetera Sip",
+   {
+    "conf": "of",
+    "cat": "Proteínas y creatina",
+    "url": "https://inkafarma.pe/producto/premium-whey-polvo-sabor-chocolate/029496",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Billetera Sip",
+   "precio",
+   485.6,
+   639,
+   "",
+   "",
+   "Lab Nutrition · Premium Whey Protein Polvo Sabor Vainilla (frasco 2580 gr)",
+   "Con otro medio de pago: S/511.2",
+   "Billetera Sip",
+   {
+    "conf": "of",
+    "cat": "Proteínas y creatina",
+    "url": "https://inkafarma.pe/producto/premium-whey-polvo-sabor-vainilla/029497",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Billetera Sip",
+   "precio",
    57,
    75,
    "",
@@ -397,6 +435,25 @@
     "conf": "of",
     "cat": "Vitaminas",
     "url": "https://inkafarma.pe/producto/sunvit-fish-oil-1000-mg-capsula-blanda/037803",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Billetera Sip",
+   "precio",
+   66.9,
+   83.8,
+   "",
+   "",
+   "Pack Shampoo Head & Shoulders Limpieza Renovadora (super pack)",
+   "Con otro medio de pago: S/69.9",
+   "Billetera Sip",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://inkafarma.pe/producto/pack-shampoo-head-shoulders-limpieza-renovadora/PACKCP51",
     "canal": "WEB",
     "prod": 1
    }
@@ -505,27 +562,8 @@
    "",
    "",
    "Shampoo Sedal Zero Caspa 2 en 1 (frasco 340 ml)",
-   "Con otro medio de pago: S/10.7",
+   "Con otro medio de pago: S/10.9",
    "Billetera Sip",
-   {
-    "conf": "of",
-    "cat": "Shampoo y cabello",
-    "url": "https://inkafarma.pe/producto/shampoo-sedal-zero-caspa-2-en-1-frasco-340-ml/038392",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Promo del local",
-   "precio",
-   10.7,
-   14.9,
-   "",
-   "",
-   "Shampoo Sedal Zero Caspa 2 en 1 (frasco 340 ml)",
-   "",
-   "Tienda online",
    {
     "conf": "of",
     "cat": "Shampoo y cabello",
@@ -587,6 +625,25 @@
     "conf": "of",
     "cat": "Shampoo y cabello",
     "url": "https://inkafarma.pe/producto/shampoo-savital-menta-y-eucalipto/069844",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   10.9,
+   14.9,
+   "",
+   "",
+   "Shampoo Sedal Zero Caspa 2 en 1 (frasco 340 ml)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://inkafarma.pe/producto/shampoo-sedal-zero-caspa-2-en-1-frasco-340-ml/038392",
     "canal": "WEB",
     "prod": 1
    }
@@ -747,44 +804,6 @@
    "Inkafarma",
    "Promo del local",
    "precio",
-   16.5,
-   21.5,
-   "",
-   "",
-   "Shampoo Anti-Comezón Head & Shoulders Menta Extra Refrescante (botella 375 ml)",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Shampoo y cabello",
-    "url": "https://inkafarma.pe/producto/shampoo-anti-comezon-head-shoulders/071474",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Promo del local",
-   "precio",
-   16.5,
-   21.5,
-   "",
-   "",
-   "Shampoo Head & Shoulders Old Spice para Hombres (frasco 375 ml)",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Shampoo y cabello",
-    "url": "https://inkafarma.pe/producto/shampoo-head-shoulders-old-spice-para-hombres/010945",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Promo del local",
-   "precio",
    169,
    199.9,
    "",
@@ -815,25 +834,6 @@
     "conf": "of",
     "cat": "Protector solar",
     "url": "https://inkafarma.pe/producto/pack-02-fotoprotector-isdin-fusion-water-magic/PACKDB269",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Promo del local",
-   "precio",
-   19.9,
-   24.1,
-   "",
-   "",
-   "Shampoo Pantene Pro-V Bambú Nutre & Crece (frasco 400 ml)",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Shampoo y cabello",
-    "url": "https://inkafarma.pe/producto/shampoo-pantene-pro-v-bambu-nutre-crece-400-ml/032995",
     "canal": "WEB",
     "prod": 1
    }
@@ -880,17 +880,17 @@
    "Inkafarma",
    "Promo del local",
    "precio",
-   20.5,
-   25.9,
+   20.9,
+   24.1,
    "",
    "",
-   "Shampoo Elvive Color Vive Para Cabello Teñido (frasco 370 ml)",
+   "Shampoo Pantene Pro-V Bambú Nutre & Crece (frasco 400 ml)",
    "",
    "Tienda online",
    {
     "conf": "of",
     "cat": "Shampoo y cabello",
-    "url": "https://inkafarma.pe/producto/shampoo-color-vive-elvive-370-ml/036185",
+    "url": "https://inkafarma.pe/producto/shampoo-pantene-pro-v-bambu-nutre-crece-400-ml/032995",
     "canal": "WEB",
     "prod": 1
    }
@@ -910,6 +910,25 @@
     "conf": "of",
     "cat": "Shampoo y cabello",
     "url": "https://inkafarma.pe/producto/shampoo-efecto-keratina-elvive-dream-liso/078786",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   20.9,
+   25.9,
+   "",
+   "",
+   "Shampoo Elvive Color Vive Para Cabello Teñido (frasco 370 ml)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://inkafarma.pe/producto/shampoo-color-vive-elvive-370-ml/036185",
     "canal": "WEB",
     "prod": 1
    }
@@ -948,44 +967,6 @@
     "conf": "of",
     "cat": "Proteínas y creatina",
     "url": "https://inkafarma.pe/producto/iso-xp-100-proteina-isolatada-sabor-chocolate/069091",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Promo del local",
-   "precio",
-   247,
-   329,
-   "",
-   "",
-   "Lab Nutrition · 100% Hydrolyzed Whey Protein Isolate Milk Chocolate Polvo Oral (pote 907 gr)",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Proteínas y creatina",
-    "url": "https://inkafarma.pe/producto/100-hydrolyzed-whey-protein-isolate-milk-chocolate/076933",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Promo del local",
-   "precio",
-   247,
-   329,
-   "",
-   "",
-   "Lab Nutrition · 100% Hydrolyzed Whey Protein Isolate Vainilla Polvo Oral (pote 907 gr)",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Proteínas y creatina",
-    "url": "https://inkafarma.pe/producto/100-hydrolyzed-whey-protein-isolate-vainilla/076932",
     "canal": "WEB",
     "prod": 1
    }
@@ -1127,25 +1108,6 @@
    "Inkafarma",
    "Promo del local",
    "precio",
-   477,
-   639,
-   "",
-   "",
-   "Lab Nutrition · Premium Whey Protein Polvo Sabor Vainilla (frasco 2580 gr)",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Proteínas y creatina",
-    "url": "https://inkafarma.pe/producto/premium-whey-polvo-sabor-vainilla/029497",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Promo del local",
-   "precio",
    479.8,
    569.8,
    "",
@@ -1157,6 +1119,44 @@
     "conf": "of",
     "cat": "Proteínas y creatina",
     "url": "https://inkafarma.pe/producto/pack-iso-xp-chocolate-dessert-creatine-monohydrate/PACKNT566",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   511.2,
+   639,
+   "",
+   "",
+   "Lab Nutrition · Premium Whey Protein Polvo Sabor Chocolate (frasco 2540 gr)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Proteínas y creatina",
+    "url": "https://inkafarma.pe/producto/premium-whey-polvo-sabor-chocolate/029496",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   511.2,
+   639,
+   "",
+   "",
+   "Lab Nutrition · Premium Whey Protein Polvo Sabor Vainilla (frasco 2580 gr)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Proteínas y creatina",
+    "url": "https://inkafarma.pe/producto/premium-whey-polvo-sabor-vainilla/029497",
     "canal": "WEB",
     "prod": 1
    }
@@ -1222,6 +1222,25 @@
    "Inkafarma",
    "Promo del local",
    "precio",
+   69.9,
+   83.8,
+   "",
+   "",
+   "Pack Shampoo Head & Shoulders Limpieza Renovadora (super pack)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://inkafarma.pe/producto/pack-shampoo-head-shoulders-limpieza-renovadora/PACKCP51",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
    70.7,
    84.9,
    "",
@@ -1271,25 +1290,6 @@
     "conf": "of",
     "cat": "Proteínas y creatina",
     "url": "https://inkafarma.pe/producto/demolitor-creatina-monohidratada-con-maca-polvo/067294",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Promo del local",
-   "precio",
-   93.9,
-   114.9,
-   "",
-   "",
-   "Fotoprotector ISDIN Fusion Water Magic SPF50 (frasco 50 ml)",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Protector solar",
-    "url": "https://inkafarma.pe/producto/fotoprotector-isdin-fusion-water-magic-spf50/069106",
     "canal": "WEB",
     "prod": 1
    }
