@@ -1,6 +1,6 @@
 {
  "id": "sky",
- "leido": "2026-12-26T09:53",
+ "leido": "2026-12-26T13:10",
  "filas": [
   [
    "SKY Airline",
@@ -9,9 +9,9 @@
    100.0,
    0,
    "",
-   "2027-02-14",
+   "2027-01-20",
    "Arequipa → Trujillo · solo ida",
-   "Sale el 14 feb 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 20 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -90,6 +90,27 @@
    "SKY Airline",
    "Promo del local",
    "precio",
+   103.0,
+   0,
+   "",
+   "2027-03-23",
+   "Arequipa → Tarapoto · solo ida",
+   "Sale el 23 mar 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "SKY Airline",
+   {
+    "conf": "of",
+    "cat": "Vuelos",
+    "canal": "WEB",
+    "ciudad": "AQP",
+    "dest": "San Martín",
+    "mon": "USD",
+    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-arequipa"
+   }
+  ],
+  [
+   "SKY Airline",
+   "Promo del local",
+   "precio",
    105.0,
    0,
    "",
@@ -114,9 +135,9 @@
    105.0,
    0,
    "",
-   "2027-03-02",
+   "2027-03-20",
    "Arequipa → Iquitos · solo ida",
-   "Sale el 2 mar 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 20 mar 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -126,6 +147,48 @@
     "dest": "Loreto",
     "mon": "USD",
     "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-arequipa"
+   }
+  ],
+  [
+   "SKY Airline",
+   "Promo del local",
+   "precio",
+   109.0,
+   0,
+   "",
+   "2027-04-08",
+   "Cusco → Trujillo · solo ida",
+   "Sale el 4 mar, 8 abr 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "SKY Airline",
+   {
+    "conf": "of",
+    "cat": "Vuelos",
+    "canal": "WEB",
+    "ciudad": "Cusco",
+    "dest": "La Libertad",
+    "mon": "USD",
+    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-cusco"
+   }
+  ],
+  [
+   "SKY Airline",
+   "Promo del local",
+   "precio",
+   110.0,
+   0,
+   "",
+   "2027-02-09",
+   "Cusco → Ayacucho · solo ida",
+   "Sale el 9 feb 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "SKY Airline",
+   {
+    "conf": "of",
+    "cat": "Vuelos",
+    "canal": "WEB",
+    "ciudad": "Cusco",
+    "dest": "Ayacucho",
+    "mon": "USD",
+    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-cusco"
    }
   ],
   [
@@ -177,9 +240,9 @@
    114.0,
    0,
    "",
-   "2027-03-17",
+   "2027-03-23",
    "Cusco → Tarapoto · solo ida",
-   "Sale el 17 mar 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 23 mar 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -187,27 +250,6 @@
     "canal": "WEB",
     "ciudad": "Cusco",
     "dest": "San Martín",
-    "mon": "USD",
-    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-cusco"
-   }
-  ],
-  [
-   "SKY Airline",
-   "Promo del local",
-   "precio",
-   115.0,
-   0,
-   "",
-   "2027-01-15",
-   "Cusco → Ayacucho · solo ida",
-   "Sale el 15 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
-   "SKY Airline",
-   {
-    "conf": "of",
-    "cat": "Vuelos",
-    "canal": "WEB",
-    "ciudad": "Cusco",
-    "dest": "Ayacucho",
     "mon": "USD",
     "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-cusco"
    }
@@ -261,9 +303,9 @@
    120.0,
    0,
    "",
-   "2027-01-11",
+   "2027-01-09",
    "Arequipa → Pucallpa · solo ida",
-   "Sale el 11 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 9 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -300,33 +342,12 @@
    "SKY Airline",
    "Promo del local",
    "precio",
-   121.0,
-   0,
-   "",
-   "2027-02-18",
-   "Arequipa → Tarapoto · solo ida",
-   "Sale el 18 feb 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
-   "SKY Airline",
-   {
-    "conf": "of",
-    "cat": "Vuelos",
-    "canal": "WEB",
-    "ciudad": "AQP",
-    "dest": "San Martín",
-    "mon": "USD",
-    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-arequipa"
-   }
-  ],
-  [
-   "SKY Airline",
-   "Promo del local",
-   "precio",
    125.0,
    0,
    "",
-   "2027-01-07",
+   "2027-03-13",
    "Cusco → Tacna · solo ida",
-   "Sale el 7 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 13 mar 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -366,9 +387,9 @@
    131.0,
    0,
    "",
-   "2027-02-04",
+   "2027-01-05",
    "Arequipa → Tumbes · solo ida",
-   "Sale el 4 feb 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 5 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -387,9 +408,9 @@
    133.0,
    0,
    "",
-   "2027-01-08",
+   "2027-01-07",
    "Arequipa → Tacna · solo ida",
-   "Sale el 8 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 7 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -447,27 +468,6 @@
    "SKY Airline",
    "Promo del local",
    "precio",
-   210.0,
-   0,
-   "",
-   "2027-03-26",
-   "Lima → Santiago · ida y vuelta",
-   "Sale el 26 mar 2027, vuelve el 2 abr 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
-   "SKY Airline",
-   {
-    "conf": "of",
-    "cat": "Vuelos",
-    "canal": "WEB",
-    "ciudad": "Lima",
-    "dest": "Extranjero",
-    "mon": "USD",
-    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-lima"
-   }
-  ],
-  [
-   "SKY Airline",
-   "Promo del local",
-   "precio",
    219.0,
    0,
    "",
@@ -489,7 +489,7 @@
    "SKY Airline",
    "Promo del local",
    "precio",
-   252.0,
+   234.0,
    0,
    "",
    "2026-12-30",
@@ -531,12 +531,33 @@
    "SKY Airline",
    "Promo del local",
    "precio",
+   319.0,
+   0,
+   "",
+   "2027-02-02",
+   "Lima → Santiago · ida y vuelta",
+   "Sale el 2 feb 2027, vuelve el 12 feb 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "SKY Airline",
+   {
+    "conf": "of",
+    "cat": "Vuelos",
+    "canal": "WEB",
+    "ciudad": "Lima",
+    "dest": "Extranjero",
+    "mon": "USD",
+    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-lima"
+   }
+  ],
+  [
+   "SKY Airline",
+   "Promo del local",
+   "precio",
    339.0,
    0,
    "",
-   "2027-03-16",
+   "2027-02-13",
    "Arequipa → Santiago · ida y vuelta",
-   "Sale el 16 mar 2027, vuelve el 20 mar 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 13 feb 2027, vuelve el 20 feb 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -597,6 +618,27 @@
    41.0,
    0,
    "",
+   "2027-01-16",
+   "Lima → Trujillo · solo ida",
+   "Sale el 16 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "SKY Airline",
+   {
+    "conf": "of",
+    "cat": "Vuelos",
+    "canal": "WEB",
+    "ciudad": "Lima",
+    "dest": "La Libertad",
+    "mon": "USD",
+    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-peru"
+   }
+  ],
+  [
+   "SKY Airline",
+   "Promo del local",
+   "precio",
+   41.0,
+   0,
+   "",
    "2027-03-06",
    "Arequipa → Cusco · solo ida",
    "Sale el 6 mar 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
@@ -641,7 +683,7 @@
    "",
    "2027-04-10",
    "Lima → Ayacucho · solo ida",
-   "Sale el 7, 8 y 10 abr 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 8 y 10 abr 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -650,7 +692,7 @@
     "ciudad": "Lima",
     "dest": "Ayacucho",
     "mon": "USD",
-    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-lima"
+    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-peru"
    }
   ],
   [
@@ -660,18 +702,18 @@
    44.0,
    0,
    "",
-   "2027-05-08",
-   "Pucallpa → Lima · solo ida",
-   "Sale el 8 may 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "2027-02-10",
+   "Lima → Pucallpa · solo ida",
+   "Sale el 10 feb 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
     "cat": "Vuelos",
     "canal": "WEB",
-    "ciudad": "Otras",
-    "dest": "Lima",
+    "ciudad": "Lima",
+    "dest": "Ucayali",
     "mon": "USD",
-    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-peru"
+    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-lima"
    }
   ],
   [
@@ -699,6 +741,27 @@
    "SKY Airline",
    "Promo del local",
    "precio",
+   44.0,
+   0,
+   "",
+   "2027-06-14",
+   "Pucallpa → Lima · solo ida",
+   "Sale el 14 jun 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "SKY Airline",
+   {
+    "conf": "of",
+    "cat": "Vuelos",
+    "canal": "WEB",
+    "ciudad": "Otras",
+    "dest": "Lima",
+    "mon": "USD",
+    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-peru"
+   }
+  ],
+  [
+   "SKY Airline",
+   "Promo del local",
+   "precio",
    442.0,
    0,
    "",
@@ -712,27 +775,6 @@
     "canal": "WEB",
     "ciudad": "Lima",
     "dest": "Extranjero",
-    "mon": "USD",
-    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-lima"
-   }
-  ],
-  [
-   "SKY Airline",
-   "Promo del local",
-   "precio",
-   46.0,
-   0,
-   "",
-   "2027-04-05",
-   "Lima → Trujillo · solo ida",
-   "Sale el 30 mar, 5 abr 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
-   "SKY Airline",
-   {
-    "conf": "of",
-    "cat": "Vuelos",
-    "canal": "WEB",
-    "ciudad": "Lima",
-    "dest": "La Libertad",
     "mon": "USD",
     "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-lima"
    }
@@ -775,27 +817,6 @@
     "canal": "WEB",
     "ciudad": "Lima",
     "dest": "San Martín",
-    "mon": "USD",
-    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-lima"
-   }
-  ],
-  [
-   "SKY Airline",
-   "Promo del local",
-   "precio",
-   48.0,
-   0,
-   "",
-   "2027-05-11",
-   "Lima → Pucallpa · solo ida",
-   "Sale el 1 y 11 may 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
-   "SKY Airline",
-   {
-    "conf": "of",
-    "cat": "Vuelos",
-    "canal": "WEB",
-    "ciudad": "Lima",
-    "dest": "Ucayali",
     "mon": "USD",
     "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-lima"
    }
@@ -914,7 +935,7 @@
    "",
    "2027-04-09",
    "Lima → Puerto Maldonado · solo ida",
-   "Sale el 9 abr 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 6 mar, 9 abr 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -954,9 +975,9 @@
    587.0,
    0,
    "",
-   "2027-03-05",
+   "2027-03-04",
    "Arequipa → Punta Cana · ida y vuelta",
-   "Sale el 5 mar 2027, vuelve el 12 mar 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 4 mar 2027, vuelve el 8 mar 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -996,6 +1017,27 @@
    61.0,
    0,
    "",
+   "2027-04-26",
+   "Cusco → Lima · solo ida",
+   "Sale el 4 feb, 17, 24 y 26 abr 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "SKY Airline",
+   {
+    "conf": "of",
+    "cat": "Vuelos",
+    "canal": "WEB",
+    "ciudad": "Cusco",
+    "dest": "Lima",
+    "mon": "USD",
+    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-cusco"
+   }
+  ],
+  [
+   "SKY Airline",
+   "Promo del local",
+   "precio",
+   61.0,
+   0,
+   "",
    "2027-05-22",
    "Tarapoto → Lima · solo ida",
    "Sale el 22 may 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
@@ -1008,27 +1050,6 @@
     "dest": "Lima",
     "mon": "USD",
     "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-peru"
-   }
-  ],
-  [
-   "SKY Airline",
-   "Promo del local",
-   "precio",
-   61.0,
-   0,
-   "",
-   "2027-06-09",
-   "Cusco → Lima · solo ida",
-   "Sale el 19 feb, 24 y 26 abr, 9 jun 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
-   "SKY Airline",
-   {
-    "conf": "of",
-    "cat": "Vuelos",
-    "canal": "WEB",
-    "ciudad": "Cusco",
-    "dest": "Lima",
-    "mon": "USD",
-    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-cusco"
    }
   ],
   [
@@ -1101,9 +1122,9 @@
    667.0,
    0,
    "",
-   "2027-02-22",
+   "2026-12-31",
    "Arequipa → Río de Janeiro · ida y vuelta",
-   "Sale el 22 feb 2027, vuelve el 1 mar 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 31 dic 2026, vuelve el 7 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -1122,9 +1143,9 @@
    67.0,
    0,
    "",
-   "2027-04-12",
+   "2027-06-23",
    "Lima → Cusco · solo ida",
-   "Sale el 11 y 13 mar, 12 abr 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 22 feb, 21 y 23 jun 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -1145,7 +1166,7 @@
    "",
    "2027-05-23",
    "Arequipa → Lima · solo ida",
-   "Sale el 12 mar, 5, 21 y 23 may 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 6 mar, 19, 21 y 23 may 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -1208,7 +1229,7 @@
    "",
    "2027-06-14",
    "Lima → Arequipa · solo ida",
-   "Sale el 20 mar, 13 y 14 jun 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 27 feb, 13 y 14 jun 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -1271,7 +1292,7 @@
    "",
    "2027-06-10",
    "Lima → Iquitos · solo ida",
-   "Sale el 14 mar, 5 y 10 jun 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 20 feb, 5 y 10 jun 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -1313,7 +1334,7 @@
    "",
    "2027-06-07",
    "Lima → Juliaca · solo ida",
-   "Sale el 28 feb, 6 y 7 jun 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 24 feb, 6 y 7 jun 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -1332,9 +1353,9 @@
    86.0,
    0,
    "",
-   "2027-03-16",
+   "2027-03-23",
    "Arequipa → Puerto Maldonado · solo ida",
-   "Sale el 16 mar 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 23 mar 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -1344,27 +1365,6 @@
     "dest": "Madre de Dios",
     "mon": "USD",
     "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-arequipa"
-   }
-  ],
-  [
-   "SKY Airline",
-   "Promo del local",
-   "precio",
-   94.0,
-   0,
-   "",
-   "2027-02-16",
-   "Cusco → Trujillo · solo ida",
-   "Sale el 16 feb 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
-   "SKY Airline",
-   {
-    "conf": "of",
-    "cat": "Vuelos",
-    "canal": "WEB",
-    "ciudad": "Cusco",
-    "dest": "La Libertad",
-    "mon": "USD",
-    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-cusco"
    }
   ]
  ]

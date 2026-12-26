@@ -1,6 +1,6 @@
 {
  "id": "cuponidad",
- "leido": "2026-12-26T09:53",
+ "leido": "2026-12-26T13:10",
  "filas": [
   [
    "1click.pe",
@@ -3187,7 +3187,7 @@
    "Cuponidad",
    "precio",
    59.9,
-   0,
+   150.0,
    "",
    "",
    "Coney Park: Paga 59.90 soles y juega por 150. Lunes a Domingo ¡Cupón movil!",
@@ -8835,7 +8835,7 @@
    "Cuponidad",
    "precio",
    42.9,
-   70.0,
+   0,
    "",
    "",
    "PARAISO DEL SUR: Entrada general full day para Niño o Adulto LUNES A SABADOS",
