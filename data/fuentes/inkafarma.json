@@ -1,6 +1,6 @@
 {
  "id": "inkafarma",
- "leido": "2026-12-26T13:22",
+ "leido": "2026-12-26T18:39",
  "filas": [
   [
    "Inkafarma",
@@ -162,13 +162,13 @@
    25.9,
    "",
    "",
-   "Shampoo Elvive Hialurónico Pure 370 ML (frasco 370 ml)",
+   "Shampoo Elvive Color Vive Para Cabello Teñido (frasco 370 ml)",
    "Con otro medio de pago: S/20.9",
    "Billetera Sip",
    {
     "conf": "of",
     "cat": "Shampoo y cabello",
-    "url": "https://inkafarma.pe/producto/shampoo-hidra-purificante-elvive-hialuronico-pure/067620",
+    "url": "https://inkafarma.pe/producto/shampoo-color-vive-elvive-370-ml/036185",
     "canal": "WEB",
     "prod": 1
    }
@@ -181,13 +181,13 @@
    25.9,
    "",
    "",
-   "Shampoo Fortalecedor Elvive Caída Resist con Aminexil + Cafeína (frasco 370 ml)",
+   "Shampoo Elvive Hialurónico Pure 370 ML (frasco 370 ml)",
    "Con otro medio de pago: S/20.9",
    "Billetera Sip",
    {
     "conf": "of",
     "cat": "Shampoo y cabello",
-    "url": "https://inkafarma.pe/producto/shampoo-fortalecedor-elvive-caida-resist/069257",
+    "url": "https://inkafarma.pe/producto/shampoo-hidra-purificante-elvive-hialuronico-pure/067620",
     "canal": "WEB",
     "prod": 1
    }
@@ -348,6 +348,25 @@
    "Inkafarma",
    "Billetera Sip",
    "precio",
+   46.9,
+   56.9,
+   "",
+   "",
+   "Shampoo Kativa Keratina (frasco 1000 ml)",
+   "Con otro medio de pago: S/49.9",
+   "Billetera Sip",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://inkafarma.pe/producto/shampoo-kativa-keratina/019241",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Billetera Sip",
+   "precio",
    485.6,
    639,
    "",
@@ -485,25 +504,6 @@
    14.5,
    "",
    "",
-   "Shampoo Ceramidas Sedal (frasco 340 ml)",
-   "Con otro medio de pago: S/10.9",
-   "Billetera Sip",
-   {
-    "conf": "of",
-    "cat": "Shampoo y cabello",
-    "url": "https://inkafarma.pe/producto/shampoo-ceramida-sedal-co-creations/010862",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Billetera Sip",
-   "precio",
-   9.9,
-   14.5,
-   "",
-   "",
    "Shampoo Savital Colágeno y Sábila (frasco 510 ml)",
    "Con otro medio de pago: S/10.9",
    "Billetera Sip",
@@ -568,25 +568,6 @@
     "conf": "of",
     "cat": "Shampoo y cabello",
     "url": "https://inkafarma.pe/producto/shampoo-sedal-zero-caspa-2-en-1-frasco-340-ml/038392",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Promo del local",
-   "precio",
-   10.9,
-   14.5,
-   "",
-   "",
-   "Shampoo Ceramidas Sedal (frasco 340 ml)",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Shampoo y cabello",
-    "url": "https://inkafarma.pe/producto/shampoo-ceramida-sedal-co-creations/010862",
     "canal": "WEB",
     "prod": 1
    }
@@ -682,25 +663,6 @@
     "conf": "of",
     "cat": "Protector solar",
     "url": "https://inkafarma.pe/producto/fotoultra-spot-prevent-fusion-fluid-spf-100-isdin/009562",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Promo del local",
-   "precio",
-   109.9,
-   139.9,
-   "",
-   "",
-   "Fotoprotector Isdin FusionWater Magic Repair SPF50 (frasco 50 ml)",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Protector solar",
-    "url": "https://inkafarma.pe/producto/fotoprotector-isdin-fusion-water-magic-repair/077779",
     "canal": "WEB",
     "prod": 1
    }
@@ -922,13 +884,13 @@
    25.9,
    "",
    "",
-   "Shampoo Elvive Hialurónico Pure 370 ML (frasco 370 ml)",
+   "Shampoo Elvive Color Vive Para Cabello Teñido (frasco 370 ml)",
    "",
    "Tienda online",
    {
     "conf": "of",
     "cat": "Shampoo y cabello",
-    "url": "https://inkafarma.pe/producto/shampoo-hidra-purificante-elvive-hialuronico-pure/067620",
+    "url": "https://inkafarma.pe/producto/shampoo-color-vive-elvive-370-ml/036185",
     "canal": "WEB",
     "prod": 1
    }
@@ -941,13 +903,13 @@
    25.9,
    "",
    "",
-   "Shampoo Fortalecedor Elvive Caída Resist con Aminexil + Cafeína (frasco 370 ml)",
+   "Shampoo Elvive Hialurónico Pure 370 ML (frasco 370 ml)",
    "",
    "Tienda online",
    {
     "conf": "of",
     "cat": "Shampoo y cabello",
-    "url": "https://inkafarma.pe/producto/shampoo-fortalecedor-elvive-caida-resist/069257",
+    "url": "https://inkafarma.pe/producto/shampoo-hidra-purificante-elvive-hialuronico-pure/067620",
     "canal": "WEB",
     "prod": 1
    }
@@ -1119,6 +1081,25 @@
     "conf": "of",
     "cat": "Proteínas y creatina",
     "url": "https://inkafarma.pe/producto/pack-iso-xp-chocolate-dessert-creatine-monohydrate/PACKNT566",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   49.9,
+   56.9,
+   "",
+   "",
+   "Shampoo Kativa Keratina (frasco 1000 ml)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://inkafarma.pe/producto/shampoo-kativa-keratina/019241",
     "canal": "WEB",
     "prod": 1
    }
@@ -1347,6 +1328,44 @@
     "conf": "of",
     "cat": "Protector solar",
     "url": "https://inkafarma.pe/producto/fotoprotector-isdin-fusion-water-pediatrics-spf50/073610",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   99.9,
+   129.9,
+   "",
+   "",
+   "Fotoprotector Compacto Isdin SPF50 Light (pote 10 gr)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Protector solar",
+    "url": "https://inkafarma.pe/producto/fotoprotector-compacto-isdin-spf-50-compact-light/093120",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   99.9,
+   129.9,
+   "",
+   "",
+   "Fotoprotector Compacto Isdin SPF50 Medium (pote 10 gr)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Protector solar",
+    "url": "https://inkafarma.pe/producto/fotoprotector-compacto-isdin-spf-50-compact-medium/093122",
     "canal": "WEB",
     "prod": 1
    }

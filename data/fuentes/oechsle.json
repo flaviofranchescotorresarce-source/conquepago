@@ -1,6 +1,6 @@
 {
  "id": "oechsle",
- "leido": "2026-12-26T13:22",
+ "leido": "2026-12-26T18:39",
  "filas": [
   [
    "Oechsle",
@@ -310,17 +310,17 @@
    "Oechsle",
    "Promo del local",
    "precio",
-   159.0,
-   221.25,
+   157.9,
+   198.0,
    "",
    "",
-   "Alfaparf milano moisture nutritive pack shampoo 250 ml mascarilla 200 ml cristalli liquidi 15 ml",
-   "Lo vende Beauty Outlet dentro de oechsle.pe, que pone el precio de antes",
+   "2X Creatina HCL - Xtralife Natural Products - 134 Servidas",
+   "Lo vende Vitamin Center Perú Express dentro de oechsle.pe, que pone el precio de antes",
    "Tienda online",
    {
     "conf": "of",
-    "cat": "Shampoo y cabello",
-    "url": "https://www.oechsle.pe/alfaparf-milano-moisture-nutritive-pack-shampoo-250-ml-mascarilla-200-ml-cristalli-liquidi-15-ml-1001993015/p",
+    "cat": "Proteínas y creatina",
+    "url": "https://www.oechsle.pe/2x-creatina-hcl---xtralife-natural-products---134-servidas-1002145419/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -672,6 +672,44 @@
    "Promo del local",
    "precio",
    38.0,
+   68.0,
+   "",
+   "",
+   "Pack Babosa Aloe Vera Shampoo + Acondicionador 325ml - Skala Expert",
+   "Lo vende Dermamax dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://www.oechsle.pe/pack-babosa-aloe-vera-shampoo-acondicionador-325ml-skala-expert-1001575628/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
+   38.0,
+   68.0,
+   "",
+   "",
+   "Pack Divino Potão Shampoo + Acondicionador 325ml - Skala Expert",
+   "Lo vende Dermamax dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://www.oechsle.pe/pack-divino-potao-shampoo-acondicionador-325ml-skala-expert-1001577111/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
+   38.0,
    78.0,
    "",
    "",
@@ -853,25 +891,6 @@
     "conf": "of",
     "cat": "Proteínas y creatina",
     "url": "https://www.oechsle.pe/combo-proteina-isopure-chocolate-3-lb---creatina-ultimate-300-g-1002120722/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
-   49.9,
-   79.9,
-   "",
-   "",
-   "Creatina Monohidratada para Mujeres 240 gr",
-   "Lo vende Aswan dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Proteínas y creatina",
-    "url": "https://www.oechsle.pe/creatina-monohidratada-para-mujeres-240-gr-1002054449/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -1070,44 +1089,6 @@
    "Oechsle",
    "Promo del local",
    "precio",
-   70.7,
-   84.9,
-   "",
-   "",
-   "Loción Corporal ISDIN Baby Naturals - Frasco 400 ML",
-   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Piel y belleza",
-    "url": "https://www.oechsle.pe/locion-corporal-isdin-baby-naturals-frasco-400-ml-1000207646/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
-   75.0,
-   105.0,
-   "",
-   "",
-   "Pack 2 Romero Shampoo + Acondicionador 400Ml - Herbal Essences",
-   "Lo vende Aswan dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Shampoo y cabello",
-    "url": "https://www.oechsle.pe/pack-2-romero-shampoo-acondicionador-400ml-herbal-essences-1001152753/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
    75.0,
    180.0,
    "",
@@ -1214,6 +1195,25 @@
     "conf": "of",
     "cat": "Proteínas y creatina",
     "url": "https://www.oechsle.pe/proteina-whey-nitrotech-whey-gold-5-lbs-vainilla-muscletech-pack-x2-1002120741/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
+   79.9,
+   124.9,
+   "",
+   "",
+   "Fotoprotector Isdin Hydrolotion SPF 50 - Frasco 200 Ml",
+   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Protector solar",
+    "url": "https://www.oechsle.pe/fotoprotector-isdin-hydrolotion-spf-50-frasco-200-ml-1000224366/p",
     "canal": "WEB",
     "prod": 1
    }
