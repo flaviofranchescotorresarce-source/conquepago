@@ -1,6 +1,6 @@
 {
  "id": "cuponatic",
- "leido": "2026-12-25T16:18",
+ "leido": "2026-12-26T00:47",
  "filas": [
   [
    "A Mar Cevichería",
@@ -179,6 +179,24 @@
     "conf": "of",
     "cat": "Parques y juegos",
     "url": "https://www.cuponatic.com.pe/descuento/super-artrotheca-animales-exoticos-general-o-infantil?m=entretenimiento&id_descuento=119661",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Avalon Ecofriendly",
+   "Cuponatic",
+   "precio",
+   35.9,
+   120.0,
+   "",
+   "",
+   "Lavado y Desinfección de Muebles a Domicilio",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Hogar y regalos",
+    "url": "https://www.cuponatic.com.pe/descuento/lavado-y-desinfeccion-de-muebles-a-domicilio?id_descuento=101796",
     "ciudad": "Lima"
    }
   ],
@@ -431,6 +449,24 @@
     "cat": "Hospedaje",
     "dest": "Pasco",
     "url": "https://www.cuponatic.com.pe/descuento/noche-para-2-desayuno-jacuzzi-en-oxapampa?m=viajes-y-turismo&id_descuento=119729"
+   }
+  ],
+  [
+   "Ceddive",
+   "Cuponatic",
+   "precio",
+   49.99,
+   70.0,
+   "",
+   "",
+   "¡Revisión Técnica para Auto Particular! Sede Callao",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Auto",
+    "url": "https://www.cuponatic.com.pe/descuento/revision-tecnica-para-auto-particular-sede-callao?id_descuento=117781",
+    "ciudad": "Lima"
    }
   ],
   [
@@ -912,24 +948,6 @@
     "cat": "Paquetes y tours",
     "dest": "Cusco",
     "url": "https://www.cuponatic.com.pe/descuento/aventura-cuatrimoto-en-cusco-maras-salineras?m=viajes-y-turismo&id_descuento=109027"
-   }
-  ],
-  [
-   "Cusco",
-   "Cuponatic",
-   "precio",
-   129.9,
-   200.0,
-   "",
-   "2026-12-25",
-   "Tour Valle Sagrado VIP + Transporte + Almuerzo.",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "dest": "Cusco",
-    "url": "https://www.cuponatic.com.pe/descuento/tour-valle-sagrado-vip-transporte-almuerzo?m=viajes-y-turismo&id_descuento=120639"
    }
   ],
   [
@@ -1740,24 +1758,6 @@
    "Epiqus Hotel",
    "Cuponatic",
    "precio",
-   179.9,
-   300.0,
-   "",
-   "2026-12-25",
-   "1 Noche + Desayuno + Vino en Hotel Epiqus",
-   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "cat": "Hospedaje",
-    "dest": "Lima",
-    "url": "https://www.cuponatic.com.pe/descuento/1-noche-desayuno-vino-en-hotel-epiqus?m=viajes-y-turismo&id_descuento=120636"
-   }
-  ],
-  [
-   "Epiqus Hotel",
-   "Cuponatic",
-   "precio",
    204.9,
    300.0,
    "",
@@ -2184,24 +2184,6 @@
     "cat": "Varios",
     "url": "https://www.cuponatic.com.pe/descuento/sunset-tea-time-by-hotel-miramar?m=gastronomia&id_descuento=118976",
     "ciudad": "Lima"
-   }
-  ],
-  [
-   "Hotel Park SUITES",
-   "Cuponatic",
-   "precio",
-   199.9,
-   450.0,
-   "",
-   "2026-12-25",
-   "Escápate en Pareja: Suite Temática + Drinks + Desayuno",
-   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "cat": "Hospedaje",
-    "dest": "Lima",
-    "url": "https://www.cuponatic.com.pe/descuento/escapate-en-pareja-suite-tematica-drinks-desayuno?m=viajes-y-turismo&id_descuento=120638"
    }
   ],
   [
@@ -2817,24 +2799,6 @@
    "Kantha Karaoke",
    "Cuponatic",
    "precio",
-   130.0,
-   200.0,
-   "",
-   "2026-12-25",
-   "4 Horas de Box Privado en Miraflores",
-   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "cat": "Parques y juegos",
-    "url": "https://www.cuponatic.com.pe/descuento/4-horas-de-box-privado-en-miraflores?m=entretenimiento&id_descuento=120637",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Kantha Karaoke",
-   "Cuponatic",
-   "precio",
    140.0,
    300.0,
    "",
@@ -3278,24 +3242,6 @@
     "cat": "Parques y juegos",
     "url": "https://www.cuponatic.com.pe/descuento/patinaje-sobre-hielo-en-lima-bajo-cero-de-lunes-a-domingo?m=entretenimiento&id_descuento=120331",
     "ciudad": "Lima"
-   }
-  ],
-  [
-   "Lima",
-   "Cuponatic",
-   "precio",
-   114.9,
-   160.0,
-   "",
-   "2026-12-25",
-   "Tour Marino Callao a las Islas Palomino + Nado con Lobos",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "dest": "Lima",
-    "url": "https://www.cuponatic.com.pe/descuento/tour-marino-callao-a-las-islas-palomino-nado-con-lobos?m=viajes-y-turismo&id_descuento=120640"
    }
   ],
   [
@@ -3767,24 +3713,6 @@
    }
   ],
   [
-   "Madera Labrada",
-   "Cuponatic",
-   "precio",
-   129.9,
-   300.0,
-   "",
-   "2026-12-25",
-   "1 a 7 Noches en Madera Labrada TARAPOTO para 2, 3, 4",
-   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "cat": "Hospedaje",
-    "dest": "San Martín",
-    "url": "https://www.cuponatic.com.pe/descuento/1-a-7-noches-en-madera-labrada-tarapoto-para-2-3-4?m=viajes-y-turismo&id_descuento=118155"
-   }
-  ],
-  [
    "Magic Trip",
    "Cuponatic",
    "precio",
@@ -3977,6 +3905,24 @@
    {
     "conf": "of",
     "url": "https://www.cuponatic.com.pe/descuento/parque-inflable-mas-grande-de-lima-entrada-general-mr-jump?m=entretenimiento&id_descuento=114976",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Murukas Spa en Delfines Hotel & Convention Center",
+   "Cuponatic",
+   "precio",
+   139.9,
+   470.0,
+   "",
+   "",
+   "Hora de Spa + Facial en Murukas Spa en HOTEL LOS DELFINES!",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Belleza y bienestar",
+    "url": "https://www.cuponatic.com.pe/descuento/hora-de-spa-facial-en-murukas-spa-en-hotel-los-delfines?id_descuento=113604",
     "ciudad": "Lima"
    }
   ],
@@ -4391,6 +4337,24 @@
    }
   ],
   [
+   "Ryr Laboratorios",
+   "Cuponatic",
+   "precio",
+   179.9,
+   0,
+   "",
+   "",
+   "Perfil Preventivo ETS Completo - RyR Laboratorios",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Otros",
+    "url": "https://www.cuponatic.com.pe/descuento/perfil-preventivo-ets-completo-ryr-laboratorios?id_descuento=102233",
+    "ciudad": "Lima"
+   }
+  ],
+  [
    "Safari Ranch",
    "Cuponatic",
    "precio",
@@ -4603,6 +4567,42 @@
     "conf": "of",
     "cat": "Shows y circo",
     "url": "https://www.cuponatic.com.pe/descuento/monaco-gold-ano-nuevo-2027-barra-libre-calore-djs-y-show?m=entretenimiento&id_descuento=120645",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Stetik Laser Surco",
+   "Cuponatic",
+   "precio",
+   249.9,
+   1600.0,
+   "",
+   "",
+   "Láser CO2 Fraccionado Full Face + Consulta",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Belleza y bienestar",
+    "url": "https://www.cuponatic.com.pe/descuento/laser-co2-fraccionado-full-face-consulta?id_descuento=99568",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Stetik Laser Surco",
+   "Cuponatic",
+   "precio",
+   49.9,
+   100.0,
+   "",
+   "",
+   "Láser CO2 Fraccionado 5 Lunares o Verrugas",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Belleza y bienestar",
+    "url": "https://www.cuponatic.com.pe/descuento/laser-co2-fraccionado-5-lunares-o-verrugas?id_descuento=97495",
     "ciudad": "Lima"
    }
   ],
@@ -4837,6 +4837,24 @@
     "conf": "of",
     "cat": "Shows y circo",
     "url": "https://www.cuponatic.com.pe/descuento/show-de-papa-noel-a-domicilio-bailes-cuento-foto-y-mas?m=entretenimiento&id_descuento=120573",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Vicky Salón & Spa",
+   "Cuponatic",
+   "precio",
+   27.9,
+   150.0,
+   "",
+   "",
+   "Extensiones de Pestañas 3D Pelo a Pelo + Diseño y Depilación",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Belleza y bienestar",
+    "url": "https://www.cuponatic.com.pe/descuento/extensiones-de-pestanas-3d-pelo-a-pelo-diseno-y-depilacion?id_descuento=96763",
     "ciudad": "Lima"
    }
   ],

@@ -1,6 +1,6 @@
 {
  "id": "caja_arequipa",
- "leido": "2026-12-25T16:18",
+ "leido": "2026-12-26T00:47",
  "filas": [
   [
    "Alfa",
@@ -17,32 +17,6 @@
     "conf": "of",
     "ciudad": "AQP",
     "url": "https://www.cajaarequipa.pe/programa-de-beneficios/restaurantes/alfa-2/",
-    "tope": 100.0
-   }
-  ],
-  [
-   "Barra 420",
-   "Tarjeta Caja Arequipa",
-   "porcentaje",
-   20,
-   0,
-   "2026-07-30",
-   "2027-07-30",
-   "20% de descuento en toda la carta",
-   "Válido para un descuento máximo de S/100 por mesa y/o pedido · Promoción vigente de martes a domingo de 11am a 4pm",
-   "Tarjeta Caja Arequipa",
-   {
-    "conf": "of",
-    "ciudad": "AQP",
-    "url": "https://www.cajaarequipa.pe/programa-de-beneficios/restaurantes/barra-420/",
-    "dias": [
-     0,
-     2,
-     3,
-     4,
-     5,
-     6
-    ],
     "tope": 100.0
    }
   ],
@@ -476,6 +450,24 @@
     "ciudad": "AQP",
     "cat": "Belleza y bienestar",
     "url": "https://www.cajaarequipa.pe/programa-de-beneficios/cuidado-personal/plenitud/"
+   }
+  ],
+  [
+   "Posho",
+   "Tarjeta Caja Arequipa",
+   "porcentaje",
+   20,
+   0,
+   "2026-07-30",
+   "2027-07-30",
+   "20% de descuento en toda la carta",
+   "Válido para un descuento máximo de S/100 por mesa y/o pedido · Promoción vigente los lunes a sábado: 12:30 pm a 10:00 pm y domingos: 12:00 pm a 10:00 pm",
+   "Tarjeta Caja Arequipa",
+   {
+    "conf": "of",
+    "ciudad": "AQP",
+    "url": "https://www.cajaarequipa.pe/programa-de-beneficios/restaurantes/posho-2/",
+    "tope": 100.0
    }
   ],
   [

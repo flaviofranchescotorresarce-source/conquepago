@@ -1,6 +1,6 @@
 {
  "id": "oechsle",
- "leido": "2026-12-25T16:18",
+ "leido": "2026-12-26T00:47",
  "filas": [
   [
    "Oechsle",
@@ -17,6 +17,25 @@
     "conf": "of",
     "cat": "Calzado",
     "url": "https://www.oechsle.pe/botines-urbanas-ninos-ocean-pacific-esha-n25q4-blanco-1001594295/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
+   104.0,
+   169.0,
+   "",
+   "",
+   "Aceite de pescado - Fish Oil Omega 3 Nutrabio - 150 cápsulas + Portaproteina",
+   "Lo vende Luc Nutrition dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Vitaminas",
+    "url": "https://www.oechsle.pe/aceite-de-pescado---fish-oil-omega-3-nutrabio---150-capsulas---portaproteina-1002068325/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -291,6 +310,25 @@
    "Oechsle",
    "Promo del local",
    "precio",
+   157.9,
+   198.0,
+   "",
+   "",
+   "2X Creatina HCL - Xtralife Natural Products - 134 Servidas",
+   "Lo vende Vitamin Center Perú Express dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Proteínas y creatina",
+    "url": "https://www.oechsle.pe/2x-creatina-hcl---xtralife-natural-products---134-servidas-1002145419/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
    163.0,
    229.0,
    "",
@@ -557,25 +595,6 @@
    "Oechsle",
    "Promo del local",
    "precio",
-   309.9,
-   468.0,
-   "",
-   "",
-   "Combo Omega 3 Nutrabio 400 Softgels + Multivitamínico Mens Multi Test GAT Sport",
-   "Lo vende Nutrisender dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Vitaminas",
-    "url": "https://www.oechsle.pe/combo-omega-3-nutrabio-400-softgels---multivitaminico-mens-multi-test-gat-sport-1002119899/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
    329.0,
    609.0,
    "",
@@ -656,25 +675,6 @@
    68.0,
    "",
    "",
-   "Pack Babosa Aloe Vera Shampoo + Acondicionador 325ml - Skala Expert",
-   "Lo vende Dermamax dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Shampoo y cabello",
-    "url": "https://www.oechsle.pe/pack-babosa-aloe-vera-shampoo-acondicionador-325ml-skala-expert-1001575628/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
-   38.0,
-   68.0,
-   "",
-   "",
    "Pack Divino Potão Shampoo + Acondicionador 325ml - Skala Expert",
    "Lo vende Dermamax dentro de oechsle.pe, que pone el precio de antes",
    "Tienda online",
@@ -695,12 +695,12 @@
    "",
    "",
    "Shampoo Color Therapy Efecto Anti Naranja 250 ml- KATIVA",
-   "Lo vende Dermamax dentro de oechsle.pe, que pone el precio de antes",
+   "Lo vende Urban Jc dentro de oechsle.pe, que pone el precio de antes",
    "Tienda online",
    {
     "conf": "of",
     "cat": "Shampoo y cabello",
-    "url": "https://www.oechsle.pe/shampoo-color-therapy-efecto-anti-naranja-355-ml-kativa-1001576306/p",
+    "url": "https://www.oechsle.pe/shampoo-color-therapy-efecto-anti-naranja-355-ml-kativa-1001249097/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -872,25 +872,6 @@
     "conf": "of",
     "cat": "Proteínas y creatina",
     "url": "https://www.oechsle.pe/combo-proteina-isopure-chocolate-3-lb---creatina-ultimate-300-g-1002120722/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
-   49.9,
-   79.9,
-   "",
-   "",
-   "Creatina Monohidratada para Mujeres 240 gr",
-   "Lo vende Aswan dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Proteínas y creatina",
-    "url": "https://www.oechsle.pe/creatina-monohidratada-para-mujeres-240-gr-1002054449/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -1081,6 +1062,44 @@
     "conf": "of",
     "cat": "Piel y belleza",
     "url": "https://www.oechsle.pe/gel-shampoo-isdin-baby-naturals-frasco-400-ml-1000207001/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
+   70.7,
+   84.9,
+   "",
+   "",
+   "Loción Corporal ISDIN Baby Naturals - Frasco 400 ML",
+   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Piel y belleza",
+    "url": "https://www.oechsle.pe/locion-corporal-isdin-baby-naturals-frasco-400-ml-1000207646/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
+   75.0,
+   105.0,
+   "",
+   "",
+   "Pack 2 Romero Shampoo + Acondicionador 400Ml - Herbal Essences",
+   "Lo vende Aswan dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://www.oechsle.pe/pack-2-romero-shampoo-acondicionador-400ml-herbal-essences-1001152753/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -1328,25 +1347,6 @@
     "conf": "of",
     "cat": "Vitaminas",
     "url": "https://www.oechsle.pe/omega-3-de-90-capsulas-1002080075/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
-   93.9,
-   114.9,
-   "",
-   "",
-   "Fotoprotector ISDIN Fusion Water Magic SPF50",
-   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Protector solar",
-    "url": "https://www.oechsle.pe/fotoprotector-isdin-fusion-water-magic-spf50-1000818706/p",
     "canal": "WEB",
     "prod": 1
    }
