@@ -1,6 +1,6 @@
 {
  "id": "oechsle",
- "leido": "2026-12-26T13:10",
+ "leido": "2026-12-26T13:22",
  "filas": [
   [
    "Oechsle",
@@ -302,6 +302,25 @@
     "conf": "of",
     "cat": "Shampoo y cabello",
     "url": "https://www.oechsle.pe/wella-pack-nutri-enrich-shampoo-250ml-acondicionador-200ml-mascarilla-150ml-1001460012/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
+   159.0,
+   221.25,
+   "",
+   "",
+   "Alfaparf milano moisture nutritive pack shampoo 250 ml mascarilla 200 ml cristalli liquidi 15 ml",
+   "Lo vende Beauty Outlet dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://www.oechsle.pe/alfaparf-milano-moisture-nutritive-pack-shampoo-250-ml-mascarilla-200-ml-cristalli-liquidi-15-ml-1001993015/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -644,44 +663,6 @@
     "conf": "of",
     "cat": "Proteínas y creatina",
     "url": "https://www.oechsle.pe/creatina-universe-nutrition-150-g---creatina-monohidratada-y-micronizada-1002008301/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
-   38.0,
-   68.0,
-   "",
-   "",
-   "Pack Babosa Aloe Vera Shampoo + Acondicionador 325ml - Skala Expert",
-   "Lo vende Dermamax dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Shampoo y cabello",
-    "url": "https://www.oechsle.pe/pack-babosa-aloe-vera-shampoo-acondicionador-325ml-skala-expert-1001575628/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
-   38.0,
-   68.0,
-   "",
-   "",
-   "Pack Divino Potão Shampoo + Acondicionador 325ml - Skala Expert",
-   "Lo vende Dermamax dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Shampoo y cabello",
-    "url": "https://www.oechsle.pe/pack-divino-potao-shampoo-acondicionador-325ml-skala-expert-1001577111/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -1100,6 +1081,25 @@
     "conf": "of",
     "cat": "Piel y belleza",
     "url": "https://www.oechsle.pe/locion-corporal-isdin-baby-naturals-frasco-400-ml-1000207646/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
+   75.0,
+   105.0,
+   "",
+   "",
+   "Pack 2 Romero Shampoo + Acondicionador 400Ml - Herbal Essences",
+   "Lo vende Aswan dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://www.oechsle.pe/pack-2-romero-shampoo-acondicionador-400ml-herbal-essences-1001152753/p",
     "canal": "WEB",
     "prod": 1
    }
