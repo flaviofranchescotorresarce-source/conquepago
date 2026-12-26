@@ -1,6 +1,6 @@
 {
  "id": "cuponidad",
- "leido": "2026-12-26T00:47",
+ "leido": "2026-12-26T09:53",
  "filas": [
   [
    "1click.pe",
@@ -6398,32 +6398,6 @@
     "conf": "of",
     "cat": "Helados",
     "url": "https://cuponidad.pe/kondos-sixpacks-chups-cocteles-congelados-practicos-sabores-vodka-pina-colada-y-chilcano-45633",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Holiday Inn Lima Miraflores",
-   "Cuponidad",
-   "precio",
-   68.0,
-   0,
-   "",
-   "",
-   "TEA TIME NAVIDEÑO en Holiday Inn Lima MIRAFLORES",
-   "Compra el cupón en Cuponidad · no vale en feriados",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "cat": "Varios",
-    "dias": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6
-    ],
-    "url": "https://cuponidad.pe/tea-time-navideno-en-holiday-inn-lima-miraflores-46346",
     "ciudad": "Lima"
    }
   ],

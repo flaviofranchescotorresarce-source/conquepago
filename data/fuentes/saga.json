@@ -1,6 +1,6 @@
 {
  "id": "saga",
- "leido": "2026-12-26T00:47",
+ "leido": "2026-12-26T09:53",
  "filas": [
   [
    "Falabella",
@@ -29,13 +29,13 @@
    139.9,
    "",
    "",
-   "Bruno Kids · Zapato Pibe Para Niña de Cuero Rojo Primeros Pasos",
+   "Bruno Kids · Zapato Pibe Para Niño de Cuero Azul Primeros Pasos",
    "Lo vende Odad dentro de falabella.com, que pone el precio de antes",
    "Tienda online",
    {
     "conf": "of",
     "cat": "Calzado",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/149683585/ZAPATO-PIBE-PARA-NINA-BRUNO-KIDS-DE-CUERO-ROJO-PRIMEROS-PASOS",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/147737935/ZAPATO-PIBE-PARA-NINO-BRUNO-KIDS-DE-CUERO-AZUL-PRIMEROS-PASOS",
     "canal": "WEB",
     "prod": 1
    }
@@ -44,17 +44,17 @@
    "Falabella",
    "Promo del local",
    "precio",
-   104.99,
-   205.0,
+   104.9,
+   139.9,
    "",
    "",
-   "Sandalia Mujer Casual Gamuza Romina 1399-45 Cuña 5 Color Papa",
-   "Lo vende Ecoshopping dentro de falabella.com, que pone el precio de antes",
+   "Bruno Kids · Zapato Pibe Para Niño de Cuero Marrón Oscuro Primeros Pasos",
+   "Lo vende Odad dentro de falabella.com, que pone el precio de antes",
    "Tienda online",
    {
     "conf": "of",
     "cat": "Calzado",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/156553393/sandalia-mujer-casual-gamuza-romina-1399-45-cuna-5-color-papa",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/147359490/ZAPATO-PIBE-PARA-NINO-BRUNO-KIDS-DE-CUERO-MARRON-OSCURO-PRIMEROS-PASOS",
     "canal": "WEB",
     "prod": 1
    }
@@ -139,17 +139,17 @@
    "Falabella",
    "Promo del local",
    "precio",
-   109.9,
-   204.0,
+   111.93,
+   159.9,
    "",
    "",
-   "Aloha · Zapatos de Cuero para Cabellero de Charol",
-   "Lo vende Aloha Store dentro de falabella.com, que pone el precio de antes",
+   "Vizzano · Sandalias Casuales Mujer",
+   "",
    "Tienda online",
    {
     "conf": "of",
     "cat": "Calzado",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/159003588/zapatos-de-cuero-para-cabellero-aloha-de-charol",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/80143549/sand-casual-pr6291-1723-7286",
     "canal": "WEB",
     "prod": 1
    }
@@ -329,25 +329,6 @@
    "Falabella",
    "Promo del local",
    "precio",
-   128.9,
-   299.0,
-   "",
-   "",
-   "Supreme Nutrition · Omega 3 Krill Oil 1000mg",
-   "Lo vende Scg Store dentro de falabella.com, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Vitaminas",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/155356970/omega-3-krill-oil",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Falabella",
-   "Promo del local",
-   "precio",
    129.5,
    259.0,
    "",
@@ -500,6 +481,25 @@
    "Falabella",
    "Promo del local",
    "precio",
+   155.0,
+   233.0,
+   "",
+   "",
+   "Wella · Shampoo 250ml + Mascarilla 150ml Fusion Reparacion Intensa",
+   "Lo vende Jemma dentro de falabella.com, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/120557638/Shampoo-250ml-+-Mascarilla-150ml-Fusion-Reparacion-Intensa-Wella",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Falabella",
+   "Promo del local",
+   "precio",
    156.9,
    299.9,
    "",
@@ -523,13 +523,13 @@
    309.0,
    "",
    "",
-   "Optimum Nutrition · Proteína Whey Gourmet Series 900 g",
+   "Optimum Nutrition · Proteina Whey Gourmet Series 900 g",
    "Lo vende Luc Nutrition dentro de falabella.com, que pone el precio de antes",
    "Tienda online",
    {
     "conf": "of",
     "cat": "Proteínas y creatina",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/154939005/proteina-whey-gourmet-series-900-g-optimum-nutrition-vainilla-ice-cream-straps",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/154938987/proteina-whey-gourmet-series-900-g-optimum-nutrition-vainilla-ice-cream-shaker",
     "canal": "WEB",
     "prod": 1
    }
@@ -568,25 +568,6 @@
     "conf": "of",
     "cat": "Piel y belleza",
     "url": "https://www.falabella.com.pe/falabella-pe/product/80001350/isdinceutics-retinal-eyes-20-m",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Falabella",
-   "Promo del local",
-   "precio",
-   167.92,
-   209.9,
-   "",
-   "",
-   "Far West · Sandalia Gamuza Niña Bloom Cuero Rosado",
-   "Lo vende Far West dentro de falabella.com, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Calzado",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/158614688/sandalia-gamuza-nina-bloom-cuero-rosado",
     "canal": "WEB",
     "prod": 1
    }
@@ -823,25 +804,6 @@
    "Falabella",
    "Promo del local",
    "precio",
-   205.0,
-   300.0,
-   "",
-   "",
-   "Wella · Shampoo 1000ml Fusion Professional",
-   "Lo vende Jemma dentro de falabella.com, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Shampoo y cabello",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/120528873/Shampoo-1000ml-Fusion-Reparacion-Intensa-Wella-Professional",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Falabella",
-   "Promo del local",
-   "precio",
    209.0,
    313.0,
    "",
@@ -1070,6 +1032,25 @@
    "Falabella",
    "Promo del local",
    "precio",
+   259.0,
+   480.0,
+   "",
+   "",
+   "Nordic · NOW Suplementos, Ultra Omega-3, 180 cápsulas blandas",
+   "Lo vende Store 16 Peru Usa dentro de falabella.com, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Vitaminas",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/155504730/now-suplementos-ultra-omega-3-180-capsulas-blandas",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Falabella",
+   "Promo del local",
+   "precio",
    269.0,
    339.0,
    "",
@@ -1176,44 +1157,6 @@
     "conf": "of",
     "cat": "Proteínas y creatina",
     "url": "https://www.falabella.com.pe/falabella-pe/product/159317853/proteina-whey-mutant-whey-5-lb-63-servicios-sabor-triple-chocolate",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Falabella",
-   "Promo del local",
-   "precio",
-   329.0,
-   439.0,
-   "",
-   "",
-   "Vélez Mocasines Oporto Cuero Hombre Efecto Tamponado Café",
-   "Lo vende Vélez Oficial Perú dentro de falabella.com, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Calzado",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/138291539/velez-mocasines-oporto-cuero-hombre-efecto-tamponado-cafe",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Falabella",
-   "Promo del local",
-   "precio",
-   329.9,
-   599.9,
-   "",
-   "",
-   "CAT · Botines Hombre Founder",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Calzado",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/21206040/botines-hombre-cat-founder",
     "canal": "WEB",
     "prod": 1
    }
@@ -1536,26 +1479,7 @@
    {
     "conf": "of",
     "cat": "Calzado",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/160970094/zapatos-de-vestir-nino-bubblegummers-pibe",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Falabella",
-   "Promo del local",
-   "precio",
-   65.0,
-   180.0,
-   "",
-   "",
-   "Drag Pharma · Creatina Monohidratada 300g",
-   "Lo vende Colosal Shop dentro de falabella.com, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Proteínas y creatina",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/142085525/Creatina-Monohidratada-Dragon-Pharma-300gr",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/160969720/zapatos-de-vestir-nino-bubblegummers-pibe",
     "canal": "WEB",
     "prod": 1
    }
@@ -2031,6 +1955,25 @@
     "conf": "of",
     "cat": "Calzado",
     "url": "https://www.falabella.com.pe/falabella-pe/product/80191664/zapato-1220-317-31310",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Falabella",
+   "Promo del local",
+   "precio",
+   96.0,
+   249.0,
+   "",
+   "",
+   "Optimum Nutrition · Creatina 300 G - Creatina Monohidratada y Micronizada ON",
+   "Lo vende Luc Nutrition dentro de falabella.com, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Proteínas y creatina",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/139316954/Creatina-Optimum-Nutrition-300-g-Creatina-Monohidratada-y-micronizada-ON-+-Scoop",
     "canal": "WEB",
     "prod": 1
    }

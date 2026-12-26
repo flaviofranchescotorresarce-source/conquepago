@@ -1,6 +1,6 @@
 {
  "id": "oechsle",
- "leido": "2026-12-26T00:47",
+ "leido": "2026-12-26T09:53",
  "filas": [
   [
    "Oechsle",
@@ -302,25 +302,6 @@
     "conf": "of",
     "cat": "Shampoo y cabello",
     "url": "https://www.oechsle.pe/wella-pack-nutri-enrich-shampoo-250ml-acondicionador-200ml-mascarilla-150ml-1001460012/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
-   157.9,
-   198.0,
-   "",
-   "",
-   "2X Creatina HCL - Xtralife Natural Products - 134 Servidas",
-   "Lo vende Vitamin Center Perú Express dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Proteínas y creatina",
-    "url": "https://www.oechsle.pe/2x-creatina-hcl---xtralife-natural-products---134-servidas-1002145419/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -675,6 +656,25 @@
    68.0,
    "",
    "",
+   "Pack Babosa Aloe Vera Shampoo + Acondicionador 325ml - Skala Expert",
+   "Lo vende Dermamax dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://www.oechsle.pe/pack-babosa-aloe-vera-shampoo-acondicionador-325ml-skala-expert-1001575628/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
+   38.0,
+   68.0,
+   "",
+   "",
    "Pack Divino Potão Shampoo + Acondicionador 325ml - Skala Expert",
    "Lo vende Dermamax dentro de oechsle.pe, que pone el precio de antes",
    "Tienda online",
@@ -695,12 +695,12 @@
    "",
    "",
    "Shampoo Color Therapy Efecto Anti Naranja 250 ml- KATIVA",
-   "Lo vende Urban Jc dentro de oechsle.pe, que pone el precio de antes",
+   "Lo vende Dermamax dentro de oechsle.pe, que pone el precio de antes",
    "Tienda online",
    {
     "conf": "of",
     "cat": "Shampoo y cabello",
-    "url": "https://www.oechsle.pe/shampoo-color-therapy-efecto-anti-naranja-355-ml-kativa-1001249097/p",
+    "url": "https://www.oechsle.pe/shampoo-color-therapy-efecto-anti-naranja-355-ml-kativa-1001576306/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -872,6 +872,25 @@
     "conf": "of",
     "cat": "Proteínas y creatina",
     "url": "https://www.oechsle.pe/combo-proteina-isopure-chocolate-3-lb---creatina-ultimate-300-g-1002120722/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
+   49.9,
+   79.9,
+   "",
+   "",
+   "Creatina Monohidratada para Mujeres 240 gr",
+   "Lo vende Aswan dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Proteínas y creatina",
+    "url": "https://www.oechsle.pe/creatina-monohidratada-para-mujeres-240-gr-1002054449/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -1081,25 +1100,6 @@
     "conf": "of",
     "cat": "Piel y belleza",
     "url": "https://www.oechsle.pe/locion-corporal-isdin-baby-naturals-frasco-400-ml-1000207646/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
-   75.0,
-   105.0,
-   "",
-   "",
-   "Pack 2 Romero Shampoo + Acondicionador 400Ml - Herbal Essences",
-   "Lo vende Aswan dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Shampoo y cabello",
-    "url": "https://www.oechsle.pe/pack-2-romero-shampoo-acondicionador-400ml-herbal-essences-1001152753/p",
     "canal": "WEB",
     "prod": 1
    }
