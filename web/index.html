@@ -1,6 +1,12 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1"><style>:root{color-scheme:light}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}</style></head><body>
-<title>¿Con qué pago? · Promos de comida, cine, salud, ropa y viajes</title>
+<!doctype html>
+<html lang="es-PE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>¿Con qué pago? · Promos de comida, cine, salud, ropa y viajes en el Perú</title>
+<!--{{cabeza}}-->
 <style>
+:root{color-scheme:light dark}
 /* Identidad: recibo térmico. Tinta sobre papel de caja, ocre de sello, verde de "pagado".
    Todo el color pasa por tokens para que el tema oscuro sea el mismo recibo bajo otra luz. */
 :root{--tinta:#191C1F;--gris:#E4E7E9;--gris2:#F1F3F4;--linea:#C9CED2;--papel:#FFFDF8;
@@ -100,7 +106,7 @@ body[data-vista="explorar"] .solo-expl{display:flex}
 @media(max-width:430px){.vuelo b{flex-basis:100%}}
 
 /* ── Explorar: rejilla tipo catálogo ── */
-.expl-zona{padding:16px 0 0}
+.expl-zona{padding:16px 14px 0}
 .resumen{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:12px;font-size:11.5px;color:var(--tenue)}
 .resumen b{font-family:var(--mono);color:var(--tinta);font-size:13px}
 .rejilla{display:grid;grid-template-columns:repeat(auto-fill,minmax(228px,1fr));gap:10px}
@@ -238,9 +244,29 @@ dl.datos dt{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:va
 dl.datos dd{font-size:13px;padding:9px 0;border-bottom:1px solid var(--gris2)}
 dl.datos dd:last-of-type,dl.datos dt:last-of-type{border-bottom:none}
 
-@media(max-width:430px){.campos{grid-template-columns:1fr}.rejilla{grid-template-columns:1fr}}
+@media(max-width:430px){.rejilla{grid-template-columns:1fr}}
+/* en el celular los filtros ocupaban dos pantallas: quedan los principales y el resto se abre con un botón */
+#btnFiltros{display:none}
+@media(max-width:640px){#btnFiltros{display:block;grid-column:1/-1}body:not(.filtros) .extra{display:none!important}}
 @media(prefers-reduced-motion:no-preference){.tira{animation:sube .35s ease-out}@keyframes sube{from{opacity:0;transform:translateY(10px)}}}
+
+/* ── Guías, publicidad y pie ── */
+a.hbtn,a.btn{text-decoration:none;text-align:center}
+a.pc{text-decoration:none}
+.guias{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:10px}
+.guias a{display:block;background:var(--sup);border:1px solid var(--linea);border-radius:var(--r);padding:13px;text-decoration:none;color:var(--tinta)}
+.guias a:hover{border-color:var(--oro)}
+.guias b{display:block;font-size:14.5px;line-height:1.28}
+.guias span{display:block;font-size:12.5px;color:var(--tenue);margin-top:5px}
+.anuncio{margin:22px 0 0}
+.anuncio:has([data-ad-status=unfilled]){display:none}
+.anuncio>span{display:block;font-size:11px;color:var(--tenue);margin-bottom:4px}
+.pie{margin-top:34px;border-top:1px solid var(--linea);padding-top:20px;font-size:12.5px;color:var(--tenue)}
+.pie nav{display:flex;flex-wrap:wrap;gap:8px 18px;margin-bottom:10px}
+.pie a{color:var(--tinta)}
 </style>
+</head>
+<body>
 
 <header>
   <div class="wrap">
@@ -251,6 +277,7 @@ dl.datos dd:last-of-type,dl.datos dt:last-of-type{border-bottom:none}
       </div>
       <div class="hbtns">
         <button class="hbtn" id="btnMet">Mis medios</button>
+        <a class="hbtn" href="guias/">Guías</a>
       </div>
     </div>
     <div class="tabs" role="tablist">
@@ -262,7 +289,7 @@ dl.datos dd:last-of-type,dl.datos dt:last-of-type{border-bottom:none}
   </div>
 </header>
 
-<div class="aviso"><div class="wrap" id="avisoTxt">—</div></div>
+<div class="aviso"><div class="wrap" id="avisoTxt"><b><!--{{n}}--> promos vigentes.</b> Última lectura: <!--{{leido}}-->.</div></div>
 
 <div class="panel">
   <div class="wrap">
@@ -271,7 +298,7 @@ dl.datos dd:last-of-type,dl.datos dt:last-of-type{border-bottom:none}
         <label for="busca">Buscar local, plato o plan</label>
         <input id="busca" type="search" placeholder="pizza, cine, Bembos, Cusco…" autocomplete="off">
       </div>
-      <div class="campo">
+      <div class="campo extra">
         <label for="monto">Gasto S/ (para promos de %)</label>
         <input id="monto" type="number" inputmode="decimal" min="0" step="0.5" value="60">
       </div>
@@ -279,7 +306,7 @@ dl.datos dd:last-of-type,dl.datos dt:last-of-type{border-bottom:none}
         <label for="dia">Día</label>
         <select id="dia"></select>
       </div>
-      <div class="campo">
+      <div class="campo extra">
         <label for="estado">Mostrar</label>
         <select id="estado">
           <option value="vig" selected>Solo vigentes hoy</option>
@@ -294,7 +321,7 @@ dl.datos dd:last-of-type,dl.datos dt:last-of-type{border-bottom:none}
           <input type="checkbox" id="soloLocal" style="width:auto"> Solo lo de esta ciudad
         </label>
       </div>
-      <div class="campo ancho solo-expl" style="display:none">
+      <div class="campo ancho extra solo-expl" style="display:none">
         <label for="ordenE">Ordenar por</label>
         <select id="ordenE">
           <option value="pct">Mayor % de descuento</option>
@@ -324,11 +351,12 @@ dl.datos dd:last-of-type,dl.datos dt:last-of-type{border-bottom:none}
         <label for="destino">A dónde quieres ir</label>
         <select id="destino"></select>
       </div>
-      <div class="campo ancho">
+      <button class="btn sec mini" id="btnFiltros" aria-expanded="false">Más filtros</button>
+      <div class="campo ancho extra">
         <label>Categoría</label>
         <div class="chips" id="cats"></div>
       </div>
-      <div class="campo ancho">
+      <div class="campo ancho extra">
         <label>De dónde sale el descuento</label>
         <div class="chips" id="tipos"></div>
       </div>
@@ -344,7 +372,7 @@ dl.datos dd:last-of-type,dl.datos dt:last-of-type{border-bottom:none}
     <div class="dias-strip" id="diasStrip"></div>
   </div>
   <div class="resumen" id="resumen"></div>
-  <div class="rejilla" id="rejilla"></div>
+  <div class="rejilla" id="rejilla"><!--{{tarjetas}}--></div>
 </div>
 
 <div class="tira-zona" id="zonaTicket" style="display:none"><div class="wrap">
@@ -359,9 +387,13 @@ dl.datos dd:last-of-type,dl.datos dt:last-of-type{border-bottom:none}
 </div></div>
 
 <div class="wrap">
+  <!--{{anuncio}}-->
+  <h2>Guías para pagar menos</h2>
+  <!--{{guias}}-->
+
   <h2>Frescura de las fuentes</h2>
   <div class="card" id="fuentesBox"></div>
-  <p class="hint" style="padding:0 2px" id="datosHint">Varias veces al día un script gratuito lee las páginas oficiales y copia los precios tal como aparecen. Las fuentes sin script se mantienen a mano en <b>data/base.json</b>.</p>
+  <p class="hint" style="padding:0 2px" id="datosHint">Varias veces al día se leen las páginas de cada programa y se copian los precios tal como aparecen. Lo que no se puede leer solo se revisa a mano.</p>
 
   <h2>Cuándo vuela barato</h2>
   <div class="card" id="tempBox"></div>
@@ -371,6 +403,8 @@ dl.datos dd:last-of-type,dl.datos dt:last-of-type{border-bottom:none}
   <div class="card" id="redesBox"></div>
   <p class="hint" style="padding:0 2px">Estas cuentas suelen publicar la promo antes que la web del banco, y a veces son la única forma de enterarse de un código. <b>No son fuentes oficiales:</b> antes de ir al local, confirma el precio y la vigencia en la página del programa.</p>
 
+  <!-- el editor es para el dueño de la página: se abre agregando ?editar=1 a la dirección -->
+  <div id="zonaEditor" hidden>
   <h2>Catálogo (<span id="nPromos">0</span> promos)</h2>
   <div class="card">
     <details id="detCatalogo"><summary>Ver y editar todo el catálogo</summary><div id="listaPromos"></div></details>
@@ -381,7 +415,9 @@ dl.datos dd:last-of-type,dl.datos dt:last-of-type{border-bottom:none}
       <button class="btn sec mini" id="btnSeed">Restaurar catálogo base</button>
     </div>
   </div>
+  </div>
 </div>
+<!--{{pie}}-->
 
 <dialog id="dlgMet">
   <div class="dlg-h"><b>Medios que tengo</b><button class="hbtn" data-cerrar>Listo</button></div>
@@ -479,7 +515,9 @@ const TIPS_VIAJE=[
 ];
 const CIUDADES=[['','Todo el Perú'],['Lima','Lima'],['AQP','Arequipa'],['Cusco','Cusco'],['Otras','Otras ciudades']];
 const CANALES=[['S','Salón y llevar'],['D','Solo delivery'],['A','Salón, llevar y delivery'],['APP','En la app / web'],['WEB','Por internet']];
-const K_PROMOS='promos:catalogo:v10',K_MET='config:medios',K_LOC='config:ubicacion',K_VER='config:verificado',K_DATOS='config:datos';
+const K_PROMOS='promos:catalogo:v10',K_MET='config:medios',K_LOC='config:ubicacion',K_VER='config:verificado',K_DATOS='config:datos',K_CIU='config:ciudad';
+/* la dirección puede traer filtros: ?ciudad=AQP&rubro=Viajes&q=pizza. Con ?editar=1 aparece el editor del catálogo */
+const PARAMS=new URLSearchParams(location.search),EDITAR=PARAMS.has('editar');
 
 const PROGRAMAS={
  'Billetera Sip':{nom:'Billetera Sip',tipo:'Billetera',url:'https://elcomercio.pe/economia/peru/sip-la-billetera-digital-que-te-devuelve-el-dinero-por-tus-compras-como-funciona-l-ultimas-noticia/',via:'App Sip (grupo Intercorp) — nació el 6 de abril de 2026',ver:'2026-07-29'},
@@ -714,7 +752,7 @@ const M_PLIN='PLIN', OF={conf:'of'}, REP={conf:'rep'};
 const x=(a,b)=>Object.assign({},a,b);
 /* Los datos vienen de promos.json, que arma varias veces al día el workflow de GitHub Actions.
    TC: soles por dólar, sale de las propias tarifas de JetSMART. */
-let RAW=[],ACTUALIZADO='',ESTADO={},LEIDAS={},TC=3.5;
+let RAW=[],ACTUALIZADO='',ESTADO={},LEIDAS={},TC=3.5,AFILIADOS={};
 
 function expandir(r){
   const e=r[10]||{};
@@ -822,7 +860,7 @@ function tipoDe(p){return PROGRAMAS[p.banco]?.tipo||'Banco';}
    así que elegir Arequipa no cambiaba casi nada. Ahora se van de la lista, y con
    «Solo lo de esta ciudad» quedan únicamente las que son exclusivas de aquí. */
 function pasaCiudad(p,ciudad,solo){
-  if(!ciudad) return !solo;
+  if(!ciudad) return true;
   return valeEn(p,ciudad)&&(!solo||p.ciudad===ciudad);
 }
 function baseFiltrada(){
@@ -1108,6 +1146,17 @@ function render(mas){
 }
 
 /* ── ficha ── */
+/* si la tienda tiene enlace de afiliado, se usa y se dice; la lista sale de web/sitio.json */
+function enlaceA(url){
+  let dominio='';try{dominio=new URL(url).hostname.toLowerCase();}catch(e){}
+  const t=Object.keys(AFILIADOS).find(k=>dominio===k||dominio.endsWith('.'+k));
+  return t?{href:AFILIADOS[t].replace('{url}',encodeURIComponent(url)),rel:'sponsored noopener',nota:' · enlace de afiliado'}:{href:url,rel:'noopener',nota:''};
+}
+function enlaceWhatsApp(p){
+  const que=p.tipo==='variable'?'':p.tipo==='precio'?' a '+fmt(p.valor,p.mon):p.tipo==='porcentaje'?` (${p.valor}% dscto)`:'';
+  const aqui=location.origin+location.pathname+'?q='+encodeURIComponent(p.local);
+  return 'https://wa.me/?text='+encodeURIComponent(`${p.local}: ${p.detalle}${que}\nCon ${medLabel(p)}. Mira las condiciones: ${aqui}`);
+}
 function abrirFicha(i){
   const p=promos[i];if(!p)return;
   const ctx={monto:parseFloat($('#monto').value)||0,dia:+$('#dia').value,ciudad:$('#ciudad').value};
@@ -1143,9 +1192,9 @@ function abrirFicha(i){
      ${fila('Stock de campaña',p.stock>0?p.stock.toLocaleString('es-PE')+' unidades':'')}
      ${fila('Restricciones',esc(esTarifa(p)?p.nota.split(' · ').slice(1).join(' · '):p.nota))}
      ${fila('Confianza del dato',p.conf==='of'?'Leída de la fuente oficial':'Reportada por portales de promos — confírmala antes de pedir')}
-     ${fila('Fuente',p.url?`<a href="${p.url}" target="_blank" rel="noopener" style="color:var(--verde)">Abrir la oferta en su web ↗</a>`:'')}
+     ${fila('Fuente',p.url?`<a href="${esc(enlaceA(p.url).href)}" target="_blank" rel="${enlaceA(p.url).rel}" style="color:var(--verde)">Abrir la oferta en su web ↗</a>${enlaceA(p.url).nota}`:'')}
    </dl>
-   <div class="btns"><button class="btn sec mini" data-editar="${i}">Editar esta promo</button></div></div>`;
+   <div class="btns"><a class="btn sec mini" href="${esc(enlaceWhatsApp(p))}" target="_blank" rel="noopener">Compartir por WhatsApp</a>${EDITAR?`<button class="btn sec mini" data-editar="${i}">Editar esta promo</button>`:''}</div></div>`;
   $('#dlgFicha').showModal();
 }
 
@@ -1182,16 +1231,9 @@ function renderAviso(){
   const h=hoy(),ctx={monto:0,dia:h.getDay(),ciudad:$('#ciudad')?.value||''};
   const vig=promos.filter(p=>estado(p)==='vigente');
   const prontas=vig.filter(p=>{const r=restan(p);return r!=null&&r<=7;}).length;
-  const rep=promos.filter(p=>p.conf!=='of').length;
-  const vers=Object.values(PROGRAMAS).filter(b=>b.url).map(b=>b.ver).sort();
-  const antig=diasEntre(new Date(vers[0]+'T12:00:00'),h);
   $('#avisoTxt').innerHTML=`<b>${vig.length} promos vigentes hoy, ${h.getDate()} de ${h.toLocaleDateString('es-PE',{month:'long'}).toLowerCase()}.</b> `+
     (prontas?`${prontas} vencen esta semana. `:'')+
-    `La vigencia se recalcula sola con la fecha de tu equipo y los precios se leen solos varias veces al día: `+
-    (antig<=0?`todas las fuentes se revisaron hoy.`
-      :antig<=7?`la fuente más antigua se revisó hace ${antig} día${antig===1?'':'s'}.`
-      :`la fuente más antigua tiene ${antig} días — conviene actualizar.`)+
-    ` ${rep} promos están marcadas «sin confirmar» porque vienen de portales de promos, no de la fuente oficial.`;
+    `Las que dicen «sin confirmar» vienen de portales de promos, no de la fuente oficial.`;
 }
 
 /* ── catálogo ── */
@@ -1255,7 +1297,7 @@ async function cargarDatos(){
     const r=await fetch('promos.json',{cache:'no-cache'});
     if(!r.ok)throw new Error(r.status);
     const d=await r.json();
-    RAW=d.filas||[];RELAMPAGO=d.relampago||[];ACTUALIZADO=d.actualizado||'';ESTADO=d.estado||{};LEIDAS=d.ver||{};TC=d.tc||TC;
+    RAW=d.filas||[];RELAMPAGO=d.relampago||[];ACTUALIZADO=d.actualizado||'';ESTADO=d.estado||{};LEIDAS=d.ver||{};TC=d.tc||TC;AFILIADOS=d.afiliados||{};
     for(const [k,v] of Object.entries(d.ver||{}))if(PROGRAMAS[k]&&v>PROGRAMAS[k].ver)PROGRAMAS[k].ver=v;
   }catch(e){console.warn('No se pudo leer promos.json',e);}
 }
@@ -1263,7 +1305,12 @@ async function init(){
   await cargarDatos();
   const h=hoy();
   $('#dia').innerHTML=DIAS.map((d,i)=>`<option value="${i}"${i===h.getDay()?' selected':''}>${d}${i===h.getDay()?' (hoy)':''}</option>`).join('');
-  $('#ciudad').innerHTML=CIUDADES.map(c=>`<option value="${c[0]}"${c[0]==='AQP'?' selected':''}>${c[1]}</option>`).join('');
+  $('#ciudad').innerHTML=CIUDADES.map(c=>`<option value="${c[0]}">${c[1]}</option>`).join('');
+  const ciudades=CIUDADES.map(c=>c[0]),pedida=PARAMS.get('ciudad')??await leer(K_CIU);
+  $('#ciudad').value=ciudades.includes(pedida)?pedida:'';
+  if(RUBROS.includes(PARAMS.get('rubro')))rubroFiltro=PARAMS.get('rubro');
+  texto=PARAMS.get('q')||'';$('#busca').value=texto;
+  $('#zonaEditor').hidden=!EDITAR;
   $('#pCiudad').innerHTML=CIUDADES.map(c=>`<option value="${c[0]}">${c[0]?'Solo '+c[1]:'Todo el Perú'}</option>`).join('');
   $('#pCanal').innerHTML=CANALES.map(c=>`<option value="${c[0]}">${c[1]}</option>`).join('');
   $('#zona').innerHTML='<option value="">— o elige tu zona —</option>'+ZONAS.map((z,i)=>`<option value="${i}">${z[0]}</option>`).join('');
@@ -1289,6 +1336,7 @@ async function init(){
   chips($('#pMets'),MEDIOS,()=>false,(i,b)=>b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true'));
   chips($('#pDias'),DIAS,()=>false,(i,b)=>b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true'));
   ['#monto','#dia','#ciudad','#orden','#ordenE','#estado','#soloLocal','#destino'].forEach(s=>$(s).addEventListener('input',()=>render()));
+  $('#ciudad').addEventListener('input',ev=>guardar(K_CIU,ev.target.value));
   $('#detCatalogo').addEventListener('toggle',renderLista);
   $('#busca').addEventListener('input',ev=>{texto=ev.target.value;render();});
   $$('.solo-expl').forEach(el=>el.style.display='flex');
@@ -1301,6 +1349,8 @@ async function init(){
 $$('[data-cerrar]').forEach(b=>b.onclick=()=>b.closest('dialog').close());
 $('#btnMet').onclick=()=>$('#dlgMet').showModal();
 $('#btnNueva').onclick=()=>abrirPromo(null);
+$('#btnFiltros').onclick=ev=>{const abierto=document.body.classList.toggle('filtros');
+  ev.target.textContent=abierto?'Menos filtros':'Más filtros';ev.target.setAttribute('aria-expanded',abierto);};
 
 function abrirPromo(i){
   editId=i;

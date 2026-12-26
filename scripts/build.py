@@ -8,6 +8,7 @@ from statistics import median
 
 from comun import DATA, RAIZ, ahora_lima_iso, guardar_json, leer_json
 from fuentes import FUENTES
+from sitio import armar_sitio
 
 MINIMO = 210
 SITIO = RAIZ / '_site'
@@ -48,9 +49,9 @@ def main():
     if SITIO.exists():
         shutil.rmtree(SITIO)
     SITIO.mkdir()
-    shutil.copy(RAIZ / 'web' / 'index.html', SITIO / 'index.html')
-    guardar_json(SITIO / 'promos.json', datos)
-    print(f'Listo: {n} promos, {len(datos["relampago"])} ofertas relámpago')
+    sitio = armar_sitio(datos, SITIO)
+    guardar_json(SITIO / 'promos.json', {**datos, 'afiliados': sitio['afiliados']})
+    print(f'Listo: {n} promos, {len(datos["relampago"])} ofertas relámpago, {sitio["paginas"]} páginas')
 
 
 if __name__ == '__main__':

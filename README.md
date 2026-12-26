@@ -11,6 +11,24 @@ Varias veces al día, GitHub Actions lee las páginas oficiales, copia los preci
 
 **¿A qué hora se actualiza?** Hay seis horarios al día, porque GitHub atrasa las tareas programadas (con un solo horario llegaban unas 7 horas tarde). Si dos caen juntos, el segundo no hace nada. El correo sale una vez por día, con la primera lectura.
 
+## Ganar dinero con la página
+
+Todo se prende desde `web/sitio.json`. Al subirlo, la página se vuelve a publicar sola.
+
+| Campo | Qué poner |
+|---|---|
+| `url` | La dirección pública. Cámbiala cuando tengas dominio propio: de ahí salen el sitemap, `ads.txt` y las direcciones que ve Google |
+| `correo` | El correo de contacto. Mientras esté vacío, la página de contacto no se publica |
+| `adsense` | Tu código de editor (`ca-pub-` y 16 números). Agrega el código de Google y `ads.txt` |
+| `bloque_anuncio` | El número del bloque que creas en AdSense cuando te aprueban. Dibuja los espacios rotulados «Publicidad» en la portada y las guías |
+| `afiliados` | `{"tienda.pe": "https://red.com/clic?url={url}"}`. Los enlaces a esa tienda pasan por el tuyo y se marcan como afiliado |
+
+**Guías:** están en `web/paginas/guias/`. Para agregar una, copia otra, cambia los datos de arriba y escribe el texto. `{{datos dias}}`, `{{datos topes}}`, `{{datos programas}}`, `{{datos cupones}}`, `{{datos arequipa}}` y `{{datos vuelos_aqp}}` ponen tablas con el catálogo del día.
+
+**Editor del catálogo:** ya no lo ve todo el mundo. Se abre agregando `?editar=1` a la dirección.
+
+**Enlaces con filtros:** `?ciudad=AQP`, `?rubro=Viajes` y `?q=pizza` sirven para compartir.
+
 ## Qué se lee solo
 
 | Fuente | Qué trae |
@@ -54,6 +72,9 @@ LATAM y Star Perú también bloquean a los programas automáticos: sus filas se 
 | `scripts/reporte.py` | Escribe el reporte diario |
 | `tests/` | Casos que alguna vez se leyeron mal, para que no vuelvan |
 | `web/index.html` | La página |
+| `web/sitio.json` | Dominio, correo, AdSense y afiliados |
+| `web/paginas/` | Guías y páginas legales |
+| `scripts/sitio.py` | Arma las guías, las páginas legales, el sitemap y lo que ven los buscadores |
 
 ## Controles de precisión
 
