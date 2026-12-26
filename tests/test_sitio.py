@@ -38,7 +38,7 @@ class Sitio(unittest.TestCase):
         with mock.patch.object(sitio, 'leer_json', return_value=base), mock.patch.object(sitio, 'hoy_lima', return_value=HOY), \
                 mock.patch('builtins.print'):
             sitio.armar_sitio(datos, Path(carpeta.name))
-        return {str(f.relative_to(carpeta.name)): f.read_text('utf-8') for f in Path(carpeta.name).rglob('*') if f.is_file() and f.suffix != '.png'}
+        return {str(f.relative_to(carpeta.name)): f.read_text('utf-8') for f in Path(carpeta.name).rglob('*') if f.is_file() and f.suffix not in ('.png', '.webp')}
 
     def test_sin_configurar_no_hay_nada_de_google_ni_contacto(self):
         s = self.armar()
@@ -81,6 +81,15 @@ class Sitio(unittest.TestCase):
         self.assertEqual(tarjetas, ['Bembos', 'Alfa'])  # ni vencidas, ni de otro día, ni alcohol, ni vuelos
         self.assertIn('Combo &lt;b&gt;', portada)
         self.assertIn('22\u00a0dic\u00a02026, 09:53', portada)  # la hora de lectura, no la de armado
+
+    def test_los_dibujos_existen(self):
+        html = (sitio.WEB / 'index.html').read_text('utf-8')
+        bloque = html[html.index('const DIBUJO_CAT='):html.index('const sinTildes=')]
+        nombres = set(re.findall(r"/,'(\w+)'\]", bloque)) | set(re.findall(r"'!?([a-z_]+)'[,}]", bloque)) | {'dinero'}
+        self.assertGreater(len(nombres), 100)
+        self.assertEqual(nombres - {f.stem for f in (sitio.WEB / 'img').glob('*.webp')}, set())
+        self.assertEqual(set(re.findall(r"^ '([^']+)':\['", bloque, re.M)),
+                         {'Comida', 'Entretenimiento', 'Farmacia y salud', 'Ropa y zapatos', 'Viajes', 'Compras y servicios'})
 
     def test_tablas(self):
         s = self.armar()

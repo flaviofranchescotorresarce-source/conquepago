@@ -327,8 +327,8 @@ def armar_sitio(datos, destino):
         salida.write_text(html, 'utf-8')
 
     titulo = re.search(r'<title>(.*?)</title>', portada)[1]
-    descripcion = ('Compara promos de bancos, Yape, Plin, Sip, cuponeras y aerolíneas en el Perú y mira con qué medio de pago ahorras más hoy. '
-                   'Gratis y sin registrarte.')
+    descripcion = ('Antes de pagar, mira aquí. Junta las promos de hoy de Yape, Plin, Sip, bancos, cupones y aerolíneas y te dice con cuál '
+                   'pagas menos. Gratis y sin registro.')
     ld = _json_ld({'@context': 'https://schema.org', '@type': 'WebSite', 'name': '¿Con qué pago?', 'url': conf['url'], 'inLanguage': 'es-PE',
                    'description': descripcion})
     for clave, valor in {'cabeza': cabeza(conf, '', '', titulo, descripcion, anuncios=True) + ld, 'n': f'{len(promos):,}', 'leido': leido,
@@ -339,6 +339,7 @@ def armar_sitio(datos, destino):
 
     for archivo in ('favicon.svg', 'og.png', 'sitio.css'):
         shutil.copy(WEB / archivo, destino / archivo)
+    shutil.copytree(WEB / 'img', destino / 'img')
     # las guías con tablas cambian con el catálogo; las páginas legales, solo cuando se editan
     direcciones = [('', lectura[:10])] + [(p['ruta'], lectura[:10] if '{{datos ' in p['cuerpo'] else p['fecha'])
                                                       for p in paginas if p['ruta'] != '404.html']

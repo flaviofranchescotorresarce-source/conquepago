@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>¿Con qué pago? · Promos de comida, cine, salud, ropa y viajes en el Perú</title>
+<title>¿Con qué pago? · Promos de hoy con Yape, Plin y tarjetas en el Perú</title>
 <!--{{cabeza}}-->
 <style>
 :root{color-scheme:light dark}
@@ -34,9 +34,10 @@ body{font-family:var(--body);background:var(--gris);color:var(--tinta);font-size
 
 header{background:var(--marca);color:var(--marcaTxt);padding:16px 0 0}
 header .top{display:flex;align-items:flex-end;justify-content:space-between;gap:12px}
-h1{font-family:var(--display);font-size:clamp(23px,6.6vw,36px);line-height:.92;letter-spacing:-.02em;text-transform:uppercase}
+h1{font-family:var(--display);font-size:clamp(29px,8.6vw,46px);line-height:1;letter-spacing:-.02em;text-transform:uppercase}
 h1 em{font-style:normal;color:var(--oro)}
-.sub{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#9AA1A6;margin-top:7px}
+.lema{font-size:clamp(17px,4.6vw,21px);font-weight:700;line-height:1.2;margin-top:11px}
+.sub{font-size:13.5px;line-height:1.4;color:#B4BBC0;margin-top:4px;max-width:46ch}
 .hbtn{background:none;border:1px solid var(--txt2);color:var(--marcaTxt);font:500 11px/1 var(--body);letter-spacing:.09em;text-transform:uppercase;padding:9px 11px;border-radius:var(--r);cursor:pointer;white-space:nowrap;flex-shrink:0}
 .hbtn:hover{border-color:var(--oro);color:var(--oro)}
 .hbtns{display:flex;flex-direction:column;gap:6px}
@@ -230,6 +231,12 @@ dialog::backdrop{background:rgba(25,28,31,.55)}
 .hint{font-size:11.5px;color:var(--tenue);margin-top:6px}
 
 /* ── Ficha de promo ── */
+/* el fondo es claro en los dos temas, así que el rótulo va siempre oscuro */
+.foto{position:relative;display:flex;align-items:flex-end;justify-content:center;gap:4px;height:150px;padding:14px 16px 24px}
+.foto img{width:auto;height:76px;filter:drop-shadow(0 5px 6px rgba(25,28,31,.18))}
+.foto img:first-child{height:112px}
+.foto img:nth-child(2):not(:last-child){order:-1}
+.foto figcaption{position:absolute;right:10px;bottom:5px;font-size:11px;color:#4A5157}
 .ficha-hero{background:var(--papel);padding:16px;border-bottom:1px solid var(--linea)}
 .ficha-loc{font-family:var(--display);font-size:20px;text-transform:uppercase;line-height:1.05}
 .ficha-det{font-size:14px;margin-top:6px;color:var(--txt2)}
@@ -273,7 +280,8 @@ a.pc{text-decoration:none}
     <div class="top">
       <div>
         <h1>¿Con qué<br><em>pago?</em></h1>
-        <div class="sub" id="subHead">Comida · Cine · Salud · Ropa · Viajes — bancos, Yape, Sip, Plin, delivery, operadores, cuponeras y aerolíneas</div>
+        <p class="lema">Antes de pagar, mira aquí.</p>
+        <p class="sub">Las promos de Yape, Plin, tarjetas y cupones, juntas. Encuentra con cuál te sale más barato hoy.</p>
       </div>
       <div class="hbtns">
         <button class="hbtn" id="btnMet">Mis medios</button>
@@ -1145,6 +1153,74 @@ function render(mas){
     :(vista==='local'?vistaLocal(base,ctx):vistaBanco(base,ctx));
 }
 
+/* ── imagen referencial ──
+   Cada ficha abre con hasta tres dibujos de lo que trae la promo. Son dibujos con licencia libre (web/img/LICENCIA.txt) y no las
+   fotos de las tiendas, que tienen dueño. Primero se busca en el detalle, luego en el nombre del local y, si nada calza, va el de la
+   categoría. DIBUJO_CAT con «!» = ese va siempre primero, porque la categoría ya dice qué es. */
+const DIBUJO_CAT={'Hamburguesa':'!hamburguesa','Pizza':'!pizza','Pollo frito':'!pollo','Pollo a la brasa':'!pollo','Chifa':'!chifa','Sushi':'!sushi',
+ 'Sándwich':'!sandwich','Helados':'!helado','Carnes y parrilla':'carne','Café y dulces':'cafe','Saludable':'ensalada','Buffet':'!plato','Delivery':'delivery','Tienda':'carrito',
+ 'Cine':'!cine','Parques y juegos':'rueda','Shows y circo':'entrada','Paseos':'camara',
+ 'Botica y medicinas':'pastilla','Proteínas y creatina':'!fuerza','Vitaminas':'!pastilla','Shampoo y cabello':'!frasco','Protector solar':'!sol',
+ 'Piel y belleza':'frasco','Belleza y bienestar':'brillo','Ropa y vestuario':'polo','Calzado':'zapatilla','Joyas y accesorios':'anillo','Deportivo':'pelota',
+ 'Vuelos':'!avion','Paquetes y tours':'maleta','Tours de un día':'camara','Hospedaje':'!hotel','Buses':'!bus','Seguro de viaje':'documento',
+ 'Compras':'carrito','Transporte':'taxi','Combustible':'gasolina','Auto':'!auto','Hogar y regalos':'regalo','Mascotas':'!perro','Educación':'!estudio'};
+const DIBUJOS={
+ 'Comida':['plato','#FBE6C2',[[/hamburg|burger|whopper/,'hamburguesa'],[/pizza/,'pizza'],[/pollo|alitas|nugget|tenders|brasa|chicken|broaster|\bwings/,'pollo'],
+  [/\bpapas?\b|tostada chips/,'papas'],[/gaseosa|\bgase\b|pepsi|coca.?cola|inca kola|bebida|chicha|limonada|refresco/,'gaseosa'],[/maki|sushi|nikkei/,'sushi'],
+  [/sandw|sanguch|\bsub\b/,'sandwich'],[/\bcarnes?\b|\bres\b|parrill|chuleta|churrasco|lomo|baby beef|anticucho|costilla/,'carne'],[/ensalada|salad/,'ensalada'],
+  [/chaufa|arroz/,'arroz'],[/tallarin|ramen|\bsopas?\b/,'fideos'],[/\bpastas?\b|fetuc|spag|lasag|ravioli/,'pasta'],[/\btacos?\b|burrito|nachos|mexican/,'taco'],
+  [/salchi|hot ?dog|chorizo/,'hotdog'],[/\bcafe|cap+uc|latte|coffee|tea time|\btes? (?!dev)|infusion/,'cafe'],[/\btortas?\b|cheesecake|postre|alfajor|cuchareable|pastel|crepe|wafle|minibon/,'torta'],
+  [/\bdonas?\b|donut|dunkin/,'dona'],[/galleta|cookie/,'galleta'],[/\bpan(es|cito)?\b|panader|paneton/,'pan'],[/desayuno/,'desayuno'],[/helado|sundae|gelat/,'helado'],
+  [/milkshake|batido|frapp|frozen/,'batido'],[/empanada|wantan|gyo[sz]a/,'empanada'],[/huevo/,'huevo'],[/\bleches?\b/,'leche'],[/yogurt/,'yogurt'],
+  [/cevich|pescado/,'pescado'],[/marin[oa]\b|marisc|langostino|camaron/,'camaron'],[/coctel|\btragos?\b|pisco|chilcano|happy hour/,'coctel'],
+  [/chocolate/,'chocolate'],[/verdura|vegetal/,'verduras'],[/fruta/,'fruta'],[/\bquesos\b/,'queso'],[/\baguas?\b/,'agua'],[/canasta/,'canasta'],[/\balimentos y\b/,'carrito'],[/mascota/,'perro'],
+  [/navid/,'navidad']]],
+ 'Entretenimiento':['entrada','#E7DFF8',[[/pop ?corn|canchita|cancha (gigante|grande|mediana)/,'canchita'],[/gaseosa|bebida/,'gaseosa'],[/kart/,'kart'],[/caballo/,'caballo'],
+  [/piscina|acuatic|aquatic|paddle|\bsurf|playa/,'piscina'],[/karaoke/,'microfono'],[/paratrike|parapente|paracaid/,'parapente'],[/escape|adventure room|encrypted/,'llave'],
+  [/realidad virtual|\bvr\b|simulador|videojuego|\bjuega\b|\brecarga\b/,'videojuego'],[/circo/,'circo'],[/\bshow|concierto|\bdj\b|folklor|fiesta/,'musica'],[/teatr|\bobra\b|ballet/,'teatro'],[/acuario/,'pescado'],
+  [/bowling|boliche/,'boliche'],[/granj|\bzoo|animal|fundo/,'animales'],[/planetario|observatorio/,'planetario'],[/inflable|infantil|cumple/,'globo'],
+  [/bicicleta/,'bicicleta'],[/futbol/,'pelota'],[/\byate|velero|barco/,'barco'],[/full day/,'camara']]],
+ 'Farmacia y salud':['pastilla','#D8F0E5',[[/dental|odont|dentist|dientes|brackets/,'diente'],[/optic|lentes|oftal|\blunas\b/,'lentes'],[/protein|whey|creatin/,'fuerza'],
+  [/omega|capsula|softgel|vitamin|tablet|colageno (hidro|en)|\bcaps?\b/,'pastilla'],[/shampoo|acondicionador|minoxidil/,'frasco'],[/solar|fotoprotector|\bspf/,'sol'],
+  [/manicure|pedicure|\bunas\b/,'unas'],[/ceja|pestana|ojeras|mirada/,'ojo'],[/barber/,'barberia'],[/cabello|cortes? de|cortes\b|alisado|botox|keratin|balayage|tinte|mechas/,'tijeras'],
+  [/podolog|\bpies\b/,'pies'],[/masaje|relaj|sauna|jacuzzi|reflexolog|antiestres|terapia/,'flor_loto'],[/crema|serum|locion/,'frasco'],
+  [/facial|plasma|depila|laser|lipo(?![ -]?\d)|carboxi|ultracavit/,'brillo'],[/consulta|examen|clinica|medic[oa]\b|ecograf|\bperfil\b|quiropract|laboratorio/,'estetoscopio']]],
+ 'Ropa y zapatos':['polo','#F9DEE4',[[/zapatilla/,'zapatilla'],[/sandalia|sayonara|zueco/,'sandalia'],[/botin|\bbotas?\b/,'botin'],[/\btacos?\b|tacones|stiletto/,'taco_zapato'],
+  [/zapato|mocasin|balerina|ballerina|calzado|oxford/,'zapato'],[/vestido|moda mujer/,'vestido'],[/casaca|abrigo/,'casaca'],[/\bjeans?\b|pantalon/,'jean'],
+  [/\bpolos?\b|poleras?|ropa|prenda|coleccion vigente/,'polo'],[/bolso|cartera|mochila/,'bolso'],[/lentes/,'lentes'],[/anillo|\baros\b|joya|reloj/,'anillo'],[/corazon|collar|dije/,'corazon'],
+  [/rodillera/,'pesa'],[/juguete|buggies/,'juguete']]],
+ 'Viajes':['maleta','#D3E8F9',[[/montana|huaraz|ancash|cordillera|nevado|camino inca|machu|trek|colca|canon|volcan|cataratas?|cascada/,'montana'],
+  [/cusco|puno|ayacucho|huancavelica|apurimac|valle sagrado|titi[ck]aca|maras|moray|arequipa/,'llama'],[/playa|mancora|tumbes|piura|punta cana|cancun|caribe|cartagena|aruba|asia\b|rio de janeiro/,'playa'],
+  [/selva|amazon|iquitos|tarapoto|loreto|ucayali|pucallpa|madre de dios|maldonado|tambopata|oxapampa|pozuzo|manglar|san martin|chanchamayo|junin/,'selva'],
+  [/\bica\b|huacachina|desierto|\bdunas?\b|na[zs]ca|paracas/,'desierto'],[/sipan|kuelap|museo|colonial|prehispan|caral|arqueolog|la libertad|trujillo|lambayeque|chiclayo|cajamarca|\blima\b/,'templo'],
+  [/\byate|barco|lago\b|laguna|\bislas?\b|navega/,'barco'],[/safari|jirafa/,'animales'],[/cuatrimoto/,'moto'],[/piscina/,'piscina'],[/jacuzzi|hidromasaje|\bspa\b/,'flor_loto'],
+  [/desayuno/,'desayuno'],[/pasajes/,'bus'],[/cuotas/,'tarjeta']]],
+ 'Compras y servicios':['etiqueta','#E7E8EE',[[/licencia|windows|office|antivirus|autodesk|security/,'computadora'],[/spotify|audifono/,'audifonos'],[/foto|photobooth|360/,'camara'],
+  [/navid|jengibre/,'navidad'],[/evento/,'globo'],[/anillo|\baros\b|collar|cadena/,'anillo'],[/rosas?\b|tulipan/,'rosa'],[/\bflor(es)?\b|florer/,'ramo'],[/colchon/,'cama'],[/mueble|alfombra|sofa/,'sofa'],
+  [/juguete|\btoy\b/,'juguete'],[/bicicleta/,'bicicleta'],[/gift|\bcajas?\b|regalo|detalle|\bboxe?s?\b/,'regalo'],[/bonsai/,'planta'],[/\blavado\b|carwash|pulido|desinfec|\bbanos?\b/,'jabon'],
+  [/brevete|sentinel|certificac/,'documento'],[/\bmotos?\b(?! \w*medic)/,'moto'],[/bateria/,'bateria'],[/mantenimiento|revision(es)? tecnica|aire acond|grua|servicio tecnico/,'herramienta'],
+  [/gasolina|galon/,'gasolina'],[/\bgas\b|balon/,'gas'],[/veterinari|consulta/,'estetoscopio'],[/planes|\bgym|fitness|balance/,'pesa'],[/alquiler de veh/,'auto'],[/cuotas/,'tarjeta']]]
+};
+const sinTildes=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+function dibujosDe(p){
+  const cat=catDe(p),[comodin,fondo,reglas]=DIBUJOS[rubroDeCat(cat)],propio=DIBUJO_CAT[cat]||comodin;
+  if(p.tipo==='cashback')return {fondo,cuales:['dinero']};
+  const buscar=t=>{const s=sinTildes(t);
+    return reglas.map(([r,d])=>[s.search(r),d]).filter(x=>x[0]>=0).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);};
+  /* en un vuelo importa a dónde vas, no de dónde sales */
+  let cuales=buscar(esTarifa(p)?p.detalle.split('→')[1]+' '+p.dest:p.detalle);
+  if(propio[0]==='!')cuales.unshift(propio.slice(1));
+  else if(!cuales.length)cuales=buscar(p.local);
+  /* una bebida sola no dice qué se come */
+  if(cat!=='Tienda'&&cuales.length&&cuales.every(d=>d==='gaseosa'||d==='coctel'))cuales.unshift(propio.replace('!',''));
+  return {fondo,cuales:[...new Set(cuales.length?cuales:[propio])].slice(0,3)};
+}
+function fotoHtml(p){
+  const {fondo,cuales}=dibujosDe(p);
+  return `<figure class="foto" style="background:${fondo}">${cuales.map(d=>`<img src="img/${d}.webp" alt="" width="256" height="256">`).join('')}
+    <figcaption>Imagen referencial</figcaption></figure>`;
+}
+
 /* ── ficha ── */
 /* si la tienda tiene enlace de afiliado, se usa y se dice; la lista sale de web/sitio.json */
 function enlaceA(url){
@@ -1164,7 +1240,7 @@ function abrirFicha(i){
   const fila=(k,v)=>v?`<dt>${k}</dt><dd>${v}</dd>`:'';
   const precio=p.tipo==='variable'?`<span class="p" style="font-size:20px">${sinPrecio(p)}</span>`
     :`<span class="p">${fmt(e.pagas,p.mon)}</span>${aprox(p)}${p.tipo==='precio'&&p.regular>0?`<span class="r">${fmt(p.regular,p.mon)}</span>`:''}`;
-  $('#fichaBody').innerHTML=`
+  $('#fichaBody').innerHTML=`${fotoHtml(p)}
    <div class="ficha-hero">
      <div class="ficha-loc">${esc(p.local)}</div>
      <div class="ficha-det">${esc(p.detalle)}</div>

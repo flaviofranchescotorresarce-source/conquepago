@@ -74,6 +74,7 @@ LATAM y Star Perú también bloquean a los programas automáticos: sus filas se 
 | `web/index.html` | La página |
 | `web/sitio.json` | Dominio, correo, AdSense y afiliados |
 | `web/paginas/` | Guías y páginas legales |
+| `web/img/` | Dibujos que abren cada ficha («Imagen referencial»), con licencia libre. Cuál sale en cada promo se decide en `DIBUJOS`, dentro de `web/index.html` |
 | `scripts/sitio.py` | Arma las guías, las páginas legales, el sitemap y lo que ven los buscadores |
 
 ## Controles de precisión
