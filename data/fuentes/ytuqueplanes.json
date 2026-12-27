@@ -1,6 +1,6 @@
 {
  "id": "ytuqueplanes",
- "leido": "2026-12-26T18:39",
+ "leido": "2026-12-27T00:37",
  "filas": [
   [
    "Amazonas",
@@ -5627,25 +5627,6 @@
    }
   ],
   [
-   "Pasco",
-   "Promo del local",
-   "precio",
-   799.0,
-   899.0,
-   "",
-   "2026-12-26",
-   "Oxapampa Natural · 4 días / 3 noches",
-   "La ofrece Destinos Soñados · mínimo 2 personas · pregunta si el precio es por persona",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Pasco",
-    "url": "https://www.ytuqueplanes.com/ofertas/oxapampa-natural1558387867"
-   }
-  ],
-  [
    "Piura",
    "Promo del local",
    "precio",
@@ -5700,25 +5681,6 @@
     "canal": "WEB",
     "dest": "Piura",
     "url": "https://www.ytuqueplanes.com/ofertas/nado-con-tortugas"
-   }
-  ],
-  [
-   "Piura",
-   "Promo del local",
-   "precio",
-   1650.0,
-   1875.0,
-   "",
-   "",
-   "Año Nuevo en Vichayito · 3 noches",
-   "La ofrece Las Cabañas de Antica · pregunta si el precio es por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Hospedaje",
-    "canal": "WEB",
-    "dest": "Piura",
-    "url": "https://www.ytuqueplanes.com/ofertas/ano-nuevo-en-vichayito-1792"
    }
   ],
   [
@@ -6384,25 +6346,6 @@
     "canal": "WEB",
     "dest": "San Martín",
     "url": "https://www.ytuqueplanes.com/ofertas/tarapoto-salvaje-entre-cataratas-y-paraisos-verdes-1769"
-   }
-  ],
-  [
-   "San Martín",
-   "Promo del local",
-   "precio",
-   450.0,
-   500.0,
-   "",
-   "2026-12-31",
-   "Tarapoto Selva Relax · 4 días / 3 noches",
-   "La ofrece Pura Selva Tours · mínimo 2 personas · pregunta si el precio es por persona",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "San Martín",
-    "url": "https://www.ytuqueplanes.com/ofertas/tarapoto-selva-relax-1611"
    }
   ],
   [

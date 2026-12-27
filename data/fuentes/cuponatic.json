@@ -1,6 +1,6 @@
 {
  "id": "cuponatic",
- "leido": "2026-12-26T18:39",
+ "leido": "2026-12-27T00:37",
  "filas": [
   [
    "A Mar Cevichería",
@@ -4783,24 +4783,6 @@
     "conf": "of",
     "cat": "Café y dulces",
     "url": "https://www.cuponatic.com.pe/descuento/2-panes-con-chicharron-de-250-g-2-jugos-o-2-cafes?m=gastronomia&id_descuento=120255",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Yorifer Café",
-   "Cuponatic",
-   "precio",
-   39.9,
-   60.0,
-   "",
-   "2026-12-26",
-   "Barra Libre de Makis + Bebidas Frutos Rojos Ilimitados!",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "cat": "Sushi",
-    "url": "https://www.cuponatic.com.pe/descuento/barra-libre-de-makis-bebidas-frutos-rojos-ilimitados?m=gastronomia&id_descuento=120377",
     "ciudad": "Lima"
    }
   ],

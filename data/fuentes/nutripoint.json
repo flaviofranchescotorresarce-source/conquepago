@@ -1,6 +1,6 @@
 {
  "id": "nutripoint",
- "leido": "2026-12-26T18:39",
+ "leido": "2026-12-27T00:37",
  "filas": [
   [
    "NutriPoint",
@@ -180,24 +180,6 @@
     "canal": "A",
     "prod": 1,
     "url": "https://www.nutripoint.com.pe/pack-creatina-on-300g-600g-giftcard-50soles/p"
-   }
-  ],
-  [
-   "NutriPoint",
-   "Promo del local",
-   "precio",
-   265.0,
-   304.0,
-   "",
-   "",
-   "Pack carnivor mass 5.83lb + bebibles + shaker - musclemeds",
-   "Precio de la tienda web de NutriPoint",
-   "Promo del local",
-   {
-    "conf": "of",
-    "canal": "A",
-    "prod": 1,
-    "url": "https://www.nutripoint.com.pe/pack-carnivor-mass-bebible-shaker/p"
    }
   ],
   [
