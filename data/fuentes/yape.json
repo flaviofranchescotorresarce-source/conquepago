@@ -1,24 +1,7 @@
 {
  "id": "yape",
- "leido": "2026-12-25T16:18",
+ "leido": "2026-12-27T15:38",
  "filas": [
-  [
-   "Bembos",
-   "Yape",
-   "precio",
-   10.9,
-   21.8,
-   "",
-   "2026-12-25",
-   "Viernes De Bembos: Queso Tocino + Papa Regular",
-   "",
-   "Yape",
-   {
-    "conf": "rep",
-    "como": "Cómprala en la sección Promos de la app Yape y muestra el código en el local",
-    "url": "https://eldaterocuponero.com/promos/comida/yape-bembos-viernes-de-bembos-queso-tocino-papa-regular"
-   }
-  ],
   [
    "Bembos",
    "Yape",
@@ -275,6 +258,23 @@
     "conf": "rep",
     "como": "Cómprala en la sección Promos de la app Yape y muestra el código en el local",
     "url": "https://eldaterocuponero.com/promos/comida/yape-kfc-1-krunchy-1-papa-regular"
+   }
+  ],
+  [
+   "KFC",
+   "Yape",
+   "precio",
+   11.5,
+   16.7,
+   "",
+   "2026-12-27",
+   "4 Nuggets + 1 papa regular",
+   "Válido en locales de KFC a nivel nacional, excepto KFC del Aeropuerto Jorge Chávez, únicamente para consumo en salón y para llevar · No aplica en delivery, Auto Rápido, kioscos digitales ni recojo…",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "Cómprala en la sección Promos de la app Yape y muestra el código en el local",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-kfc-4-nuggets-1-papa-regular"
    }
   ],
   [
@@ -590,6 +590,24 @@
    "Popeyes",
    "Yape",
    "precio",
+   10.9,
+   21.8,
+   "",
+   "2026-12-27",
+   "2 Piezas De Pollo + Papa Cajún Regular",
+   "Válido para SALÓN y para LLEVAR · Máximo 2 promociones por yapero",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "Cómprala en la sección Promos de la app Yape y muestra el código en el local",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-popeyes-2-piezas-de-pollo-papa-cajun-regular",
+    "max": 2
+   }
+  ],
+  [
+   "Popeyes",
+   "Yape",
+   "precio",
    12.9,
    20.1,
    "",
@@ -601,24 +619,6 @@
     "conf": "rep",
     "como": "Pídela en caja y paga con Yape",
     "url": "https://eldaterocuponero.com/promos/comida/yape-popeyes-1-chicken-roll-2-nuggets-1-papa-cajun-regular"
-   }
-  ],
-  [
-   "Popeyes",
-   "Yape",
-   "precio",
-   14.9,
-   25.9,
-   "",
-   "2026-12-25",
-   "Max Chicken Wrap Original, Bbq O Sweet Chili + 1 Papa Cajún Regular",
-   "Máximo 3 promociones por yapero",
-   "Yape",
-   {
-    "conf": "rep",
-    "como": "Pídela en caja y paga con Yape",
-    "url": "https://eldaterocuponero.com/promos/comida/yape-popeyes-max-chicken-wrap-original-bbq-o-sweet-chili-1-papa-cajun-regular",
-    "max": 3
    }
   ],
   [

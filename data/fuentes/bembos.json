@@ -1,6 +1,6 @@
 {
  "id": "bembos",
- "leido": "2026-12-27T10:17",
+ "leido": "2026-12-27T15:38",
  "filas": [
   [
    "Bembos",
@@ -95,23 +95,6 @@
    "Web/app de la marca",
    "precio",
    16.9,
-   22.7,
-   "",
-   "",
-   "Promo Tártara: 1 Tártara regular + 1 papa regular + 1 gaseosa personal",
-   "Promo de la web y app de Bembos",
-   "Web/app de la marca",
-   {
-    "conf": "of",
-    "canal": "A",
-    "url": "https://www.bembos.com.pe/promo-tartara-del-barrio"
-   }
-  ],
-  [
-   "Bembos",
-   "Web/app de la marca",
-   "precio",
-   16.9,
    27.8,
    "",
    "",
@@ -129,23 +112,6 @@
    "Web/app de la marca",
    "precio",
    17.9,
-   22.7,
-   "",
-   "",
-   "Promo La Épica: 1 Épica regular + 1 papa regular + 1 gaseosa personal",
-   "Promo de la web y app de Bembos",
-   "Web/app de la marca",
-   {
-    "conf": "of",
-    "canal": "A",
-    "url": "https://www.bembos.com.pe/promo-la-epica-del-barrio"
-   }
-  ],
-  [
-   "Bembos",
-   "Web/app de la marca",
-   "precio",
-   17.9,
    28.8,
    "",
    "",
@@ -156,57 +122,6 @@
     "conf": "of",
     "canal": "A",
     "url": "https://www.bembos.com.pe/promo-doble-queso-tocino-s-g"
-   }
-  ],
-  [
-   "Bembos",
-   "Web/app de la marca",
-   "precio",
-   18.9,
-   40.6,
-   "",
-   "",
-   "Promo Kit Kat: 1 Hamburguesa regular a elección, 1 papa regular, 1 gaseosa personal y 1 sundae Kit Kat.",
-   "Promo de la web y app de Bembos",
-   "Web/app de la marca",
-   {
-    "conf": "of",
-    "canal": "A",
-    "url": "https://www.bembos.com.pe/promo-kit-kat"
-   }
-  ],
-  [
-   "Bembos",
-   "Web/app de la marca",
-   "precio",
-   19.9,
-   34.7,
-   "",
-   "",
-   "Promo Doble Queso Tocino: 1 Doble queso tocino regular, 1 papa regular, gaseosa personal.",
-   "Promo de la web y app de Bembos",
-   "Web/app de la marca",
-   {
-    "conf": "of",
-    "canal": "A",
-    "url": "https://www.bembos.com.pe/promo-doble-queso-tocino"
-   }
-  ],
-  [
-   "Bembos",
-   "Web/app de la marca",
-   "precio",
-   19.9,
-   37.7,
-   "",
-   "",
-   "Combo Power: 1 Queso Tocino regular, 1 papa regular, 1 gaseosa personal y nuggets x4",
-   "Promo de la web y app de Bembos",
-   "Web/app de la marca",
-   {
-    "conf": "of",
-    "canal": "A",
-    "url": "https://www.bembos.com.pe/combo-power"
    }
   ],
   [
@@ -298,40 +213,6 @@
    "Bembos",
    "Web/app de la marca",
    "precio",
-   27.9,
-   56.4,
-   "",
-   "",
-   "Dúo Futbolero: 1 cheese regular, 1 clásica regular, 2 papa regulares y 2 gaseosas personales",
-   "Promo de la web y app de Bembos",
-   "Web/app de la marca",
-   {
-    "conf": "of",
-    "canal": "A",
-    "url": "https://www.bembos.com.pe/duo-futbolero"
-   }
-  ],
-  [
-   "Bembos",
-   "Web/app de la marca",
-   "precio",
-   28.9,
-   68.4,
-   "",
-   "",
-   "Dúo Sabroso: 2 A lo Pobre regulares, 2 papas regulares, 2 gaseosas personales",
-   "Promo de la web y app de Bembos",
-   "Web/app de la marca",
-   {
-    "conf": "of",
-    "canal": "A",
-    "url": "https://www.bembos.com.pe/duo-sabroso"
-   }
-  ],
-  [
-   "Bembos",
-   "Web/app de la marca",
-   "precio",
    29.9,
    49.6,
    "",
@@ -360,23 +241,6 @@
     "conf": "of",
     "canal": "A",
     "url": "https://www.bembos.com.pe/trio-finde"
-   }
-  ],
-  [
-   "Bembos",
-   "Web/app de la marca",
-   "precio",
-   33.9,
-   41.4,
-   "",
-   "",
-   "Dúo del barrio: 1 Tártara regular + 1 Épica regular + 2 papas regulares + 2 gaseosas personales",
-   "Promo de la web y app de Bembos",
-   "Web/app de la marca",
-   {
-    "conf": "of",
-    "canal": "A",
-    "url": "https://www.bembos.com.pe/duo-del-barrio"
    }
   ],
   [
@@ -445,40 +309,6 @@
     "conf": "of",
     "canal": "A",
     "url": "https://www.bembos.com.pe/familiar-perfecto-s-g"
-   }
-  ],
-  [
-   "Bembos",
-   "Web/app de la marca",
-   "precio",
-   43.9,
-   88.1,
-   "",
-   "",
-   "Trío Futbolero: 2 Queso Tocino regulares, 1 Cheese regular, 3 papas regulares, 3 gaseosas personales",
-   "Promo de la web y app de Bembos",
-   "Web/app de la marca",
-   {
-    "conf": "of",
-    "canal": "A",
-    "url": "https://www.bembos.com.pe/trio-futbolero"
-   }
-  ],
-  [
-   "Bembos",
-   "Web/app de la marca",
-   "precio",
-   50.9,
-   112.8,
-   "",
-   "",
-   "Familiar Perfecto: 2 Clásicas regulares, 2 Cheese regulares, 4 papas regulares, 4 gaseosas personales",
-   "Promo de la web y app de Bembos",
-   "Web/app de la marca",
-   {
-    "conf": "of",
-    "canal": "A",
-    "url": "https://www.bembos.com.pe/familiar-perfecto"
    }
   ],
   [

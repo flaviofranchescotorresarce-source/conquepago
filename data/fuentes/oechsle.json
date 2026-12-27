@@ -1,6 +1,6 @@
 {
  "id": "oechsle",
- "leido": "2026-12-27T10:17",
+ "leido": "2026-12-27T15:38",
  "filas": [
   [
    "Oechsle",
@@ -691,6 +691,25 @@
    "Promo del local",
    "precio",
    38.0,
+   68.0,
+   "",
+   "",
+   "Pack Divino Potão Shampoo + Acondicionador 325ml - Skala Expert",
+   "Lo vende Dermamax dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://www.oechsle.pe/pack-divino-potao-shampoo-acondicionador-325ml-skala-expert-1001577111/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
+   38.0,
    78.0,
    "",
    "",
@@ -1062,25 +1081,6 @@
     "conf": "of",
     "cat": "Proteínas y creatina",
     "url": "https://www.oechsle.pe/proteina-fem-pro-whey-1-1kg-fit-fem-chocolate-1001935544/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
-   75.0,
-   105.0,
-   "",
-   "",
-   "Pack 2 Romero Shampoo + Acondicionador 400Ml - Herbal Essences",
-   "Lo vende Aswan dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Shampoo y cabello",
-    "url": "https://www.oechsle.pe/pack-2-romero-shampoo-acondicionador-400ml-herbal-essences-1001152753/p",
     "canal": "WEB",
     "prod": 1
    }
