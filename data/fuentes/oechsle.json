@@ -1,6 +1,6 @@
 {
  "id": "oechsle",
- "leido": "2026-12-27T00:37",
+ "leido": "2026-12-27T10:17",
  "filas": [
   [
    "Oechsle",
@@ -310,25 +310,6 @@
    "Oechsle",
    "Promo del local",
    "precio",
-   159.0,
-   221.25,
-   "",
-   "",
-   "Alfaparf milano moisture nutritive pack shampoo 250 ml mascarilla 200 ml cristalli liquidi 15 ml",
-   "Lo vende Beauty Outlet dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Shampoo y cabello",
-    "url": "https://www.oechsle.pe/alfaparf-milano-moisture-nutritive-pack-shampoo-250-ml-mascarilla-200-ml-cristalli-liquidi-15-ml-1001993015/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
    163.0,
    229.0,
    "",
@@ -519,6 +500,25 @@
    "Oechsle",
    "Promo del local",
    "precio",
+   249.0,
+   509.0,
+   "",
+   "",
+   "Proteina Perfect Whey 5 LB Bluhealth Nutrition - Cookies",
+   "Lo vende Luc Nutrition dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Proteínas y creatina",
+    "url": "https://www.oechsle.pe/proteina-perfect-whey-5-lb-bluhealth-nutrition---cookies--1002067050/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
    254.0,
    509.0,
    "",
@@ -663,6 +663,25 @@
     "conf": "of",
     "cat": "Proteínas y creatina",
     "url": "https://www.oechsle.pe/creatina-universe-nutrition-150-g---creatina-monohidratada-y-micronizada-1002008301/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
+   38.0,
+   68.0,
+   "",
+   "",
+   "Pack Babosa Aloe Vera Shampoo + Acondicionador 325ml - Skala Expert",
+   "Lo vende Dermamax dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://www.oechsle.pe/pack-babosa-aloe-vera-shampoo-acondicionador-325ml-skala-expert-1001575628/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -1051,25 +1070,6 @@
    "Oechsle",
    "Promo del local",
    "precio",
-   70.7,
-   84.9,
-   "",
-   "",
-   "Gel Shampoo ISDIN Baby Naturals - Frasco 400 ML",
-   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Piel y belleza",
-    "url": "https://www.oechsle.pe/gel-shampoo-isdin-baby-naturals-frasco-400-ml-1000207001/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
    75.0,
    105.0,
    "",
@@ -1184,17 +1184,17 @@
    "Oechsle",
    "Promo del local",
    "precio",
-   762.9,
-   1198.0,
+   79.9,
+   114.9,
    "",
    "",
-   "Proteína Whey NitroTech Whey Gold 5 lbs Vainilla Muscletech Pack x2",
-   "Lo vende Nutrisender dentro de oechsle.pe, que pone el precio de antes",
+   "Fotoprotector Isdin Hydro Oil SPF 30 - Frasco 200 ML",
+   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
    "Tienda online",
    {
     "conf": "of",
-    "cat": "Proteínas y creatina",
-    "url": "https://www.oechsle.pe/proteina-whey-nitrotech-whey-gold-5-lbs-vainilla-muscletech-pack-x2-1002120741/p",
+    "cat": "Protector solar",
+    "url": "https://www.oechsle.pe/fotoprotector-isdin-hydro-oil-spf-30-frasco-200-ml-1000207675/p",
     "canal": "WEB",
     "prod": 1
    }
