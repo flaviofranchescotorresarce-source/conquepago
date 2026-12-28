@@ -1,6 +1,6 @@
 {
  "id": "cuponatic",
- "leido": "2026-12-28T01:15",
+ "leido": "2026-12-28T13:58",
  "filas": [
   [
    "A Mar Cevichería",
@@ -71,6 +71,24 @@
     "conf": "of",
     "cat": "Parques y juegos",
     "url": "https://www.cuponatic.com.pe/descuento/3-horas-de-navegacion-en-velero-paddle-board-en-el-callao?m=entretenimiento&id_descuento=120407",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Aldany Esthetic",
+   "Cuponatic",
+   "precio",
+   59.9,
+   120.0,
+   "",
+   "",
+   "¡Cuerpo de Infarto! 10 Sesiones de Carboxiterapia",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Otros",
+    "url": "https://www.cuponatic.com.pe/descuento/cuerpo-de-infarto-10-sesiones-de-carboxiterapia?id_descuento=120332",
     "ciudad": "Lima"
    }
   ],
@@ -179,24 +197,6 @@
     "conf": "of",
     "cat": "Parques y juegos",
     "url": "https://www.cuponatic.com.pe/descuento/super-artrotheca-animales-exoticos-general-o-infantil?m=entretenimiento&id_descuento=119661",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Avalon Ecofriendly",
-   "Cuponatic",
-   "precio",
-   35.9,
-   120.0,
-   "",
-   "",
-   "Lavado y Desinfección de Muebles a Domicilio",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "cat": "Hogar y regalos",
-    "url": "https://www.cuponatic.com.pe/descuento/lavado-y-desinfeccion-de-muebles-a-domicilio?id_descuento=101796",
     "ciudad": "Lima"
    }
   ],
@@ -452,24 +452,6 @@
    }
   ],
   [
-   "Ceddive",
-   "Cuponatic",
-   "precio",
-   49.99,
-   70.0,
-   "",
-   "",
-   "¡Revisión Técnica para Auto Particular! Sede Callao",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "cat": "Auto",
-    "url": "https://www.cuponatic.com.pe/descuento/revision-tecnica-para-auto-particular-sede-callao?id_descuento=117781",
-    "ciudad": "Lima"
-   }
-  ],
-  [
    "Centolla Restaurant",
    "Cuponatic",
    "precio",
@@ -555,6 +537,22 @@
    {
     "conf": "of",
     "url": "https://www.cuponatic.com.pe/descuento/cinemark-entrada-2d-de-lunes-a-domingo?m=entretenimiento&id_descuento=120344"
+   }
+  ],
+  [
+   "Cineplanet",
+   "Cuponatic",
+   "precio",
+   47.9,
+   107.0,
+   "",
+   "2026-12-31",
+   "Cineplanet: 2 Entradas+ Pop Corn Gigante + 2 Bebidas Grandes",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "url": "https://www.cuponatic.com.pe/descuento/cineplanet-2-entradas-pop-corn-gigante-2-bebidas-grandes?m=entretenimiento&id_descuento=120590"
    }
   ],
   [
@@ -1757,24 +1755,6 @@
    }
   ],
   [
-   "Essenza Massage",
-   "Cuponatic",
-   "precio",
-   130.0,
-   200.0,
-   "",
-   "",
-   "Para 2: Masaje Relajante + Reflexología + Copa Vino",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "cat": "Belleza y bienestar",
-    "url": "https://www.cuponatic.com.pe/descuento/para-2-masaje-relajante-reflexologia-copa-vino?id_descuento=111517",
-    "ciudad": "Lima"
-   }
-  ],
-  [
    "Euro Karts",
    "Cuponatic",
    "precio",
@@ -2864,7 +2844,7 @@
    "Cuponatic",
    {
     "conf": "of",
-    "url": "https://www.cuponatic.com.pe/descuento/la-bistecca-almuerzo-o-cena-buffet-bebida-4-locales?m=gastronomia&id_descuento=120560",
+    "url": "https://www.cuponatic.com.pe/descuento/la-bistecca-almuerzo-o-cena-buffet-bebida-4-locales?m=gastronomia&id_descuento=120242",
     "ciudad": "Lima"
    }
   ],
@@ -2937,24 +2917,6 @@
     "conf": "of",
     "cat": "Pollo frito",
     "url": "https://www.cuponatic.com.pe/descuento/todas-las-alitas-que-puedas-comer-papas-varios-sabores?m=gastronomia&id_descuento=119321",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "La Choza Náutica Chorrillos",
-   "Cuponatic",
-   "precio",
-   39.9,
-   0,
-   "",
-   "",
-   "ALMUERZO BUFFET: Marino y Criollo en La Choza Náutica",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "cat": "Buffet",
-    "url": "https://www.cuponatic.com.pe/descuento/almuerzo-buffet-marino-y-criollo-en-la-choza-nautica?m=gastronomia&id_descuento=118348",
     "ciudad": "Lima"
    }
   ],
@@ -3697,6 +3659,42 @@
    }
   ],
   [
+   "Madera Labrada",
+   "Cuponatic",
+   "precio",
+   129.9,
+   300.0,
+   "",
+   "",
+   "1 a 7 Noches en Madera Labrada TARAPOTO para 2, 3, 4",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Hospedaje",
+    "dest": "San Martín",
+    "url": "https://www.cuponatic.com.pe/descuento/1-a-7-noches-en-madera-labrada-tarapoto-para-2-3-4?m=viajes-y-turismo&id_descuento=118155"
+   }
+  ],
+  [
+   "Madera Labrada",
+   "Cuponatic",
+   "precio",
+   149.9,
+   300.0,
+   "",
+   "",
+   "1 a 7 Noches en Madera Labrada TARAPOTO para 2, 3, 4",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Hospedaje",
+    "dest": "San Martín",
+    "url": "https://www.cuponatic.com.pe/descuento/1-a-7-noches-en-madera-labrada-tarapoto-para-2-3-4?m=viajes-y-turismo&id_descuento=106382"
+   }
+  ],
+  [
    "Magic Trip",
    "Cuponatic",
    "precio",
@@ -3893,24 +3891,6 @@
    }
   ],
   [
-   "Murukas Spa en Delfines Hotel & Convention Center",
-   "Cuponatic",
-   "precio",
-   139.9,
-   470.0,
-   "",
-   "",
-   "Hora de Spa + Facial en Murukas Spa en HOTEL LOS DELFINES!",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "cat": "Belleza y bienestar",
-    "url": "https://www.cuponatic.com.pe/descuento/hora-de-spa-facial-en-murukas-spa-en-hotel-los-delfines?id_descuento=113604",
-    "ciudad": "Lima"
-   }
-  ],
-  [
    "Oshi",
    "Cuponatic",
    "precio",
@@ -3924,6 +3904,23 @@
    {
     "conf": "of",
     "url": "https://www.cuponatic.com.pe/descuento/desayuno-oshi-pan-con-chicharron-guarnicion-bebida-y-mas?m=gastronomia&id_descuento=119330",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Oshi",
+   "Cuponatic",
+   "precio",
+   39.9,
+   0,
+   "",
+   "",
+   "Barra Libre Clásica: Makis Ilimitados + Bebida y Más",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "url": "https://www.cuponatic.com.pe/descuento/barra-libre-clasica-makis-ilimitados-bebida-y-mas?m=gastronomia&id_descuento=119328",
     "ciudad": "Lima"
    }
   ],
@@ -4013,6 +4010,24 @@
     "cat": "Paquetes y tours",
     "dest": "Cusco",
     "url": "https://www.cuponatic.com.pe/descuento/aventura-en-cuatrimotos-por-el-valle-sagrado?m=viajes-y-turismo&id_descuento=119618"
+   }
+  ],
+  [
+   "Q Spa Wellness",
+   "Cuponatic",
+   "precio",
+   159.0,
+   300.0,
+   "",
+   "",
+   "Spa para 1 o 2 + Sauna a Vapor o Hidromasaje",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Belleza y bienestar",
+    "url": "https://www.cuponatic.com.pe/descuento/spa-para-1-o-2-sauna-a-vapor-o-hidromasaje?id_descuento=117702",
+    "ciudad": "Lima"
    }
   ],
   [
@@ -4321,24 +4336,6 @@
    }
   ],
   [
-   "Ryr Laboratorios",
-   "Cuponatic",
-   "precio",
-   179.9,
-   0,
-   "",
-   "",
-   "Perfil Preventivo ETS Completo - RyR Laboratorios",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "cat": "Otros",
-    "url": "https://www.cuponatic.com.pe/descuento/perfil-preventivo-ets-completo-ryr-laboratorios?id_descuento=102233",
-    "ciudad": "Lima"
-   }
-  ],
-  [
    "Safari Ranch",
    "Cuponatic",
    "precio",
@@ -4555,42 +4552,6 @@
    }
   ],
   [
-   "Stetik Laser Surco",
-   "Cuponatic",
-   "precio",
-   249.9,
-   1600.0,
-   "",
-   "",
-   "Láser CO2 Fraccionado Full Face + Consulta",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "cat": "Belleza y bienestar",
-    "url": "https://www.cuponatic.com.pe/descuento/laser-co2-fraccionado-full-face-consulta?id_descuento=99568",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Stetik Laser Surco",
-   "Cuponatic",
-   "precio",
-   49.9,
-   100.0,
-   "",
-   "",
-   "Láser CO2 Fraccionado 5 Lunares o Verrugas",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "cat": "Belleza y bienestar",
-    "url": "https://www.cuponatic.com.pe/descuento/laser-co2-fraccionado-5-lunares-o-verrugas?id_descuento=97495",
-    "ciudad": "Lima"
-   }
-  ],
-  [
    "TSS tubos surf school",
    "Cuponatic",
    "precio",
@@ -4666,6 +4627,42 @@
    "Terranova Restobar",
    "Cuponatic",
    "precio",
+   49.9,
+   55.9,
+   "",
+   "",
+   "2 Hamburguesas a Elección + 1 Jarra de Refresco y Más",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Hamburguesa",
+    "url": "https://www.cuponatic.com.pe/descuento/2-hamburguesas-a-eleccion-1-jarra-de-refresco-y-mas?m=gastronomia&id_descuento=119600",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Terranova Restobar",
+   "Cuponatic",
+   "precio",
+   59.0,
+   85.0,
+   "",
+   "",
+   "¡PARA 2! Desayuno: 1 Waffle + 1 Crepe + 2 Smoothies",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Café y dulces",
+    "url": "https://www.cuponatic.com.pe/descuento/para-2-desayuno-1-waffle-1-crepe-2-smoothies?m=gastronomia&id_descuento=119598",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Terranova Restobar",
+   "Cuponatic",
+   "precio",
    59.0,
    89.0,
    "",
@@ -4695,24 +4692,6 @@
     "conf": "of",
     "cat": "Sándwich",
     "url": "https://www.cuponatic.com.pe/descuento/2-club-sandwich-2-frozen-a-eleccion-y-mas?m=gastronomia&id_descuento=119602",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Therapy Spa",
-   "Cuponatic",
-   "precio",
-   99.0,
-   189.0,
-   "",
-   "",
-   "¡Renuevate! Día de SPA para 02 - THERAPY SPA",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "cat": "Belleza y bienestar",
-    "url": "https://www.cuponatic.com.pe/descuento/renuevate-dia-de-spa-para-02-therapy-spa?id_descuento=102387",
     "ciudad": "Lima"
    }
   ],
@@ -4767,24 +4746,6 @@
     "conf": "of",
     "cat": "Shows y circo",
     "url": "https://www.cuponatic.com.pe/descuento/show-de-papa-noel-a-domicilio-bailes-cuento-foto-y-mas?m=entretenimiento&id_descuento=120573",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Vicky Salón & Spa",
-   "Cuponatic",
-   "precio",
-   27.9,
-   150.0,
-   "",
-   "",
-   "Extensiones de Pestañas 3D Pelo a Pelo + Diseño y Depilación",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "cat": "Belleza y bienestar",
-    "url": "https://www.cuponatic.com.pe/descuento/extensiones-de-pestanas-3d-pelo-a-pelo-diseno-y-depilacion?id_descuento=96763",
     "ciudad": "Lima"
    }
   ],

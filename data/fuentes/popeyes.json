@@ -1,6 +1,6 @@
 {
  "id": "popeyes",
- "leido": "2026-12-28T01:15",
+ "leido": "2026-12-28T13:58",
  "filas": [
   [
    "Popeyes",
@@ -76,23 +76,6 @@
    "Web/app de la marca",
    "precio",
    19.9,
-   44.5,
-   "",
-   "",
-   "Divino Pollo 5 Piezas: 5 piezas de pollo crujiente. Añade +5 soles 1 papa cajún familiar",
-   "Promo de la web y app de Popeyes",
-   "Web/app de la marca",
-   {
-    "conf": "of",
-    "canal": "A",
-    "url": "https://www.popeyes.com.pe/divino-pollo-5-piezas"
-   }
-  ],
-  [
-   "Popeyes",
-   "Web/app de la marca",
-   "precio",
-   19.9,
    49.75,
    "",
    "",
@@ -137,23 +120,6 @@
     "conf": "of",
     "canal": "A",
     "url": "https://www.popeyes.com.pe/pausa-crujiente-festi"
-   }
-  ],
-  [
-   "Popeyes",
-   "Web/app de la marca",
-   "precio",
-   29.9,
-   62.3,
-   "",
-   "",
-   "Divino Pollo 7 Piezas: 7 piezas de pollo crujiente. Añade +5 soles 1 papa cajún familiar",
-   "Promo de la web y app de Popeyes",
-   "Web/app de la marca",
-   {
-    "conf": "of",
-    "canal": "A",
-    "url": "https://www.popeyes.com.pe/divino-pollo-7-piezas"
    }
   ],
   [
@@ -212,16 +178,16 @@
    "Web/app de la marca",
    "precio",
    39.9,
-   80.1,
+   97.92,
    "",
    "",
-   "Divino Pollo 9 Piezas: 9 piezas de pollo crujiente. Añade +5 soles 1 papa cajún familiar",
+   "La Última 6 Piezas: 6 piezas + 4 nuggets + 3 papas regulares + 1 gaseosa 1 L",
    "Promo de la web y app de Popeyes",
    "Web/app de la marca",
    {
     "conf": "of",
     "canal": "A",
-    "url": "https://www.popeyes.com.pe/divino-pollo-9-piezas"
+    "url": "https://www.popeyes.com.pe/la-ultima-6-piezas"
    }
   ],
   [
@@ -256,6 +222,23 @@
     "conf": "of",
     "canal": "A",
     "url": "https://www.popeyes.com.pe/pausa-crujiente-9pz"
+   }
+  ],
+  [
+   "Popeyes",
+   "Web/app de la marca",
+   "precio",
+   49.9,
+   110.42,
+   "",
+   "",
+   "La Última 8 Piezas: 8 piezas + 4 nuggets + 1 papa familiar + 1 gaseosa 1.5 L",
+   "Promo de la web y app de Popeyes",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.popeyes.com.pe/la-ultima-8-piezas"
    }
   ],
   [

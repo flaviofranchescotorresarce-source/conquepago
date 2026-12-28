@@ -1,6 +1,6 @@
 {
  "id": "cuponidad",
- "leido": "2026-12-28T01:15",
+ "leido": "2026-12-28T13:58",
  "filas": [
   [
    "1click.pe",
@@ -3187,7 +3187,7 @@
    "Cuponidad",
    "precio",
    59.9,
-   150.0,
+   0,
    "",
    "",
    "Coney Park: Paga 59.90 soles y juega por 150. Lunes a Domingo ¡Cupón movil!",
@@ -5597,7 +5597,7 @@
    "Cuponidad",
    "precio",
    69.9,
-   90.0,
+   0,
    "",
    "",
    "Go Enjoy City: Parque temático infantil, donde juegan a ser grandes en la ciudad de los niños",
@@ -6501,46 +6501,6 @@
     ],
     "url": "https://cuponidad.pe/desayuno-buffet-hotel-innside-miraflores-los-sabados-o-domingos-43040",
     "ciudad": "Lima"
-   }
-  ],
-  [
-   "Hotel Limaq",
-   "Cuponidad",
-   "precio",
-   150.0,
-   0,
-   "",
-   "",
-   "1 noche en habitación matrimonial + desayuno continental con opción a jacuzzi",
-   "Compra el cupón en Cuponidad · no vale en feriados",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "cat": "Hospedaje",
-    "dest": "Lima",
-    "url": "https://cuponidad.pe/2d1n-en-habitacion-matrimonial-desayuno-buffet-con-opcion-a-jacuzzi-en-hotel-limaq-42287"
-   }
-  ],
-  [
-   "Hotel Limaq",
-   "Cuponidad",
-   "precio",
-   170.0,
-   0,
-   "",
-   "",
-   "1 Noche en habitación matrimonial + desayuno buffet con opción a jacuzzi en Hotel Limaq",
-   "Compra el cupón en Cuponidad · no vale en feriados",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "cat": "Hospedaje",
-    "dest": "Lima",
-    "dias": [
-     0,
-     6
-    ],
-    "url": "https://cuponidad.pe/2d1n-en-habitacion-matrimonial-desayuno-buffet-con-opcion-a-jacuzzi-en-hotel-limaq-42290"
    }
   ],
   [
@@ -8490,7 +8450,7 @@
    "Cuponidad",
    "precio",
    30.9,
-   0,
+   50.0,
    "",
    "",
    "Mr. Joy : Juega por 150 minutos (2:30 hrs). Válido en sus 3 locales. Lunes a Domingo.",
@@ -8810,7 +8770,7 @@
    "Cuponidad",
    "precio",
    95.0,
-   0,
+   139.0,
    "",
    "",
    "Caja de 6 panetones BIMBO® Premium, presentación en bolsa ziploc (900 grs), recojo en SAN ISIDRO",
@@ -9648,31 +9608,6 @@
     "conf": "of",
     "cat": "Buffet",
     "url": "https://cuponidad.pe/desayuno-buffet-jugos-yogurt-cafe-sandwiches-en-radisson-red-46088",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Rally Kart Peru",
-   "Cuponidad",
-   "precio",
-   14.9,
-   0,
-   "",
-   "",
-   "Rally Kart: 10, 16 ó 30 vueltas en sus locales de Jockey Plaza, Open Plaza La Marina, Mall Plaza Comas",
-   "Compra el cupón en Cuponidad · no vale en feriados",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "cat": "Parques y juegos",
-    "dias": [
-     1,
-     2,
-     3,
-     4,
-     5
-    ],
-    "url": "https://cuponidad.pe/sesiones-de-karts-en-rally-kart-jockey-plaza-la-marina-comas-ate-bellavista-46128",
     "ciudad": "Lima"
    }
   ],
@@ -11398,24 +11333,6 @@
     "conf": "of",
     "cat": "Auto",
     "url": "https://cuponidad.pe/undercoating-lavado-de-chasis-para-auto-o-camioneta-de-2-o-3-filas-40287",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Vertigo Extreme",
-   "Cuponidad",
-   "precio",
-   49.9,
-   0,
-   "",
-   "",
-   "VERTIGO EXTREME: Oferta por 10 Juegos Extremos. Lunes a Domingo",
-   "Compra el cupón en Cuponidad",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "cat": "Parques y juegos",
-    "url": "https://cuponidad.pe/vertigo-extreme-oferta-por-10-juegos-extremos-lunes-a-domingo-43564",
     "ciudad": "Lima"
    }
   ],

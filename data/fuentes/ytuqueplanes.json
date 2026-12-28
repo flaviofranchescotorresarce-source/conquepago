@@ -1,6 +1,6 @@
 {
  "id": "ytuqueplanes",
- "leido": "2026-12-28T01:15",
+ "leido": "2026-12-28T13:58",
  "filas": [
   [
    "Amazonas",
@@ -1596,6 +1596,25 @@
     "canal": "WEB",
     "dest": "Cusco",
     "url": "https://www.ytuqueplanes.com/ofertas/tour-ensueno-cusco"
+   }
+  ],
+  [
+   "Cusco",
+   "Promo del local",
+   "precio",
+   1645.0,
+   1829.0,
+   "",
+   "",
+   "Cusco cultural y gastronómico · 5 días / 4 noches",
+   "La ofrece Destinos del Perú · mínimo 2 personas · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
+   "Y tú qué planes",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "canal": "WEB",
+    "dest": "Cusco",
+    "url": "https://www.ytuqueplanes.com/ofertas/cusco-cultural-y-gastronomico-1810"
    }
   ],
   [

@@ -1,6 +1,6 @@
 {
  "id": "oechsle",
- "leido": "2026-12-28T01:15",
+ "leido": "2026-12-28T13:58",
  "filas": [
   [
    "Oechsle",
@@ -310,6 +310,44 @@
    "Oechsle",
    "Promo del local",
    "precio",
+   189.0,
+   260.0,
+   "",
+   "",
+   "Kérastase Bain Divalent Shampoo Cuero Cabelludo Graso 500ml",
+   "Lo vende BEAUTY OUTLET Express dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://www.oechsle.pe/shampoo-kerastase-divalent-cuero-cabelludo-graso-500-ml-1001456066/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
+   195.0,
+   266.0,
+   "",
+   "",
+   "Kérastase Bain Chroma Respect Shampoo Cabellos Teñidos 500ml",
+   "Lo vende Beauty Outlet dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://www.oechsle.pe/bain-chroma-respect-500ml-1001423442/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
    199.0,
    348.0,
    "",
@@ -348,6 +386,25 @@
    "Oechsle",
    "Promo del local",
    "precio",
+   209.0,
+   284.29,
+   "",
+   "",
+   "Alfaparf Milano · Alfaparf semi di lino reparative pack shampoo 250 ml mask 200 ml fluid 125 ml cristalli 15 ml",
+   "Lo vende Beauty Outlet dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://www.oechsle.pe/alfaparf-semi-di-lino-reparative-pack-shampoo-250-ml-mask-200-ml-fluid-125-ml-cristalli-15-ml-1002077993/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
    219.0,
    349.0,
    "",
@@ -378,6 +435,44 @@
     "conf": "of",
     "cat": "Vitaminas",
     "url": "https://www.oechsle.pe/suplemento-nutrabio-omega-3-aceite-de-pescado-150-softgels-pack-x2-1002119828/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
+   237.9,
+   388.0,
+   "",
+   "",
+   "Combo Suplemento Deportivo GAT Sport L-Arginina 180 Tabletasa y Creatina 300 g",
+   "Lo vende Nutrisender dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Proteínas y creatina",
+    "url": "https://www.oechsle.pe/combo-suplemento-deportivo-gat-sport-l-arginina-180-tabletasa-y-creatina-300-g-1002119949/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
+   242.9,
+   369.0,
+   "",
+   "",
+   "Combo Creatina Monohidratada GAT Sport 300 g + Beta Alanina 200 g",
+   "Lo vende Nutrisender dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Proteínas y creatina",
+    "url": "https://www.oechsle.pe/combo-creatina-monohidratada-gat-sport-300-g---beta-alanina-200-g-1002119920/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -443,6 +538,25 @@
    "Oechsle",
    "Promo del local",
    "precio",
+   266.9,
+   478.0,
+   "",
+   "",
+   "Combo Creatina Dorian Yates 1 kg y BCAA Mutant Hardcore Sandía",
+   "Lo vende Nutrisender dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Proteínas y creatina",
+    "url": "https://www.oechsle.pe/combo-creatina-dorian-yates-1-kg---bcaa-mutant-9-7-sandia-1002119960/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
    269.0,
    509.0,
    "",
@@ -462,36 +576,17 @@
    "Oechsle",
    "Promo del local",
    "precio",
-   273.9,
-   368.0,
+   309.9,
+   468.0,
    "",
    "",
-   "Combo Suplementos Mutant Mass 5 lb Triple Chocolate + Creatina 300 g",
-   "Lo vende Nutrisender dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Proteínas y creatina",
-    "url": "https://www.oechsle.pe/combo-suplementos-mutant-mass-5-lb-triple-chocolate---creatina-300-g-1002120716/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
-   285.9,
-   488.0,
-   "",
-   "",
-   "Gaspari Nutrition · Combo Multivitamínico Anavite Gaspari + Omega 3 Nutrabio",
+   "Combo Omega 3 Nutrabio 400 Softgels + Multivitamínico Mens Multi Test GAT Sport",
    "Lo vende Nutrisender dentro de oechsle.pe, que pone el precio de antes",
    "Tienda online",
    {
     "conf": "of",
     "cat": "Vitaminas",
-    "url": "https://www.oechsle.pe/combo-multivitaminico-anavite-gaspari---omega-3-nutrabio-1002119888/p",
+    "url": "https://www.oechsle.pe/combo-omega-3-nutrabio-400-softgels---multivitaminico-mens-multi-test-gat-sport-1002119899/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -568,44 +663,6 @@
     "conf": "of",
     "cat": "Proteínas y creatina",
     "url": "https://www.oechsle.pe/creatina-universe-nutrition-150-g---creatina-monohidratada-y-micronizada-1002008301/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
-   38.0,
-   68.0,
-   "",
-   "",
-   "Pack Babosa Aloe Vera Shampoo + Acondicionador 325ml - Skala Expert",
-   "Lo vende Dermamax dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Shampoo y cabello",
-    "url": "https://www.oechsle.pe/pack-babosa-aloe-vera-shampoo-acondicionador-325ml-skala-expert-1001575628/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
-   38.0,
-   78.0,
-   "",
-   "",
-   "Shampoo Color Therapy Efecto Anti Naranja 250 ml- KATIVA",
-   "Lo vende Dermamax dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Shampoo y cabello",
-    "url": "https://www.oechsle.pe/shampoo-color-therapy-efecto-anti-naranja-355-ml-kativa-1001576306/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -766,55 +823,17 @@
    "Oechsle",
    "Promo del local",
    "precio",
-   477.9,
-   638.0,
-   "",
-   "",
-   "Nature's Best · Combo Proteína Isopure Chocolate 3 lb + Creatina Ultimate 300 g",
-   "Lo vende Nutrisender dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Proteínas y creatina",
-    "url": "https://www.oechsle.pe/combo-proteina-isopure-chocolate-3-lb---creatina-ultimate-300-g-1002120722/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
    49.9,
-   79.9,
+   70.0,
    "",
    "",
-   "Creatina Monohidratada para Mujeres 240 gr",
-   "Lo vende Aswan dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Proteínas y creatina",
-    "url": "https://www.oechsle.pe/creatina-monohidratada-para-mujeres-240-gr-1002054449/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
-   49.9,
-   79.9,
-   "",
-   "",
-   "Excalvo Shampoo Aceite De Romero Cebolla Morada 200 ml",
-   "Lo vende Dermamax dentro de oechsle.pe, que pone el precio de antes",
+   "Shampoo Matizador- Cabellos Grises Rubios o decolorados KUUL",
+   "Lo vende Danjel dentro de oechsle.pe, que pone el precio de antes",
    "Tienda online",
    {
     "conf": "of",
     "cat": "Shampoo y cabello",
-    "url": "https://www.oechsle.pe/excalvo-shampoo-aceite-de-romero-cebolla-morada-200-ml-1001981967/p",
+    "url": "https://www.oechsle.pe/shampoo-matizador--cabellos-grises-rubios-o-decolorados--kuul-1002022667/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -922,7 +941,7 @@
    139.9,
    "",
    "",
-   "Sandalias Para Mujer BEIRA RIO Negro 8379.221.9569.15745 · ['35', '37', '36', '39', '34']",
+   "Sandalias Para Mujer BEIRA RIO Negro 8379.221.9569.15745 · ['35', '37', '36', '34']",
    "Lo vende Lazzos Comerciales dentro de oechsle.pe, que pone el precio de antes",
    "Tienda online",
    {
@@ -948,25 +967,6 @@
     "conf": "of",
     "cat": "Proteínas y creatina",
     "url": "https://www.oechsle.pe/proteina-fem-pro-whey-1-1kg-fit-fem-chocolate-1001935544/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
-   75.0,
-   105.0,
-   "",
-   "",
-   "Pack 2 Romero Shampoo + Acondicionador 400Ml - Herbal Essences",
-   "Lo vende Aswan dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Shampoo y cabello",
-    "url": "https://www.oechsle.pe/pack-2-romero-shampoo-acondicionador-400ml-herbal-essences-1001152753/p",
     "canal": "WEB",
     "prod": 1
    }
