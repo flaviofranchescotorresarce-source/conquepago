@@ -1,6 +1,6 @@
 {
  "id": "cuponatic",
- "leido": "2026-12-27T15:38",
+ "leido": "2026-12-28T01:15",
  "filas": [
   [
    "A Mar Cevichería",
@@ -179,6 +179,24 @@
     "conf": "of",
     "cat": "Parques y juegos",
     "url": "https://www.cuponatic.com.pe/descuento/super-artrotheca-animales-exoticos-general-o-infantil?m=entretenimiento&id_descuento=119661",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Avalon Ecofriendly",
+   "Cuponatic",
+   "precio",
+   35.9,
+   120.0,
+   "",
+   "",
+   "Lavado y Desinfección de Muebles a Domicilio",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Hogar y regalos",
+    "url": "https://www.cuponatic.com.pe/descuento/lavado-y-desinfeccion-de-muebles-a-domicilio?id_descuento=101796",
     "ciudad": "Lima"
    }
   ],
@@ -434,6 +452,24 @@
    }
   ],
   [
+   "Ceddive",
+   "Cuponatic",
+   "precio",
+   49.99,
+   70.0,
+   "",
+   "",
+   "¡Revisión Técnica para Auto Particular! Sede Callao",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Auto",
+    "url": "https://www.cuponatic.com.pe/descuento/revision-tecnica-para-auto-particular-sede-callao?id_descuento=117781",
+    "ciudad": "Lima"
+   }
+  ],
+  [
    "Centolla Restaurant",
    "Cuponatic",
    "precio",
@@ -519,22 +555,6 @@
    {
     "conf": "of",
     "url": "https://www.cuponatic.com.pe/descuento/cinemark-entrada-2d-de-lunes-a-domingo?m=entretenimiento&id_descuento=120344"
-   }
-  ],
-  [
-   "Cineplanet",
-   "Cuponatic",
-   "precio",
-   47.9,
-   107.0,
-   "",
-   "2026-12-31",
-   "Cineplanet: 2 Entradas+ Pop Corn Gigante + 2 Bebidas Grandes",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "url": "https://www.cuponatic.com.pe/descuento/cineplanet-2-entradas-pop-corn-gigante-2-bebidas-grandes?m=entretenimiento&id_descuento=120417"
    }
   ],
   [
@@ -3873,6 +3893,24 @@
    }
   ],
   [
+   "Murukas Spa en Delfines Hotel & Convention Center",
+   "Cuponatic",
+   "precio",
+   139.9,
+   470.0,
+   "",
+   "",
+   "Hora de Spa + Facial en Murukas Spa en HOTEL LOS DELFINES!",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Belleza y bienestar",
+    "url": "https://www.cuponatic.com.pe/descuento/hora-de-spa-facial-en-murukas-spa-en-hotel-los-delfines?id_descuento=113604",
+    "ciudad": "Lima"
+   }
+  ],
+  [
    "Oshi",
    "Cuponatic",
    "precio",
@@ -4283,6 +4321,24 @@
    }
   ],
   [
+   "Ryr Laboratorios",
+   "Cuponatic",
+   "precio",
+   179.9,
+   0,
+   "",
+   "",
+   "Perfil Preventivo ETS Completo - RyR Laboratorios",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Otros",
+    "url": "https://www.cuponatic.com.pe/descuento/perfil-preventivo-ets-completo-ryr-laboratorios?id_descuento=102233",
+    "ciudad": "Lima"
+   }
+  ],
+  [
    "Safari Ranch",
    "Cuponatic",
    "precio",
@@ -4499,6 +4555,42 @@
    }
   ],
   [
+   "Stetik Laser Surco",
+   "Cuponatic",
+   "precio",
+   249.9,
+   1600.0,
+   "",
+   "",
+   "Láser CO2 Fraccionado Full Face + Consulta",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Belleza y bienestar",
+    "url": "https://www.cuponatic.com.pe/descuento/laser-co2-fraccionado-full-face-consulta?id_descuento=99568",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Stetik Laser Surco",
+   "Cuponatic",
+   "precio",
+   49.9,
+   100.0,
+   "",
+   "",
+   "Láser CO2 Fraccionado 5 Lunares o Verrugas",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Belleza y bienestar",
+    "url": "https://www.cuponatic.com.pe/descuento/laser-co2-fraccionado-5-lunares-o-verrugas?id_descuento=97495",
+    "ciudad": "Lima"
+   }
+  ],
+  [
    "TSS tubos surf school",
    "Cuponatic",
    "precio",
@@ -4664,60 +4756,6 @@
    "Vicky Paz Producciones (Usar)",
    "Cuponatic",
    "precio",
-   14.9,
-   30.0,
-   "",
-   "2026-12-27",
-   "Obra Musical: RODOLFO EL RENO en el Jazz Zone - Diciembre",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "cat": "Parques y juegos",
-    "url": "https://www.cuponatic.com.pe/descuento/obra-musical-rodolfo-el-reno-en-el-jazz-zone-diciembre?m=entretenimiento&id_descuento=120435",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Vicky Paz Producciones (Usar)",
-   "Cuponatic",
-   "precio",
-   14.9,
-   30.0,
-   "",
-   "2026-12-27",
-   "Obra Teatral Musical: EL GRINCH en el Jazz Zone - Diciembre",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "cat": "Shows y circo",
-    "url": "https://www.cuponatic.com.pe/descuento/obra-teatral-musical-el-grinch-en-el-jazz-zone-diciembre?m=entretenimiento&id_descuento=120444",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Vicky Paz Producciones (Usar)",
-   "Cuponatic",
-   "precio",
-   14.9,
-   30.0,
-   "",
-   "2026-12-27",
-   "Obra: UN CUENTO DE NAVIDAD en el Jazz Zone - Diciembre",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "cat": "Parques y juegos",
-    "url": "https://www.cuponatic.com.pe/descuento/obra-un-cuento-de-navidad-en-el-jazz-zone-diciembre?m=entretenimiento&id_descuento=120436",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Vicky Paz Producciones (Usar)",
-   "Cuponatic",
-   "precio",
    99.0,
    0,
    "",
@@ -4729,6 +4767,24 @@
     "conf": "of",
     "cat": "Shows y circo",
     "url": "https://www.cuponatic.com.pe/descuento/show-de-papa-noel-a-domicilio-bailes-cuento-foto-y-mas?m=entretenimiento&id_descuento=120573",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Vicky Salón & Spa",
+   "Cuponatic",
+   "precio",
+   27.9,
+   150.0,
+   "",
+   "",
+   "Extensiones de Pestañas 3D Pelo a Pelo + Diseño y Depilación",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Belleza y bienestar",
+    "url": "https://www.cuponatic.com.pe/descuento/extensiones-de-pestanas-3d-pelo-a-pelo-diseno-y-depilacion?id_descuento=96763",
     "ciudad": "Lima"
    }
   ],

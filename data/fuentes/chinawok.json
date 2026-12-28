@@ -1,6 +1,6 @@
 {
  "id": "chinawok",
- "leido": "2026-12-27T15:38",
+ "leido": "2026-12-28T01:15",
  "filas": [
   [
    "China Wok",
@@ -36,6 +36,23 @@
     "como": "Ingresa el código que te da Interseguro en chinawok.com.pe",
     "canal": "A",
     "url": "https://www.chinawok.com.pe/seguro-duo-encajate"
+   }
+  ],
+  [
+   "China Wok",
+   "Web/app de la marca",
+   "precio",
+   14.9,
+   26.7,
+   "",
+   "",
+   "Dias Encájate Personal: 1 Encajate a Elección y 1 Gaseosa de 500ml. Imágenes referenciales.",
+   "Promo de la web y app de China Wok",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.chinawok.com.pe/dias-encajate-personal"
    }
   ],
   [
@@ -87,6 +104,23 @@
     "conf": "of",
     "canal": "A",
     "url": "https://www.chinawok.com.pe/sopa-promo-al-wok"
+   }
+  ],
+  [
+   "China Wok",
+   "Web/app de la marca",
+   "precio",
+   19.9,
+   33.8,
+   "",
+   "",
+   "Días Encájate Dúo: 2 Encajate a Elección . Imágenes referenciales.",
+   "Promo de la web y app de China Wok",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.chinawok.com.pe/dias-encajate-duo"
    }
   ],
   [
@@ -178,6 +212,23 @@
    "China Wok",
    "Web/app de la marca",
    "precio",
+   36.9,
+   60.6,
+   "",
+   "",
+   "Dias Encájate Trio: 3 Encájate a elección (honey, chijaukay, tipakay y mandarin) acompañado de 1 Gaseosa 1lt . Imágenes referenciales.",
+   "Promo de la web y app de China Wok",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.chinawok.com.pe/dias-encajate-trio"
+   }
+  ],
+  [
+   "China Wok",
+   "Web/app de la marca",
+   "precio",
    39.9,
    63.6,
    "",
@@ -189,6 +240,23 @@
     "conf": "of",
     "canal": "A",
     "url": "https://www.chinawok.com.pe/encajate-compartir"
+   }
+  ],
+  [
+   "China Wok",
+   "Web/app de la marca",
+   "precio",
+   44.9,
+   77.5,
+   "",
+   "",
+   "Dias Encájate Familiar: 4 Encajate a Elección y 8 wantanes. Imágenes referenciales.",
+   "Promo de la web y app de China Wok",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.chinawok.com.pe/dias-encajate-familiar"
    }
   ],
   [

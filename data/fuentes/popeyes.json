@@ -1,6 +1,6 @@
 {
  "id": "popeyes",
- "leido": "2026-12-27T15:38",
+ "leido": "2026-12-28T01:15",
  "filas": [
   [
    "Popeyes",
@@ -18,6 +18,23 @@
     "como": "Ingresa el código que te da La Tinka en popeyes.com.pe",
     "canal": "A",
     "url": "https://www.popeyes.com.pe/promo-la-tinka-2-piezas-power"
+   }
+  ],
+  [
+   "Popeyes",
+   "Web/app de la marca",
+   "precio",
+   17.9,
+   44.75,
+   "",
+   "",
+   "Pausa de Alitas Power: 8 Alitas, 1 Papa Cajún Regular y 1 Gaseosa 500ml",
+   "Promo de la web y app de Popeyes",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.popeyes.com.pe/pausa-de-alitas-power"
    }
   ],
   [
@@ -42,6 +59,23 @@
    "Web/app de la marca",
    "precio",
    19.9,
+   34.9,
+   "",
+   "",
+   "Pausa Crujiente Power: 4 piezas de pollo. Agregale +5 soles una papa familiar y +3.9 soles la experiencia Salsatón",
+   "Promo de la web y app de Popeyes",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.popeyes.com.pe/pausa-crujiente-power"
+   }
+  ],
+  [
+   "Popeyes",
+   "Web/app de la marca",
+   "precio",
+   19.9,
    44.5,
    "",
    "",
@@ -52,6 +86,57 @@
     "conf": "of",
     "canal": "A",
     "url": "https://www.popeyes.com.pe/divino-pollo-5-piezas"
+   }
+  ],
+  [
+   "Popeyes",
+   "Web/app de la marca",
+   "precio",
+   19.9,
+   49.75,
+   "",
+   "",
+   "Pausa de Alitas Personal: 10 Alitas y 1 Papa Cajún Regular",
+   "Promo de la web y app de Popeyes",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.popeyes.com.pe/pausa-de-alitas-personal"
+   }
+  ],
+  [
+   "Popeyes",
+   "Web/app de la marca",
+   "precio",
+   23.9,
+   47.5,
+   "",
+   "",
+   "Pausa Crujiente 5 Piezas: 5 piezas de pollo crujiente. Añade +5 soles 1 papa cajún familiar",
+   "Promo de la web y app de Popeyes",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.popeyes.com.pe/pausa-crujiente-5pz"
+   }
+  ],
+  [
+   "Popeyes",
+   "Web/app de la marca",
+   "precio",
+   29.9,
+   48.9,
+   "",
+   "",
+   "Pausa Crujiente Festi: 6 piezas de pollo. Agregale +5 soles una papa familiar y +3.90 soles la experiencia Salsatón",
+   "Promo de la web y app de Popeyes",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.popeyes.com.pe/pausa-crujiente-festi"
    }
   ],
   [
@@ -69,6 +154,40 @@
     "conf": "of",
     "canal": "A",
     "url": "https://www.popeyes.com.pe/divino-pollo-7-piezas"
+   }
+  ],
+  [
+   "Popeyes",
+   "Web/app de la marca",
+   "precio",
+   32.9,
+   66.5,
+   "",
+   "",
+   "Pausa Crujiente 7 Piezas: 7 piezas de pollo crujiente. Añade +5 soles 1 papa cajún familiar",
+   "Promo de la web y app de Popeyes",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.popeyes.com.pe/pausa-crujiente-7pz"
+   }
+  ],
+  [
+   "Popeyes",
+   "Web/app de la marca",
+   "precio",
+   39.9,
+   62.9,
+   "",
+   "",
+   "Pausa Crujiente XL: 8 piezas de pollo. Agregale +5 soles una papa familiar y +3.9 soles la experiencia Salsatón",
+   "Promo de la web y app de Popeyes",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.popeyes.com.pe/pausa-crujiente-xl"
    }
   ],
   [
@@ -93,23 +212,6 @@
    "Web/app de la marca",
    "precio",
    39.9,
-   79.0,
-   "",
-   "",
-   "Finde Crujiente Bomba: 8 piezas de pollo. Agrégale +1 soles una papa familiar.",
-   "Promo de la web y app de Popeyes",
-   "Web/app de la marca",
-   {
-    "conf": "of",
-    "canal": "A",
-    "url": "https://www.popeyes.com.pe/finde-crujiente-bomba"
-   }
-  ],
-  [
-   "Popeyes",
-   "Web/app de la marca",
-   "precio",
-   39.9,
    80.1,
    "",
    "",
@@ -126,68 +228,34 @@
    "Popeyes",
    "Web/app de la marca",
    "precio",
-   49.9,
-   89.0,
+   39.9,
+   99.75,
    "",
    "",
-   "Finde Crujiente: 10 piezas de pollo. Agrégale +1 sol una papa familiar.",
+   "Pausa de Alitas Dúo: 18 alitas y 1 papa cajún familiar",
    "Promo de la web y app de Popeyes",
    "Web/app de la marca",
    {
     "conf": "of",
     "canal": "A",
-    "url": "https://www.popeyes.com.pe/finde-crujiente"
+    "url": "https://www.popeyes.com.pe/pausa-de-alitas-duo"
    }
   ],
   [
    "Popeyes",
    "Web/app de la marca",
    "precio",
-   59.9,
-   99.0,
+   41.9,
+   85.5,
    "",
    "",
-   "Finde Crujiente Pack x12: 12 piezas de pollo. Agrégale +1 sol una papa familiar.",
+   "Pausa Crujiente 9 Piezas: 9 piezas de pollo crujiente. Añade +5 soles 1 papa cajún familiar",
    "Promo de la web y app de Popeyes",
    "Web/app de la marca",
    {
     "conf": "of",
     "canal": "A",
-    "url": "https://www.popeyes.com.pe/finde-crujiente-pack-x12"
-   }
-  ],
-  [
-   "Popeyes",
-   "Web/app de la marca",
-   "precio",
-   69.9,
-   109.0,
-   "",
-   "",
-   "Finde Crujiente Pack x14: 14 piezas de pollo. Agrégale +1 sol una papa familiar.",
-   "Promo de la web y app de Popeyes",
-   "Web/app de la marca",
-   {
-    "conf": "of",
-    "canal": "A",
-    "url": "https://www.popeyes.com.pe/finde-crujiente-pack-x14"
-   }
-  ],
-  [
-   "Popeyes",
-   "Web/app de la marca",
-   "precio",
-   99.9,
-   199.9,
-   "",
-   "",
-   "Finde Crujiente XL: 16 piezas de pollo crujiente, 8 nuggets, 2 vasotes de 9oz, 1 papa cajún super familiar y 1 gaseosa de 1 litro.",
-   "Promo de la web y app de Popeyes",
-   "Web/app de la marca",
-   {
-    "conf": "of",
-    "canal": "A",
-    "url": "https://www.popeyes.com.pe/finde-crujiente-xl"
+    "url": "https://www.popeyes.com.pe/pausa-crujiente-9pz"
    }
   ],
   [
@@ -248,6 +316,27 @@
     ],
     "canal": "A",
     "url": "https://www.popeyes.com.pe/pausa-10-alitas-personal-yape"
+   }
+  ],
+  [
+   "Popeyes",
+   "Yape",
+   "precio",
+   21.9,
+   34.9,
+   "",
+   "",
+   "Lunes de Locura 5 Piezas Yape: 5 piezas de pollo. Añade +7.90 soles 1 papa cajún familiar. Válido solo los lunes en la web.",
+   "Solo pidiendo en la web o app de Popeyes",
+   "Yape",
+   {
+    "conf": "of",
+    "como": "Pide en popeyes.com.pe, ingresa el código YAPE y paga con Yape",
+    "dias": [
+     1
+    ],
+    "canal": "A",
+    "url": "https://www.popeyes.com.pe/lunes-de-locura-5-piezas-yape"
    }
   ],
   [

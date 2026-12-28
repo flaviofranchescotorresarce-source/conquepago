@@ -1,6 +1,6 @@
 {
  "id": "donbelisario",
- "leido": "2026-12-27T15:38",
+ "leido": "2026-12-28T01:15",
  "filas": [
   [
    "Don Belisario",
@@ -34,6 +34,27 @@
     "conf": "of",
     "canal": "A",
     "url": "https://www.donbelisario.com.pe/promo-personal"
+   }
+  ],
+  [
+   "Don Belisario",
+   "Web/app de la marca",
+   "precio",
+   19.9,
+   34.9,
+   "",
+   "",
+   "Lunes y Miércoles de Mostrito: 1/4 de pollo a la brasa + papas fritas + arroz chaufa + salsas. Presa bajo disponibilidad.",
+   "Promo de la web y app de Don Belisario",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "dias": [
+     1,
+     3
+    ],
+    "canal": "A",
+    "url": "https://www.donbelisario.com.pe/lunes-y-miercoles-de-mostrito"
    }
   ],
   [
@@ -170,23 +191,6 @@
     "conf": "of",
     "canal": "A",
     "url": "https://www.donbelisario.com.pe/combo-familiar"
-   }
-  ],
-  [
-   "Don Belisario",
-   "Web/app de la marca",
-   "precio",
-   79.9,
-   109.9,
-   "",
-   "",
-   "Promo Web 1: 1 Pollo Brasa Don Beli, 1 Papa Crocantita Familiar, 1 Ensalada Fresca Familiar, 1 Gaseosa 1.5L, Salsas",
-   "Promo de la web y app de Don Belisario",
-   "Web/app de la marca",
-   {
-    "conf": "of",
-    "canal": "A",
-    "url": "https://www.donbelisario.com.pe/promo-web-1"
    }
   ],
   [

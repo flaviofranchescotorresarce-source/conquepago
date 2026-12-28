@@ -1,6 +1,6 @@
 {
  "id": "cuponidad",
- "leido": "2026-12-27T15:38",
+ "leido": "2026-12-28T01:15",
  "filas": [
   [
    "1click.pe",
@@ -9510,31 +9510,6 @@
    }
   ],
   [
-   "Prodartes Peru - Eventos",
-   "Cuponidad",
-   "precio",
-   54.9,
-   0,
-   "2026-12-18",
-   "2026-12-27",
-   "Cascanueces - Russian Classical Ballet: 18 al 27 de Diciembre - La Cúpula de las Artes - Jockey Club",
-   "Compra el cupón en Cuponidad",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "cat": "Parques y juegos",
-    "dias": [
-     0,
-     1,
-     2,
-     5,
-     6
-    ],
-    "url": "https://cuponidad.pe/cascanueces-russian-classical-ballet-del-18-al-27-de-diciembre-jockey-club-46386",
-    "ciudad": "Lima"
-   }
-  ],
-  [
    "Q Spa & Wellness",
    "Cuponidad",
    "precio",
@@ -11513,74 +11488,6 @@
      6
     ],
     "url": "https://cuponidad.pe/examen-medico-brevete-san-juan-de-miraflores-para-auto-o-moto-45946",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Vicky Paz Producciones",
-   "Cuponidad",
-   "precio",
-   14.9,
-   0,
-   "",
-   "2026-12-27",
-   "El Grinch en Navidad: Obra Teatral 8, 13, 26, 27 de Diciembre Jazz Zone Miraflores",
-   "Compra el cupón en Cuponidad · no vale en feriados",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "cat": "Shows y circo",
-    "dias": [
-     0,
-     2,
-     6
-    ],
-    "url": "https://cuponidad.pe/el-grinch-en-navidad-obra-teatral-jazz-zone-miraflores-46312",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Vicky Paz Producciones",
-   "Cuponidad",
-   "precio",
-   14.9,
-   0,
-   "",
-   "2026-12-27",
-   "Rodolfo El Reno: Obra Teatral 8, 26 y 27 de Diciembre Jazz Zone Miraflores",
-   "Compra el cupón en Cuponidad · no vale en feriados",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "cat": "Shows y circo",
-    "dias": [
-     0,
-     2,
-     6
-    ],
-    "url": "https://cuponidad.pe/rodolfo-el-reno-obra-teatral-46319",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Vicky Paz Producciones",
-   "Cuponidad",
-   "precio",
-   14.9,
-   0,
-   "",
-   "2026-12-27",
-   "Un cuento de Navidad: Obra Teatral 19, 20 y 27 de Diciembre Jazz Zone Miraflores",
-   "Compra el cupón en Cuponidad · no vale en feriados",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "cat": "Shows y circo",
-    "dias": [
-     0,
-     6
-    ],
-    "url": "https://cuponidad.pe/obra-de-teatro-un-cuento-de-navidad-46318",
     "ciudad": "Lima"
    }
   ],

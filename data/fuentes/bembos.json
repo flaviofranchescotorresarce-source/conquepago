@@ -1,6 +1,6 @@
 {
  "id": "bembos",
- "leido": "2026-12-27T15:38",
+ "leido": "2026-12-28T01:15",
  "filas": [
   [
    "Bembos",
@@ -146,23 +146,6 @@
    "Web/app de la marca",
    "precio",
    19.9,
-   43.6,
-   "",
-   "",
-   "Dúo Finde: 1 churrita reg + 1 queso tocino reg + 2 papas reg",
-   "Promo de la web y app de Bembos",
-   "Web/app de la marca",
-   {
-    "conf": "of",
-    "canal": "A",
-    "url": "https://www.bembos.com.pe/duo-finde"
-   }
-  ],
-  [
-   "Bembos",
-   "Web/app de la marca",
-   "precio",
-   19.9,
    45.6,
    "",
    "",
@@ -230,23 +213,6 @@
    "Bembos",
    "Web/app de la marca",
    "precio",
-   29.9,
-   61.4,
-   "",
-   "",
-   "Trío Finde: 1 queso tocino reg + 1 cheese reg + 1 churrita reg + 3 papas reg",
-   "Promo de la web y app de Bembos",
-   "Web/app de la marca",
-   {
-    "conf": "of",
-    "canal": "A",
-    "url": "https://www.bembos.com.pe/trio-finde"
-   }
-  ],
-  [
-   "Bembos",
-   "Web/app de la marca",
-   "precio",
    36.9,
    69.4,
    "",
@@ -275,23 +241,6 @@
     "conf": "of",
     "canal": "A",
     "url": "https://www.bembos.com.pe/combo-trio"
-   }
-  ],
-  [
-   "Bembos",
-   "Web/app de la marca",
-   "precio",
-   39.9,
-   83.2,
-   "",
-   "",
-   "Compartir Finde: 2 cheese reg + 2 churrita reg + 4 papas reg",
-   "Promo de la web y app de Bembos",
-   "Web/app de la marca",
-   {
-    "conf": "of",
-    "canal": "A",
-    "url": "https://www.bembos.com.pe/compartir-finde"
    }
   ],
   [

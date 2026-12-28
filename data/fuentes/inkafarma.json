@@ -1,26 +1,7 @@
 {
  "id": "inkafarma",
- "leido": "2026-12-27T15:38",
+ "leido": "2026-12-28T01:15",
  "filas": [
-  [
-   "Inkafarma",
-   "Billetera Sip",
-   "precio",
-   11.4,
-   14.9,
-   "",
-   "",
-   "Shampoo Garnier Fructis Adiós Esponjado (frasco 350 ml)",
-   "Con otro medio de pago: S/12.9",
-   "Billetera Sip",
-   {
-    "conf": "of",
-    "cat": "Shampoo y cabello",
-    "url": "https://inkafarma.pe/producto/shampoo-garnier-fructis-adios-esponjado/080022",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
   [
    "Inkafarma",
    "Billetera Sip",
@@ -44,25 +25,6 @@
    "Inkafarma",
    "Billetera Sip",
    "precio",
-   137.6,
-   229.8,
-   "",
-   "",
-   "Pack Fotoprotector Isdin Fusion Fluid (super pack)",
-   "Con otro medio de pago: S/144.9",
-   "Billetera Sip",
-   {
-    "conf": "of",
-    "cat": "Protector solar",
-    "url": "https://inkafarma.pe/producto/pack-fotoprotector-isdin-fusion-fluid/PACKDB3",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Billetera Sip",
-   "precio",
    151.8,
    199.8,
    "",
@@ -74,25 +36,6 @@
     "conf": "of",
     "cat": "Proteínas y creatina",
     "url": "https://inkafarma.pe/producto/pack-creatina-applied-nutrition-250gr-2-un/PACKNT577",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Billetera Sip",
-   "precio",
-   167.9,
-   229.8,
-   "",
-   "",
-   "Pack 02 Fotoprotector Isdin Fusion Water Magic SPF50 (super pack)",
-   "Con otro medio de pago: S/176.8",
-   "Billetera Sip",
-   {
-    "conf": "of",
-    "cat": "Protector solar",
-    "url": "https://inkafarma.pe/producto/pack-02-fotoprotector-isdin-fusion-water-magic/PACKDB269",
     "canal": "WEB",
     "prod": 1
    }
@@ -348,25 +291,6 @@
    "Inkafarma",
    "Billetera Sip",
    "precio",
-   46.9,
-   56.9,
-   "",
-   "",
-   "Shampoo Kativa Keratina (frasco 1000 ml)",
-   "Con otro medio de pago: S/49.9",
-   "Billetera Sip",
-   {
-    "conf": "of",
-    "cat": "Shampoo y cabello",
-    "url": "https://inkafarma.pe/producto/shampoo-kativa-keratina/019241",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Billetera Sip",
-   "precio",
    485.6,
    639,
    "",
@@ -504,6 +428,25 @@
    14.5,
    "",
    "",
+   "Shampoo 2en1 Dúo Sedal (frasco 340 ml)",
+   "Con otro medio de pago: S/10.9",
+   "Billetera Sip",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://inkafarma.pe/producto/shampoo-2en1-duo-sedal-co-creations/010870",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Billetera Sip",
+   "precio",
+   9.9,
+   14.5,
+   "",
+   "",
    "Shampoo Savital Colágeno y Sábila (frasco 510 ml)",
    "Con otro medio de pago: S/10.9",
    "Billetera Sip",
@@ -580,6 +523,25 @@
    14.5,
    "",
    "",
+   "Shampoo 2en1 Dúo Sedal (frasco 340 ml)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://inkafarma.pe/producto/shampoo-2en1-duo-sedal-co-creations/010870",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   10.9,
+   14.5,
+   "",
+   "",
    "Shampoo Savital Colágeno y Sábila (frasco 510 ml)",
    "",
    "Tienda online",
@@ -644,44 +606,6 @@
     "conf": "of",
     "cat": "Shampoo y cabello",
     "url": "https://inkafarma.pe/producto/shampoo-sedal-zero-caspa-2-en-1-frasco-340-ml/038392",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Promo del local",
-   "precio",
-   109.9,
-   139.9,
-   "",
-   "",
-   "FotoUltra Spot Prevent Fusión Fluid SPF 100+ Isdin (frasco 50 ml)",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Protector solar",
-    "url": "https://inkafarma.pe/producto/fotoultra-spot-prevent-fusion-fluid-spf-100-isdin/009562",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Promo del local",
-   "precio",
-   109.9,
-   139.9,
-   "",
-   "",
-   "Fotoprotector Isdin FusionWater Magic Repair con Color SPF50 (frasco 50 ml)",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Protector solar",
-    "url": "https://inkafarma.pe/producto/fotoprotector-isdin-fusionwater-magic-repair-spf50/074383",
     "canal": "WEB",
     "prod": 1
    }
@@ -728,44 +652,6 @@
    "Inkafarma",
    "Promo del local",
    "precio",
-   12.9,
-   14.9,
-   "",
-   "",
-   "Shampoo Garnier Fructis Adiós Esponjado (frasco 350 ml)",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Shampoo y cabello",
-    "url": "https://inkafarma.pe/producto/shampoo-garnier-fructis-adios-esponjado/080022",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Promo del local",
-   "precio",
-   144.9,
-   229.8,
-   "",
-   "",
-   "Pack Fotoprotector Isdin Fusion Fluid (super pack)",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Protector solar",
-    "url": "https://inkafarma.pe/producto/pack-fotoprotector-isdin-fusion-fluid/PACKDB3",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Promo del local",
-   "precio",
    159.8,
    199.8,
    "",
@@ -796,25 +682,6 @@
     "conf": "of",
     "cat": "Vitaminas",
     "url": "https://inkafarma.pe/producto/Omega-3-Fish-Oil-Nature's-Truth---250-cápsulas/1757699002561",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Promo del local",
-   "precio",
-   176.8,
-   229.8,
-   "",
-   "",
-   "Pack 02 Fotoprotector Isdin Fusion Water Magic SPF50 (super pack)",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Protector solar",
-    "url": "https://inkafarma.pe/producto/pack-02-fotoprotector-isdin-fusion-water-magic/PACKDB269",
     "canal": "WEB",
     "prod": 1
    }
@@ -1089,25 +956,6 @@
    "Inkafarma",
    "Promo del local",
    "precio",
-   49.9,
-   56.9,
-   "",
-   "",
-   "Shampoo Kativa Keratina (frasco 1000 ml)",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Shampoo y cabello",
-    "url": "https://inkafarma.pe/producto/shampoo-kativa-keratina/019241",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Promo del local",
-   "precio",
    511.2,
    639,
    "",
@@ -1222,25 +1070,6 @@
    "Inkafarma",
    "Promo del local",
    "precio",
-   70.7,
-   84.9,
-   "",
-   "",
-   "Gel Shampoo ISDIN Baby Naturals (frasco 400 ml)",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Piel y belleza",
-    "url": "https://inkafarma.pe/producto/gel-shampoo-isdin-baby-naturals-400-ml/034573",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Promo del local",
-   "precio",
    79.9,
    99.9,
    "",
@@ -1271,101 +1100,6 @@
     "conf": "of",
     "cat": "Proteínas y creatina",
     "url": "https://inkafarma.pe/producto/demolitor-creatina-monohidratada-con-maca-polvo/067294",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Promo del local",
-   "precio",
-   99.9,
-   124.9,
-   "",
-   "",
-   "Fotoprotector Isdin FusionWater Light SPF50 (frasco 50 ml)",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Protector solar",
-    "url": "https://inkafarma.pe/producto/fotoprotector-isdin-fusionwater-light-spf50/074413",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Promo del local",
-   "precio",
-   99.9,
-   124.9,
-   "",
-   "",
-   "Fotoprotector Isdin Fusión Water Medium SPF50 (frasco 50 ml)",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Protector solar",
-    "url": "https://inkafarma.pe/producto/fotoprotector-isdin-fusion-water-medium-spf50/073609",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Promo del local",
-   "precio",
-   99.9,
-   124.9,
-   "",
-   "",
-   "Fotoprotector Isdin Fusión Water Pediatrics SPF50 (frasco 50 ml)",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Protector solar",
-    "url": "https://inkafarma.pe/producto/fotoprotector-isdin-fusion-water-pediatrics-spf50/073610",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Promo del local",
-   "precio",
-   99.9,
-   129.9,
-   "",
-   "",
-   "Fotoprotector Compacto Isdin SPF50 Light (pote 10 gr)",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Protector solar",
-    "url": "https://inkafarma.pe/producto/fotoprotector-compacto-isdin-spf-50-compact-light/093120",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Promo del local",
-   "precio",
-   99.9,
-   129.9,
-   "",
-   "",
-   "Fotoprotector Compacto Isdin SPF50 Medium (pote 10 gr)",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Protector solar",
-    "url": "https://inkafarma.pe/producto/fotoprotector-compacto-isdin-spf-50-compact-medium/093122",
     "canal": "WEB",
     "prod": 1
    }

@@ -1,6 +1,6 @@
 {
  "id": "papajohns",
- "leido": "2026-12-27T15:38",
+ "leido": "2026-12-28T01:15",
  "filas": [
   [
    "Papa Johns",
@@ -142,6 +142,23 @@
    "Papa Johns",
    "Web/app de la marca",
    "precio",
+   29.9,
+   55.8,
+   "",
+   "",
+   "Dúo Papa Locura Grande: Dos Pizzas Grandes Clásicas (+S/6 Agrega 3 Palitos a la Parmesana)",
+   "Promo de la web y app de Papa Johns",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.papajohns.com.pe/duo-papa-locura-grande"
+   }
+  ],
+  [
+   "Papa Johns",
+   "Web/app de la marca",
+   "precio",
    32.9,
    41.8,
    "",
@@ -170,23 +187,6 @@
     "conf": "of",
     "canal": "A",
     "url": "https://www.papajohns.com.pe/combinacion-perfecta"
-   }
-  ],
-  [
-   "Papa Johns",
-   "Web/app de la marca",
-   "precio",
-   39.9,
-   91.8,
-   "",
-   "",
-   "Papa Finde Dúo Grande Clásico: 2 Pizzas Grandes Clásicas",
-   "Promo de la web y app de Papa Johns",
-   "Web/app de la marca",
-   {
-    "conf": "of",
-    "canal": "A",
-    "url": "https://www.papajohns.com.pe/papa-finde-duo-grande-clasico"
    }
   ],
   [
@@ -238,6 +238,23 @@
     "conf": "of",
     "canal": "A",
     "url": "https://www.papajohns.com.pe/como-duo-grande-power"
+   }
+  ],
+  [
+   "Papa Johns",
+   "Web/app de la marca",
+   "precio",
+   49.9,
+   85.8,
+   "",
+   "",
+   "Dúo Papa Locura Familiar: 2 Pizzas Familiares Clásicas",
+   "Promo de la web y app de Papa Johns",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.papajohns.com.pe/duo-papa-locura-familiar"
    }
   ],
   [
@@ -323,23 +340,6 @@
     "conf": "of",
     "canal": "A",
     "url": "https://www.papajohns.com.pe/duo-power-signature"
-   }
-  ],
-  [
-   "Papa Johns",
-   "Web/app de la marca",
-   "precio",
-   69.9,
-   167.7,
-   "",
-   "",
-   "Papa Finde Familiar: 3 pizzas familiares clásicas",
-   "Promo de la web y app de Papa Johns",
-   "Web/app de la marca",
-   {
-    "conf": "of",
-    "canal": "A",
-    "url": "https://www.papajohns.com.pe/papa-finde-familiar"
    }
   ],
   [
