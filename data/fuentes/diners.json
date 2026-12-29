@@ -1,6 +1,6 @@
 {
  "id": "diners",
- "leido": "2026-12-28T21:56",
+ "leido": "2026-12-29T07:27",
  "filas": [
   [
    "Aranwa Hotels Resorts & Spas",
@@ -19,25 +19,6 @@
     "canal": "WEB",
     "url": "https://establecimientos.dinersclub.pe/modotravel/aranwa-hotels-resorts-spas",
     "como": "Usa el código BENEFDINERS4"
-   }
-  ],
-  [
-   "Arennas Mancora",
-   "Diners Club",
-   "porcentaje",
-   25,
-   0,
-   "2026-01-01",
-   "2026-12-28",
-   "25% de descuento sobre el bar del día",
-   "25% de descuento sobre la bar del día.. No acumulable con otras promociones. Tarifa sujeta a disponibilidad. 2 Cupos máximos por día. Para fechas adicionales se aplicará la mejor tarifa del día.…",
-   "Diners Club",
-   {
-    "conf": "of",
-    "cat": "Hospedaje",
-    "canal": "WEB",
-    "url": "https://establecimientos.dinersclub.pe/modotravel/arennas-mancora",
-    "dest": "Piura"
    }
   ],
   [
@@ -114,25 +95,6 @@
     "cat": "Paquetes y tours",
     "canal": "WEB",
     "url": "https://establecimientos.dinersclub.pe/modotravel/costamar-travel"
-   }
-  ],
-  [
-   "Country Club Lima Hotel",
-   "Diners Club",
-   "porcentaje",
-   30,
-   0,
-   "2026-01-01",
-   "2026-12-28",
-   "30% de descuento sobre el bar del día",
-   "30% de descuento sobre la tarifa bar del día. No acumulable con otras promociones. Tarifa sujeta a disponibilidad. 2 Cupos máximos por día. Para fechas adicionales se aplicará la mejor tarifa del…",
-   "Diners Club",
-   {
-    "conf": "of",
-    "cat": "Hospedaje",
-    "canal": "WEB",
-    "url": "https://establecimientos.dinersclub.pe/modotravel/country-club-lima-hotel",
-    "dest": "Lima"
    }
   ],
   [
@@ -299,25 +261,6 @@
     "cat": "Vuelos",
     "canal": "WEB",
     "url": "https://establecimientos.dinersclub.pe/modotravel/latam-airlines-con-diners-travel"
-   }
-  ],
-  [
-   "LP Tarma",
-   "Diners Club",
-   "porcentaje",
-   25,
-   0,
-   "2026-01-01",
-   "2026-12-28",
-   "25% de descuento sobre el bar del día",
-   "25% de descuento sobre la tarifa bar del día. No acumulable con otras promociones. Tarifa sujeta a disponibilidad. 2 Cupos máximos por día. Para fechas adicionales se aplicará la mejor tarifa del…",
-   "Diners Club",
-   {
-    "conf": "of",
-    "cat": "Hospedaje",
-    "canal": "WEB",
-    "url": "https://establecimientos.dinersclub.pe/modotravel/lp-tarma",
-    "dest": "Junín"
    }
   ],
   [

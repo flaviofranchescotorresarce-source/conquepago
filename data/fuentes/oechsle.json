@@ -1,6 +1,6 @@
 {
  "id": "oechsle",
- "leido": "2026-12-28T21:56",
+ "leido": "2026-12-29T07:27",
  "filas": [
   [
    "Oechsle",
@@ -93,6 +93,63 @@
     "conf": "of",
     "cat": "Proteínas y creatina",
     "url": "https://www.oechsle.pe/proteina-pro-whey-1-1-kg---paneton-proton-de-regalo-1002133955/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
+   109.9,
+   139.9,
+   "",
+   "",
+   "FotoUltra Spot Prevent Fusión Fluid SPF 100+ Isdin - Frasco 50 ML",
+   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Protector solar",
+    "url": "https://www.oechsle.pe/fotoultra-spot-prevent-fusion-fluid-spf-100-isdin-frasco-50-ml-1000207875/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
+   109.9,
+   139.9,
+   "",
+   "",
+   "Fotoultra Isdin Redness SPF50",
+   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Protector solar",
+    "url": "https://www.oechsle.pe/fotoultra-isdin-redness-spf50-1000958489/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
+   109.9,
+   139.9,
+   "",
+   "",
+   "Fotoultra100 Isdin Previene Manchas Solares SPF50",
+   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Protector solar",
+    "url": "https://www.oechsle.pe/fotoultra100-isdin-previene-manchas-solares-spf50-1000958454/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -340,6 +397,25 @@
     "conf": "of",
     "cat": "Shampoo y cabello",
     "url": "https://www.oechsle.pe/shampoo-uno-mascara-anabolizante-la-brasiliana-1000841445/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
+   199.9,
+   279.9,
+   "",
+   "",
+   "Serum Isdinceutics Melaclear Advanced",
+   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Piel y belleza",
+    "url": "https://www.oechsle.pe/serum-isdinceutics-melaclear-advanced-1000850778/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -956,6 +1032,44 @@
    "Oechsle",
    "Promo del local",
    "precio",
+   70.7,
+   84.9,
+   "",
+   "",
+   "Gel Shampoo ISDIN Baby Naturals - Frasco 400 ML",
+   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Piel y belleza",
+    "url": "https://www.oechsle.pe/gel-shampoo-isdin-baby-naturals-frasco-400-ml-1000207001/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
+   70.7,
+   84.9,
+   "",
+   "",
+   "Loción Corporal ISDIN Baby Naturals - Frasco 400 ML",
+   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Piel y belleza",
+    "url": "https://www.oechsle.pe/locion-corporal-isdin-baby-naturals-frasco-400-ml-1000207646/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
    75.0,
    180.0,
    "",
@@ -1052,6 +1166,44 @@
    "Promo del local",
    "precio",
    79.9,
+   114.9,
+   "",
+   "",
+   "Fotoprotector Isdin Hydro Oil SPF 30 - Frasco 200 ML",
+   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Protector solar",
+    "url": "https://www.oechsle.pe/fotoprotector-isdin-hydro-oil-spf-30-frasco-200-ml-1000207675/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
+   79.9,
+   124.9,
+   "",
+   "",
+   "Fotoprotector Isdin Hydrolotion SPF 50 - Frasco 200 Ml",
+   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Protector solar",
+    "url": "https://www.oechsle.pe/fotoprotector-isdin-hydrolotion-spf-50-frasco-200-ml-1000224366/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
+   79.9,
    209.0,
    "",
    "",
@@ -1062,6 +1214,25 @@
     "conf": "of",
     "cat": "Proteínas y creatina",
     "url": "https://www.oechsle.pe/proteina-whey-pro-1-kg---chocolate---creatina-universe-nutrition-150-g-1002068365/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
+   79.9,
+   99.9,
+   "",
+   "",
+   "Crema Antiestrías ISDIN Woman",
+   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Piel y belleza",
+    "url": "https://www.oechsle.pe/crema-antiestrias-isdin-woman-1000850779/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -1108,6 +1279,25 @@
    "Oechsle",
    "Promo del local",
    "precio",
+   89.9,
+   114.9,
+   "",
+   "",
+   "Fotoprotector Isdin Extrem Fusion Fluido Ultraligero SPF 50+ Piel Normal a Seca - Tubo 50 ML",
+   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Protector solar",
+    "url": "https://www.oechsle.pe/fotoprotector-isdin-extrem-fusion-fluido-ultraligero-spf-50-piel-normal-a-seca-tubo-50-ml-1000207668/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
    90.0,
    129.0,
    "",
@@ -1138,6 +1328,44 @@
     "conf": "of",
     "cat": "Vitaminas",
     "url": "https://www.oechsle.pe/omega-3-de-90-capsulas-1002080075/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
+   99.9,
+   124.9,
+   "",
+   "",
+   "Fotoprotector Isdin Fusión Water Medium SPF50",
+   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Protector solar",
+    "url": "https://www.oechsle.pe/fotoprotector-isdin-fusion-water-medium-spf50-1000958487/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
+   99.9,
+   124.9,
+   "",
+   "",
+   "Fotoprotector Isdin Fusión Water Pediatrics SPF50",
+   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Protector solar",
+    "url": "https://www.oechsle.pe/fotoprotector-isdin-fusion-water-pediatrics-spf50-1000958483/p",
     "canal": "WEB",
     "prod": 1
    }

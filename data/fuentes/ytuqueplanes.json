@@ -1,6 +1,6 @@
 {
  "id": "ytuqueplanes",
- "leido": "2026-12-28T21:56",
+ "leido": "2026-12-29T07:27",
  "filas": [
   [
    "Amazonas",
@@ -3806,25 +3806,6 @@
    "La Libertad",
    "Promo del local",
    "precio",
-   576.0,
-   640.0,
-   "",
-   "",
-   "Relájate Frente al Mar · 2 noches",
-   "La ofrece Celymar Beach Puerto Morin · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Hospedaje",
-    "canal": "WEB",
-    "dest": "La Libertad",
-    "url": "https://www.ytuqueplanes.com/ofertas/relajate-frente-al-mar-1793"
-   }
-  ],
-  [
-   "La Libertad",
-   "Promo del local",
-   "precio",
    59.0,
    80.0,
    "",
@@ -6802,25 +6783,6 @@
     "canal": "WEB",
     "dest": "Ucayali",
     "url": "https://www.ytuqueplanes.com/ofertas/catarata-de-regalias-una-aventura-inolvidable"
-   }
-  ],
-  [
-   "Ucayali",
-   "Promo del local",
-   "precio",
-   240.9,
-   442.0,
-   "",
-   "",
-   "Costa del Sol Wyndham Pucallpa · 1 noche",
-   "La ofrece Costa del Sol Wyndham Pucallpa · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Hospedaje",
-    "canal": "WEB",
-    "dest": "Ucayali",
-    "url": "https://www.ytuqueplanes.com/ofertas/costa-del-sol-wyndham-pucallpa-1742"
    }
   ],
   [

@@ -1,6 +1,6 @@
 {
  "id": "cuponatic",
- "leido": "2026-12-28T21:56",
+ "leido": "2026-12-29T07:27",
  "filas": [
   [
    "A Mar Cevichería",
@@ -71,24 +71,6 @@
     "conf": "of",
     "cat": "Parques y juegos",
     "url": "https://www.cuponatic.com.pe/descuento/3-horas-de-navegacion-en-velero-paddle-board-en-el-callao?m=entretenimiento&id_descuento=120407",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Aldany Esthetic",
-   "Cuponatic",
-   "precio",
-   59.9,
-   120.0,
-   "",
-   "",
-   "¡Cuerpo de Infarto! 10 Sesiones de Carboxiterapia",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "cat": "Otros",
-    "url": "https://www.cuponatic.com.pe/descuento/cuerpo-de-infarto-10-sesiones-de-carboxiterapia?id_descuento=120332",
     "ciudad": "Lima"
    }
   ],
@@ -646,6 +628,24 @@
    "Cosmos Games S.R.L",
    "Cuponatic",
    "precio",
+   249.0,
+   850.0,
+   "",
+   "2026-12-31",
+   "Alquiler Karaoke + Piso LED + Letreros y Más",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Parques y juegos",
+    "url": "https://www.cuponatic.com.pe/descuento/alquiler-karaoke-piso-led-letreros-y-mas?m=entretenimiento&id_descuento=120288",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Cosmos Games S.R.L",
+   "Cuponatic",
+   "precio",
    279.0,
    850.0,
    "",
@@ -858,6 +858,23 @@
     "conf": "of",
     "cat": "Hospedaje",
     "url": "https://www.cuponatic.com.pe/descuento/habitacion-simple-o-matrimonial-con-vista-al-mar-por-4-horas?m=viajes-y-turismo&id_descuento=119844"
+   }
+  ],
+  [
+   "Cuponatic",
+   "Cuponatic",
+   "precio",
+   89.0,
+   99.0,
+   "",
+   "2026-12-31",
+   "¡Full Day! Cordillera de la Viuda+Santa Rosa de Quives y Más",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Tours de un día",
+    "url": "https://www.cuponatic.com.pe/descuento/full-day-cordillera-de-la-viuda-santa-rosa-de-quives-y-mas?m=viajes-y-turismo&id_descuento=119518"
    }
   ],
   [
@@ -1091,6 +1108,24 @@
     "cat": "Tours de un día",
     "dest": "Cusco",
     "url": "https://www.cuponatic.com.pe/descuento/tour-mistico-full-day-cusco?m=viajes-y-turismo&id_descuento=117567"
+   }
+  ],
+  [
+   "Cusco",
+   "Cuponatic",
+   "precio",
+   59.9,
+   0,
+   "",
+   "2026-12-31",
+   "Montaña 7 Colores Full Day + Desayuno+ Almuerzo Buffet y Más",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Tours de un día",
+    "dest": "Cusco",
+    "url": "https://www.cuponatic.com.pe/descuento/montana-7-colores-full-day-desayuno-almuerzo-buffet-y-mas?m=viajes-y-turismo&id_descuento=118122"
    }
   ],
   [
@@ -1608,24 +1643,6 @@
     "conf": "of",
     "cat": "Pollo a la brasa",
     "url": "https://www.cuponatic.com.pe/descuento/pollo-a-la-lena-papas-ensalada-cremas-1-gaseosa-1-5?m=gastronomia&id_descuento=111887",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "El Mexicano",
-   "Cuponatic",
-   "precio",
-   44.9,
-   59.9,
-   "",
-   "",
-   "¡BARRA LIBRE MEX! + Bebidas Ilimitadas Válido en 4 Locales",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "cat": "Buffet",
-    "url": "https://www.cuponatic.com.pe/descuento/barra-libre-mex-bebidas-ilimitadas-valido-en-4-locales?m=gastronomia&id_descuento=118344",
     "ciudad": "Lima"
    }
   ],
@@ -2567,6 +2584,24 @@
    "Ica",
    "Cuponatic",
    "precio",
+   40.0,
+   139.9,
+   "",
+   "2026-12-31",
+   "Paseo sobre el Mar a las Islas Ballestas",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "dest": "Ica",
+    "url": "https://www.cuponatic.com.pe/descuento/paseo-sobre-el-mar-a-las-islas-ballestas?m=viajes-y-turismo&id_descuento=119837"
+   }
+  ],
+  [
+   "Ica",
+   "Cuponatic",
+   "precio",
    44.9,
    99.9,
    "",
@@ -2862,6 +2897,24 @@
    {
     "conf": "of",
     "url": "https://www.cuponatic.com.pe/descuento/la-bistecca-almuerzo-o-cena-buffet-bebida-4-locales?m=gastronomia&id_descuento=120242",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "La Choza Nautica Breña",
+   "Cuponatic",
+   "precio",
+   19.9,
+   85.0,
+   "",
+   "2026-12-31",
+   "Ronda Chozera para 02: 1 Cebiche + Arroz con mariscos y Más",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "url": "https://www.cuponatic.com.pe/descuento/ronda-chozera-para-02-1-cebiche-arroz-con-mariscos-y-mas?m=gastronomia&id_descuento=120285",
     "ciudad": "Lima"
    }
   ],
@@ -4350,6 +4403,24 @@
     "cat": "Hospedaje",
     "dest": "Lima",
     "url": "https://www.cuponatic.com.pe/descuento/rustica-pachacamac-1-noche-2-adultos-1-nino-desayuno?m=viajes-y-turismo&id_descuento=119549"
+   }
+  ],
+  [
+   "Safari Ranch",
+   "Cuponatic",
+   "precio",
+   44.9,
+   130.0,
+   "",
+   "2026-12-31",
+   "¡Apunta y Dispara! Clases de Tiro en Safari Ranch",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Parques y juegos",
+    "url": "https://www.cuponatic.com.pe/descuento/apunta-y-dispara-clases-de-tiro-en-safari-ranch?m=entretenimiento&id_descuento=118486",
+    "ciudad": "Lima"
    }
   ],
   [

@@ -1,6 +1,6 @@
 {
  "id": "saga",
- "leido": "2026-12-28T21:56",
+ "leido": "2026-12-29T07:27",
  "filas": [
   [
    "Falabella",
@@ -17,6 +17,25 @@
     "conf": "of",
     "cat": "Calzado",
     "url": "https://www.falabella.com.pe/falabella-pe/product/155425840/botin-caminante-nino-bruno-kids-de-cuero-toffee",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Falabella",
+   "Promo del local",
+   "precio",
+   104.9,
+   139.9,
+   "",
+   "",
+   "Bruno Kids · Zapato Pibe Para Niño de Cuero Azul Primeros Pasos",
+   "Lo vende Odad dentro de falabella.com, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Calzado",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/147737935/ZAPATO-PIBE-PARA-NINO-BRUNO-KIDS-DE-CUERO-AZUL-PRIMEROS-PASOS",
     "canal": "WEB",
     "prod": 1
    }
@@ -82,17 +101,17 @@
    "Falabella",
    "Promo del local",
    "precio",
-   111.0,
-   179.0,
+   109.9,
+   149.9,
    "",
    "",
-   "Puma · Zapatilla Niño Running Flyer 3 - 401528-03",
-   "Lo vende Boutique Boys dentro de falabella.com, que pone el precio de antes",
+   "Isdin · Fotoprotector Pediatrics Gel Crema Wet Skin SPF50 250 ml",
+   "",
    "Tienda online",
    {
     "conf": "of",
-    "cat": "Calzado",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/156657784/zapatilla-puma-nino-running-flyer-3-401528-03",
+    "cat": "Protector solar",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/20688004/fotoprotector-gel-cream-pediatrics-spf50-250ml",
     "canal": "WEB",
     "prod": 1
    }
@@ -101,17 +120,17 @@
    "Falabella",
    "Promo del local",
    "precio",
-   111.3,
-   159.0,
+   109.9,
+   204.0,
    "",
    "",
-   "Adidas · Zapatillas Urbanas Bebe Niño Streettalk",
-   "",
+   "Aloha · Zapatos de Cuero para Cabellero de Charol",
+   "Lo vende Aloha Store dentro de falabella.com, que pone el precio de antes",
    "Tienda online",
    {
     "conf": "of",
     "cat": "Calzado",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/21033775/zapatillas-urbanas-bebe-nino-adidas-streettalk",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/159003588/zapatos-de-cuero-para-cabellero-aloha-de-charol",
     "canal": "WEB",
     "prod": 1
    }
@@ -196,25 +215,6 @@
    "Falabella",
    "Promo del local",
    "precio",
-   117.0,
-   179.0,
-   "",
-   "",
-   "Puma · Zapatilla Court Classic Clean AC+ Inf 403752 04 Blanco-Verde para Niños",
-   "Lo vende Punto Sportivo dentro de falabella.com, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Calzado",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/158505402/zapatilla-puma-court-classic-clean-ac-inf-403752-04-blanco-verde-para-ninos",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Falabella",
-   "Promo del local",
-   "precio",
    119.9,
    198.99,
    "",
@@ -283,25 +283,6 @@
     "conf": "of",
     "cat": "Calzado",
     "url": "https://www.falabella.com.pe/falabella-pe/product/20826784/ballerinas-mujer-aldo",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Falabella",
-   "Promo del local",
-   "precio",
-   125.4,
-   209.0,
-   "",
-   "",
-   "Adidas · Zapatillas Running Hombre Galaxy 8",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Calzado",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/80064893/galaxy-8-m",
     "canal": "WEB",
     "prod": 1
    }
@@ -386,6 +367,25 @@
    "Falabella",
    "Promo del local",
    "precio",
+   139.0,
+   206.0,
+   "",
+   "",
+   "Wella · Shampoo Nutritivo 250ml +Mascarilla Invigo Nutri Enrich",
+   "Lo vende Jemma dentro de falabella.com, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/120563336/Shampoo-Nutritivo-250ml-+Mascarilla-Invigo-Nutri-Enrich-Wella",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Falabella",
+   "Promo del local",
+   "precio",
    139.5,
    279.0,
    "",
@@ -397,6 +397,25 @@
     "conf": "of",
     "cat": "Calzado",
     "url": "https://www.falabella.com.pe/falabella-pe/product/80090483/park-st-2-0",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Falabella",
+   "Promo del local",
+   "precio",
+   139.9,
+   199.9,
+   "",
+   "",
+   "New Balance · Zapatillas Running Mujer 430",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Calzado",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/80084731/zapatillas-running-mujer-new-balance-430",
     "canal": "WEB",
     "prod": 1
    }
@@ -462,6 +481,25 @@
    "Falabella",
    "Promo del local",
    "precio",
+   149.9,
+   229.0,
+   "",
+   "",
+   "Puma · Zapatillas Urbanas Hombre Lifestyle Easy",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Calzado",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/20770179/zapatillas-urbanas-hombre-puma-lifestyle-easy",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Falabella",
+   "Promo del local",
+   "precio",
    149.94,
    249.9,
    "",
@@ -481,17 +519,36 @@
    "Falabella",
    "Promo del local",
    "precio",
+   155.4,
+   259.0,
+   "",
+   "",
+   "Adidas · Zapatillas Running Mujer Response 2",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Calzado",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/80065548/zapatillas-running-mujer-adidas-response-2",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Falabella",
+   "Promo del local",
+   "precio",
    159.0,
    309.0,
    "",
    "",
-   "Optimum Nutrition · Proteina Whey Gourmet Series 900 g",
+   "Optimum Nutrition · Proteína Whey Gourmet Series 900 g",
    "Lo vende Luc Nutrition dentro de falabella.com, que pone el precio de antes",
    "Tienda online",
    {
     "conf": "of",
     "cat": "Proteínas y creatina",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/154938987/proteina-whey-gourmet-series-900-g-optimum-nutrition-vainilla-ice-cream-shaker",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/154939005/proteina-whey-gourmet-series-900-g-optimum-nutrition-vainilla-ice-cream-straps",
     "canal": "WEB",
     "prod": 1
    }
@@ -539,6 +596,25 @@
    "Promo del local",
    "precio",
    159.9,
+   239.0,
+   "",
+   "",
+   "Puma · Zapatillas Urbanas Hombre CC Park Vulc",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Calzado",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/21385302/zapatillas-urbanas-hombre-puma-cc-park-vulc",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Falabella",
+   "Promo del local",
+   "precio",
+   159.9,
    259.9,
    "",
    "",
@@ -557,36 +633,17 @@
    "Falabella",
    "Promo del local",
    "precio",
-   160.3,
-   229.0,
+   169.9,
+   259.0,
    "",
    "",
-   "Puma · Zapatillas Urbanas Unisex Rebound Low Metallic",
+   "Puma · Zapatillas Urbanas Mujer Replicatch Ballet L",
    "",
    "Tienda online",
    {
     "conf": "of",
     "cat": "Calzado",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/21382396/zapatillas-urbanas-mujer-puma-rebound-v6-low-metallic-whisper",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Falabella",
-   "Promo del local",
-   "precio",
-   160.65,
-   189.0,
-   "",
-   "",
-   "Qnt · Pack de 12 Barras de Proteina Crunchy Chocolate",
-   "Lo vende The Element Company dentro de falabella.com, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Proteínas y creatina",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/132956859/Pack-x-12-Barra-de-Proteina-Crunchy-Chocolate-QNT",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/80118561/zap-replicatch-ballet-l",
     "canal": "WEB",
     "prod": 1
    }
@@ -690,25 +747,6 @@
    "Falabella",
    "Promo del local",
    "precio",
-   189.0,
-   349.0,
-   "",
-   "",
-   "Reebok · Zapatillas Running Hombre Fuel Flex Run",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Calzado",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/80224675/fuel-flex-run",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Falabella",
-   "Promo del local",
-   "precio",
    189.9,
    299.9,
    "",
@@ -758,44 +796,6 @@
     "conf": "of",
     "cat": "Calzado",
     "url": "https://www.falabella.com.pe/falabella-pe/product/883905309/sand-inf-o-sa-pl-evo4",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Falabella",
-   "Promo del local",
-   "precio",
-   195.3,
-   279.0,
-   "",
-   "",
-   "Adidas · Zapatillas Urbanas Mujer Grand Court Lo",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Calzado",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/21019221/zapatillas-urbanas-mujer-adidas-grand-court-lo",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Falabella",
-   "Promo del local",
-   "precio",
-   198.0,
-   499.0,
-   "",
-   "",
-   "Optimum Nutrition · Creatina Monohidratada 600 g",
-   "Lo vende Luc Nutrition dentro de falabella.com, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Proteínas y creatina",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/132947430/Creatina-Optimum-Nutrition-600-g-Creatina-Monohidratada-ON-+-Shaker-+-Scoop",
     "canal": "WEB",
     "prod": 1
    }
@@ -861,17 +861,17 @@
    "Falabella",
    "Promo del local",
    "precio",
-   205.0,
-   300.0,
+   199.9,
+   359.9,
    "",
    "",
-   "Wella · Shampoo 1000ml Fusion Professional",
-   "Lo vende Jemma dentro de falabella.com, que pone el precio de antes",
+   "New Balance · Zapatillas Urbanas Hombre 237",
+   "",
    "Tienda online",
    {
     "conf": "of",
-    "cat": "Shampoo y cabello",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/120528873/Shampoo-1000ml-Fusion-Reparacion-Intensa-Wella-Professional",
+    "cat": "Calzado",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/80133938/zap-nb-hombre-ms237ga",
     "canal": "WEB",
     "prod": 1
    }
@@ -891,6 +891,25 @@
     "conf": "of",
     "cat": "Shampoo y cabello",
     "url": "https://www.falabella.com.pe/falabella-pe/product/120564648/Shampoo-250ml-+Acondicionador-+Mascarilla-Invigo-Nutri-Enrich-Wella",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Falabella",
+   "Promo del local",
+   "precio",
+   209.0,
+   438.0,
+   "",
+   "",
+   "Linlong · Zapatero Integral 9 Compartimentos 44.8x35x167cm PP PET ABS con Ruedas Pequeñas",
+   "Lo vende Global Home dentro de falabella.com, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Calzado",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/159681976/zapatero-integral-9-compartimentos-44-8x35x167cm-pp-pet-abs-con-ruedas-pequenas",
     "canal": "WEB",
     "prod": 1
    }
@@ -948,44 +967,6 @@
     "conf": "of",
     "cat": "Vitaminas",
     "url": "https://www.falabella.com.pe/falabella-pe/product/155503637/childrens-dha-xtra-aceites-de-pescado-con-omega-3",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Falabella",
-   "Promo del local",
-   "precio",
-   223.2,
-   279.0,
-   "",
-   "",
-   "Adidas · Zapatillas Urbanas Mujer Vl Court Bold",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Calzado",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/20436292/zapatillas-urbanas-mujer-adidas-vl-court-bold",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Falabella",
-   "Promo del local",
-   "precio",
-   235.0,
-   609.0,
-   "",
-   "",
-   "Optimum Nutrition · Proteina Gold Standard Whey 2 LB - Vainilla Ice Cream",
-   "Lo vende Luc Nutrition dentro de falabella.com, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Proteínas y creatina",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/151503941/gold-standard-whey-2-lb-proteina-whey-on-vainilla-ice-cream",
     "canal": "WEB",
     "prod": 1
    }
@@ -1188,32 +1169,13 @@
    59.9,
    "",
    "",
-   "Billabong · Sandalias Hombre",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Calzado",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/883922350/flip-flops-hombre",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Falabella",
-   "Promo del local",
-   "precio",
-   29.95,
-   59.9,
-   "",
-   "",
    "Yamp · Sandalias Niño",
    "",
    "Tienda online",
    {
     "conf": "of",
     "cat": "Calzado",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/883905202/sand-inf-o-sa-classic",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/883904481/sand-inf-o-sa-classic",
     "canal": "WEB",
     "prod": 1
    }
@@ -1241,17 +1203,36 @@
    "Falabella",
    "Promo del local",
    "precio",
-   346.9,
-   529.0,
+   329.9,
+   599.9,
    "",
    "",
-   "Supreme Nutrition · Proteína 100% Hydro Whey Isolate 5.5LB - Vainilla",
-   "Lo vende Scg Store dentro de falabella.com, que pone el precio de antes",
+   "CAT · Botines Hombre Disrupt",
+   "",
    "Tienda online",
    {
     "conf": "of",
-    "cat": "Proteínas y creatina",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/155356921/proteina-100-hydro-whey-isolate-vainilla-5-5lb",
+    "cat": "Calzado",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/80020429/botines-hombre-cat-disrupt",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Falabella",
+   "Promo del local",
+   "precio",
+   329.9,
+   599.9,
+   "",
+   "",
+   "CAT · Botines Hombre Founder",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Calzado",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/21206031/botines-hombre-cat-founder",
     "canal": "WEB",
     "prod": 1
    }
@@ -1298,25 +1279,6 @@
    "Falabella",
    "Promo del local",
    "precio",
-   370.93,
-   529.9,
-   "",
-   "",
-   "Caterpillar · Botines Hombre Crail Sport Mid Negro",
-   "Lo vende Coliseum dentro de falabella.com, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Calzado",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/156088409/botines-hombre-crail-sport-mid-negro",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Falabella",
-   "Promo del local",
-   "precio",
    39.95,
    79.9,
    "",
@@ -1328,44 +1290,6 @@
     "conf": "of",
     "cat": "Calzado",
     "url": "https://www.falabella.com.pe/falabella-pe/product/883211012/sandalias-casuales-mujer-sybilla",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Falabella",
-   "Promo del local",
-   "precio",
-   412.93,
-   589.9,
-   "",
-   "",
-   "Caterpillar · Zapatos Hombre Argon Ct Marrón",
-   "Lo vende Coliseum dentro de falabella.com, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Calzado",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/152900416/zapatos-hombre-argon-ct-marron",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Falabella",
-   "Promo del local",
-   "precio",
-   419.93,
-   599.9,
-   "",
-   "",
-   "Caterpillar · Botines Hombre Surge Hiker Amarillo",
-   "Lo vende Coliseum dentro de falabella.com, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Calzado",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/155132702/botines-hombre-surge-hiker-amarillo",
     "canal": "WEB",
     "prod": 1
    }
@@ -1469,6 +1393,25 @@
    "Falabella",
    "Promo del local",
    "precio",
+   49.95,
+   99.9,
+   "",
+   "",
+   "Newport · Sandalias Hombre",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Calzado",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/883905244/sandalia-hombre",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Falabella",
+   "Promo del local",
+   "precio",
    54.0,
    209.0,
    "",
@@ -1499,6 +1442,25 @@
     "conf": "of",
     "cat": "Proteínas y creatina",
     "url": "https://www.falabella.com.pe/falabella-pe/product/134582877/Proteina-Whey-Pro-1.1-kg-UN-Chocolate",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Falabella",
+   "Promo del local",
+   "precio",
+   54.95,
+   109.9,
+   "",
+   "",
+   "Bubble Gummers · Bubblegummers Zapatos De Vestir Niño 43803",
+   "Lo vende Bata Perú dentro de falabella.com, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Calzado",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/115224901/zapatos-de-vestir-para-nino",
     "canal": "WEB",
     "prod": 1
    }
@@ -1587,6 +1549,44 @@
    119.9,
    "",
    "",
+   "Bubble Gummers · Zapatos De Vestir Niño Bubblegummers Pibe",
+   "Lo vende Bata Perú dentro de falabella.com, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Calzado",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/160969720/zapatos-de-vestir-nino-bubblegummers-pibe",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Falabella",
+   "Promo del local",
+   "precio",
+   59.95,
+   119.9,
+   "",
+   "",
+   "Newport · Zapatillas Urbanas Hombre",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Calzado",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/883382604/zapatos-casuales-hombre-newport",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Falabella",
+   "Promo del local",
+   "precio",
+   59.95,
+   119.9,
+   "",
+   "",
    "Newport · Zapatos de Vestir Hombre",
    "",
    "Tienda online",
@@ -1621,17 +1621,17 @@
    "Falabella",
    "Promo del local",
    "precio",
-   65.94,
-   109.9,
+   65.0,
+   209.0,
    "",
    "",
-   "Diadora · Zapatillas Urbanas Bebe Niño",
-   "",
+   "Universe Nutrition · PACK X 02 - Creatina 150 G - Creatina Monohidratada y Micronizada",
+   "Lo vende Luc Nutrition dentro de falabella.com, que pone el precio de antes",
    "Tienda online",
    {
     "conf": "of",
-    "cat": "Calzado",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/883810601/zapatillas-inf-zp-crego-b-white-24",
+    "cat": "Proteínas y creatina",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/148589164/PACK-X-02-Creatina-Universe-nutrition-150-g-Creatina-Monohidratada-y-Micronizada",
     "canal": "WEB",
     "prod": 1
    }
@@ -1659,25 +1659,6 @@
    "Falabella",
    "Promo del local",
    "precio",
-   68.9,
-   140.0,
-   "",
-   "",
-   "Fitfem · Proteína Fem Pro 1kg Vainilla",
-   "Lo vende Scg Store dentro de falabella.com, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Proteínas y creatina",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/155443972/proteina-fem-pro-fitfem-1-1kg-vainilla",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Falabella",
-   "Promo del local",
-   "precio",
    69.0,
    200.0,
    "",
@@ -1689,6 +1670,44 @@
     "conf": "of",
     "cat": "Proteínas y creatina",
     "url": "https://www.falabella.com.pe/falabella-pe/product/142085541/creatina-monohidratada-kevin-levrone-500gr",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Falabella",
+   "Promo del local",
+   "precio",
+   69.9,
+   149.9,
+   "",
+   "",
+   "Vizzano · Sandalias Casuales Mujer",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Calzado",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/80082801/sandalias-casuales-mujer-vizzano",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Falabella",
+   "Promo del local",
+   "precio",
+   69.95,
+   139.9,
+   "",
+   "",
+   "Bubble Gummers · Zapatillas Casuales Niño Marvel Fabulous",
+   "Lo vende Bata Perú dentro de falabella.com, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Calzado",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/158508180/zapatos-nino-negro-bubblegummers-marvel-181-6306",
     "canal": "WEB",
     "prod": 1
    }
@@ -1754,6 +1773,25 @@
    "Falabella",
    "Promo del local",
    "precio",
+   74.95,
+   149.9,
+   "",
+   "",
+   "Mossimo · Zapatillas Urbanas Mujer",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Calzado",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/883302144/zapatillas-urbanas-mujer-mossimo",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Falabella",
+   "Promo del local",
+   "precio",
    79.0,
    209.0,
    "",
@@ -1765,6 +1803,25 @@
     "conf": "of",
     "cat": "Proteínas y creatina",
     "url": "https://www.falabella.com.pe/falabella-pe/product/138048216/Creatina-Ultimate-Nutrition-300-g-Creatina-Monohidratada-+-scoop-+-pulsera",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Falabella",
+   "Promo del local",
+   "precio",
+   79.9,
+   149.9,
+   "",
+   "",
+   "Vizzano · Sandalias Casuales Mujer",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Calzado",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/80082797/sandalias-casuales-mujer-vizzano",
     "canal": "WEB",
     "prod": 1
    }
@@ -1796,25 +1853,6 @@
    199.9,
    "",
    "",
-   "R18 · Zapatillas Urbanas Hombre Lima",
-   "Lo vende Footloose dentro de falabella.com, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Calzado",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/128457153/ZAPATILLAS-URBANAS-HOMBRES-R18-R18-XW005-39-44",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Falabella",
-   "Promo del local",
-   "precio",
-   79.9,
-   199.9,
-   "",
-   "",
    "R18 · Zapatillas Urbanas Mujer Lima",
    "Lo vende Footloose dentro de falabella.com, que pone el precio de antes",
    "Tienda online",
@@ -1822,25 +1860,6 @@
     "conf": "of",
     "cat": "Calzado",
     "url": "https://www.falabella.com.pe/falabella-pe/product/148222000/Zapatillas-Urbanas-Mujer-R18",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Falabella",
-   "Promo del local",
-   "precio",
-   79.95,
-   159.9,
-   "",
-   "",
-   "Vizzano · Zapatos de Vestir Mujer",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Calzado",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/80006619/zapatos-de-vestir-mujer-vizzano",
     "canal": "WEB",
     "prod": 1
    }
@@ -1879,25 +1898,6 @@
     "conf": "of",
     "cat": "Shampoo y cabello",
     "url": "https://www.falabella.com.pe/falabella-pe/product/120558142/Shampoo-250ml-Fusion-Reparacion-Intensa-Wella-Professional",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Falabella",
-   "Promo del local",
-   "precio",
-   83.93,
-   109.9,
-   "",
-   "",
-   "Newport · Zapatos Casuales Hombre",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Calzado",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/883474642/zapatos-casuales-hombre-newport",
     "canal": "WEB",
     "prod": 1
    }
@@ -1967,25 +1967,6 @@
    129.9,
    "",
    "",
-   "Isdin · Fotoprotector Compacto Light SPF50 10 gr",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Protector solar",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/80000072/fotoprotector-compact-light-spf50-10g",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Falabella",
-   "Promo del local",
-   "precio",
-   94.9,
-   129.9,
-   "",
-   "",
    "Isdin · Fotoprotector Compacto Medium SPF50 10 gr",
    "",
    "Tienda online",
@@ -1993,25 +1974,6 @@
     "conf": "of",
     "cat": "Protector solar",
     "url": "https://www.falabella.com.pe/falabella-pe/product/80000154/Fotoprotector-Compact-Medium-Spf50-10g-Isdin",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Falabella",
-   "Promo del local",
-   "precio",
-   95.94,
-   159.9,
-   "",
-   "",
-   "Vizzano · Zapatos de Vestir Mujer",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Calzado",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/80191664/zapato-1220-317-31310",
     "canal": "WEB",
     "prod": 1
    }
@@ -2050,25 +2012,6 @@
     "conf": "of",
     "cat": "Calzado",
     "url": "https://www.falabella.com.pe/falabella-pe/product/154534713/sandalias-mujer-vizzano",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Falabella",
-   "Promo del local",
-   "precio",
-   99.9,
-   149.0,
-   "",
-   "",
-   "Bashira · Sandalias para dama AYRA NEGRO BRILLO",
-   "Lo vende Bashira dentro de falabella.com, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Calzado",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/159279495/sandalias-para-dama-ayra-negro-brillo",
     "canal": "WEB",
     "prod": 1
    }
@@ -2126,44 +2069,6 @@
     "conf": "of",
     "cat": "Vitaminas",
     "url": "https://www.falabella.com.pe/falabella-pe/product/155504730/now-suplementos-ultra-omega-3-180-capsulas-blandas",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Falabella",
-   "Tarjeta CMR Falabella",
-   "precio",
-   328.9,
-   529.0,
-   "",
-   "",
-   "Supreme Nutrition · Proteína 100% Hydro Whey Isolate 5.5LB - Vainilla",
-   "Con otro medio de pago: S/346.9 · Lo vende Scg Store dentro de falabella.com, que pone el precio de antes",
-   "Tarjeta CMR Falabella",
-   {
-    "conf": "of",
-    "cat": "Proteínas y creatina",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/155356921/proteina-100-hydro-whey-isolate-vainilla-5-5lb",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Falabella",
-   "Tarjeta CMR Falabella",
-   "precio",
-   64.9,
-   140.0,
-   "",
-   "",
-   "Fitfem · Proteína Fem Pro 1kg Vainilla",
-   "Con otro medio de pago: S/68.9 · Lo vende Scg Store dentro de falabella.com, que pone el precio de antes",
-   "Tarjeta CMR Falabella",
-   {
-    "conf": "of",
-    "cat": "Proteínas y creatina",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/155443972/proteina-fem-pro-fitfem-1-1kg-vainilla",
     "canal": "WEB",
     "prod": 1
    }

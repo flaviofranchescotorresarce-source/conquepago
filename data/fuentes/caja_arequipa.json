@@ -1,6 +1,6 @@
 {
  "id": "caja_arequipa",
- "leido": "2026-12-28T21:56",
+ "leido": "2026-12-29T07:27",
  "filas": [
   [
    "Alfa",
@@ -21,6 +21,32 @@
    }
   ],
   [
+   "Barra 420",
+   "Tarjeta Caja Arequipa",
+   "porcentaje",
+   20,
+   0,
+   "2026-07-30",
+   "2027-07-30",
+   "20% de descuento en toda la carta",
+   "Válido para un descuento máximo de S/100 por mesa y/o pedido · Promoción vigente de martes a domingo de 11am a 4pm",
+   "Tarjeta Caja Arequipa",
+   {
+    "conf": "of",
+    "ciudad": "AQP",
+    "url": "https://www.cajaarequipa.pe/programa-de-beneficios/restaurantes/barra-420/",
+    "dias": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "tope": 100.0
+   }
+  ],
+  [
    "Brunno Pizzería",
    "Tarjeta Caja Arequipa",
    "porcentaje",
@@ -35,26 +61,6 @@
     "conf": "of",
     "ciudad": "AQP",
     "url": "https://www.cajaarequipa.pe/programa-de-beneficios/restaurantes/brunno-pizzeria/"
-   }
-  ],
-  [
-   "Cassinelli",
-   "Tarjeta Caja Arequipa",
-   "porcentaje",
-   10,
-   0,
-   "2026-10-29",
-   "2026-12-28",
-   "10% de descuento por compras desde s/1,499 · Descuento máximo de S/200 en toda la tienda",
-   "Promoción válida del 29 de octubre al 28 de diciembre del 2026 o hasta agotar fondo promocional de S/4,000. · Participan las Tarjetas de Débito de Caja Arequipa. · No válido para ventas…",
-   "Tarjeta Caja Arequipa",
-   {
-    "conf": "of",
-    "ciudad": "AQP",
-    "cat": "Hogar y regalos",
-    "url": "https://www.cajaarequipa.pe/programa-de-beneficios/hogar-y-servicios/cassinelli/",
-    "min": 1499.0,
-    "tope": 200.0
    }
   ],
   [
