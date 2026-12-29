@@ -1,6 +1,6 @@
 {
  "id": "cuponatic",
- "leido": "2026-12-28T13:58",
+ "leido": "2026-12-28T21:56",
  "filas": [
   [
    "A Mar Cevichería",
@@ -546,7 +546,7 @@
    47.9,
    107.0,
    "",
-   "2026-12-31",
+   "2027-01-31",
    "Cineplanet: 2 Entradas+ Pop Corn Gigante + 2 Bebidas Grandes",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
@@ -658,6 +658,23 @@
     "cat": "Parques y juegos",
     "url": "https://www.cuponatic.com.pe/descuento/alquiler-karaoke-piso-led-letreros-y-mas?m=entretenimiento&id_descuento=119463",
     "ciudad": "Lima"
+   }
+  ],
+  [
+   "Cuponatic",
+   "Cuponatic",
+   "precio",
+   145.0,
+   159.0,
+   "",
+   "2026-12-30",
+   "Año Nuevo en Huarmey Frente al Mar: Tuquillo, Pocitas y Mas",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "url": "https://www.cuponatic.com.pe/descuento/ano-nuevo-en-huarmey-frente-al-mar-tuquillo-pocitas-y-mas?m=viajes-y-turismo&id_descuento=120682"
    }
   ],
   [
@@ -805,24 +822,6 @@
     "conf": "of",
     "cat": "Sushi",
     "url": "https://www.cuponatic.com.pe/descuento/almuerzo-buffet-makis-comida-marina-oriental-y-mas?m=gastronomia&id_descuento=120149",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Cuponatic",
-   "Cuponatic",
-   "precio",
-   44.9,
-   59.0,
-   "",
-   "",
-   "Full Day en Granja Interactiva Fundo San Vicente",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "cat": "Parques y juegos",
-    "url": "https://www.cuponatic.com.pe/descuento/full-day-en-granja-interactiva-fundo-san-vicente?m=entretenimiento&id_descuento=120298",
     "ciudad": "Lima"
    }
   ],
@@ -1860,6 +1859,24 @@
     "cat": "Parques y juegos",
     "url": "https://www.cuponatic.com.pe/descuento/vuela-sobre-la-costa-verde-en-paratrike-video-full-hd?m=entretenimiento&id_descuento=120490",
     "ciudad": "Lima"
+   }
+  ],
+  [
+   "Forasteros Travel Tours",
+   "Cuponatic",
+   "precio",
+   125.0,
+   139.0,
+   "",
+   "2026-12-30",
+   "Recibe Año Nuevo en Lunahuaná: Fiesta Blanca, Fogata y Mas",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "dest": "Lima",
+    "url": "https://www.cuponatic.com.pe/descuento/recibe-ano-nuevo-en-lunahuana-fiesta-blanca-fogata-y-mas?m=viajes-y-turismo&id_descuento=120683"
    }
   ],
   [

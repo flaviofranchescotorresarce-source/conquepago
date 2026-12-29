@@ -1,64 +1,7 @@
 {
  "id": "inkafarma",
- "leido": "2026-12-28T13:58",
+ "leido": "2026-12-28T21:56",
  "filas": [
-  [
-   "Inkafarma",
-   "Billetera Sip",
-   "precio",
-   101.9,
-   139.9,
-   "",
-   "",
-   "Fotoprotector Gel Cream Isdin Pediatrics 50+ (tubo 250 ml)",
-   "Con otro medio de pago: S/107.3",
-   "Billetera Sip",
-   {
-    "conf": "of",
-    "cat": "Protector solar",
-    "url": "https://inkafarma.pe/producto/fotoprotector-gel-cream-isdin-pediatrics-50+/074117",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Billetera Sip",
-   "precio",
-   101.9,
-   139.9,
-   "",
-   "",
-   "Fotoprotector Gel Cream Isdin Wet Skin 50 SPF (tubo 250 ml)",
-   "Con otro medio de pago: S/107.3",
-   "Billetera Sip",
-   {
-    "conf": "of",
-    "cat": "Protector solar",
-    "url": "https://inkafarma.pe/producto/fotoprotector-gel-cream-isdin-wet-skin-50-spf/074118",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Billetera Sip",
-   "precio",
-   101.9,
-   139.9,
-   "",
-   "",
-   "Fotoprotector en Spray Isdin Transparent Day Wet Skin SPF 50+ (frasco 250 ml)",
-   "Con otro medio de pago: S/107.3",
-   "Billetera Sip",
-   {
-    "conf": "of",
-    "cat": "Protector solar",
-    "url": "https://inkafarma.pe/producto/fotoprotector-en-spray-isdin-transparent-250ml/027936",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
   [
    "Inkafarma",
    "Billetera Sip",
@@ -112,6 +55,63 @@
     "conf": "of",
     "cat": "Proteínas y creatina",
     "url": "https://inkafarma.pe/producto/creatine-unflavored-polvo-para-solucion-oral/037896",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Billetera Sip",
+   "precio",
+   115.1,
+   139.9,
+   "",
+   "",
+   "Fotoprotector Gel Cream Isdin Pediatrics 50+ (tubo 250 ml)",
+   "Con otro medio de pago: S/119.9",
+   "Billetera Sip",
+   {
+    "conf": "of",
+    "cat": "Protector solar",
+    "url": "https://inkafarma.pe/producto/fotoprotector-gel-cream-isdin-pediatrics-50+/074117",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Billetera Sip",
+   "precio",
+   115.1,
+   139.9,
+   "",
+   "",
+   "Fotoprotector Gel Cream Isdin Wet Skin 50 SPF (tubo 250 ml)",
+   "Con otro medio de pago: S/119.9",
+   "Billetera Sip",
+   {
+    "conf": "of",
+    "cat": "Protector solar",
+    "url": "https://inkafarma.pe/producto/fotoprotector-gel-cream-isdin-wet-skin-50-spf/074118",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Billetera Sip",
+   "precio",
+   134.3,
+   169.8,
+   "",
+   "",
+   "Pack Isdin Baby Shampoo + Loción Corporal (super pack)",
+   "Con otro medio de pago: S/141.4",
+   "Billetera Sip",
+   {
+    "conf": "of",
+    "cat": "Piel y belleza",
+    "url": "https://inkafarma.pe/producto/pack-isdin-baby-shampoo-locion-corporal/PACKDB5",
     "canal": "WEB",
     "prod": 1
    }
@@ -329,25 +329,6 @@
    "Inkafarma",
    "Billetera Sip",
    "precio",
-   34.9,
-   48.2,
-   "",
-   "",
-   "Pack Shampoo y Acondicionador Pantene Pro-V Colageno (super pack)",
-   "Con otro medio de pago: S/36.9",
-   "Billetera Sip",
-   {
-    "conf": "of",
-    "cat": "Shampoo y cabello",
-    "url": "https://inkafarma.pe/producto/pack-shampoo-y-acondionador-pantene-colageno/PACKCB04",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Billetera Sip",
-   "precio",
    35.5,
    49.9,
    "",
@@ -500,6 +481,25 @@
    "Inkafarma",
    "Billetera Sip",
    "precio",
+   67.1,
+   84.9,
+   "",
+   "",
+   "Loción Corporal ISDIN Baby Naturals (frasco 400 ml)",
+   "Con otro medio de pago: S/70.7",
+   "Billetera Sip",
+   {
+    "conf": "of",
+    "cat": "Piel y belleza",
+    "url": "https://inkafarma.pe/producto/locion-corporal-isdin-baby-naturals-400-ml/034581",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Billetera Sip",
+   "precio",
    75.9,
    99.9,
    "",
@@ -625,25 +625,6 @@
     "conf": "of",
     "cat": "Shampoo y cabello",
     "url": "https://inkafarma.pe/producto/shampoo-sedal-zero-caspa-2-en-1-frasco-340-ml/038392",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Billetera Sip",
-   "precio",
-   90.1,
-   129.9,
-   "",
-   "",
-   "Fotoprotector Compacto Isdin SPF50 Medium (pote 10 gr)",
-   "Con otro medio de pago: S/94.9",
-   "Billetera Sip",
-   {
-    "conf": "of",
-    "cat": "Protector solar",
-    "url": "https://inkafarma.pe/producto/fotoprotector-compacto-isdin-spf-50-compact-medium/093122",
     "canal": "WEB",
     "prod": 1
    }
@@ -804,63 +785,6 @@
    "Inkafarma",
    "Promo del local",
    "precio",
-   107.3,
-   139.9,
-   "",
-   "",
-   "Fotoprotector Gel Cream Isdin Pediatrics 50+ (tubo 250 ml)",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Protector solar",
-    "url": "https://inkafarma.pe/producto/fotoprotector-gel-cream-isdin-pediatrics-50+/074117",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Promo del local",
-   "precio",
-   107.3,
-   139.9,
-   "",
-   "",
-   "Fotoprotector Gel Cream Isdin Wet Skin 50 SPF (tubo 250 ml)",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Protector solar",
-    "url": "https://inkafarma.pe/producto/fotoprotector-gel-cream-isdin-wet-skin-50-spf/074118",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Promo del local",
-   "precio",
-   107.3,
-   139.9,
-   "",
-   "",
-   "Fotoprotector en Spray Isdin Transparent Day Wet Skin SPF 50+ (frasco 250 ml)",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Protector solar",
-    "url": "https://inkafarma.pe/producto/fotoprotector-en-spray-isdin-transparent-250ml/027936",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Promo del local",
-   "precio",
    109.9,
    139.9,
    "",
@@ -929,6 +853,63 @@
     "conf": "of",
     "cat": "Proteínas y creatina",
     "url": "https://inkafarma.pe/producto/creatine-unflavored-polvo-para-solucion-oral/037896",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   119.9,
+   139.9,
+   "",
+   "",
+   "Fotoprotector Gel Cream Isdin Pediatrics 50+ (tubo 250 ml)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Protector solar",
+    "url": "https://inkafarma.pe/producto/fotoprotector-gel-cream-isdin-pediatrics-50+/074117",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   119.9,
+   139.9,
+   "",
+   "",
+   "Fotoprotector Gel Cream Isdin Wet Skin 50 SPF (tubo 250 ml)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Protector solar",
+    "url": "https://inkafarma.pe/producto/fotoprotector-gel-cream-isdin-wet-skin-50-spf/074118",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   141.4,
+   169.8,
+   "",
+   "",
+   "Pack Isdin Baby Shampoo + Loción Corporal (super pack)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Piel y belleza",
+    "url": "https://inkafarma.pe/producto/pack-isdin-baby-shampoo-locion-corporal/PACKDB5",
     "canal": "WEB",
     "prod": 1
    }
@@ -1241,25 +1222,6 @@
    "Inkafarma",
    "Promo del local",
    "precio",
-   36.9,
-   48.2,
-   "",
-   "",
-   "Pack Shampoo y Acondicionador Pantene Pro-V Colageno (super pack)",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Shampoo y cabello",
-    "url": "https://inkafarma.pe/producto/pack-shampoo-y-acondionador-pantene-colageno/PACKCB04",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Promo del local",
-   "precio",
    37.4,
    49.9,
    "",
@@ -1469,6 +1431,25 @@
    "Inkafarma",
    "Promo del local",
    "precio",
+   70.7,
+   84.9,
+   "",
+   "",
+   "Loción Corporal ISDIN Baby Naturals (frasco 400 ml)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Piel y belleza",
+    "url": "https://inkafarma.pe/producto/locion-corporal-isdin-baby-naturals-400-ml/034581",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
    79.9,
    99.9,
    "",
@@ -1499,25 +1480,6 @@
     "conf": "of",
     "cat": "Proteínas y creatina",
     "url": "https://inkafarma.pe/producto/demolitor-creatina-monohidratada-con-maca-polvo/067294",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Promo del local",
-   "precio",
-   94.9,
-   129.9,
-   "",
-   "",
-   "Fotoprotector Compacto Isdin SPF50 Medium (pote 10 gr)",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Protector solar",
-    "url": "https://inkafarma.pe/producto/fotoprotector-compacto-isdin-spf-50-compact-medium/093122",
     "canal": "WEB",
     "prod": 1
    }

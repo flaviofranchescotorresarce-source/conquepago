@@ -1,83 +1,7 @@
 {
  "id": "mifarma",
- "leido": "2026-12-28T13:58",
+ "leido": "2026-12-28T21:56",
  "filas": [
-  [
-   "Mifarma",
-   "Billetera Sip",
-   "precio",
-   100.3,
-   124.9,
-   "",
-   "",
-   "Fotoprotector Isdin FusionWater Light SPF50 (frasco 50 ml)",
-   "Con otro medio de pago: S/105.6",
-   "Billetera Sip",
-   {
-    "conf": "of",
-    "cat": "Protector solar",
-    "url": "https://www.mifarma.com.pe/producto/fotoprotector-isdin-fusionwater-light-spf50/074413",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Mifarma",
-   "Billetera Sip",
-   "precio",
-   100.3,
-   124.9,
-   "",
-   "",
-   "Fotoprotector Isdin Fusión Water Medium SPF50 (frasco 50 ml)",
-   "Con otro medio de pago: S/105.6",
-   "Billetera Sip",
-   {
-    "conf": "of",
-    "cat": "Protector solar",
-    "url": "https://www.mifarma.com.pe/producto/fotoprotector-isdin-fusion-water-medium-spf50/073609",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Mifarma",
-   "Billetera Sip",
-   "precio",
-   101.9,
-   139.9,
-   "",
-   "",
-   "Fotoprotector Gel Cream Isdin Pediatrics 50+ (tubo 250 ml)",
-   "Con otro medio de pago: S/107.3",
-   "Billetera Sip",
-   {
-    "conf": "of",
-    "cat": "Protector solar",
-    "url": "https://www.mifarma.com.pe/producto/fotoprotector-gel-cream-isdin-pediatrics-50+/074117",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Mifarma",
-   "Billetera Sip",
-   "precio",
-   101.9,
-   139.9,
-   "",
-   "",
-   "Fotoprotector Gel Cream Isdin Wet Skin 50 SPF (tubo 250 ml)",
-   "Con otro medio de pago: S/107.3",
-   "Billetera Sip",
-   {
-    "conf": "of",
-    "cat": "Protector solar",
-    "url": "https://www.mifarma.com.pe/producto/fotoprotector-gel-cream-isdin-wet-skin-50-spf/074118",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
   [
    "Mifarma",
    "Billetera Sip",
@@ -101,17 +25,74 @@
    "Mifarma",
    "Billetera Sip",
    "precio",
-   113.8,
+   106.6,
+   129.9,
+   "",
+   "",
+   "FotoUltra 100 Isdin Active Unify Fusión Fluid Color (frasco 50 ml)",
+   "Con otro medio de pago: S/109.9",
+   "Billetera Sip",
+   {
+    "conf": "of",
+    "cat": "Protector solar",
+    "url": "https://www.mifarma.com.pe/producto/fotoultra-100-isdin-active-unify-fusion-fluid-colo/012237",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Mifarma",
+   "Billetera Sip",
+   "precio",
+   106.6,
    139.9,
    "",
    "",
    "Fotoprotector Isdin FusionWater Magic Repair SPF50 (frasco 50 ml)",
-   "Con otro medio de pago: S/119.8",
+   "Con otro medio de pago: S/109.9",
    "Billetera Sip",
    {
     "conf": "of",
     "cat": "Protector solar",
     "url": "https://www.mifarma.com.pe/producto/fotoprotector-isdin-fusion-water-magic-repair/077779",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Mifarma",
+   "Billetera Sip",
+   "precio",
+   115.1,
+   139.9,
+   "",
+   "",
+   "Fotoprotector Gel Cream Isdin Pediatrics 50+ (tubo 250 ml)",
+   "Con otro medio de pago: S/119.9",
+   "Billetera Sip",
+   {
+    "conf": "of",
+    "cat": "Protector solar",
+    "url": "https://www.mifarma.com.pe/producto/fotoprotector-gel-cream-isdin-pediatrics-50+/074117",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Mifarma",
+   "Billetera Sip",
+   "precio",
+   115.1,
+   139.9,
+   "",
+   "",
+   "Fotoprotector Gel Cream Isdin Wet Skin 50 SPF (tubo 250 ml)",
+   "Con otro medio de pago: S/119.9",
+   "Billetera Sip",
+   {
+    "conf": "of",
+    "cat": "Protector solar",
+    "url": "https://www.mifarma.com.pe/producto/fotoprotector-gel-cream-isdin-wet-skin-50-spf/074118",
     "canal": "WEB",
     "prod": 1
    }
@@ -131,6 +112,25 @@
     "conf": "of",
     "cat": "Shampoo y cabello",
     "url": "https://www.mifarma.com.pe/producto/shampoo-anticaida-ducray-anaphase/085493",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Mifarma",
+   "Billetera Sip",
+   "precio",
+   116.3,
+   141,
+   "",
+   "",
+   "Baño y Shampoo Eucerin Baby (frasco 400 ml)",
+   "Con otro medio de pago: S/119.9",
+   "Billetera Sip",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://www.mifarma.com.pe/producto/bano-y-shampoo-eucerin-baby-para-piel-sensible/010767",
     "canal": "WEB",
     "prod": 1
    }
@@ -245,25 +245,6 @@
     "conf": "of",
     "cat": "Proteínas y creatina",
     "url": "https://www.mifarma.com.pe/producto/iso-xp-100-proteina-isolatada-sabor-chocolate/069091",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Mifarma",
-   "Billetera Sip",
-   "precio",
-   218.5,
-   299.9,
-   "",
-   "",
-   "Serum Isdinceutics Retinal Intense (frasco 50 ml)",
-   "Con otro medio de pago: S/230",
-   "Billetera Sip",
-   {
-    "conf": "of",
-    "cat": "Piel y belleza",
-    "url": "https://www.mifarma.com.pe/producto/serum-isdinceutics-retinal-intense/071866",
     "canal": "WEB",
     "prod": 1
    }
@@ -576,32 +557,32 @@
    "Mifarma",
    "Billetera Sip",
    "precio",
-   92.3,
+   87.2,
    114.9,
    "",
    "",
-   "Fotoprotector ISDIN Fusion Water Magic SPF50 (frasco 50 ml)",
-   "Con otro medio de pago: S/93.9",
+   "Fotoprotector Isdin Extrem Fusion Fluido Ultraligero SPF 50+ Piel Normal a Seca (tubo 50 ml)",
+   "Con otro medio de pago: S/89.9",
    "Billetera Sip",
    {
     "conf": "of",
     "cat": "Protector solar",
-    "url": "https://www.mifarma.com.pe/producto/fotoprotector-isdin-fusion-water-magic-spf50/069106",
+    "url": "https://www.mifarma.com.pe/producto/fotoprotector-isdin-extrem-fusion-fluido-ultralige/002952",
     "canal": "WEB",
     "prod": 1
    }
   ],
   [
    "Mifarma",
-   "Promo del local",
+   "Billetera Sip",
    "precio",
-   105.6,
+   96.9,
    124.9,
    "",
    "",
    "Fotoprotector Isdin FusionWater Light SPF50 (frasco 50 ml)",
-   "",
-   "Tienda online",
+   "Con otro medio de pago: S/99.9",
+   "Billetera Sip",
    {
     "conf": "of",
     "cat": "Protector solar",
@@ -612,15 +593,15 @@
   ],
   [
    "Mifarma",
-   "Promo del local",
+   "Billetera Sip",
    "precio",
-   105.6,
+   96.9,
    124.9,
    "",
    "",
    "Fotoprotector Isdin Fusión Water Medium SPF50 (frasco 50 ml)",
-   "",
-   "Tienda online",
+   "Con otro medio de pago: S/99.9",
+   "Billetera Sip",
    {
     "conf": "of",
     "cat": "Protector solar",
@@ -633,17 +614,17 @@
    "Mifarma",
    "Promo del local",
    "precio",
-   107.3,
-   139.9,
+   109.9,
+   129.9,
    "",
    "",
-   "Fotoprotector Gel Cream Isdin Pediatrics 50+ (tubo 250 ml)",
+   "FotoUltra 100 Isdin Active Unify Fusión Fluid Color (frasco 50 ml)",
    "",
    "Tienda online",
    {
     "conf": "of",
     "cat": "Protector solar",
-    "url": "https://www.mifarma.com.pe/producto/fotoprotector-gel-cream-isdin-pediatrics-50+/074117",
+    "url": "https://www.mifarma.com.pe/producto/fotoultra-100-isdin-active-unify-fusion-fluid-colo/012237",
     "canal": "WEB",
     "prod": 1
    }
@@ -652,17 +633,17 @@
    "Mifarma",
    "Promo del local",
    "precio",
-   107.3,
+   109.9,
    139.9,
    "",
    "",
-   "Fotoprotector Gel Cream Isdin Wet Skin 50 SPF (tubo 250 ml)",
+   "Fotoprotector Isdin FusionWater Magic Repair SPF50 (frasco 50 ml)",
    "",
    "Tienda online",
    {
     "conf": "of",
     "cat": "Protector solar",
-    "url": "https://www.mifarma.com.pe/producto/fotoprotector-gel-cream-isdin-wet-skin-50-spf/074118",
+    "url": "https://www.mifarma.com.pe/producto/fotoprotector-isdin-fusion-water-magic-repair/077779",
     "canal": "WEB",
     "prod": 1
    }
@@ -690,17 +671,17 @@
    "Mifarma",
    "Promo del local",
    "precio",
-   119.8,
+   119.9,
    139.9,
    "",
    "",
-   "Fotoprotector Isdin FusionWater Magic Repair SPF50 (frasco 50 ml)",
+   "Fotoprotector Gel Cream Isdin Pediatrics 50+ (tubo 250 ml)",
    "",
    "Tienda online",
    {
     "conf": "of",
     "cat": "Protector solar",
-    "url": "https://www.mifarma.com.pe/producto/fotoprotector-isdin-fusion-water-magic-repair/077779",
+    "url": "https://www.mifarma.com.pe/producto/fotoprotector-gel-cream-isdin-pediatrics-50+/074117",
     "canal": "WEB",
     "prod": 1
    }
@@ -709,7 +690,26 @@
    "Mifarma",
    "Promo del local",
    "precio",
-   119.8,
+   119.9,
+   139.9,
+   "",
+   "",
+   "Fotoprotector Gel Cream Isdin Wet Skin 50 SPF (tubo 250 ml)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Protector solar",
+    "url": "https://www.mifarma.com.pe/producto/fotoprotector-gel-cream-isdin-wet-skin-50-spf/074118",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Mifarma",
+   "Promo del local",
+   "precio",
+   119.9,
    141,
    "",
    "",
@@ -823,6 +823,25 @@
    "Mifarma",
    "Promo del local",
    "precio",
+   199.9,
+   299.9,
+   "",
+   "",
+   "Serum Isdinceutics Retinal Intense (frasco 50 ml)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Piel y belleza",
+    "url": "https://www.mifarma.com.pe/producto/serum-isdinceutics-retinal-intense/071866",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Mifarma",
+   "Promo del local",
+   "precio",
    209.9,
    344.7,
    "",
@@ -853,25 +872,6 @@
     "conf": "of",
     "cat": "Proteínas y creatina",
     "url": "https://www.mifarma.com.pe/producto/iso-xp-100-proteina-isolatada-sabor-chocolate/069091",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Mifarma",
-   "Promo del local",
-   "precio",
-   230,
-   299.9,
-   "",
-   "",
-   "Serum Isdinceutics Retinal Intense (frasco 50 ml)",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Piel y belleza",
-    "url": "https://www.mifarma.com.pe/producto/serum-isdinceutics-retinal-intense/071866",
     "canal": "WEB",
     "prod": 1
    }
@@ -1204,6 +1204,25 @@
    "Promo del local",
    "precio",
    89.9,
+   114.9,
+   "",
+   "",
+   "Fotoprotector Isdin Extrem Fusion Fluido Ultraligero SPF 50+ Piel Normal a Seca (tubo 50 ml)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Protector solar",
+    "url": "https://www.mifarma.com.pe/producto/fotoprotector-isdin-extrem-fusion-fluido-ultralige/002952",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Mifarma",
+   "Promo del local",
+   "precio",
+   89.9,
    119.9,
    "",
    "",
@@ -1241,17 +1260,36 @@
    "Mifarma",
    "Promo del local",
    "precio",
-   93.9,
-   114.9,
+   99.9,
+   124.9,
    "",
    "",
-   "Fotoprotector ISDIN Fusion Water Magic SPF50 (frasco 50 ml)",
+   "Fotoprotector Isdin FusionWater Light SPF50 (frasco 50 ml)",
    "",
    "Tienda online",
    {
     "conf": "of",
     "cat": "Protector solar",
-    "url": "https://www.mifarma.com.pe/producto/fotoprotector-isdin-fusion-water-magic-spf50/069106",
+    "url": "https://www.mifarma.com.pe/producto/fotoprotector-isdin-fusionwater-light-spf50/074413",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Mifarma",
+   "Promo del local",
+   "precio",
+   99.9,
+   124.9,
+   "",
+   "",
+   "Fotoprotector Isdin Fusión Water Medium SPF50 (frasco 50 ml)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Protector solar",
+    "url": "https://www.mifarma.com.pe/producto/fotoprotector-isdin-fusion-water-medium-spf50/073609",
     "canal": "WEB",
     "prod": 1
    }

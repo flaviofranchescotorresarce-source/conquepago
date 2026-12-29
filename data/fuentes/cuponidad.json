@@ -1,6 +1,6 @@
 {
  "id": "cuponidad",
- "leido": "2026-12-28T13:58",
+ "leido": "2026-12-28T21:56",
  "filas": [
   [
    "1click.pe",
@@ -8450,7 +8450,7 @@
    "Cuponidad",
    "precio",
    30.9,
-   50.0,
+   0,
    "",
    "",
    "Mr. Joy : Juega por 150 minutos (2:30 hrs). Válido en sus 3 locales. Lunes a Domingo.",
@@ -8769,7 +8769,7 @@
    "Panetones Bimbo",
    "Cuponidad",
    "precio",
-   95.0,
+   79.9,
    139.0,
    "",
    "",
@@ -8786,7 +8786,7 @@
      4,
      5
     ],
-    "url": "https://cuponidad.pe/caja-de-6-panetones-bimbo-premium-46392",
+    "url": "https://cuponidad.pe/caja-de-6-panetones-bimbo-premium-presentacion-en-bolsa-ziploc-900-grs-46400",
     "ciudad": "Lima"
    }
   ],
@@ -9612,11 +9612,11 @@
    }
   ],
   [
-   "Rally Kart Peru",
+   "Rally Kart Peru S",
    "Cuponidad",
    "precio",
    19.5,
-   0,
+   39.0,
    "",
    "",
    "Rally Kart: 5, 8 o 15 vueltas según elijas. Válido en sus 5 locales",
@@ -9625,7 +9625,7 @@
    {
     "conf": "of",
     "cat": "Parques y juegos",
-    "url": "https://cuponidad.pe/rally-kart-jockey-plaza-open-plaza-la-marina-real-plaza-puruchuco-mall-plaza-comas-y-demas-de-lun-a-dom-y-feriados-44662",
+    "url": "https://cuponidad.pe/rally-kart-sesiones-de-karts-46399",
     "ciudad": "Lima"
    }
   ],
