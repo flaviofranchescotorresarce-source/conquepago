@@ -1,6 +1,6 @@
 {
  "id": "cuponatic",
- "leido": "2026-12-29T07:27",
+ "leido": "2026-12-29T17:12",
  "filas": [
   [
    "A Mar Cevichería",
@@ -322,6 +322,24 @@
     "conf": "of",
     "cat": "Buffet",
     "url": "https://www.cuponatic.com.pe/descuento/desayuno-buffet-en-altamar-en-yate-paseo-con-bavaria-yacht?m=gastronomia&id_descuento=120670",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Bella Siluet Estética & Salón",
+   "Cuponatic",
+   "precio",
+   47.9,
+   70.0,
+   "",
+   "",
+   "¡Luce bella en Año Nuevo! Manicure + Pedicure Con Opi",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Belleza y bienestar",
+    "url": "https://www.cuponatic.com.pe/descuento/luce-bella-en-ano-nuevo-manicure-pedicure-con-opi?id_descuento=114940",
     "ciudad": "Lima"
    }
   ],
@@ -1132,6 +1150,24 @@
    "Cusco",
    "Cuponatic",
    "precio",
+   64.9,
+   160.0,
+   "",
+   "2026-12-31",
+   "Tour Valle Sagrado - Almuerzo Buffet + Transporte",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "dest": "Cusco",
+    "url": "https://www.cuponatic.com.pe/descuento/tour-valle-sagrado-almuerzo-buffet-transporte?m=viajes-y-turismo&id_descuento=118521"
+   }
+  ],
+  [
+   "Cusco",
+   "Cuponatic",
+   "precio",
    689.9,
    0,
    "",
@@ -1506,6 +1542,24 @@
    "D´Gios Pastelería",
    "Cuponatic",
    "precio",
+   21.9,
+   50.0,
+   "",
+   "2026-12-31",
+   "Mini Torta Temática para Cumpleaños y Ocasiones Especiales",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Café y dulces",
+    "url": "https://www.cuponatic.com.pe/descuento/mini-torta-tematica-para-cumpleanos-y-ocasiones-especiales?m=gastronomia&id_descuento=117674",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "D´Gios Pastelería",
+   "Cuponatic",
+   "precio",
    45.0,
    60.0,
    "",
@@ -1647,6 +1701,24 @@
    }
   ],
   [
+   "El Mexicano",
+   "Cuponatic",
+   "precio",
+   44.9,
+   59.9,
+   "",
+   "2026-12-31",
+   "¡BARRA LIBRE MEX! + Bebidas Ilimitadas Válido en 4 Locales",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Buffet",
+    "url": "https://www.cuponatic.com.pe/descuento/barra-libre-mex-bebidas-ilimitadas-valido-en-4-locales?m=gastronomia&id_descuento=118344",
+    "ciudad": "Lima"
+   }
+  ],
+  [
    "El Refugio de Vichayito",
    "Cuponatic",
    "precio",
@@ -1774,6 +1846,24 @@
    "Euro Karts",
    "Cuponatic",
    "precio",
+   19.9,
+   35.0,
+   "",
+   "2026-12-31",
+   "Sesión de 6 Minutos en Euro Karts - Vive la Adrenalina",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Parques y juegos",
+    "url": "https://www.cuponatic.com.pe/descuento/sesion-de-6-minutos-en-euro-karts-vive-la-adrenalina?m=entretenimiento&id_descuento=115337",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Euro Karts",
+   "Cuponatic",
+   "precio",
    24.9,
    35.0,
    "",
@@ -1885,7 +1975,7 @@
    125.0,
    139.0,
    "",
-   "2026-12-30",
+   "2026-12-31",
    "Recibe Año Nuevo en Lunahuaná: Fiesta Blanca, Fogata y Mas",
    "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
    "Cuponatic",
@@ -1911,6 +2001,24 @@
     "conf": "of",
     "cat": "Parques y juegos",
     "url": "https://www.cuponatic.com.pe/descuento/120-minutos-para-jugar-y-divertirte-en-futbol-fest-x?m=entretenimiento&id_descuento=120606",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Gabyspa",
+   "Cuponatic",
+   "precio",
+   59.9,
+   100.0,
+   "",
+   "",
+   "Rejuvenecimiento Facial con Plasma y Células Madre",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Belleza y bienestar",
+    "url": "https://www.cuponatic.com.pe/descuento/rejuvenecimiento-facial-con-plasma-y-celulas-madre?id_descuento=117660",
     "ciudad": "Lima"
    }
   ],
@@ -2674,6 +2782,24 @@
    "Ica",
    "Cuponatic",
    "precio",
+   58.0,
+   99.0,
+   "",
+   "2026-12-31",
+   "2x1 Tour de Aventura con Tubulares y Sandboard Huacachina",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Paquetes y tours",
+    "dest": "Ica",
+    "url": "https://www.cuponatic.com.pe/descuento/2x1-tour-de-aventura-con-tubulares-y-sandboard-huacachina?m=viajes-y-turismo&id_descuento=119836"
+   }
+  ],
+  [
+   "Ica",
+   "Cuponatic",
+   "precio",
    59.9,
    99.0,
    "",
@@ -2722,6 +2848,42 @@
     "cat": "Paquetes y tours",
     "dest": "Ica",
     "url": "https://www.cuponatic.com.pe/descuento/2x1-tour-de-aventura-con-tubulares-y-sandboard-huacachina?m=viajes-y-turismo&id_descuento=119044"
+   }
+  ],
+  [
+   "Ica",
+   "Cuponatic",
+   "precio",
+   84.9,
+   120.0,
+   "",
+   "",
+   "Full Day Playa La Mina + Degustación + Bahía de Paracas y Más",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Tours de un día",
+    "dest": "Ica",
+    "url": "https://www.cuponatic.com.pe/descuento/full-day-playa-la-mina-degustacion-bahia-de-paracas-y-mas?m=viajes-y-turismo&id_descuento=100713"
+   }
+  ],
+  [
+   "Ica",
+   "Cuponatic",
+   "precio",
+   94.9,
+   160.0,
+   "",
+   "",
+   "Full Day Paracas + Bahía de Paracas + Huacachina y Más",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Tours de un día",
+    "dest": "Ica",
+    "url": "https://www.cuponatic.com.pe/descuento/full-day-paracas-bahia-de-paracas-huacachina-y-mas?m=viajes-y-turismo&id_descuento=120685"
    }
   ],
   [
@@ -4083,24 +4245,6 @@
    }
   ],
   [
-   "Q Spa Wellness",
-   "Cuponatic",
-   "precio",
-   159.0,
-   300.0,
-   "",
-   "",
-   "Spa para 1 o 2 + Sauna a Vapor o Hidromasaje",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "cat": "Belleza y bienestar",
-    "url": "https://www.cuponatic.com.pe/descuento/spa-para-1-o-2-sauna-a-vapor-o-hidromasaje?id_descuento=117702",
-    "ciudad": "Lima"
-   }
-  ],
-  [
    "Qallwa Asia / Chincha / Casma",
    "Cuponatic",
    "precio",
@@ -4223,6 +4367,24 @@
     "conf": "of",
     "cat": "Varios",
     "url": "https://www.cuponatic.com.pe/descuento/almuerzo-o-cena-india-para-dos-en-massala-miraflores?m=gastronomia&id_descuento=107943",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Restaurante Vista Al Mar",
+   "Cuponatic",
+   "precio",
+   34.9,
+   79.9,
+   "",
+   "2026-12-31",
+   "Ronda Express para 2 - Restaurante Vista al Mar",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Varios",
+    "url": "https://www.cuponatic.com.pe/descuento/ronda-express-para-2-restaurante-vista-al-mar?m=gastronomia&id_descuento=117051",
     "ciudad": "Lima"
    }
   ],
@@ -4359,13 +4521,13 @@
    120.0,
    "",
    "2026-12-31",
-   "Pacífico AÑO NUEVO 2027+BarraLibre: Bacanos, Axé Bahía y Más",
+   "2x1-Pacífico AÑO NUEVO 2027+BarraLibre:Bacanos,Axé BahíayMás",
    "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
    "Cuponatic",
    {
     "conf": "of",
     "cat": "Shows y circo",
-    "url": "https://www.cuponatic.com.pe/descuento/pacifico-ano-nuevo-2027-barralibre-bacanos-axe-bahia-y-mas?m=entretenimiento&id_descuento=120668",
+    "url": "https://www.cuponatic.com.pe/descuento/2x1-pacifico-ano-nuevo-2027-barralibre-bacanos-axe-bahiaymas?m=entretenimiento&id_descuento=120688",
     "ciudad": "Lima"
    }
   ],
@@ -4661,6 +4823,24 @@
    "Te Voy A Contar",
    "Cuponatic",
    "precio",
+   69.9,
+   79.9,
+   "",
+   "2026-12-31",
+   "Full Day Machu Picchu Limeño + Canta y Mucho Más",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Tours de un día",
+    "dest": "Lima",
+    "url": "https://www.cuponatic.com.pe/descuento/full-day-machu-picchu-limeno-canta-y-mucho-mas?m=viajes-y-turismo&id_descuento=113399"
+   }
+  ],
+  [
+   "Te Voy A Contar",
+   "Cuponatic",
+   "precio",
    79.9,
    0,
    "",
@@ -4799,6 +4979,24 @@
     "cat": "Paquetes y tours",
     "dest": "Lima",
     "url": "https://www.cuponatic.com.pe/descuento/tour-baquijano-nocturno-individual-o-duo-no-vayas-solo?m=viajes-y-turismo&id_descuento=119385"
+   }
+  ],
+  [
+   "Tours MyG",
+   "Cuponatic",
+   "precio",
+   112.0,
+   150.0,
+   "",
+   "2026-12-31",
+   "Full Day! Paseo en Yate, en Islas Palomino con Tours MyG",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Tours de un día",
+    "dest": "Lima",
+    "url": "https://www.cuponatic.com.pe/descuento/full-day-paseo-en-yate-en-islas-palomino-con-tours-myg?m=viajes-y-turismo&id_descuento=119812"
    }
   ],
   [

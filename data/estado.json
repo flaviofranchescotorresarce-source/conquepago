@@ -3,10 +3,9 @@
   "ok": false,
   "filas": 89,
   "leido": "2026-12-27T15:38",
-  "intento": "2026-12-29T07:27",
+  "intento": "2026-12-29T17:12",
   "error": "interbank.pe no deja entrar a programas automáticos (403)",
   "historial": [
-   89,
    89,
    89
   ],
@@ -15,7 +14,7 @@
  "telegram": {
   "ok": true,
   "filas": 0,
-  "leido": "2026-12-29T07:27",
+  "leido": "2026-12-29T17:12",
   "error": "",
   "historial": [
    0,
@@ -30,7 +29,7 @@
   "ok": false,
   "filas": 0,
   "leido": "",
-  "intento": "2026-12-29T07:27",
+  "intento": "2026-12-29T17:12",
   "error": "www.bbva.pe no deja entrar a programas automáticos (403)",
   "historial": [],
   "bloqueada": true
@@ -38,7 +37,7 @@
  "caja_arequipa": {
   "ok": true,
   "filas": 26,
-  "leido": "2026-12-29T07:27",
+  "leido": "2026-12-29T17:12",
   "error": "",
   "historial": [
    27,
@@ -54,7 +53,7 @@
  "falabella": {
   "ok": true,
   "filas": 235,
-  "leido": "2026-12-29T07:27",
+  "leido": "2026-12-29T17:12",
   "error": "",
   "historial": [
    235,
@@ -68,7 +67,7 @@
  "cencosud": {
   "ok": true,
   "filas": 115,
-  "leido": "2026-12-29T07:27",
+  "leido": "2026-12-29T17:12",
   "error": "",
   "historial": [
    117,
@@ -84,41 +83,41 @@
  },
  "cuponatic": {
   "ok": true,
-  "filas": 274,
-  "leido": "2026-12-29T07:27",
+  "filas": 285,
+  "leido": "2026-12-29T17:12",
   "error": "",
   "historial": [
    275,
    269,
    268,
    270,
-   274
+   285
   ],
   "fuera": {
-   "precio imposible": 1,
+   "precio imposible": 2,
    "repetida": 2
   }
  },
  "cuponidad": {
   "ok": true,
-  "filas": 518,
-  "leido": "2026-12-29T07:27",
+  "filas": 524,
+  "leido": "2026-12-29T17:12",
   "error": "",
   "historial": [
    527,
    526,
    526,
    518,
-   518
+   524
   ],
   "fuera": {
-   "repetida": 1
+   "repetida": 2
   }
  },
  "papajohns": {
   "ok": true,
   "filas": 27,
-  "leido": "2026-12-29T07:27",
+  "leido": "2026-12-29T17:12",
   "error": "",
   "historial": [
    28,
@@ -132,7 +131,7 @@
  "bembos": {
   "ok": true,
   "filas": 23,
-  "leido": "2026-12-29T07:27",
+  "leido": "2026-12-29T17:12",
   "error": "",
   "historial": [
    32,
@@ -146,7 +145,7 @@
  "popeyes": {
   "ok": true,
   "filas": 18,
-  "leido": "2026-12-29T07:27",
+  "leido": "2026-12-29T17:12",
   "error": "",
   "historial": [
    21,
@@ -160,26 +159,24 @@
   }
  },
  "donbelisario": {
-  "ok": false,
-  "filas": 12,
-  "leido": "2026-12-28T21:56",
-  "intento": "2026-12-29T07:27",
-  "error": "No se pudo descargar https://www.donbelisario.com.pe/menu/promociones: 503 Server Error: Service Temporarily Unavailable for url: https://www.donbelisario.com.pe/menu/promociones",
+  "ok": true,
+  "filas": 14,
+  "leido": "2026-12-29T17:12",
+  "error": "",
   "historial": [
    13,
    13,
    13,
    12,
-   12
+   14
   ],
-  "bloqueada": false
+  "fuera": {}
  },
  "chinawok": {
-  "ok": false,
+  "ok": true,
   "filas": 22,
-  "leido": "2026-12-28T21:56",
-  "intento": "2026-12-29T07:27",
-  "error": "No se pudo descargar https://www.chinawok.com.pe/menu/promociones: 503 Server Error: Service Temporarily Unavailable for url: https://www.chinawok.com.pe/menu/promociones",
+  "leido": "2026-12-29T17:12",
+  "error": "",
   "historial": [
    22,
    22,
@@ -187,13 +184,13 @@
    18,
    22
   ],
-  "bloqueada": false
+  "fuera": {}
  },
  "yape": {
   "ok": false,
   "filas": 52,
   "leido": "2026-12-28T21:56",
-  "intento": "2026-12-29T07:27",
+  "intento": "2026-12-29T17:12",
   "error": "solo 2 filas (mínimo 15)",
   "historial": [
    54,
@@ -206,59 +203,57 @@
  },
  "saga": {
   "ok": true,
-  "filas": 110,
-  "leido": "2026-12-29T07:27",
+  "filas": 111,
+  "leido": "2026-12-29T17:12",
   "error": "",
   "historial": [
    111,
    110,
    109,
    115,
-   110
+   111
   ],
   "fuera": {}
  },
  "oechsle": {
-  "ok": true,
+  "ok": false,
   "filas": 75,
   "leido": "2026-12-29T07:27",
-  "error": "",
+  "intento": "2026-12-29T17:12",
+  "error": "No se pudo descargar https://www.oechsle.pe/api/catalog_system/pub/products/search/proteina%20whey: 500 Server Error: Internal Server Error for url: https://www.oechsle.pe/api/catalog_system/pub/products/search/proteina%20whey?O=OrderByTopSaleDESC&_from=0&_to=49",
   "historial": [
    76,
    76,
    76,
-   63,
-   75
+   63
   ],
-  "fuera": {
-   "repetida": 2
-  }
+  "bloqueada": false
  },
  "inkafarma": {
   "ok": true,
-  "filas": 81,
-  "leido": "2026-12-29T07:27",
+  "filas": 80,
+  "leido": "2026-12-29T17:12",
   "error": "",
   "historial": [
    71,
    72,
    72,
    81,
-   81
+   80
   ],
   "fuera": {}
  },
  "mifarma": {
   "ok": true,
-  "filas": 68,
-  "leido": "2026-12-29T07:27",
+  "filas": 67,
+  "leido": "2026-12-29T17:12",
   "error": "",
   "historial": [
    58,
    58,
    58,
    68,
-   68
+   67
   ],
   "fuera": {
    "repetida": 2
@@ -267,7 +262,7 @@
  "footloose": {
   "ok": true,
   "filas": 16,
-  "leido": "2026-12-29T07:27",
+  "leido": "2026-12-29T17:12",
   "error": "",
   "historial": [
    16,
@@ -281,7 +276,7 @@
  "hushpuppies": {
   "ok": true,
   "filas": 24,
-  "leido": "2026-12-29T07:27",
+  "leido": "2026-12-29T17:12",
   "error": "",
   "historial": [
    24,
@@ -295,7 +290,7 @@
  "nutripoint": {
   "ok": true,
   "filas": 17,
-  "leido": "2026-12-29T07:27",
+  "leido": "2026-12-29T17:12",
   "error": "",
   "historial": [
    18,
@@ -309,7 +304,7 @@
  "jetsmart": {
   "ok": true,
   "filas": 35,
-  "leido": "2026-12-29T07:27",
+  "leido": "2026-12-29T17:12",
   "error": "",
   "historial": [
    37,
@@ -322,22 +317,22 @@
  },
  "sky": {
   "ok": true,
-  "filas": 67,
-  "leido": "2026-12-29T07:27",
+  "filas": 64,
+  "leido": "2026-12-29T17:12",
   "error": "",
   "historial": [
    61,
    65,
    65,
    64,
-   67
+   64
   ],
   "fuera": {}
  },
  "ytuqueplanes": {
   "ok": true,
   "filas": 374,
-  "leido": "2026-12-29T07:27",
+  "leido": "2026-12-29T17:12",
   "error": "",
   "historial": [
    380,
@@ -353,7 +348,7 @@
  "diners": {
   "ok": true,
   "filas": 17,
-  "leido": "2026-12-29T07:27",
+  "leido": "2026-12-29T17:12",
   "error": "",
   "historial": [
    20,

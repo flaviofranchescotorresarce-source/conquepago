@@ -1,6 +1,6 @@
 {
  "id": "footloose",
- "leido": "2026-12-29T07:27",
+ "leido": "2026-12-29T17:12",
  "filas": [
   [
    "Footloose",
@@ -200,6 +200,25 @@
    159.9,
    "",
    "",
+   "Zapatillas Urbanas R18 Niñas R18K-Ad00002 · tallas 22 a 27",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Calzado",
+    "url": "https://www.footloose.pe/zapatillas-urbanas-r18-infante-r18k-ad00002/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Footloose",
+   "Promo del local",
+   "precio",
+   47.9,
+   159.9,
+   "",
+   "",
    "Zapatillas Urbanas R18 Niñas R18K-Cd00037 · tallas 22 a 27",
    "",
    "Tienda online",
@@ -264,25 +283,6 @@
     "conf": "of",
     "cat": "Calzado",
     "url": "https://www.footloose.pe/zapatillas-urbano-r18-pre-escolar-ninos-r18k-wt00002-supernova/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Footloose",
-   "Promo del local",
-   "precio",
-   50.9,
-   169.9,
-   "",
-   "",
-   "Zapatillas Urbanas R18 Infante R18K-Qy0039 · tallas 22, 23, 24, 26, 27",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Calzado",
-    "url": "https://www.footloose.pe/zapatillas-urbano-r18-infante-r18k-qy0039/p",
     "canal": "WEB",
     "prod": 1
    }

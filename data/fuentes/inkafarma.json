@@ -1,6 +1,6 @@
 {
  "id": "inkafarma",
- "leido": "2026-12-29T07:27",
+ "leido": "2026-12-29T17:12",
  "filas": [
   [
    "Inkafarma",
@@ -74,25 +74,6 @@
     "conf": "of",
     "cat": "Protector solar",
     "url": "https://inkafarma.pe/producto/fotoprotector-gel-cream-isdin-pediatrics-50+/074117",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Billetera Sip",
-   "precio",
-   115.1,
-   139.9,
-   "",
-   "",
-   "Fotoprotector Gel Cream Isdin Wet Skin 50 SPF (tubo 250 ml)",
-   "Con otro medio de pago: S/119.9",
-   "Billetera Sip",
-   {
-    "conf": "of",
-    "cat": "Protector solar",
-    "url": "https://inkafarma.pe/producto/fotoprotector-gel-cream-isdin-wet-skin-50-spf/074118",
     "canal": "WEB",
     "prod": 1
    }
@@ -880,25 +861,6 @@
    "Inkafarma",
    "Promo del local",
    "precio",
-   119.9,
-   139.9,
-   "",
-   "",
-   "Fotoprotector Gel Cream Isdin Wet Skin 50 SPF (tubo 250 ml)",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Protector solar",
-    "url": "https://inkafarma.pe/producto/fotoprotector-gel-cream-isdin-wet-skin-50-spf/074118",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Promo del local",
-   "precio",
    141.4,
    169.8,
    "",
@@ -975,6 +937,25 @@
    "Inkafarma",
    "Promo del local",
    "precio",
+   16.5,
+   21.5,
+   "",
+   "",
+   "Shampoo Head & Shoulders Old Spice para Hombres (frasco 375 ml)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://inkafarma.pe/producto/shampoo-head-shoulders-old-spice-para-hombres/010945",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
    169,
    199.9,
    "",
@@ -986,25 +967,6 @@
     "conf": "of",
     "cat": "Vitaminas",
     "url": "https://inkafarma.pe/producto/Omega-3-Fish-Oil-Nature's-Truth---250-cápsulas/1757699002561",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Promo del local",
-   "precio",
-   17.4,
-   21.5,
-   "",
-   "",
-   "Shampoo Head & Shoulders Old Spice para Hombres (frasco 375 ml)",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Shampoo y cabello",
-    "url": "https://inkafarma.pe/producto/shampoo-head-shoulders-old-spice-para-hombres/010945",
     "canal": "WEB",
     "prod": 1
    }
@@ -1480,6 +1442,25 @@
     "conf": "of",
     "cat": "Proteínas y creatina",
     "url": "https://inkafarma.pe/producto/demolitor-creatina-monohidratada-con-maca-polvo/067294",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   93.9,
+   114.9,
+   "",
+   "",
+   "Fotoprotector ISDIN Fusion Water Magic SPF50 (frasco 50 ml)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Protector solar",
+    "url": "https://inkafarma.pe/producto/fotoprotector-isdin-fusion-water-magic-spf50/069106",
     "canal": "WEB",
     "prod": 1
    }

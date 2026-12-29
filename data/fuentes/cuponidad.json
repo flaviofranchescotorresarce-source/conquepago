@@ -1,6 +1,6 @@
 {
  "id": "cuponidad",
- "leido": "2026-12-29T07:27",
+ "leido": "2026-12-29T17:12",
  "filas": [
   [
    "1click.pe",
@@ -2752,7 +2752,7 @@
    "Cuponidad",
    "precio",
    47.9,
-   104.0,
+   0,
    "",
    "",
    "Cineplanet: 2 Entradas 2D + 2 Bebidas Grandes + Pop corn gigante. Lunes a Domingo",
@@ -2926,17 +2926,17 @@
    "Club Campestre Campo y Sol",
    "Cuponidad",
    "precio",
-   29.9,
+   24.9,
    0,
    "",
    "",
-   "Entrada a piscina + 1/4 pollo a la brasa con papas fritas mas ensalada",
+   "Entrada para Niño o Adulto + Piscina + Plato de Fondo + Bebida en Club Campestre Campo y Sol.",
    "Compra el cupón en Cuponidad",
    "Cuponidad",
    {
     "conf": "of",
     "cat": "Parques y juegos",
-    "url": "https://cuponidad.pe/entrada-a-piscina-en-club-campestre-campo-y-sol-46349",
+    "url": "https://cuponidad.pe/entrada-para-piscina-comida-en-club-campestre-campo-y-sol-46390",
     "ciudad": "Lima"
    }
   ],
@@ -2962,7 +2962,7 @@
    "Club Parque Acuático Dionys",
    "Cuponidad",
    "precio",
-   14.9,
+   19.9,
    0,
    "",
    "",
@@ -2972,7 +2972,7 @@
    {
     "conf": "of",
     "cat": "Parques y juegos",
-    "url": "https://cuponidad.pe/full-day-para-nino-o-adulto-parque-acuatico-dionys-en-huachipa-46335",
+    "url": "https://cuponidad.pe/parque-acuatico-dionys-full-day-para-nino-o-adulto-46402",
     "ciudad": "Lima"
    }
   ],
@@ -4697,7 +4697,7 @@
    {
     "conf": "of",
     "cat": "Varios",
-    "url": "https://cuponidad.pe/el-huarike-san-borja-banquete-para-2-o-4-personas-piqueo-entrada-fondos-40622",
+    "url": "https://cuponidad.pe/almuerzo-para-2-o-4-en-huarike-46408",
     "ciudad": "Lima"
    }
   ],
@@ -4872,6 +4872,31 @@
     "conf": "of",
     "cat": "Pollo a la brasa",
     "url": "https://cuponidad.pe/combinado-criollon-para-2-causita-de-pollo-ceviche-de-pescado-arroz-con-pato-y-mas-45618",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Encrypted Cuartos de Escape",
+   "Cuponidad",
+   "precio",
+   99.0,
+   0,
+   "",
+   "",
+   "Escape Room - Vive una Película de Terror en Miraflores: El Paciente 136 con Actores en Vivo",
+   "Compra el cupón en Cuponidad · no vale en feriados",
+   "Cuponidad",
+   {
+    "conf": "of",
+    "cat": "Parques y juegos",
+    "dias": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "url": "https://cuponidad.pe/escape-room-vive-una-pelicula-de-terror-en-miraflores-el-paciente-136-46395",
     "ciudad": "Lima"
    }
   ],
@@ -5257,6 +5282,24 @@
      6
     ],
     "url": "https://cuponidad.pe/sesiones-de-descarga-muscular-de-cuerpo-completo-45760",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Flying Squirrel Parque de Inflables",
+   "Cuponidad",
+   "precio",
+   22.9,
+   60.0,
+   "",
+   "",
+   "FLYING SQUIRREL ACUÁTICO : 2 horas de Lunes a Domingo en Jockey Plaza, San Miguel e Independencia",
+   "Compra el cupón en Cuponidad · no vale en feriados",
+   "Cuponidad",
+   {
+    "conf": "of",
+    "cat": "Parques y juegos",
+    "url": "https://cuponidad.pe/flying-squirrel-acuatico-2-horas-de-lunes-a-domingo-46403",
     "ciudad": "Lima"
    }
   ],
@@ -5730,6 +5773,27 @@
      6
     ],
     "url": "https://cuponidad.pe/examen-medico-para-brevete-los-olivos-para-auto-43543",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Grupo Palace",
+   "Cuponidad",
+   "precio",
+   36.9,
+   0,
+   "",
+   "",
+   "Entrada para FIESTA DE FIN DE AÑO 2027 con BARRIO FINO - Los Olivos",
+   "Compra el cupón en Cuponidad · no vale en feriados",
+   "Cuponidad",
+   {
+    "conf": "of",
+    "cat": "Shows y circo",
+    "dias": [
+     4
+    ],
+    "url": "https://cuponidad.pe/fiesta-de-fin-de-ano-2027-con-barrio-fino-los-olivos-46406",
     "ciudad": "Lima"
    }
   ],
@@ -6919,6 +6983,24 @@
    }
   ],
   [
+   "Infinity Gaming",
+   "Cuponidad",
+   "precio",
+   34.9,
+   0,
+   "",
+   "",
+   "INFINITY GAMING CENTER : Disfruta 180 minutos o Full Day en Real Plaza Puruchuco-Ate",
+   "Compra el cupón en Cuponidad · no vale en feriados",
+   "Cuponidad",
+   {
+    "conf": "of",
+    "cat": "Parques y juegos",
+    "url": "https://cuponidad.pe/infinity-gaming-center-real-plaza-puruchuco-en-ate-46405",
+    "ciudad": "Lima"
+   }
+  ],
+  [
    "Infinity Park Peru",
    "Cuponidad",
    "precio",
@@ -7716,6 +7798,24 @@
      6
     ],
     "url": "https://cuponidad.pe/maquillaje-profesional-para-eventos-especiales-en-letty-salon-y-spa-42541",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Lima Bajo Cero Pista de Patinaje",
+   "Cuponidad",
+   "precio",
+   9.9,
+   0,
+   "",
+   "",
+   "Lima Bajo Cero: Pista de Patinaje sobre hielo. Ilimitado según elijas de Lunes a Domingo",
+   "Compra el cupón en Cuponidad · no vale en feriados",
+   "Cuponidad",
+   {
+    "conf": "of",
+    "cat": "Parques y juegos",
+    "url": "https://cuponidad.pe/lima-bajo-cero-pista-de-patinaje-sobre-hielo-46404",
     "ciudad": "Lima"
    }
   ],
@@ -8770,7 +8870,7 @@
    "Cuponidad",
    "precio",
    79.9,
-   139.0,
+   0,
    "",
    "",
    "Caja de 6 panetones BIMBO® Premium, presentación en bolsa ziploc (900 grs), recojo en SAN ISIDRO",
@@ -9612,7 +9712,7 @@
    }
   ],
   [
-   "Rally Kart Peru S",
+   "Rally Kart Peru",
    "Cuponidad",
    "precio",
    19.5,
@@ -9789,6 +9889,31 @@
     "conf": "of",
     "cat": "Belleza y bienestar",
     "url": "https://cuponidad.pe/desconexion-premium-para-mama-en-relax-vital-wellness-spa-miraflores-44836",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Renova Spa",
+   "Cuponidad",
+   "precio",
+   89.9,
+   0,
+   "",
+   "",
+   "Relaxing Spa para 1 o 2, masaje + piedras calientes + hidratación facial y más",
+   "Compra el cupón en Cuponidad · no vale en feriados",
+   "Cuponidad",
+   {
+    "conf": "of",
+    "cat": "Belleza y bienestar",
+    "dias": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "url": "https://cuponidad.pe/relaxing-spa-para-1-o-2-masaje-piedras-calientes-hidratacion-facial-y-mas-46396",
     "ciudad": "Lima"
    }
   ],
@@ -9972,7 +10097,7 @@
    "Revive Massage",
    "Cuponidad",
    "precio",
-   79.9,
+   89.9,
    0,
    "",
    "",
@@ -9989,7 +10114,7 @@
      4,
      5
     ],
-    "url": "https://cuponidad.pe/relaxing-spa-para-1-o-2-masaje-piedras-calientes-hidratacion-facial-y-mas-40999",
+    "url": "https://cuponidad.pe/relaxing-spa-para-uno-o-dos-con-masaje-en-cuerpo-completo-46401",
     "ciudad": "Lima"
    }
   ],
