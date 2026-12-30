@@ -1,6 +1,6 @@
 {
  "id": "cuponidad",
- "leido": "2026-12-30T01:12",
+ "leido": "2026-12-30T11:02",
  "filas": [
   [
    "1click.pe",
@@ -5244,7 +5244,7 @@
    "",
    "",
    "FLYING SQUIRREL ACUÁTICO : 2 horas de Lunes a Domingo en Jockey Plaza, San Miguel e Independencia",
-   "Compra el cupón en Cuponidad · no vale en feriados",
+   "Compra el cupón en Cuponidad",
    "Cuponidad",
    {
     "conf": "of",
@@ -5664,7 +5664,8 @@
     "conf": "of",
     "cat": "Shows y circo",
     "dias": [
-     4
+     4,
+     5
     ],
     "url": "https://cuponidad.pe/fiesta-de-fin-de-ano-2027-con-barrio-fino-los-olivos-46406",
     "ciudad": "Lima"
@@ -8720,7 +8721,7 @@
    0,
    "",
    "",
-   "PARAISO DEL SUR: Entrada general full day para Niño o Adulto LUNES A SABADOS",
+   "PARAISO DEL SUR: Entrada general full day para Niño o Adulto LUNES A SABADOS elige tu fecha",
    "Compra el cupón en Cuponidad · no vale en feriados",
    "Cuponidad",
    {
@@ -10169,6 +10170,27 @@
    "Round Trip",
    "Cuponidad",
    "precio",
+   49.9,
+   0,
+   "",
+   "2026-12-31",
+   "Fiesta Pacífico Año Nuevo 2027: Incluye barra libre, 2 escenarios 31 de Diciembre, Casa Blanca Villa",
+   "Compra el cupón en Cuponidad",
+   "Cuponidad",
+   {
+    "conf": "of",
+    "cat": "Shows y circo",
+    "dias": [
+     4
+    ],
+    "url": "https://cuponidad.pe/fiesta-pacifico-ano-nuevo-2027-incluye-barra-libre-casa-blanca-villa-46397",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Round Trip",
+   "Cuponidad",
+   "precio",
    69.9,
    0,
    "",
@@ -10639,8 +10661,8 @@
     "conf": "of",
     "cat": "Shows y circo",
     "dias": [
-     3,
-     4
+     4,
+     5
     ],
     "url": "https://cuponidad.pe/fiesta-concierto-edicion-monaco-gold-ano-nuevo-2027-calore-46333",
     "ciudad": "Lima"

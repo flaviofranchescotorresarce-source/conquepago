@@ -3,10 +3,9 @@
   "ok": false,
   "filas": 89,
   "leido": "2026-12-27T15:38",
-  "intento": "2026-12-30T01:12",
+  "intento": "2026-12-30T11:02",
   "error": "interbank.pe no deja entrar a programas automáticos (403)",
   "historial": [
-   89,
    89
   ],
   "bloqueada": true
@@ -14,7 +13,7 @@
  "telegram": {
   "ok": true,
   "filas": 0,
-  "leido": "2026-12-30T01:12",
+  "leido": "2026-12-30T11:02",
   "error": "",
   "historial": [
    0,
@@ -29,7 +28,7 @@
   "ok": false,
   "filas": 0,
   "leido": "",
-  "intento": "2026-12-30T01:12",
+  "intento": "2026-12-30T11:02",
   "error": "www.bbva.pe no deja entrar a programas automáticos (403)",
   "historial": [],
   "bloqueada": true
@@ -37,7 +36,7 @@
  "caja_arequipa": {
   "ok": true,
   "filas": 26,
-  "leido": "2026-12-30T01:12",
+  "leido": "2026-12-30T11:02",
   "error": "",
   "historial": [
    26,
@@ -53,7 +52,7 @@
  "falabella": {
   "ok": true,
   "filas": 235,
-  "leido": "2026-12-30T01:12",
+  "leido": "2026-12-30T11:02",
   "error": "",
   "historial": [
    235,
@@ -67,7 +66,7 @@
  "cencosud": {
   "ok": true,
   "filas": 115,
-  "leido": "2026-12-30T01:12",
+  "leido": "2026-12-30T11:02",
   "error": "",
   "historial": [
    116,
@@ -84,7 +83,7 @@
  "cuponatic": {
   "ok": true,
   "filas": 285,
-  "leido": "2026-12-30T01:12",
+  "leido": "2026-12-30T11:02",
   "error": "",
   "historial": [
    269,
@@ -100,38 +99,38 @@
  },
  "cuponidad": {
   "ok": true,
-  "filas": 513,
-  "leido": "2026-12-30T01:12",
+  "filas": 514,
+  "leido": "2026-12-30T11:02",
   "error": "",
   "historial": [
    526,
    526,
    518,
    524,
-   513
+   514
   ],
   "fuera": {
-   "repetida": 2
+   "repetida": 1
   }
  },
  "papajohns": {
   "ok": true,
-  "filas": 27,
-  "leido": "2026-12-30T01:12",
+  "filas": 29,
+  "leido": "2026-12-30T11:02",
   "error": "",
   "historial": [
    32,
    29,
    29,
    27,
-   27
+   29
   ],
   "fuera": {}
  },
  "bembos": {
   "ok": true,
   "filas": 22,
-  "leido": "2026-12-30T01:12",
+  "leido": "2026-12-30T11:02",
   "error": "",
   "historial": [
    34,
@@ -144,15 +143,15 @@
  },
  "popeyes": {
   "ok": true,
-  "filas": 24,
-  "leido": "2026-12-30T01:12",
+  "filas": 25,
+  "leido": "2026-12-30T11:02",
   "error": "",
   "historial": [
    21,
    21,
    25,
    18,
-   24
+   25
   ],
   "fuera": {
    "repetida": 2
@@ -161,7 +160,7 @@
  "donbelisario": {
   "ok": true,
   "filas": 13,
-  "leido": "2026-12-30T01:12",
+  "leido": "2026-12-30T11:02",
   "error": "",
   "historial": [
    13,
@@ -175,7 +174,7 @@
  "chinawok": {
   "ok": true,
   "filas": 22,
-  "leido": "2026-12-30T01:12",
+  "leido": "2026-12-30T11:02",
   "error": "",
   "historial": [
    22,
@@ -190,7 +189,7 @@
   "ok": false,
   "filas": 52,
   "leido": "2026-12-28T21:56",
-  "intento": "2026-12-30T01:12",
+  "intento": "2026-12-30T11:02",
   "error": "solo 2 filas (mínimo 15)",
   "historial": [
    3,
@@ -203,22 +202,22 @@
  },
  "saga": {
   "ok": true,
-  "filas": 111,
-  "leido": "2026-12-30T01:12",
+  "filas": 110,
+  "leido": "2026-12-30T11:02",
   "error": "",
   "historial": [
    110,
    109,
    115,
    111,
-   111
+   110
   ],
   "fuera": {}
  },
  "oechsle": {
   "ok": true,
   "filas": 72,
-  "leido": "2026-12-30T01:12",
+  "leido": "2026-12-30T11:02",
   "error": "",
   "historial": [
    76,
@@ -233,22 +232,22 @@
  },
  "inkafarma": {
   "ok": true,
-  "filas": 81,
-  "leido": "2026-12-30T01:12",
+  "filas": 97,
+  "leido": "2026-12-30T11:02",
   "error": "",
   "historial": [
    72,
    72,
    81,
    80,
-   81
+   97
   ],
   "fuera": {}
  },
  "mifarma": {
   "ok": true,
   "filas": 67,
-  "leido": "2026-12-30T01:12",
+  "leido": "2026-12-30T11:02",
   "error": "",
   "historial": [
    58,
@@ -264,7 +263,7 @@
  "footloose": {
   "ok": true,
   "filas": 16,
-  "leido": "2026-12-30T01:12",
+  "leido": "2026-12-30T11:02",
   "error": "",
   "historial": [
    16,
@@ -278,7 +277,7 @@
  "hushpuppies": {
   "ok": true,
   "filas": 24,
-  "leido": "2026-12-30T01:12",
+  "leido": "2026-12-30T11:02",
   "error": "",
   "historial": [
    24,
@@ -292,7 +291,7 @@
  "nutripoint": {
   "ok": true,
   "filas": 17,
-  "leido": "2026-12-30T01:12",
+  "leido": "2026-12-30T11:02",
   "error": "",
   "historial": [
    17,
@@ -305,36 +304,36 @@
  },
  "jetsmart": {
   "ok": true,
-  "filas": 32,
-  "leido": "2026-12-30T01:12",
+  "filas": 31,
+  "leido": "2026-12-30T11:02",
   "error": "",
   "historial": [
    37,
    38,
    39,
    35,
-   32
+   31
   ],
   "fuera": {}
  },
  "sky": {
   "ok": true,
-  "filas": 62,
-  "leido": "2026-12-30T01:12",
+  "filas": 61,
+  "leido": "2026-12-30T11:02",
   "error": "",
   "historial": [
    65,
    65,
    64,
    64,
-   62
+   61
   ],
   "fuera": {}
  },
  "ytuqueplanes": {
   "ok": true,
   "filas": 358,
-  "leido": "2026-12-30T01:12",
+  "leido": "2026-12-30T11:02",
   "error": "",
   "historial": [
    379,
@@ -350,7 +349,7 @@
  "diners": {
   "ok": true,
   "filas": 16,
-  "leido": "2026-12-30T01:12",
+  "leido": "2026-12-30T11:02",
   "error": "",
   "historial": [
    20,

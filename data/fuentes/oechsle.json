@@ -1,6 +1,6 @@
 {
  "id": "oechsle",
- "leido": "2026-12-30T01:12",
+ "leido": "2026-12-30T11:02",
  "filas": [
   [
    "Oechsle",
@@ -425,25 +425,6 @@
    "Promo del local",
    "precio",
    199.9,
-   279.9,
-   "",
-   "",
-   "Serum Isdinceutics Melaclear Advanced",
-   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Piel y belleza",
-    "url": "https://www.oechsle.pe/serum-isdinceutics-melaclear-advanced-1000850778/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
-   199.9,
    299.9,
    "",
    "",
@@ -473,25 +454,6 @@
     "conf": "of",
     "cat": "Proteínas y creatina",
     "url": "https://www.oechsle.pe/3x-creatina-hcl---xtralife-natural-products---134-servidas-1002145407/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
-   215.0,
-   290.0,
-   "",
-   "",
-   "Nioxin system 1 pack antidebilitamiento shampoo 300 ml acondicionador 300 ml tratamiento 100 ml",
-   "Lo vende BEAUTY OUTLET Express dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Shampoo y cabello",
-    "url": "https://www.oechsle.pe/nioxin-system-1-pack-antidebilitamiento-shampoo-300-ml-acondicionador-300-ml-tratamiento-100-ml-1002144818/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -899,6 +861,25 @@
    "Oechsle",
    "Promo del local",
    "precio",
+   59.9,
+   99.9,
+   "",
+   "",
+   "Muñeca Baby Alive Shampoo Snuggle Harper Rubia",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://www.oechsle.pe/muneca-baby-alive-shampoo-snuggle-harper-rubia-2664687/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
    659.0,
    779.0,
    "",
@@ -967,6 +948,25 @@
     "conf": "of",
     "cat": "Proteínas y creatina",
     "url": "https://www.oechsle.pe/proteina-fem-pro-whey-1-1kg-fit-fem-chocolate-1001935544/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
+   70.7,
+   84.9,
+   "",
+   "",
+   "Gel Shampoo ISDIN Baby Naturals - Frasco 400 ML",
+   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Piel y belleza",
+    "url": "https://www.oechsle.pe/gel-shampoo-isdin-baby-naturals-frasco-400-ml-1000207001/p",
     "canal": "WEB",
     "prod": 1
    }

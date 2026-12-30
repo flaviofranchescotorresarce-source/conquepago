@@ -1,6 +1,6 @@
 {
  "id": "papajohns",
- "leido": "2026-12-30T01:12",
+ "leido": "2026-12-30T11:02",
  "filas": [
   [
    "Papa Johns",
@@ -299,6 +299,23 @@
    "Web/app de la marca",
    "precio",
    59.9,
+   129.8,
+   "",
+   "",
+   "Duo Verano Familiar: 2 Pizzas Familiares Verano",
+   "Promo de la web y app de Papa Johns",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.papajohns.com.pe/duo-verano-familiar"
+   }
+  ],
+  [
+   "Papa Johns",
+   "Web/app de la marca",
+   "precio",
+   59.9,
    81.7,
    "",
    "",
@@ -346,6 +363,23 @@
     "conf": "of",
     "canal": "A",
     "url": "https://www.papajohns.com.pe/duo-superfamiliar-navideno"
+   }
+  ],
+  [
+   "Papa Johns",
+   "Web/app de la marca",
+   "precio",
+   79.9,
+   139.8,
+   "",
+   "",
+   "Tripack Verano Familiar: 1 Pizza Familiar Verano + 2 Pizzas Familiares Clásicas",
+   "Promo de la web y app de Papa Johns",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.papajohns.com.pe/tripack-verano-familiar"
    }
   ],
   [

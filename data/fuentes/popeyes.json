@@ -1,6 +1,6 @@
 {
  "id": "popeyes",
- "leido": "2026-12-30T01:12",
+ "leido": "2026-12-30T11:02",
  "filas": [
   [
    "Popeyes",
@@ -137,6 +137,26 @@
     "conf": "of",
     "canal": "A",
     "url": "https://www.popeyes.com.pe/pausa-crujiente-7pz"
+   }
+  ],
+  [
+   "Popeyes",
+   "Web/app de la marca",
+   "precio",
+   39.9,
+   108.8,
+   "",
+   "",
+   "Miércoles de Popeyes: Llevate 12 piezas de pollo crujiente, No incluye salsas. Agrega +8 soles 1 papa familiar. Válido solo los miércoles.",
+   "Promo de la web y app de Popeyes",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "dias": [
+     3
+    ],
+    "canal": "A",
+    "url": "https://www.popeyes.com.pe/miercoles-de-popeyes"
    }
   ],
   [
