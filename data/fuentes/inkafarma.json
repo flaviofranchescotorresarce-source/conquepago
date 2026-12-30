@@ -1,6 +1,6 @@
 {
  "id": "inkafarma",
- "leido": "2026-12-29T17:12",
+ "leido": "2026-12-30T01:12",
  "filas": [
   [
    "Inkafarma",
@@ -82,36 +82,17 @@
    "Inkafarma",
    "Billetera Sip",
    "precio",
-   134.3,
-   169.8,
+   115.1,
+   139.9,
    "",
    "",
-   "Pack Isdin Baby Shampoo + Loción Corporal (super pack)",
-   "Con otro medio de pago: S/141.4",
-   "Billetera Sip",
-   {
-    "conf": "of",
-    "cat": "Piel y belleza",
-    "url": "https://inkafarma.pe/producto/pack-isdin-baby-shampoo-locion-corporal/PACKDB5",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Billetera Sip",
-   "precio",
-   137.6,
-   229.8,
-   "",
-   "",
-   "Pack Fotoprotector Isdin Fusion Fluid (super pack)",
-   "Con otro medio de pago: S/144.9",
+   "Fotoprotector Gel Cream Isdin Wet Skin 50 SPF (tubo 250 ml)",
+   "Con otro medio de pago: S/119.9",
    "Billetera Sip",
    {
     "conf": "of",
     "cat": "Protector solar",
-    "url": "https://inkafarma.pe/producto/pack-fotoprotector-isdin-fusion-fluid/PACKDB3",
+    "url": "https://inkafarma.pe/producto/fotoprotector-gel-cream-isdin-wet-skin-50-spf/074118",
     "canal": "WEB",
     "prod": 1
    }
@@ -219,13 +200,13 @@
    25.9,
    "",
    "",
-   "Shampoo Elvive Color Vive Para Cabello Teñido (frasco 370 ml)",
-   "Con otro medio de pago: S/20.5",
+   "Shampoo Elvive Hialurónico Pure 370 ML (frasco 370 ml)",
+   "Con otro medio de pago: S/20.9",
    "Billetera Sip",
    {
     "conf": "of",
     "cat": "Shampoo y cabello",
-    "url": "https://inkafarma.pe/producto/shampoo-color-vive-elvive-370-ml/036185",
+    "url": "https://inkafarma.pe/producto/shampoo-hidra-purificante-elvive-hialuronico-pure/067620",
     "canal": "WEB",
     "prod": 1
    }
@@ -238,13 +219,13 @@
    25.9,
    "",
    "",
-   "Shampoo Elvive Hialurónico Pure 370 ML (frasco 370 ml)",
-   "Con otro medio de pago: S/20.9",
+   "Shampoo Elvive Hidra Hialurónico Para Cabello Deshidratado (botella 370 ml)",
+   "Con otro medio de pago: S/20.5",
    "Billetera Sip",
    {
     "conf": "of",
     "cat": "Shampoo y cabello",
-    "url": "https://inkafarma.pe/producto/shampoo-hidra-purificante-elvive-hialuronico-pure/067620",
+    "url": "https://inkafarma.pe/producto/shampoo-elvive-hidra-hialuronico-370ml/034962",
     "canal": "WEB",
     "prod": 1
    }
@@ -614,6 +595,25 @@
    "Inkafarma",
    "Billetera Sip",
    "precio",
+   95.9,
+   129.9,
+   "",
+   "",
+   "Fotoprotector Compacto Isdin SPF50 Medium (pote 10 gr)",
+   "Con otro medio de pago: S/99.9",
+   "Billetera Sip",
+   {
+    "conf": "of",
+    "cat": "Protector solar",
+    "url": "https://inkafarma.pe/producto/fotoprotector-compacto-isdin-spf-50-compact-medium/093122",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Billetera Sip",
+   "precio",
    96.9,
    124.9,
    "",
@@ -861,36 +861,17 @@
    "Inkafarma",
    "Promo del local",
    "precio",
-   141.4,
-   169.8,
+   119.9,
+   139.9,
    "",
    "",
-   "Pack Isdin Baby Shampoo + Loción Corporal (super pack)",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Piel y belleza",
-    "url": "https://inkafarma.pe/producto/pack-isdin-baby-shampoo-locion-corporal/PACKDB5",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Promo del local",
-   "precio",
-   144.9,
-   229.8,
-   "",
-   "",
-   "Pack Fotoprotector Isdin Fusion Fluid (super pack)",
+   "Fotoprotector Gel Cream Isdin Wet Skin 50 SPF (tubo 250 ml)",
    "",
    "Tienda online",
    {
     "conf": "of",
     "cat": "Protector solar",
-    "url": "https://inkafarma.pe/producto/pack-fotoprotector-isdin-fusion-fluid/PACKDB3",
+    "url": "https://inkafarma.pe/producto/fotoprotector-gel-cream-isdin-wet-skin-50-spf/074118",
     "canal": "WEB",
     "prod": 1
    }
@@ -994,6 +975,25 @@
    "Inkafarma",
    "Promo del local",
    "precio",
+   18.5,
+   24.1,
+   "",
+   "",
+   "Shampoo Pantene Pro-V Miracles Colágeno Nutre & Revitaliza (frasco 300 ml)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://inkafarma.pe/producto/shampoo-nutritivo-pantene-pro-v-miracles/037635",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
    196,
    280,
    "",
@@ -1036,13 +1036,13 @@
    25.9,
    "",
    "",
-   "Shampoo Elvive Color Vive Para Cabello Teñido (frasco 370 ml)",
+   "Shampoo Elvive Hidra Hialurónico Para Cabello Deshidratado (botella 370 ml)",
    "",
    "Tienda online",
    {
     "conf": "of",
     "cat": "Shampoo y cabello",
-    "url": "https://inkafarma.pe/producto/shampoo-color-vive-elvive-370-ml/036185",
+    "url": "https://inkafarma.pe/producto/shampoo-elvive-hidra-hialuronico-370ml/034962",
     "canal": "WEB",
     "prod": 1
    }
@@ -1518,6 +1518,25 @@
     "conf": "of",
     "cat": "Protector solar",
     "url": "https://inkafarma.pe/producto/fotoprotector-isdin-fusion-water-pediatrics-spf50/073610",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   99.9,
+   129.9,
+   "",
+   "",
+   "Fotoprotector Compacto Isdin SPF50 Medium (pote 10 gr)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Protector solar",
+    "url": "https://inkafarma.pe/producto/fotoprotector-compacto-isdin-spf-50-compact-medium/093122",
     "canal": "WEB",
     "prod": 1
    }

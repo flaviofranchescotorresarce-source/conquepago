@@ -1,6 +1,6 @@
 {
  "id": "oechsle",
- "leido": "2026-12-29T07:27",
+ "leido": "2026-12-30T01:12",
  "filas": [
   [
    "Oechsle",
@@ -17,25 +17,6 @@
     "conf": "of",
     "cat": "Calzado",
     "url": "https://www.oechsle.pe/botines-urbanas-ninos-ocean-pacific-esha-n25q4-blanco-1001594295/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
-   104.0,
-   169.0,
-   "",
-   "",
-   "Aceite de pescado - Fish Oil Omega 3 Nutrabio - 150 cápsulas + Portaproteina",
-   "Lo vende Luc Nutrition dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Vitaminas",
-    "url": "https://www.oechsle.pe/aceite-de-pescado---fish-oil-omega-3-nutrabio---150-capsulas---portaproteina-1002068325/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -177,6 +158,25 @@
    "Oechsle",
    "Promo del local",
    "precio",
+   115.0,
+   199.9,
+   "",
+   "",
+   "Creatina 500 g Level Pro",
+   "Lo vende Jcl Import dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Proteínas y creatina",
+    "url": "https://www.oechsle.pe/creatina--500-g--level-pro-1002092421/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
    116.0,
    309.0,
    "",
@@ -215,17 +215,17 @@
    "Oechsle",
    "Promo del local",
    "precio",
-   145.0,
-   219.0,
+   139.0,
+   229.0,
    "",
    "",
-   "Omega 3 Evogen 3000 MG - 90 Cápsulas + Portaproteina",
+   "PACK X 02 - Omega 3 Yava Labs 1000 mg Fish Oil - 90 Cápsulas",
    "Lo vende Luc Nutrition dentro de oechsle.pe, que pone el precio de antes",
    "Tienda online",
    {
     "conf": "of",
     "cat": "Vitaminas",
-    "url": "https://www.oechsle.pe/omega-3-evogen-3000-mg---90-capsulas---portaproteina-1002068387/p",
+    "url": "https://www.oechsle.pe/pack-x-02---omega-3-yava-labs-1000-mg-fish-oil---90-capsulas-1002068186/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -253,17 +253,17 @@
    "Oechsle",
    "Promo del local",
    "precio",
-   163.0,
-   229.0,
+   157.9,
+   198.0,
    "",
    "",
-   "Pack L'Oréal Professionnel Absolut Repair Shampoo 300ml + Mascarilla 250ml + Neceser",
-   "Lo vende BEAUTY OUTLET Express dentro de oechsle.pe, que pone el precio de antes",
+   "2X Creatina HCL - Xtralife Natural Products - 134 Servidas",
+   "Lo vende Vitamin Center Perú Express dentro de oechsle.pe, que pone el precio de antes",
    "Tienda online",
    {
     "conf": "of",
-    "cat": "Shampoo y cabello",
-    "url": "https://www.oechsle.pe/pack-loreal-professionnel-absolut-repair-shampoo-300-ml-mascarilla-250-ml-neceser-1001862364/p",
+    "cat": "Proteínas y creatina",
+    "url": "https://www.oechsle.pe/2x-creatina-hcl---xtralife-natural-products---134-servidas-1002145419/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -387,6 +387,25 @@
    "Promo del local",
    "precio",
    199.0,
+   249.0,
+   "",
+   "",
+   "NitroTech Whey Gold 2 LB Proteina Muscletech - Double Rich Chocolate",
+   "Lo vende Luc Nutrition dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Proteínas y creatina",
+    "url": "https://www.oechsle.pe/nitrotech-whey-gold-2-lb-proteina-muscletech---double-rich-chocolate-1002068091/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
+   199.0,
    348.0,
    "",
    "",
@@ -424,93 +443,55 @@
    "Oechsle",
    "Promo del local",
    "precio",
-   209.0,
-   284.29,
+   199.9,
+   299.9,
    "",
    "",
-   "Alfaparf Milano · Alfaparf semi di lino reparative pack shampoo 250 ml mask 200 ml fluid 125 ml cristalli 15 ml",
-   "Lo vende Beauty Outlet dentro de oechsle.pe, que pone el precio de antes",
+   "Serum Isdinceutics Retinal Intense",
+   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Piel y belleza",
+    "url": "https://www.oechsle.pe/serum-isdinceutics-retinal-intense-1000850776/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
+   207.9,
+   297.0,
+   "",
+   "",
+   "3X Creatina HCL - Xtralife Natural Products - 134 Servidas",
+   "Lo vende Vitamin Center Perú Express dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Proteínas y creatina",
+    "url": "https://www.oechsle.pe/3x-creatina-hcl---xtralife-natural-products---134-servidas-1002145407/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
+   215.0,
+   290.0,
+   "",
+   "",
+   "Nioxin system 1 pack antidebilitamiento shampoo 300 ml acondicionador 300 ml tratamiento 100 ml",
+   "Lo vende BEAUTY OUTLET Express dentro de oechsle.pe, que pone el precio de antes",
    "Tienda online",
    {
     "conf": "of",
     "cat": "Shampoo y cabello",
-    "url": "https://www.oechsle.pe/alfaparf-semi-di-lino-reparative-pack-shampoo-250-ml-mask-200-ml-fluid-125-ml-cristalli-15-ml-1002077993/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
-   219.0,
-   349.0,
-   "",
-   "",
-   "Omega 3 Childrens Xtra Dha y Epa para Niños Nordic Naturals 880 Mg X 60 ML",
-   "Lo vende Feligna Store dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Vitaminas",
-    "url": "https://www.oechsle.pe/omega-3-childrens-xtra-dha-y-epa-para-niños-nordic-naturals-880-mg-x-60-ml-1002150567/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
-   225.9,
-   378.0,
-   "",
-   "",
-   "Suplemento Nutrabio Omega 3 Aceite de Pescado 150 Softgels Pack x2",
-   "Lo vende Nutrisender dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Vitaminas",
-    "url": "https://www.oechsle.pe/suplemento-nutrabio-omega-3-aceite-de-pescado-150-softgels-pack-x2-1002119828/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
-   237.9,
-   388.0,
-   "",
-   "",
-   "Combo Suplemento Deportivo GAT Sport L-Arginina 180 Tabletasa y Creatina 300 g",
-   "Lo vende Nutrisender dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Proteínas y creatina",
-    "url": "https://www.oechsle.pe/combo-suplemento-deportivo-gat-sport-l-arginina-180-tabletasa-y-creatina-300-g-1002119949/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
-   242.9,
-   369.0,
-   "",
-   "",
-   "Combo Creatina Monohidratada GAT Sport 300 g + Beta Alanina 200 g",
-   "Lo vende Nutrisender dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Proteínas y creatina",
-    "url": "https://www.oechsle.pe/combo-creatina-monohidratada-gat-sport-300-g---beta-alanina-200-g-1002119920/p",
+    "url": "https://www.oechsle.pe/nioxin-system-1-pack-antidebilitamiento-shampoo-300-ml-acondicionador-300-ml-tratamiento-100-ml-1002144818/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -557,25 +538,6 @@
    "Oechsle",
    "Promo del local",
    "precio",
-   252.9,
-   478.0,
-   "",
-   "",
-   "Combo Creatina Dorian Yates 1 kg y BCAA Mutant Hardcore Sandía",
-   "Lo vende Nutrisender dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Proteínas y creatina",
-    "url": "https://www.oechsle.pe/combo-creatina-dorian-yates-1-kg---bcaa-mutant-9-7-sandia-1002119960/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
    254.0,
    509.0,
    "",
@@ -595,17 +557,17 @@
    "Oechsle",
    "Promo del local",
    "precio",
-   255.9,
-   368.0,
+   269.0,
+   509.0,
    "",
    "",
-   "Combo Suplementos Mutant Mass 5 lb Triple Chocolate + Creatina 300 g",
-   "Lo vende Nutrisender dentro de oechsle.pe, que pone el precio de antes",
+   "Ashwagandha EVOGEN KSM-66 / 600 MG - 60 Capsulas + Omega 3 Evogen 3000 MG - 90 Capsulas",
+   "Lo vende Luc Nutrition dentro de oechsle.pe, que pone el precio de antes",
    "Tienda online",
    {
     "conf": "of",
-    "cat": "Proteínas y creatina",
-    "url": "https://www.oechsle.pe/combo-suplementos-mutant-mass-5-lb-triple-chocolate---creatina-300-g-1002120716/p",
+    "cat": "Vitaminas",
+    "url": "https://www.oechsle.pe/ashwagandha-evogen-ksm-66---600-mg---60-capsulas---omega-3-evogen-3000-mg---90-capsulas-1002067100/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -625,25 +587,6 @@
     "conf": "of",
     "cat": "Vitaminas",
     "url": "https://www.oechsle.pe/pack-x-02---omega-3-evogen-3000-mg---90-capsulas-1002068417/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
-   285.9,
-   488.0,
-   "",
-   "",
-   "Gaspari Nutrition · Combo Multivitamínico Anavite Gaspari 180 Tabletas y Omega 3 Nutrabio 150 Softgels",
-   "Lo vende Nutrisender dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Vitaminas",
-    "url": "https://www.oechsle.pe/combo-multivitaminico-anavite-gaspari---omega-3-nutrabio-1002119888/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -728,6 +671,44 @@
    "Oechsle",
    "Promo del local",
    "precio",
+   365.0,
+   609.0,
+   "",
+   "",
+   "Dorian Yates · Proteina Shadowhey 2 KG - Chocolate + Creatina Ultimate Nutrition 300 G + Scoop",
+   "Lo vende Luc Nutrition dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Proteínas y creatina",
+    "url": "https://www.oechsle.pe/proteina-shadowhey-2-kg---chocolate---creatina-ultimate-nutrition-300-g---scoop-1002066300/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
+   375.0,
+   709.0,
+   "",
+   "",
+   "PACK X 03 - Omega 3 Evogen 3000 MG - 90 Cápsulas",
+   "Lo vende Luc Nutrition dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Vitaminas",
+    "url": "https://www.oechsle.pe/pack-x-03---omega-3-evogen-3000-mg---90-capsulas-1002066848/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
    38.94,
    64.9,
    "",
@@ -804,55 +785,17 @@
    "Oechsle",
    "Promo del local",
    "precio",
-   405.9,
-   598.0,
+   399.0,
+   550.0,
    "",
    "",
-   "Creatina Monohidratada Optimum Nutrition 600 g Pack x2",
-   "Lo vende Nutrisender dentro de oechsle.pe, que pone el precio de antes",
+   "Optimun Nutrition · Proteina Hidrolizada Platinum Hydro Whey 3.6lb sabor vainilla",
+   "Lo vende Planeta Fitness dentro de oechsle.pe, que pone el precio de antes",
    "Tienda online",
    {
     "conf": "of",
     "cat": "Proteínas y creatina",
-    "url": "https://www.oechsle.pe/creatina-monohidratada-optimum-nutrition-600-g-pack-x2-1002119918/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
-   405.9,
-   628.0,
-   "",
-   "",
-   "Combo Suplemento Mutant Whey 5 lb Chocolate + Creatina 300 g",
-   "Lo vende Nutrisender dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Proteínas y creatina",
-    "url": "https://www.oechsle.pe/combo-suplemento-mutant-whey-5-lb-chocolate---creatina-300-g-1002120752/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
-   44.94,
-   74.9,
-   "",
-   "",
-   "Sandalias Alianza Lima Hombre Azul Marino 2RDL5400033",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Calzado",
-    "url": "https://www.oechsle.pe/sandalias-alianza-lima-hombre-azul-marino-2rdl5400033-3204594/p",
+    "url": "https://www.oechsle.pe/proteina-hidrolizada-platinum-hydro-whey-3-6lb-sabor-vainilla-1002132856/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -880,6 +823,25 @@
    "Oechsle",
    "Promo del local",
    "precio",
+   45.0,
+   99.0,
+   "",
+   "",
+   "OMEGA KIDS TMX Wellness - Gomitas Omega 3 Niños 70 Gomitas Maracuyá",
+   "Lo vende Luc Nutrition dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Vitaminas",
+    "url": "https://www.oechsle.pe/omega-kids-tmx-wellness---gomitas-omega-3-niños-70-gomitas-maracuya-1002067071/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
    49.9,
    70.0,
    "",
@@ -891,25 +853,6 @@
     "conf": "of",
     "cat": "Shampoo y cabello",
     "url": "https://www.oechsle.pe/shampoo-matizador--cabellos-grises-rubios-o-decolorados--kuul-1002022667/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
-   506.9,
-   798.0,
-   "",
-   "",
-   "Combo Suplemento MuscleTech Nitro Tech Whey Gold Chocolate 5 lb + Creatina ON 300 g",
-   "Lo vende Nutrisender dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Proteínas y creatina",
-    "url": "https://www.oechsle.pe/combo-suplemento-muscletech-nitro-tech-whey-gold-chocolate-5-lb---creatina-on-300-g-1002120748/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -956,17 +899,17 @@
    "Oechsle",
    "Promo del local",
    "precio",
-   634.9,
-   998.0,
+   659.0,
+   779.0,
    "",
    "",
-   "Proteína Whey Mutant Whey 5 lb Sabor Vainilla Pack x2",
-   "Lo vende Nutrisender dentro de oechsle.pe, que pone el precio de antes",
+   "Proteina Gold Standard ISOLATE 5 LB - Chocolate Bliss - Creatina Optimum Nutrition 300 G",
+   "Lo vende Luc Nutrition dentro de oechsle.pe, que pone el precio de antes",
    "Tienda online",
    {
     "conf": "of",
     "cat": "Proteínas y creatina",
-    "url": "https://www.oechsle.pe/proteina-whey-mutant-whey-5-lb-sabor-vainilla-pack-x2-1002120736/p",
+    "url": "https://www.oechsle.pe/proteina-gold-standard-isolate-5-lb---chocolate-bliss---creatina-optimum-nutrition-300-g-1002083136/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -975,17 +918,17 @@
    "Oechsle",
    "Promo del local",
    "precio",
-   634.9,
-   998.0,
+   659.0,
+   779.0,
    "",
    "",
-   "Proteína Whey Mutant Whey 5 lb Triple Chocolate Pack x2",
-   "Lo vende Nutrisender dentro de oechsle.pe, que pone el precio de antes",
+   "Proteina Gold Standard ISOLATE 5 LB - Rich Vainilla - Creatina Optimum Nutrition 300 G",
+   "Lo vende Luc Nutrition dentro de oechsle.pe, que pone el precio de antes",
    "Tienda online",
    {
     "conf": "of",
     "cat": "Proteínas y creatina",
-    "url": "https://www.oechsle.pe/proteina-whey-mutant-whey-5-lb-triple-chocolate-pack-x2-1002120685/p",
+    "url": "https://www.oechsle.pe/proteina-gold-standard-isolate-5-lb---rich-vainilla---creatina-optimum-nutrition-300-g-1002083860/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -998,7 +941,7 @@
    139.9,
    "",
    "",
-   "Sandalias Para Mujer BEIRA RIO Negro 8379.221.9569.15745 · ['35', '37', '36', '34']",
+   "Sandalias Para Mujer BEIRA RIO Negro 8379.221.9569.15745 · ['35', '36', '34']",
    "Lo vende Lazzos Comerciales dentro de oechsle.pe, que pone el precio de antes",
    "Tienda online",
    {
@@ -1024,44 +967,6 @@
     "conf": "of",
     "cat": "Proteínas y creatina",
     "url": "https://www.oechsle.pe/proteina-fem-pro-whey-1-1kg-fit-fem-chocolate-1001935544/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
-   70.7,
-   84.9,
-   "",
-   "",
-   "Gel Shampoo ISDIN Baby Naturals - Frasco 400 ML",
-   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Piel y belleza",
-    "url": "https://www.oechsle.pe/gel-shampoo-isdin-baby-naturals-frasco-400-ml-1000207001/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
-   70.7,
-   84.9,
-   "",
-   "",
-   "Loción Corporal ISDIN Baby Naturals - Frasco 400 ML",
-   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Piel y belleza",
-    "url": "https://www.oechsle.pe/locion-corporal-isdin-baby-naturals-frasco-400-ml-1000207646/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -1146,17 +1051,17 @@
    "Oechsle",
    "Promo del local",
    "precio",
-   762.9,
-   1198.0,
+   78.0,
+   209.0,
    "",
    "",
-   "Proteína Nitrotech 100% Whey Gold Muscletech Churros 2.27 kg Pack x2",
-   "Lo vende Nutrisender dentro de oechsle.pe, que pone el precio de antes",
+   "PACK X 02 - OMEGA KIDS TMX Wellness - Gomitas Omega 3 Niños 70 Gomitas Maracuyá",
+   "Lo vende Luc Nutrition dentro de oechsle.pe, que pone el precio de antes",
    "Tienda online",
    {
     "conf": "of",
-    "cat": "Proteínas y creatina",
-    "url": "https://www.oechsle.pe/proteina-nitrotech-100--whey-gold-muscletech-churros-2-27-kg-pack-x2-1002119851/p",
+    "cat": "Vitaminas",
+    "url": "https://www.oechsle.pe/pack-x-02---omega-kids-tmx-wellness---gomitas-omega-3-niños-70-gomitas-maracuya-1002066465/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -1165,17 +1070,17 @@
    "Oechsle",
    "Promo del local",
    "precio",
-   79.9,
-   114.9,
+   79.0,
+   169.0,
    "",
    "",
-   "Fotoprotector Isdin Hydro Oil SPF 30 - Frasco 200 ML",
-   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
+   "Omega 3 Yava Labs 1000 mg Fish Oil - 90 Cápsulas + Portaproteina",
+   "Lo vende Luc Nutrition dentro de oechsle.pe, que pone el precio de antes",
    "Tienda online",
    {
     "conf": "of",
-    "cat": "Protector solar",
-    "url": "https://www.oechsle.pe/fotoprotector-isdin-hydro-oil-spf-30-frasco-200-ml-1000207675/p",
+    "cat": "Vitaminas",
+    "url": "https://www.oechsle.pe/omega-3-yava-labs-1000-mg-fish-oil---90-capsulas---portaproteina-1002067084/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -1317,17 +1222,36 @@
    "Oechsle",
    "Promo del local",
    "precio",
-   90.9,
-   139.9,
+   93.9,
+   114.9,
    "",
    "",
-   "Universe Nutrition · Omega 3 de 90 Capsulas",
-   "Lo vende Proteinas y Suplementos Dem dentro de oechsle.pe, que pone el precio de antes",
+   "Fotoprotector ISDIN Fusion Water Magic SPF50",
+   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
    "Tienda online",
    {
     "conf": "of",
-    "cat": "Vitaminas",
-    "url": "https://www.oechsle.pe/omega-3-de-90-capsulas-1002080075/p",
+    "cat": "Protector solar",
+    "url": "https://www.oechsle.pe/fotoprotector-isdin-fusion-water-magic-spf50-1000818706/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
+   99.0,
+   149.0,
+   "",
+   "",
+   "Set Minis Shampoo y Acondicionador Hidratante Hair Hydrators 40 ml Moroccanoil",
+   "Lo vende Mak Beauty dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://www.oechsle.pe/set-minis-shampoo-y-acondicionador-hidratante-hair-hydrators-40-ml-moroccanoil-1002157197/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -1366,6 +1290,25 @@
     "conf": "of",
     "cat": "Protector solar",
     "url": "https://www.oechsle.pe/fotoprotector-isdin-fusion-water-pediatrics-spf50-1000958483/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
+   99.9,
+   129.9,
+   "",
+   "",
+   "Fotoprotector Isdin Fusión Water Alcaraz SPF50",
+   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Protector solar",
+    "url": "https://www.oechsle.pe/fotoprotector-isdin-fusion-water-alcaraz-spf50-1000958804/p",
     "canal": "WEB",
     "prod": 1
    }

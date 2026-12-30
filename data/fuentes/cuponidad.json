@@ -1,6 +1,6 @@
 {
  "id": "cuponidad",
- "leido": "2026-12-29T17:12",
+ "leido": "2026-12-30T01:12",
  "filas": [
   [
    "1click.pe",
@@ -2675,31 +2675,6 @@
    }
   ],
   [
-   "Choza Náutica de Breña",
-   "Cuponidad",
-   "precio",
-   27.9,
-   0,
-   "",
-   "",
-   "RONDA CHOZERA para 2: 1 cebiche + 1 arroz con mariscos + 4 choritos y mas",
-   "Compra el cupón en Cuponidad · no vale en feriados",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "cat": "Varios",
-    "dias": [
-     1,
-     2,
-     3,
-     4,
-     5
-    ],
-    "url": "https://cuponidad.pe/choza-nautica-brena-ronda-chozera-para-dos-1-cebiche-1-arroz-con-mariscos-y-mas-35898",
-    "ciudad": "Lima"
-   }
-  ],
-  [
    "Cinemark",
    "Cuponidad",
    "precio",
@@ -3102,31 +3077,6 @@
      6
     ],
     "url": "https://cuponidad.pe/esterilizacion-para-perros-y-gato-35922",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Coe Odontología Especializada",
-   "Cuponidad",
-   "precio",
-   39.9,
-   0,
-   "",
-   "",
-   "Paquete de Limpieza dental profunda con destartaje + profilaxis y más",
-   "Compra el cupón en Cuponidad · no vale en feriados",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "cat": "Botica y medicinas",
-    "dias": [
-     1,
-     2,
-     3,
-     4,
-     5
-    ],
-    "url": "https://cuponidad.pe/paquete-de-limpieza-dental-profunda-con-destartaje-profilaxis-y-mas-41745",
     "ciudad": "Lima"
    }
   ],
@@ -5507,31 +5457,6 @@
    }
   ],
   [
-   "Get A Box Cuponidad",
-   "Cuponidad",
-   "precio",
-   36.9,
-   0,
-   "",
-   "",
-   "CASA DE JENGIBRE : Para armar y decorar con toda la familia + glasé y toppings.",
-   "Compra el cupón en Cuponidad · no vale en feriados",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "cat": "Compras",
-    "dias": [
-     1,
-     2,
-     3,
-     4,
-     5
-    ],
-    "url": "https://cuponidad.pe/casita-de-jengibre-para-armar-y-decorar-46334",
-    "ciudad": "Lima"
-   }
-  ],
-  [
    "Giro Estetica y Salud",
    "Cuponidad",
    "precio",
@@ -5580,58 +5505,6 @@
      6
     ],
     "url": "https://cuponidad.pe/2-sesiones-de-blanqueamiento-de-axilas-en-giro-estetica-y-salud-46179",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Glamour Salón & Nails",
-   "Cuponidad",
-   "precio",
-   19.9,
-   0,
-   "",
-   "",
-   "Rizado de pestañas + planchado de cejas + perfilado con diseño + manicure",
-   "Compra el cupón en Cuponidad · no vale en feriados",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "cat": "Belleza y bienestar",
-    "dias": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6
-    ],
-    "url": "https://cuponidad.pe/rizado-de-pestanas-planchado-de-cejas-perfilado-con-diseno-manicure-express-44439",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Glamour Salón & Nails",
-   "Cuponidad",
-   "precio",
-   39.9,
-   0,
-   "",
-   "",
-   "Lifting de pestañas + planchado de cejas + perfilado de cejas + manicure",
-   "Compra el cupón en Cuponidad · no vale en feriados",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "cat": "Belleza y bienestar",
-    "dias": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6
-    ],
-    "url": "https://cuponidad.pe/lifting-de-pestanas-planchado-de-cejas-perfilado-de-cejas-manicure-41047",
     "ciudad": "Lima"
    }
   ],
@@ -6843,32 +6716,6 @@
     "cat": "Tours de un día",
     "dest": "Ica",
     "url": "https://cuponidad.pe/canon-de-los-perdidos-full-day-46082"
-   }
-  ],
-  [
-   "Il Porto",
-   "Cuponidad",
-   "precio",
-   108.0,
-   0,
-   "",
-   "",
-   "Cena romantica para dos, 2 copas de espumante Cinzano , 1 causa acevichada y más en IL Porto - Pueblo Libre",
-   "Compra el cupón en Cuponidad · no vale en feriados",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "cat": "Tienda",
-    "dias": [
-     0,
-     2,
-     3,
-     4,
-     5,
-     6
-    ],
-    "url": "https://cuponidad.pe/cena-romantica-para-dos-2-copas-de-espumante-cinzano-1-causa-acevichada-y-mas-44220",
-    "ciudad": "Lima"
    }
   ],
   [
@@ -8272,31 +8119,6 @@
    }
   ],
   [
-   "Mercado Aviación",
-   "Cuponidad",
-   "precio",
-   54.9,
-   0,
-   "",
-   "",
-   "Barra Libre Comida Mexicana, Pizzas, Makis, Hamburguesas + bebida ilimitada. 4 restaurantes",
-   "Compra el cupón en Cuponidad · no vale en feriados",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "cat": "Sushi",
-    "dias": [
-     1,
-     2,
-     3,
-     4,
-     5
-    ],
-    "url": "https://cuponidad.pe/mercado-aviacion-barra-libre-completa-41819",
-    "ciudad": "Lima"
-   }
-  ],
-  [
    "Mi Brevete Cercado",
    "Cuponidad",
    "precio",
@@ -9037,24 +8859,6 @@
    }
   ],
   [
-   "Pizzeria Zarelle-cuba",
-   "Cuponidad",
-   "precio",
-   49.9,
-   0,
-   "",
-   "",
-   "PIZZAS: 2 pizzas familiares + gaseosa de 1.5 la elección",
-   "Compra el cupón en Cuponidad",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "cat": "Pizza",
-    "url": "https://cuponidad.pe/2-pizzas-familiares-gaseosa-de-15-la-eleccion-de-lunes-a-domingos-35646",
-    "ciudad": "Lima"
-   }
-  ],
-  [
    "Playin Vr",
    "Cuponidad",
    "precio",
@@ -9566,58 +9370,6 @@
     "conf": "of",
     "cat": "Pollo a la brasa",
     "url": "https://cuponidad.pe/pollo-a-la-brasa-papas-fritas-ensalada-gaseosa-45353",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Q Spa & Wellness",
-   "Cuponidad",
-   "precio",
-   299.9,
-   0,
-   "",
-   "",
-   "Full day Spa parejas con masajes, hidromasaje o sauna y más",
-   "Compra el cupón en Cuponidad · no vale en feriados",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "cat": "Belleza y bienestar",
-    "dias": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6
-    ],
-    "url": "https://cuponidad.pe/full-day-spa-parejas-con-masajes-hidromasaje-o-sauna-y-mas-38008",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Q Spa & Wellness",
-   "Cuponidad",
-   "precio",
-   84.9,
-   0,
-   "",
-   "",
-   "Full day Spa para uno o dos con masajes y más",
-   "Compra el cupón en Cuponidad · no vale en feriados",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "cat": "Belleza y bienestar",
-    "dias": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6
-    ],
-    "url": "https://cuponidad.pe/full-day-spa-para-uno-o-dos-con-masajes-y-mas-38007",
     "ciudad": "Lima"
    }
   ],
@@ -10880,7 +10632,7 @@
    0,
    "",
    "",
-   "Fiesta Concierto Edición Mónaco Gold Año Nuevo 2027. Barra Libre Caloré",
+   "Fiesta Concierto Edición Mónaco Gold Año Nuevo 2027. BARRA LIBRE Caloré",
    "Compra el cupón en Cuponidad · no vale en feriados",
    "Cuponidad",
    {
@@ -11096,24 +10848,6 @@
     "cat": "Criolla",
     "url": "https://cuponidad.pe/pescado-entero-frito-arroz-papa-dorada-zarza-criolla-en-restaurante-cevicheria-tacu-mar-44591",
     "ciudad": "Lima"
-   }
-  ],
-  [
-   "Tambo II Hotel Campestre Cieneguilla",
-   "Cuponidad",
-   "precio",
-   169.0,
-   0,
-   "",
-   "",
-   "Cieneguilla: Habitación Matrimonial o Bungalow Familiar en Hotel Campestre Tambo II",
-   "Compra el cupón en Cuponidad · no vale en feriados",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "cat": "Hospedaje",
-    "dest": "Lima",
-    "url": "https://cuponidad.pe/cieneguilla-habitacion-matrimonial-o-bungalow-familiar-en-hotel-campestre-tambo-ii-44939"
    }
   ],
   [

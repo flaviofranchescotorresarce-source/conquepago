@@ -3,7 +3,7 @@
   "ok": false,
   "filas": 89,
   "leido": "2026-12-27T15:38",
-  "intento": "2026-12-29T17:12",
+  "intento": "2026-12-30T01:12",
   "error": "interbank.pe no deja entrar a programas automáticos (403)",
   "historial": [
    89,
@@ -14,7 +14,7 @@
  "telegram": {
   "ok": true,
   "filas": 0,
-  "leido": "2026-12-29T17:12",
+  "leido": "2026-12-30T01:12",
   "error": "",
   "historial": [
    0,
@@ -29,7 +29,7 @@
   "ok": false,
   "filas": 0,
   "leido": "",
-  "intento": "2026-12-29T17:12",
+  "intento": "2026-12-30T01:12",
   "error": "www.bbva.pe no deja entrar a programas automáticos (403)",
   "historial": [],
   "bloqueada": true
@@ -37,12 +37,12 @@
  "caja_arequipa": {
   "ok": true,
   "filas": 26,
-  "leido": "2026-12-29T17:12",
+  "leido": "2026-12-30T01:12",
   "error": "",
   "historial": [
-   27,
    26,
    27,
+   26,
    26,
    26
   ],
@@ -53,7 +53,7 @@
  "falabella": {
   "ok": true,
   "filas": 235,
-  "leido": "2026-12-29T17:12",
+  "leido": "2026-12-30T01:12",
   "error": "",
   "historial": [
    235,
@@ -67,12 +67,12 @@
  "cencosud": {
   "ok": true,
   "filas": 115,
-  "leido": "2026-12-29T17:12",
+  "leido": "2026-12-30T01:12",
   "error": "",
   "historial": [
-   117,
    116,
    116,
+   115,
    115,
    115
   ],
@@ -84,31 +84,31 @@
  "cuponatic": {
   "ok": true,
   "filas": 285,
-  "leido": "2026-12-29T17:12",
+  "leido": "2026-12-30T01:12",
   "error": "",
   "historial": [
-   275,
    269,
    268,
    270,
+   285,
    285
   ],
   "fuera": {
-   "precio imposible": 2,
+   "precio imposible": 1,
    "repetida": 2
   }
  },
  "cuponidad": {
   "ok": true,
-  "filas": 524,
-  "leido": "2026-12-29T17:12",
+  "filas": 513,
+  "leido": "2026-12-30T01:12",
   "error": "",
   "historial": [
-   527,
    526,
    526,
    518,
-   524
+   524,
+   513
   ],
   "fuera": {
    "repetida": 2
@@ -117,42 +117,42 @@
  "papajohns": {
   "ok": true,
   "filas": 27,
-  "leido": "2026-12-29T17:12",
+  "leido": "2026-12-30T01:12",
   "error": "",
   "historial": [
-   28,
    32,
    29,
    29,
+   27,
    27
   ],
   "fuera": {}
  },
  "bembos": {
   "ok": true,
-  "filas": 23,
-  "leido": "2026-12-29T17:12",
+  "filas": 22,
+  "leido": "2026-12-30T01:12",
   "error": "",
   "historial": [
-   32,
    34,
    24,
    22,
-   23
+   23,
+   22
   ],
   "fuera": {}
  },
  "popeyes": {
   "ok": true,
-  "filas": 18,
-  "leido": "2026-12-29T17:12",
+  "filas": 24,
+  "leido": "2026-12-30T01:12",
   "error": "",
   "historial": [
    21,
    21,
-   21,
    25,
-   18
+   18,
+   24
   ],
   "fuera": {
    "repetida": 2
@@ -160,28 +160,28 @@
  },
  "donbelisario": {
   "ok": true,
-  "filas": 14,
-  "leido": "2026-12-29T17:12",
+  "filas": 13,
+  "leido": "2026-12-30T01:12",
   "error": "",
   "historial": [
    13,
    13,
-   13,
    12,
-   14
+   14,
+   13
   ],
   "fuera": {}
  },
  "chinawok": {
   "ok": true,
   "filas": 22,
-  "leido": "2026-12-29T17:12",
+  "leido": "2026-12-30T01:12",
   "error": "",
   "historial": [
    22,
+   18,
+   18,
    22,
-   18,
-   18,
    22
   ],
   "fuera": {}
@@ -190,13 +190,13 @@
   "ok": false,
   "filas": 52,
   "leido": "2026-12-28T21:56",
-  "intento": "2026-12-29T17:12",
+  "intento": "2026-12-30T01:12",
   "error": "solo 2 filas (mínimo 15)",
   "historial": [
-   54,
    3,
    54,
    52,
+   2,
    2
   ],
   "bloqueada": false
@@ -204,55 +204,57 @@
  "saga": {
   "ok": true,
   "filas": 111,
-  "leido": "2026-12-29T17:12",
+  "leido": "2026-12-30T01:12",
   "error": "",
   "historial": [
-   111,
    110,
    109,
    115,
+   111,
    111
   ],
   "fuera": {}
  },
  "oechsle": {
-  "ok": false,
-  "filas": 75,
-  "leido": "2026-12-29T07:27",
-  "intento": "2026-12-29T17:12",
-  "error": "No se pudo descargar https://www.oechsle.pe/api/catalog_system/pub/products/search/proteina%20whey: 500 Server Error: Internal Server Error for url: https://www.oechsle.pe/api/catalog_system/pub/products/search/proteina%20whey?O=OrderByTopSaleDESC&_from=0&_to=49",
+  "ok": true,
+  "filas": 72,
+  "leido": "2026-12-30T01:12",
+  "error": "",
   "historial": [
    76,
    76,
    76,
-   63
+   63,
+   72
   ],
-  "bloqueada": false
+  "fuera": {
+   "repetida": 2
+  }
  },
  "inkafarma": {
   "ok": true,
-  "filas": 80,
-  "leido": "2026-12-29T17:12",
+  "filas": 81,
+  "leido": "2026-12-30T01:12",
   "error": "",
   "historial": [
-   71,
    72,
    72,
    81,
-   80
+   80,
+   81
   ],
   "fuera": {}
  },
  "mifarma": {
   "ok": true,
   "filas": 67,
-  "leido": "2026-12-29T17:12",
+  "leido": "2026-12-30T01:12",
   "error": "",
   "historial": [
    58,
    58,
-   58,
    68,
+   67,
    67
   ],
   "fuera": {
@@ -262,7 +264,7 @@
  "footloose": {
   "ok": true,
   "filas": 16,
-  "leido": "2026-12-29T17:12",
+  "leido": "2026-12-30T01:12",
   "error": "",
   "historial": [
    16,
@@ -276,7 +278,7 @@
  "hushpuppies": {
   "ok": true,
   "filas": 24,
-  "leido": "2026-12-29T17:12",
+  "leido": "2026-12-30T01:12",
   "error": "",
   "historial": [
    24,
@@ -290,56 +292,56 @@
  "nutripoint": {
   "ok": true,
   "filas": 17,
-  "leido": "2026-12-29T17:12",
+  "leido": "2026-12-30T01:12",
   "error": "",
   "historial": [
-   18,
    17,
    16,
    18,
+   17,
    17
   ],
   "fuera": {}
  },
  "jetsmart": {
   "ok": true,
-  "filas": 35,
-  "leido": "2026-12-29T17:12",
+  "filas": 32,
+  "leido": "2026-12-30T01:12",
   "error": "",
   "historial": [
    37,
-   37,
    38,
    39,
-   35
+   35,
+   32
   ],
   "fuera": {}
  },
  "sky": {
   "ok": true,
-  "filas": 64,
-  "leido": "2026-12-29T17:12",
+  "filas": 62,
+  "leido": "2026-12-30T01:12",
   "error": "",
   "historial": [
-   61,
    65,
    65,
    64,
-   64
+   64,
+   62
   ],
   "fuera": {}
  },
  "ytuqueplanes": {
   "ok": true,
-  "filas": 374,
-  "leido": "2026-12-29T17:12",
+  "filas": 358,
+  "leido": "2026-12-30T01:12",
   "error": "",
   "historial": [
-   380,
    379,
    376,
    376,
-   374
+   374,
+   358
   ],
   "fuera": {
    "vencida": 16
@@ -347,18 +349,18 @@
  },
  "diners": {
   "ok": true,
-  "filas": 17,
-  "leido": "2026-12-29T17:12",
+  "filas": 16,
+  "leido": "2026-12-30T01:12",
   "error": "",
   "historial": [
    20,
    20,
    20,
-   20,
-   17
+   17,
+   16
   ],
   "fuera": {
-   "vencida": 9
+   "vencida": 10
   }
  }
 }

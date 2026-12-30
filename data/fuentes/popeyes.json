@@ -1,6 +1,6 @@
 {
  "id": "popeyes",
- "leido": "2026-12-29T17:12",
+ "leido": "2026-12-30T01:12",
  "filas": [
   [
    "Popeyes",
@@ -24,6 +24,23 @@
    "Popeyes",
    "Web/app de la marca",
    "precio",
+   17.9,
+   44.75,
+   "",
+   "",
+   "Pausa de Alitas Power: 8 Alitas, 1 Papa Cajún Regular y 1 Gaseosa 500ml",
+   "Promo de la web y app de Popeyes",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.popeyes.com.pe/pausa-de-alitas-power"
+   }
+  ],
+  [
+   "Popeyes",
+   "Web/app de la marca",
+   "precio",
    19.9,
    26.9,
    "",
@@ -41,20 +58,85 @@
    "Popeyes",
    "Web/app de la marca",
    "precio",
-   29.9,
-   61.9,
+   19.9,
+   34.9,
    "",
    "",
-   "Martes de Popeyes: Hoy es martes de popeyes, por ello te mereces 6 piezas de pollo + 1 papa cajun familiar. Sumale la experiencia del…",
+   "Pausa Crujiente Power: 4 piezas de pollo. Agregale +5 soles una papa familiar y +3.9 soles la experiencia Salsatón",
    "Promo de la web y app de Popeyes",
    "Web/app de la marca",
    {
     "conf": "of",
-    "dias": [
-     2
-    ],
     "canal": "A",
-    "url": "https://www.popeyes.com.pe/martes-de-popeyes"
+    "url": "https://www.popeyes.com.pe/pausa-crujiente-power"
+   }
+  ],
+  [
+   "Popeyes",
+   "Web/app de la marca",
+   "precio",
+   19.9,
+   49.75,
+   "",
+   "",
+   "Pausa de Alitas Personal: 10 Alitas y 1 Papa Cajún Regular",
+   "Promo de la web y app de Popeyes",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.popeyes.com.pe/pausa-de-alitas-personal"
+   }
+  ],
+  [
+   "Popeyes",
+   "Web/app de la marca",
+   "precio",
+   23.9,
+   47.5,
+   "",
+   "",
+   "Pausa Crujiente 5 Piezas: 5 piezas de pollo crujiente. Añade +5 soles 1 papa cajún familiar",
+   "Promo de la web y app de Popeyes",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.popeyes.com.pe/pausa-crujiente-5pz"
+   }
+  ],
+  [
+   "Popeyes",
+   "Web/app de la marca",
+   "precio",
+   29.9,
+   48.9,
+   "",
+   "",
+   "Pausa Crujiente Festi: 6 piezas de pollo. Agregale +5 soles una papa familiar y +3.90 soles la experiencia Salsatón",
+   "Promo de la web y app de Popeyes",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.popeyes.com.pe/pausa-crujiente-festi"
+   }
+  ],
+  [
+   "Popeyes",
+   "Web/app de la marca",
+   "precio",
+   32.9,
+   66.5,
+   "",
+   "",
+   "Pausa Crujiente 7 Piezas: 7 piezas de pollo crujiente. Añade +5 soles 1 papa cajún familiar",
+   "Promo de la web y app de Popeyes",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.popeyes.com.pe/pausa-crujiente-7pz"
    }
   ],
   [
@@ -62,19 +144,16 @@
    "Web/app de la marca",
    "precio",
    39.9,
-   103.8,
+   62.9,
    "",
    "",
-   "Martes de Popeyes 8 Piezas: 8 Piezas. Además +1 sol agrega 1 papa familiar",
+   "Pausa Crujiente XL: 8 piezas de pollo. Agregale +5 soles una papa familiar y +3.9 soles la experiencia Salsatón",
    "Promo de la web y app de Popeyes",
    "Web/app de la marca",
    {
     "conf": "of",
-    "dias": [
-     2
-    ],
     "canal": "A",
-    "url": "https://www.popeyes.com.pe/martes-de-popeyes-8-piezas"
+    "url": "https://www.popeyes.com.pe/pausa-crujiente-xl"
    }
   ],
   [
@@ -115,20 +194,34 @@
    "Popeyes",
    "Web/app de la marca",
    "precio",
-   49.9,
-   104.9,
+   39.9,
+   99.75,
    "",
    "",
-   "Martes de Popeyes 10 Piezas: 10 Piezas. Además +1 sol agrega 1 papa familiar",
+   "Pausa de Alitas Dúo: 18 alitas y 1 papa cajún familiar",
    "Promo de la web y app de Popeyes",
    "Web/app de la marca",
    {
     "conf": "of",
-    "dias": [
-     2
-    ],
     "canal": "A",
-    "url": "https://www.popeyes.com.pe/martes-de-popeyes-10-piezas"
+    "url": "https://www.popeyes.com.pe/pausa-de-alitas-duo"
+   }
+  ],
+  [
+   "Popeyes",
+   "Web/app de la marca",
+   "precio",
+   41.9,
+   85.5,
+   "",
+   "",
+   "Pausa Crujiente 9 Piezas: 9 piezas de pollo crujiente. Añade +5 soles 1 papa cajún familiar",
+   "Promo de la web y app de Popeyes",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.popeyes.com.pe/pausa-crujiente-9pz"
    }
   ],
   [

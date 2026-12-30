@@ -1,6 +1,6 @@
 {
  "id": "saga",
- "leido": "2026-12-29T17:12",
+ "leido": "2026-12-30T01:12",
  "filas": [
   [
    "Falabella",
@@ -253,6 +253,25 @@
    "Falabella",
    "Promo del local",
    "precio",
+   119.9,
+   212.0,
+   "",
+   "",
+   "Bashira · Zapatilla Dallas White Horma Normal Plataforma Baja",
+   "Lo vende Bashira dentro de falabella.com, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Calzado",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/115232693/Zapatilla-Bashira-Dallas-White-Horma-Normal-Plataforma-Baja",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Falabella",
+   "Promo del local",
+   "precio",
    119.94,
    199.9,
    "",
@@ -264,25 +283,6 @@
     "conf": "of",
     "cat": "Calzado",
     "url": "https://www.falabella.com.pe/falabella-pe/product/20826784/ballerinas-mujer-aldo",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Falabella",
-   "Promo del local",
-   "precio",
-   125.4,
-   209.0,
-   "",
-   "",
-   "Adidas · Zapatillas Running Hombre Galaxy 8",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Calzado",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/80064893/galaxy-8-m",
     "canal": "WEB",
     "prod": 1
    }
@@ -415,7 +415,7 @@
    {
     "conf": "of",
     "cat": "Calzado",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/80084732/zapatillas-running-mujer-new-balance-430",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/80084731/zapatillas-running-mujer-new-balance-430",
     "canal": "WEB",
     "prod": 1
    }
@@ -523,13 +523,13 @@
    233.0,
    "",
    "",
-   "Wella · Duo Shampoo Fusion 250ml Reparacion",
+   "Wella · Shampoo 250ml + Mascarilla 150ml Fusion Reparacion Intensa",
    "Lo vende Jemma dentro de falabella.com, que pone el precio de antes",
    "Tienda online",
    {
     "conf": "of",
     "cat": "Shampoo y cabello",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/120558256/Duo-Shampoo-Fusion-250ml-Reparacion-Wella",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/120557638/Shampoo-250ml-+-Mascarilla-150ml-Fusion-Reparacion-Intensa-Wella",
     "canal": "WEB",
     "prod": 1
    }
@@ -586,7 +586,7 @@
    {
     "conf": "of",
     "cat": "Calzado",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/20774884/zapatillas-urbanas-mujer-puma-carina-3-0",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/20774900/zapatillas-urbanas-mujer-puma-carina-3-0",
     "canal": "WEB",
     "prod": 1
    }
@@ -606,6 +606,25 @@
     "conf": "of",
     "cat": "Calzado",
     "url": "https://www.falabella.com.pe/falabella-pe/product/80118655/zap-puma-club-ii-sd",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Falabella",
+   "Promo del local",
+   "precio",
+   159.9,
+   239.0,
+   "",
+   "",
+   "Puma · Zapatillas Urbanas Hombre CC Park Vulc",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Calzado",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/21385302/zapatillas-urbanas-hombre-puma-cc-park-vulc",
     "canal": "WEB",
     "prod": 1
    }
@@ -709,6 +728,25 @@
    "Falabella",
    "Promo del local",
    "precio",
+   179.9,
+   279.0,
+   "",
+   "",
+   "Puma · Zapatillas Urbanas Hombre Rbd Break",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Calzado",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/21098316/zapatillas-urbanas-hombre-puma-rbd-break",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Falabella",
+   "Promo del local",
+   "precio",
    189.9,
    299.9,
    "",
@@ -796,25 +834,6 @@
     "conf": "of",
     "cat": "Shampoo y cabello",
     "url": "https://www.falabella.com.pe/falabella-pe/product/131522270/Shampoo-Limpieza-Profunda-meno-+-Mascara-Anabolizante-La-Brasiliana",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Falabella",
-   "Promo del local",
-   "precio",
-   199.0,
-   308.45,
-   "",
-   "",
-   "La Brasiliana · Shampoo Tre 500Gr + Máscara Anabolizante para cabello 1Kl",
-   "Lo vende Beauty Zone dentro de falabella.com, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Shampoo y cabello",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/131522284/Shampoo-Tre-500Gr-+-Mascara-Anabolizante-para-cabello-1Kl",
     "canal": "WEB",
     "prod": 1
    }
@@ -1051,6 +1070,25 @@
    "Falabella",
    "Promo del local",
    "precio",
+   269.0,
+   339.0,
+   "",
+   "",
+   "Calimod · Zapatos Casuales Hombre",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Calzado",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/80016752/zapato-casual-crc001",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Falabella",
+   "Promo del local",
+   "precio",
    269.94,
    449.9,
    "",
@@ -1100,25 +1138,6 @@
     "conf": "of",
     "cat": "Calzado",
     "url": "https://www.falabella.com.pe/falabella-pe/product/21326721/zapatillas-urbanas-hombre-adidas-originals-adi-2000",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Falabella",
-   "Promo del local",
-   "precio",
-   29.95,
-   59.9,
-   "",
-   "",
-   "Billabong · Sandalias Hombre",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Calzado",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/883922350/flip-flops-hombre",
     "canal": "WEB",
     "prod": 1
    }
@@ -1195,44 +1214,6 @@
     "conf": "of",
     "cat": "Vitaminas",
     "url": "https://www.falabella.com.pe/falabella-pe/product/155427494/shakra-omega-sacha-inchi-aceite",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Falabella",
-   "Promo del local",
-   "precio",
-   39.9,
-   60.0,
-   "",
-   "",
-   "Disney Clasicos · Sandalia Capellada Minnie Mariposa, Color Fucsia, Talla 24-29",
-   "Lo vende Kaelha Store dentro de falabella.com, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Calzado",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/159256736/sandalia-capellada-minnie-mariposa-color-fucsia-talla-24-29",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Falabella",
-   "Promo del local",
-   "precio",
-   39.95,
-   79.9,
-   "",
-   "",
-   "Sybilla · Sandalias Casuales Mujer",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Calzado",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/883211012/sandalias-casuales-mujer-sybilla",
     "canal": "WEB",
     "prod": 1
    }
@@ -1374,17 +1355,17 @@
    "Falabella",
    "Promo del local",
    "precio",
-   49.9,
-   70.0,
+   49.95,
+   99.9,
    "",
    "",
-   "Sandalia Infantil Hello Kitty, Color Rosado, Talla 25-30",
-   "Lo vende Kaelha Store dentro de falabella.com, que pone el precio de antes",
+   "Newport · Sandalias Hombre",
+   "",
    "Tienda online",
    {
     "conf": "of",
     "cat": "Calzado",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/159264683/sandalia-infantil-hello-kitty-color-rosado-talla-25-30",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/883905244/sandalia-hombre",
     "canal": "WEB",
     "prod": 1
    }
@@ -1508,25 +1489,6 @@
    "Promo del local",
    "precio",
    59.9,
-   139.9,
-   "",
-   "",
-   "Vizzano · Sandalias Casuales Mujer",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Calzado",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/80082799/sandalias-casuales-mujer-vizzano",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Falabella",
-   "Promo del local",
-   "precio",
-   59.9,
    209.0,
    "",
    "",
@@ -1555,7 +1517,7 @@
    {
     "conf": "of",
     "cat": "Calzado",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/160969720/zapatos-de-vestir-nino-bubblegummers-pibe",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/160970094/zapatos-de-vestir-nino-bubblegummers-pibe",
     "canal": "WEB",
     "prod": 1
    }
@@ -1594,6 +1556,25 @@
     "conf": "of",
     "cat": "Calzado",
     "url": "https://www.falabella.com.pe/falabella-pe/product/883301360/zapatos-de-vestir-hombre-newport",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Falabella",
+   "Promo del local",
+   "precio",
+   62.0,
+   96.0,
+   "",
+   "",
+   "La Brasiliana · Shampoo Tre Pos 500Gr 2 Unidades",
+   "Lo vende Dermo Sumak dentro de falabella.com, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/132521545/Shampoo-Tre-Pos-La-Brasiliana-500Gr-2-Unidades",
     "canal": "WEB",
     "prod": 1
    }
@@ -1812,6 +1793,25 @@
    "Promo del local",
    "precio",
    79.9,
+   149.9,
+   "",
+   "",
+   "Vizzano · Sandalias Casuales Mujer",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Calzado",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/80082796/sandalias-casuales-mujer-vizzano",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Falabella",
+   "Promo del local",
+   "precio",
+   79.9,
    199.0,
    "",
    "",
@@ -1822,25 +1822,6 @@
     "conf": "of",
     "cat": "Proteínas y creatina",
     "url": "https://www.falabella.com.pe/falabella-pe/product/155444042/creatina-monohidratada-kevin-levrone-500gr-micronized-creatine-monohydrate",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Falabella",
-   "Promo del local",
-   "precio",
-   79.9,
-   199.9,
-   "",
-   "",
-   "R18 · Zapatillas Urbanas Hombre Lima",
-   "Lo vende Footloose dentro de falabella.com, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Calzado",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/128457153/ZAPATILLAS-URBANAS-HOMBRES-R18-R18-XW005-39-44",
     "canal": "WEB",
     "prod": 1
    }
@@ -1868,17 +1849,17 @@
    "Falabella",
    "Promo del local",
    "precio",
-   83.93,
-   109.9,
+   81.0,
+   129.9,
    "",
    "",
-   "Newport · Zapatos Casuales Hombre",
-   "",
+   "State Street · Zapatos Casuales Fortis Juvenil",
+   "Lo vende Payless Tienda Oficial dentro de falabella.com, que pone el precio de antes",
    "Tienda online",
    {
     "conf": "of",
     "cat": "Calzado",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/883301344/zapatos-casuales-hombre-newport",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/156604344/zapatos-casuales-fortis-para-nino",
     "canal": "WEB",
     "prod": 1
    }
@@ -1917,6 +1898,25 @@
     "conf": "of",
     "cat": "Vitaminas",
     "url": "https://www.falabella.com.pe/falabella-pe/product/143990625/Omega-3-Herbalmax-1400-mg-100-capsulas",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Falabella",
+   "Promo del local",
+   "precio",
+   89.4,
+   149.0,
+   "",
+   "",
+   "Colloky · Sandalia Casual Kid Niño Verde",
+   "Lo vende Colloky Perú dentro de falabella.com, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Calzado",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/150452291/sandalia-colloky-nino-53550292v25-verde",
     "canal": "WEB",
     "prod": 1
    }

@@ -1,26 +1,7 @@
 {
  "id": "diners",
- "leido": "2026-12-29T17:12",
+ "leido": "2026-12-30T01:12",
  "filas": [
-  [
-   "Aranwa Hotels Resorts & Spas",
-   "Diners Club",
-   "porcentaje",
-   25,
-   0,
-   "2026-10-01",
-   "2026-12-29",
-   "Hasta 25% de descuento en alojamiento con \"BENEFDINERS4\" y hasta 9 Cuotas Sin Intereses",
-   "25% de descuento en alojamiento válido en Paracas, Valle Sagrado, Cusco, Colca, Vichayito y Sarapiqui – Costa Rica. Para acceder a la promoción, el cliente deberá ingresar el código BENEFDINERS4 en…",
-   "Diners Club",
-   {
-    "conf": "of",
-    "cat": "Hospedaje",
-    "canal": "WEB",
-    "url": "https://establecimientos.dinersclub.pe/modotravel/aranwa-hotels-resorts-spas",
-    "como": "Usa el código BENEFDINERS4"
-   }
-  ],
   [
    "BTH Hotel Arequipa Lake",
    "Diners Club",

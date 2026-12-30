@@ -1,6 +1,6 @@
 {
  "id": "cuponatic",
- "leido": "2026-12-29T17:12",
+ "leido": "2026-12-30T01:12",
  "filas": [
   [
    "A Mar Cevichería",
@@ -322,24 +322,6 @@
     "conf": "of",
     "cat": "Buffet",
     "url": "https://www.cuponatic.com.pe/descuento/desayuno-buffet-en-altamar-en-yate-paseo-con-bavaria-yacht?m=gastronomia&id_descuento=120670",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Bella Siluet Estética & Salón",
-   "Cuponatic",
-   "precio",
-   47.9,
-   70.0,
-   "",
-   "",
-   "¡Luce bella en Año Nuevo! Manicure + Pedicure Con Opi",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "cat": "Belleza y bienestar",
-    "url": "https://www.cuponatic.com.pe/descuento/luce-bella-en-ano-nuevo-manicure-pedicure-con-opi?id_descuento=114940",
     "ciudad": "Lima"
    }
   ],
@@ -1969,6 +1951,24 @@
    }
   ],
   [
+   "Flying Squirrel Lima",
+   "Cuponatic",
+   "precio",
+   22.9,
+   0,
+   "",
+   "2027-01-03",
+   "FLYING SQUIRREL ACUÁTICO 120 Minutos TODAS LAS SEDES",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Parques y juegos",
+    "url": "https://www.cuponatic.com.pe/descuento/flying-squirrel-acuatico-120-minutos-todas-las-sedes?m=entretenimiento&id_descuento=120695",
+    "ciudad": "Lima"
+   }
+  ],
+  [
    "Forasteros Travel Tours",
    "Cuponatic",
    "precio",
@@ -2001,24 +2001,6 @@
     "conf": "of",
     "cat": "Parques y juegos",
     "url": "https://www.cuponatic.com.pe/descuento/120-minutos-para-jugar-y-divertirte-en-futbol-fest-x?m=entretenimiento&id_descuento=120606",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Gabyspa",
-   "Cuponatic",
-   "precio",
-   59.9,
-   100.0,
-   "",
-   "",
-   "Rejuvenecimiento Facial con Plasma y Células Madre",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "cat": "Belleza y bienestar",
-    "url": "https://www.cuponatic.com.pe/descuento/rejuvenecimiento-facial-con-plasma-y-celulas-madre?id_descuento=117660",
     "ciudad": "Lima"
    }
   ],
@@ -2953,6 +2935,24 @@
     "conf": "of",
     "url": "https://www.cuponatic.com.pe/descuento/30-o-60-minutos-full-diversion-en-jump-spot-kids-3-sedes?m=entretenimiento&id_descuento=119423",
     "ciudad": "AQP,Lima"
+   }
+  ],
+  [
+   "Kaia Massages",
+   "Cuponatic",
+   "precio",
+   44.9,
+   0,
+   "",
+   "",
+   "1 Hora de Masajes ¡Elige el Tuyo! + Servicios Adicionales",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Belleza y bienestar",
+    "url": "https://www.cuponatic.com.pe/descuento/1-hora-de-masajes-elige-el-tuyo-servicios-adicionales?id_descuento=118663",
+    "ciudad": "Lima"
    }
   ],
   [
