@@ -1,6 +1,6 @@
 {
  "id": "cuponatic",
- "leido": "2026-12-30T11:02",
+ "leido": "2026-12-30T17:03",
  "filas": [
   [
    "A Mar Cevichería",
@@ -5015,6 +5015,24 @@
     "cat": "Tours de un día",
     "dest": "Lima",
     "url": "https://www.cuponatic.com.pe/descuento/full-day-paseo-en-yate-en-islas-palomino-con-tours-myg?m=viajes-y-turismo&id_descuento=118780"
+   }
+  ],
+  [
+   "Vicky Paz Producciones (Usar)",
+   "Cuponatic",
+   "precio",
+   14.9,
+   30.0,
+   "",
+   "2027-02-28",
+   "EL SUEÑO DE MICKEY MOUSE en JAZZ ZONE - Miraflores",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Parques y juegos",
+    "url": "https://www.cuponatic.com.pe/descuento/el-sueno-de-mickey-mouse-en-jazz-zone-miraflores?m=entretenimiento&id_descuento=120696",
+    "ciudad": "Lima"
    }
   ],
   [

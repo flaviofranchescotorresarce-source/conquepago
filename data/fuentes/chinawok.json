@@ -1,6 +1,6 @@
 {
  "id": "chinawok",
- "leido": "2026-12-30T11:02",
+ "leido": "2026-12-30T17:03",
  "filas": [
   [
    "China Wok",
@@ -155,6 +155,27 @@
     "conf": "of",
     "canal": "A",
     "url": "https://www.chinawok.com.pe/clasico-duo-al-wok"
+   }
+  ],
+  [
+   "China Wok",
+   "Web/app de la marca",
+   "precio",
+   24.9,
+   49.8,
+   "",
+   "",
+   "Lunes y Miércoles de Chinawok: 2 Sabor al Wok a elección",
+   "Promo de la web y app de China Wok",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "dias": [
+     1,
+     3
+    ],
+    "canal": "A",
+    "url": "https://www.chinawok.com.pe/lunes-y-miercoles-de-chinawok"
    }
   ],
   [

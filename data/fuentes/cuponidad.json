@@ -1,6 +1,6 @@
 {
  "id": "cuponidad",
- "leido": "2026-12-30T11:02",
+ "leido": "2026-12-30T17:03",
  "filas": [
   [
    "1click.pe",
@@ -888,58 +888,6 @@
      6
     ],
     "url": "https://cuponidad.pe/lavado-de-muebles-a-domicilio-de-3-o-5-cuerpos-41824",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Atc Automotriz",
-   "Cuponidad",
-   "precio",
-   119.9,
-   0,
-   "",
-   "",
-   "Aire Acondicionado Automotriz + Mantenimiento Preventivo & Más",
-   "Compra el cupón en Cuponidad · no vale en feriados",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "cat": "Auto",
-    "dias": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6
-    ],
-    "url": "https://cuponidad.pe/aire-acondicionado-automotriz-mantenimiento-preventivo-mas-36929",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Atc Automotriz",
-   "Cuponidad",
-   "precio",
-   199.9,
-   0,
-   "",
-   "",
-   "Tratamiento de Pintura Nanoceramico - Premium Coating!",
-   "Compra el cupón en Cuponidad · no vale en feriados",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "cat": "Otros",
-    "dias": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6
-    ],
-    "url": "https://cuponidad.pe/tratamiento-de-pintura-nanoceramico-premium-coating-40261",
     "ciudad": "Lima"
    }
   ],
@@ -6834,12 +6782,12 @@
    "Infinity Gaming",
    "Cuponidad",
    "precio",
-   34.9,
+   35.0,
    0,
    "",
    "",
    "INFINITY GAMING CENTER : Disfruta 180 minutos o Full Day en Real Plaza Puruchuco-Ate",
-   "Compra el cupón en Cuponidad · no vale en feriados",
+   "Compra el cupón en Cuponidad",
    "Cuponidad",
    {
     "conf": "of",
@@ -6981,6 +6929,24 @@
      6
     ],
     "url": "https://cuponidad.pe/rizado-permanente-de-pestanas-tinte-protector-33719",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Juego Mania Park",
+   "Cuponidad",
+   "precio",
+   44.9,
+   0,
+   "",
+   "",
+   "JUEGO MANIA PARK: Pulsera Full Day para Juegos ilimitados de Lunes a Domingo",
+   "Compra el cupón en Cuponidad",
+   "Cuponidad",
+   {
+    "conf": "of",
+    "cat": "Parques y juegos",
+    "url": "https://cuponidad.pe/juego-mania-park-pulsera-para-juegos-ilimitados-de-lunes-a-domingo-46412",
     "ciudad": "Lima"
    }
   ],
@@ -7683,31 +7649,6 @@
     "cat": "Paquetes y tours",
     "dest": "Lima",
     "url": "https://cuponidad.pe/tour-nocturno-a-la-fortaleza-real-felipe-con-lima-viajes-y-turismo-callao-45412"
-   }
-  ],
-  [
-   "Los Andes Club Resort",
-   "Cuponidad",
-   "precio",
-   290.0,
-   0,
-   "",
-   "",
-   "D / 1N en Habitación Matrimonial o Familiar en Los Andes Club Resort de Cieneguilla",
-   "Compra el cupón en Cuponidad · no vale en feriados",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "cat": "Hospedaje",
-    "dest": "Lima",
-    "dias": [
-     1,
-     2,
-     3,
-     4,
-     5
-    ],
-    "url": "https://cuponidad.pe/d-1n-en-hab-matrimonial-o-familiar-en-los-andes-club-resort-de-cieneguilla-45791"
    }
   ],
   [
@@ -11144,14 +11085,32 @@
    19.9,
    32.0,
    "",
-   "",
-   "Vacilandia Park: Full Day para niños, adultos o pack familiar, incluye alimentación.",
+   "2026-12-31",
+   "Vacilandia Park: Full Day para niños, adultos o pack familiar, incluye alimentación. (solo hasta 31 Diciembre)",
    "Compra el cupón en Cuponidad",
    "Cuponidad",
    {
     "conf": "of",
     "cat": "Parques y juegos",
     "url": "https://cuponidad.pe/vacilandia-park-full-day-para-ninos-o-adultos-46233",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Vacilandia Park",
+   "Cuponidad",
+   "precio",
+   34.9,
+   0,
+   "2027-01-01",
+   "",
+   "Vacilandia Park: Full Day para niños, adultos o pack familiar. Válida desde el 1 de ENERO",
+   "Compra el cupón en Cuponidad",
+   "Cuponidad",
+   {
+    "conf": "of",
+    "cat": "Parques y juegos",
+    "url": "https://cuponidad.pe/vacilandia-park-full-day-para-ninos-adultos-o-pack-familiar-valida-desde-el-1-de-enero-46409",
     "ciudad": "Lima"
    }
   ],

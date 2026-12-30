@@ -1,6 +1,6 @@
 {
  "id": "nutripoint",
- "leido": "2026-12-30T11:02",
+ "leido": "2026-12-30T17:03",
  "filas": [
   [
    "NutriPoint",
@@ -54,24 +54,6 @@
     "canal": "A",
     "prod": 1,
     "url": "https://www.nutripoint.com.pe/pack-lipo6uc-60caps-cla-180caps/p"
-   }
-  ],
-  [
-   "NutriPoint",
-   "Promo del local",
-   "precio",
-   189.0,
-   249.0,
-   "",
-   "",
-   "Pack runners | creatina 500g dymatize + 4 geles honey stinger",
-   "Precio de la tienda web de NutriPoint",
-   "Promo del local",
-   {
-    "conf": "of",
-    "canal": "A",
-    "prod": 1,
-    "url": "https://www.nutripoint.com.pe/creatina-500g-dymatize-geles-energeticos/p"
    }
   ],
   [

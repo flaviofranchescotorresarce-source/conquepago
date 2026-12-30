@@ -1,6 +1,6 @@
 {
  "id": "hushpuppies",
- "leido": "2026-12-30T11:02",
+ "leido": "2026-12-30T17:03",
  "filas": [
   [
    "Hush Puppies",
@@ -36,6 +36,25 @@
     "conf": "of",
     "cat": "Calzado",
     "url": "https://hushpuppies.pe/products/mocasines-mujer-west-i-hush-puppies-hp21001113471-211",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Hush Puppies",
+   "Promo del local",
+   "precio",
+   107.6,
+   269.0,
+   "",
+   "",
+   "Zapatilla Caty Mujer · tallas 35 a 40",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Calzado",
+    "url": "https://hushpuppies.pe/products/zapatillas-mujer-caty-hush-puppies-hp299011392-n11",
     "canal": "WEB",
     "prod": 1
    }
@@ -120,25 +139,6 @@
    "Hush Puppies",
    "Promo del local",
    "precio",
-   131.6,
-   329.0,
-   "",
-   "",
-   "Zapatilla Seventy8 Charlie Cuero Mujer · tallas 6, 6.5, 7, 7.5, 8",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Calzado",
-    "url": "https://hushpuppies.pe/products/zapatillas-mujer-seventy8-charlie-hush-puppies-hp228011794-aoi",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Hush Puppies",
-   "Promo del local",
-   "precio",
    139.6,
    349.0,
    "",
@@ -162,7 +162,7 @@
    359.0,
    "",
    "",
-   "Mocasin Blake Cuero Mujer · tallas 38 a 40",
+   "Mocasin Blake Cuero Mujer · tallas 35, 36, 38, 39, 40",
    "",
    "Tienda online",
    {

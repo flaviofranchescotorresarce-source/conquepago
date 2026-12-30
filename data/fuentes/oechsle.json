@@ -1,6 +1,6 @@
 {
  "id": "oechsle",
- "leido": "2026-12-30T11:02",
+ "leido": "2026-12-30T17:03",
  "filas": [
   [
    "Oechsle",
@@ -17,6 +17,44 @@
     "conf": "of",
     "cat": "Calzado",
     "url": "https://www.oechsle.pe/botines-urbanas-ninos-ocean-pacific-esha-n25q4-blanco-1001594295/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
+   104.0,
+   169.0,
+   "",
+   "",
+   "Aceite de pescado - Fish Oil Omega 3 Nutrabio - 150 cápsulas + Portaproteina",
+   "Lo vende Luc Nutrition dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Vitaminas",
+    "url": "https://www.oechsle.pe/aceite-de-pescado---fish-oil-omega-3-nutrabio---150-capsulas---portaproteina-1002068325/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
+   104.0,
+   169.0,
+   "",
+   "",
+   "Aceite de pescado - Fish Oil Omega 3 Nutrabio - 150 cápsulas + Straps",
+   "Lo vende Luc Nutrition dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Vitaminas",
+    "url": "https://www.oechsle.pe/aceite-de-pescado---fish-oil-omega-3-nutrabio---150-capsulas---straps-1002067556/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -425,6 +463,25 @@
    "Promo del local",
    "precio",
    199.9,
+   279.9,
+   "",
+   "",
+   "Serum Isdinceutics Melaclear Advanced",
+   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Piel y belleza",
+    "url": "https://www.oechsle.pe/serum-isdinceutics-melaclear-advanced-1000850778/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
+   199.9,
    299.9,
    "",
    "",
@@ -652,25 +709,6 @@
    "Oechsle",
    "Promo del local",
    "precio",
-   375.0,
-   709.0,
-   "",
-   "",
-   "PACK X 03 - Omega 3 Evogen 3000 MG - 90 Cápsulas",
-   "Lo vende Luc Nutrition dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Vitaminas",
-    "url": "https://www.oechsle.pe/pack-x-03---omega-3-evogen-3000-mg---90-capsulas-1002066848/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
    38.94,
    64.9,
    "",
@@ -758,6 +796,25 @@
     "conf": "of",
     "cat": "Proteínas y creatina",
     "url": "https://www.oechsle.pe/proteina-hidrolizada-platinum-hydro-whey-3-6lb-sabor-vainilla-1002132856/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
+   44.94,
+   74.9,
+   "",
+   "",
+   "Sandalias Alianza Lima Hombre Azul Marino 2RDL5400033",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Calzado",
+    "url": "https://www.oechsle.pe/sandalias-alianza-lima-hombre-azul-marino-2rdl5400033-3204594/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -956,25 +1013,6 @@
    "Oechsle",
    "Promo del local",
    "precio",
-   70.7,
-   84.9,
-   "",
-   "",
-   "Gel Shampoo ISDIN Baby Naturals - Frasco 400 ML",
-   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Piel y belleza",
-    "url": "https://www.oechsle.pe/gel-shampoo-isdin-baby-naturals-frasco-400-ml-1000207001/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
    75.0,
    180.0,
    "",
@@ -1043,25 +1081,6 @@
     "conf": "of",
     "cat": "Calzado",
     "url": "https://www.oechsle.pe/zapatos-de-vestir-hombre-negro-madison-borde-3054046/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
-   78.0,
-   209.0,
-   "",
-   "",
-   "PACK X 02 - OMEGA KIDS TMX Wellness - Gomitas Omega 3 Niños 70 Gomitas Maracuyá",
-   "Lo vende Luc Nutrition dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Vitaminas",
-    "url": "https://www.oechsle.pe/pack-x-02---omega-kids-tmx-wellness---gomitas-omega-3-niños-70-gomitas-maracuya-1002066465/p",
     "canal": "WEB",
     "prod": 1
    }
