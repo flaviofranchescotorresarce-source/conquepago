@@ -1,6 +1,6 @@
 {
  "id": "falabella",
- "leido": "2026-12-30T17:03",
+ "leido": "2026-12-31T01:10",
  "filas": [
   [
    "Adex",
@@ -679,23 +679,6 @@
    }
   ],
   [
-   "Cinnabon",
-   "Tarjeta CMR Falabella",
-   "precio",
-   36.0,
-   48.0,
-   "2026-01-02",
-   "2026-12-30",
-   "CinnaPack 6 Minibon · Precio regular: S/48",
-   "Con tarjeta CMR o débito de Banco Falabella",
-   "Tarjeta CMR Falabella",
-   {
-    "conf": "of",
-    "ciudad": "Lima",
-    "url": "https://www.bancofalabella.pe/promociones/detalle/cinnabon-40"
-   }
-  ],
-  [
    "Cinépolis",
    "Tarjeta CMR Falabella",
    "precio",
@@ -750,24 +733,6 @@
     "cat": "Botica y medicinas",
     "ciudad": "AQP,Lima,Otras",
     "url": "https://www.bancofalabella.pe/promociones/detalle/clinica-san-pablo"
-   }
-  ],
-  [
-   "Clínica San Judas Tadeo",
-   "Tarjeta CMR Falabella",
-   "porcentaje",
-   20,
-   0,
-   "2026-01-16",
-   "2026-12-30",
-   "20% en plan Salud Segura · Válido en los primeros 6 meses",
-   "Con tarjeta CMR o débito de Banco Falabella",
-   "Tarjeta CMR Falabella",
-   {
-    "conf": "of",
-    "cat": "Botica y medicinas",
-    "ciudad": "Lima",
-    "url": "https://www.bancofalabella.pe/promociones/detalle/clinica-san-judas-tadeo"
    }
   ],
   [
@@ -1915,24 +1880,6 @@
    }
   ],
   [
-   "La Canastería",
-   "Tarjeta CMR Falabella",
-   "porcentaje",
-   50,
-   0,
-   "2026-06-01",
-   "2026-12-30",
-   "Hasta 50% en packs de vinos · Válido para compra presencial",
-   "Con tarjeta CMR o débito de Banco Falabella",
-   "Tarjeta CMR Falabella",
-   {
-    "conf": "of",
-    "cat": "Tienda",
-    "ciudad": "Lima",
-    "url": "https://www.bancofalabella.pe/promociones/detalle/la-canasteria"
-   }
-  ],
-  [
    "La Clementina",
    "Tarjeta CMR Falabella",
    "porcentaje",
@@ -2152,30 +2099,6 @@
     "cat": "Pollo a la brasa",
     "ciudad": "Lima",
     "url": "https://www.bancofalabella.pe/promociones/detalle/lenon-pollos-a-la-brasa"
-   }
-  ],
-  [
-   "Lilith Beauty Lounge",
-   "Tarjeta CMR Falabella",
-   "porcentaje",
-   20,
-   0,
-   "2026-04-15",
-   "2026-12-30",
-   "Hasta 20% en servicios exclusivos · Atención previa cita",
-   "Con tarjeta CMR o débito de Banco Falabella",
-   "Tarjeta CMR Falabella",
-   {
-    "conf": "of",
-    "cat": "Belleza y bienestar",
-    "ciudad": "Lima",
-    "dias": [
-     1,
-     2,
-     3,
-     4
-    ],
-    "url": "https://www.bancofalabella.pe/promociones/detalle/lilith-beauty-lounge"
    }
   ],
   [
@@ -3424,24 +3347,6 @@
    }
   ],
   [
-   "Qarbon",
-   "Tarjeta CMR Falabella",
-   "porcentaje",
-   25,
-   0,
-   "2026-04-09",
-   "2026-12-30",
-   "25% en la carta · Válido en Piura",
-   "Con tarjeta CMR o débito de Banco Falabella",
-   "Tarjeta CMR Falabella",
-   {
-    "conf": "of",
-    "cat": "Varios",
-    "ciudad": "Otras",
-    "url": "https://www.bancofalabella.pe/promociones/detalle/qarbon"
-   }
-  ],
-  [
    "RJ Restaurante",
    "Tarjeta CMR Falabella",
    "porcentaje",
@@ -3980,24 +3885,6 @@
      6
     ],
     "url": "https://www.bancofalabella.pe/promociones/detalle/terra-fest-20"
-   }
-  ],
-  [
-   "The Club",
-   "Tarjeta CMR Falabella",
-   "variable",
-   0,
-   0,
-   "2026-06-01",
-   "2026-12-30",
-   "Hasta 6 ingresos gratis: salón VIP Aeropuerto · Con tu CMR Signature",
-   "Solo con CMR Visa Signature",
-   "Tarjeta CMR Falabella",
-   {
-    "conf": "of",
-    "cat": "Vuelos",
-    "ciudad": "Lima",
-    "url": "https://www.bancofalabella.pe/promociones/detalle/the-club"
    }
   ],
   [

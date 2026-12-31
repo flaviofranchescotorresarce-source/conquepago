@@ -1,6 +1,6 @@
 {
  "id": "inkafarma",
- "leido": "2026-12-30T17:03",
+ "leido": "2026-12-31T01:10",
  "filas": [
   [
    "Inkafarma",
@@ -74,44 +74,6 @@
     "conf": "of",
     "cat": "Protector solar",
     "url": "https://inkafarma.pe/producto/fotoprotector-gel-cream-isdin-pediatrics-50+/074117",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Billetera Sip",
-   "precio",
-   115.1,
-   139.9,
-   "",
-   "",
-   "Fotoprotector Gel Cream Isdin Wet Skin 50 SPF (tubo 250 ml)",
-   "Con otro medio de pago: S/119.9",
-   "Billetera Sip",
-   {
-    "conf": "of",
-    "cat": "Protector solar",
-    "url": "https://inkafarma.pe/producto/fotoprotector-gel-cream-isdin-wet-skin-50-spf/074118",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Billetera Sip",
-   "precio",
-   139.2,
-   195.5,
-   "",
-   "",
-   "Omega 3 Cápsula Blanda Sunwarrior (frasco 60 un)",
-   "Con otro medio de pago: S/146.6",
-   "Billetera Sip",
-   {
-    "conf": "of",
-    "cat": "Vitaminas",
-    "url": "https://inkafarma.pe/producto/omega-3-capsula-blanda-sunwarrior/088206",
     "canal": "WEB",
     "prod": 1
    }
@@ -272,6 +234,25 @@
    "Inkafarma",
    "Billetera Sip",
    "precio",
+   29.9,
+   39.8,
+   "",
+   "",
+   "Pack Shampoo y Acondicionador Dove Bond Intense Repair (super pack)",
+   "Con otro medio de pago: S/31.9",
+   "Billetera Sip",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://inkafarma.pe/producto/pack-shampoo-y-acondicionador-dove-bond-intense/PACKCP320",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Billetera Sip",
+   "precio",
    338.3,
    399.9,
    "",
@@ -367,44 +348,6 @@
    "Inkafarma",
    "Billetera Sip",
    "precio",
-   39,
-   54.9,
-   "",
-   "",
-   "Sunvit Fish Oil 1000 mg Cápsula Blanda (frasco 60 un)",
-   "Con otro medio de pago: S/41.1",
-   "Billetera Sip",
-   {
-    "conf": "of",
-    "cat": "Vitaminas",
-    "url": "https://inkafarma.pe/producto/sunvit-fish-oil-1000-mg-capsula-blanda/066626",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Billetera Sip",
-   "precio",
-   44.4,
-   62.5,
-   "",
-   "",
-   "Sunvit Nat Omega 3-6-9 500mg Cápsulas blanda (frasco 90 un)",
-   "Con otro medio de pago: S/46.8",
-   "Billetera Sip",
-   {
-    "conf": "of",
-    "cat": "Vitaminas",
-    "url": "https://inkafarma.pe/producto/sunvit-nat-omega-3-500mg-capsulas-blanda/037840",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Billetera Sip",
-   "precio",
    455.8,
    569.8,
    "",
@@ -424,69 +367,12 @@
    "Inkafarma",
    "Billetera Sip",
    "precio",
-   47,
-   66,
-   "",
-   "",
-   "Aceite De Pescado 1000 mg MaxXomega 3 (caja 30 un)",
-   "Con otro medio de pago: S/49.5",
-   "Billetera Sip",
-   {
-    "conf": "of",
-    "cat": "Vitaminas",
-    "url": "https://inkafarma.pe/producto/aceite-de-pescado-1000-mg-maxxomega-3/006551",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Billetera Sip",
-   "precio",
-   49,
-   68.9,
-   "",
-   "",
-   "Omega 3 + Vitamina E Drasanvi Cápsula Blanda (frasco 100 un)",
-   "Con otro medio de pago: S/51.6",
-   "Billetera Sip",
-   {
-    "conf": "of",
-    "cat": "Vitaminas",
-    "url": "https://inkafarma.pe/producto/omega-3-vitamina-e-capsula-blanda/085051",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Billetera Sip",
-   "precio",
-   49.1,
-   69,
-   "",
-   "",
-   "Amazon Andes · Omega 3-6-9 Sacha Inchi Capsulas blandas (frasco 100 un)",
-   "Con otro medio de pago: S/51.7",
-   "Billetera Sip",
-   {
-    "conf": "of",
-    "cat": "Vitaminas",
-    "url": "https://inkafarma.pe/producto/omega-3-6-9-sacha-inchi-capsulas-blandas/068447",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Billetera Sip",
-   "precio",
-   53.3,
+   57,
    75,
    "",
    "",
    "Mason · Omega 3 Fish Oil Cápsulas Blandas (frasco 60 un)",
-   "Con otro medio de pago: S/56.2",
+   "Con otro medio de pago: S/60",
    "Billetera Sip",
    {
     "conf": "of",
@@ -500,31 +386,12 @@
    "Inkafarma",
    "Billetera Sip",
    "precio",
-   53.3,
-   75,
-   "",
-   "",
-   "Sacha Inchi Omega 3-6-9 Amazon Andes (frasco 60 un)",
-   "Con otro medio de pago: S/56.2",
-   "Billetera Sip",
-   {
-    "conf": "of",
-    "cat": "Vitaminas",
-    "url": "https://inkafarma.pe/producto/sacha-inchi-omega-3-6-9-amazon-andes-/034700",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Billetera Sip",
-   "precio",
-   54.7,
+   59.7,
    76.9,
    "",
    "",
    "Sunvit Fish Oil 1000 mg Cápsula Blanda (frasco 100 un)",
-   "Con otro medio de pago: S/57.6",
+   "Con otro medio de pago: S/62.9",
    "Billetera Sip",
    {
     "conf": "of",
@@ -587,25 +454,6 @@
     "conf": "of",
     "cat": "Piel y belleza",
     "url": "https://inkafarma.pe/producto/locion-corporal-isdin-baby-naturals-400-ml/034581",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Billetera Sip",
-   "precio",
-   75.5,
-   106,
-   "",
-   "",
-   "Newscience · Up Omega 3 Ultra Pure Cápsula Blanda (frasco 60 un)",
-   "Con otro medio de pago: S/79.5",
-   "Billetera Sip",
-   {
-    "conf": "of",
-    "cat": "Vitaminas",
-    "url": "https://inkafarma.pe/producto/up-omega-3-ultra-pure-capsula-blanda/084768",
     "canal": "WEB",
     "prod": 1
    }
@@ -751,13 +599,13 @@
    129.9,
    "",
    "",
-   "Fotoprotector Compacto Isdin SPF50 Medium (pote 10 gr)",
+   "Fotoprotector Compacto Isdin SPF50 Light (pote 10 gr)",
    "Con otro medio de pago: S/99.9",
    "Billetera Sip",
    {
     "conf": "of",
     "cat": "Protector solar",
-    "url": "https://inkafarma.pe/producto/fotoprotector-compacto-isdin-spf-50-compact-medium/093122",
+    "url": "https://inkafarma.pe/producto/fotoprotector-compacto-isdin-spf-50-compact-light/093120",
     "canal": "WEB",
     "prod": 1
    }
@@ -1013,44 +861,6 @@
    "Inkafarma",
    "Promo del local",
    "precio",
-   119.9,
-   139.9,
-   "",
-   "",
-   "Fotoprotector Gel Cream Isdin Wet Skin 50 SPF (tubo 250 ml)",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Protector solar",
-    "url": "https://inkafarma.pe/producto/fotoprotector-gel-cream-isdin-wet-skin-50-spf/074118",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Promo del local",
-   "precio",
-   146.6,
-   195.5,
-   "",
-   "",
-   "Omega 3 Cápsula Blanda Sunwarrior (frasco 60 un)",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Vitaminas",
-    "url": "https://inkafarma.pe/producto/omega-3-capsula-blanda-sunwarrior/088206",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Promo del local",
-   "precio",
    159.8,
    199.8,
    "",
@@ -1081,25 +891,6 @@
     "conf": "of",
     "cat": "Shampoo y cabello",
     "url": "https://inkafarma.pe/producto/shampoo-anti-comezon-head-shoulders/071474",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Promo del local",
-   "precio",
-   16.5,
-   21.5,
-   "",
-   "",
-   "Shampoo Head & Shoulders Old Spice para Hombres (frasco 375 ml)",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Shampoo y cabello",
-    "url": "https://inkafarma.pe/producto/shampoo-head-shoulders-old-spice-para-hombres/010945",
     "canal": "WEB",
     "prod": 1
    }
@@ -1195,6 +986,25 @@
     "conf": "of",
     "cat": "Proteínas y creatina",
     "url": "https://inkafarma.pe/producto/suplemento-proteico-musclen-muscle-whey-vanilla/084501",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   199.9,
+   299.9,
+   "",
+   "",
+   "Serum Isdinceutics Retinal Intense (frasco 50 ml)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Piel y belleza",
+    "url": "https://inkafarma.pe/producto/serum-isdinceutics-retinal-intense/071866",
     "canal": "WEB",
     "prod": 1
    }
@@ -1317,6 +1127,25 @@
    "Inkafarma",
    "Promo del local",
    "precio",
+   31.9,
+   39.8,
+   "",
+   "",
+   "Pack Shampoo y Acondicionador Dove Bond Intense Repair (super pack)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://inkafarma.pe/producto/pack-shampoo-y-acondicionador-dove-bond-intense/PACKCP320",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
    356.2,
    399.9,
    "",
@@ -1431,44 +1260,6 @@
    "Inkafarma",
    "Promo del local",
    "precio",
-   41.1,
-   54.9,
-   "",
-   "",
-   "Sunvit Fish Oil 1000 mg Cápsula Blanda (frasco 60 un)",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Vitaminas",
-    "url": "https://inkafarma.pe/producto/sunvit-fish-oil-1000-mg-capsula-blanda/066626",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Promo del local",
-   "precio",
-   46.8,
-   62.5,
-   "",
-   "",
-   "Sunvit Nat Omega 3-6-9 500mg Cápsulas blanda (frasco 90 un)",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Vitaminas",
-    "url": "https://inkafarma.pe/producto/sunvit-nat-omega-3-500mg-capsulas-blanda/037840",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Promo del local",
-   "precio",
    477,
    639,
    "",
@@ -1507,64 +1298,7 @@
    "Inkafarma",
    "Promo del local",
    "precio",
-   49.5,
-   66,
-   "",
-   "",
-   "Aceite De Pescado 1000 mg MaxXomega 3 (caja 30 un)",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Vitaminas",
-    "url": "https://inkafarma.pe/producto/aceite-de-pescado-1000-mg-maxxomega-3/006551",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Promo del local",
-   "precio",
-   51.6,
-   68.9,
-   "",
-   "",
-   "Omega 3 + Vitamina E Drasanvi Cápsula Blanda (frasco 100 un)",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Vitaminas",
-    "url": "https://inkafarma.pe/producto/omega-3-vitamina-e-capsula-blanda/085051",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Promo del local",
-   "precio",
-   51.7,
-   69,
-   "",
-   "",
-   "Amazon Andes · Omega 3-6-9 Sacha Inchi Capsulas blandas (frasco 100 un)",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Vitaminas",
-    "url": "https://inkafarma.pe/producto/omega-3-6-9-sacha-inchi-capsulas-blandas/068447",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Promo del local",
-   "precio",
-   56.2,
+   60,
    75,
    "",
    "",
@@ -1583,26 +1317,7 @@
    "Inkafarma",
    "Promo del local",
    "precio",
-   56.2,
-   75,
-   "",
-   "",
-   "Sacha Inchi Omega 3-6-9 Amazon Andes (frasco 60 un)",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Vitaminas",
-    "url": "https://inkafarma.pe/producto/sacha-inchi-omega-3-6-9-amazon-andes-/034700",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Promo del local",
-   "precio",
-   57.6,
+   62.9,
    76.9,
    "",
    "",
@@ -1689,25 +1404,6 @@
     "conf": "of",
     "cat": "Piel y belleza",
     "url": "https://inkafarma.pe/producto/locion-corporal-isdin-baby-naturals-400-ml/034581",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Promo del local",
-   "precio",
-   79.5,
-   106,
-   "",
-   "",
-   "Newscience · Up Omega 3 Ultra Pure Cápsula Blanda (frasco 60 un)",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Vitaminas",
-    "url": "https://inkafarma.pe/producto/up-omega-3-ultra-pure-capsula-blanda/084768",
     "canal": "WEB",
     "prod": 1
    }
@@ -1834,13 +1530,13 @@
    129.9,
    "",
    "",
-   "Fotoprotector Compacto Isdin SPF50 Medium (pote 10 gr)",
+   "Fotoprotector Compacto Isdin SPF50 Light (pote 10 gr)",
    "",
    "Tienda online",
    {
     "conf": "of",
     "cat": "Protector solar",
-    "url": "https://inkafarma.pe/producto/fotoprotector-compacto-isdin-spf-50-compact-medium/093122",
+    "url": "https://inkafarma.pe/producto/fotoprotector-compacto-isdin-spf-50-compact-light/093120",
     "canal": "WEB",
     "prod": 1
    }

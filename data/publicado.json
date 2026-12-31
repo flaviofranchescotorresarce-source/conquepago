@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T01:13",
+ "actualizado": "2026-12-31T01:13",
  "filas": [
   [
    "Rappi",
@@ -4008,23 +4008,6 @@
    }
   ],
   [
-   "Cinnabon",
-   "Tarjeta CMR Falabella",
-   "precio",
-   36.0,
-   48.0,
-   "2026-01-02",
-   "2026-12-30",
-   "CinnaPack 6 Minibon · Precio regular: S/48",
-   "Con tarjeta CMR o débito de Banco Falabella",
-   "Tarjeta CMR Falabella",
-   {
-    "conf": "of",
-    "ciudad": "Lima",
-    "url": "https://www.bancofalabella.pe/promociones/detalle/cinnabon-40"
-   }
-  ],
-  [
    "Cinépolis",
    "Tarjeta CMR Falabella",
    "precio",
@@ -4079,24 +4062,6 @@
     "cat": "Botica y medicinas",
     "ciudad": "AQP,Lima,Otras",
     "url": "https://www.bancofalabella.pe/promociones/detalle/clinica-san-pablo"
-   }
-  ],
-  [
-   "Clínica San Judas Tadeo",
-   "Tarjeta CMR Falabella",
-   "porcentaje",
-   20,
-   0,
-   "2026-01-16",
-   "2026-12-30",
-   "20% en plan Salud Segura · Válido en los primeros 6 meses",
-   "Con tarjeta CMR o débito de Banco Falabella",
-   "Tarjeta CMR Falabella",
-   {
-    "conf": "of",
-    "cat": "Botica y medicinas",
-    "ciudad": "Lima",
-    "url": "https://www.bancofalabella.pe/promociones/detalle/clinica-san-judas-tadeo"
    }
   ],
   [
@@ -5244,24 +5209,6 @@
    }
   ],
   [
-   "La Canastería",
-   "Tarjeta CMR Falabella",
-   "porcentaje",
-   50,
-   0,
-   "2026-06-01",
-   "2026-12-30",
-   "Hasta 50% en packs de vinos · Válido para compra presencial",
-   "Con tarjeta CMR o débito de Banco Falabella",
-   "Tarjeta CMR Falabella",
-   {
-    "conf": "of",
-    "cat": "Tienda",
-    "ciudad": "Lima",
-    "url": "https://www.bancofalabella.pe/promociones/detalle/la-canasteria"
-   }
-  ],
-  [
    "La Clementina",
    "Tarjeta CMR Falabella",
    "porcentaje",
@@ -5481,30 +5428,6 @@
     "cat": "Pollo a la brasa",
     "ciudad": "Lima",
     "url": "https://www.bancofalabella.pe/promociones/detalle/lenon-pollos-a-la-brasa"
-   }
-  ],
-  [
-   "Lilith Beauty Lounge",
-   "Tarjeta CMR Falabella",
-   "porcentaje",
-   20,
-   0,
-   "2026-04-15",
-   "2026-12-30",
-   "Hasta 20% en servicios exclusivos · Atención previa cita",
-   "Con tarjeta CMR o débito de Banco Falabella",
-   "Tarjeta CMR Falabella",
-   {
-    "conf": "of",
-    "cat": "Belleza y bienestar",
-    "ciudad": "Lima",
-    "dias": [
-     1,
-     2,
-     3,
-     4
-    ],
-    "url": "https://www.bancofalabella.pe/promociones/detalle/lilith-beauty-lounge"
    }
   ],
   [
@@ -6753,24 +6676,6 @@
    }
   ],
   [
-   "Qarbon",
-   "Tarjeta CMR Falabella",
-   "porcentaje",
-   25,
-   0,
-   "2026-04-09",
-   "2026-12-30",
-   "25% en la carta · Válido en Piura",
-   "Con tarjeta CMR o débito de Banco Falabella",
-   "Tarjeta CMR Falabella",
-   {
-    "conf": "of",
-    "cat": "Varios",
-    "ciudad": "Otras",
-    "url": "https://www.bancofalabella.pe/promociones/detalle/qarbon"
-   }
-  ],
-  [
    "RJ Restaurante",
    "Tarjeta CMR Falabella",
    "porcentaje",
@@ -7309,24 +7214,6 @@
      6
     ],
     "url": "https://www.bancofalabella.pe/promociones/detalle/terra-fest-20"
-   }
-  ],
-  [
-   "The Club",
-   "Tarjeta CMR Falabella",
-   "variable",
-   0,
-   0,
-   "2026-06-01",
-   "2026-12-30",
-   "Hasta 6 ingresos gratis: salón VIP Aeropuerto · Con tu CMR Signature",
-   "Solo con CMR Visa Signature",
-   "Tarjeta CMR Falabella",
-   {
-    "conf": "of",
-    "cat": "Vuelos",
-    "ciudad": "Lima",
-    "url": "https://www.bancofalabella.pe/promociones/detalle/the-club"
    }
   ],
   [
@@ -8658,24 +8545,6 @@
    }
   ],
   [
-   "Makoto",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   20,
-   0,
-   "2026-10-01",
-   "2026-12-30",
-   "20% desct. · En la carta. Válido de lunes a domingo.",
-   "Pagando el total con tu Tarjeta Cencosud",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of",
-    "cat": "Varios",
-    "ciudad": "Lima",
-    "url": "https://www.tarjetacencosud.pe/promotion/makoto/"
-   }
-  ],
-  [
    "Mamma Tomato",
    "Tarjeta Cencosud",
    "porcentaje",
@@ -9044,22 +8913,6 @@
    }
   ],
   [
-   "Montalvo",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   20,
-   0,
-   "2026-01-02",
-   "2026-12-30",
-   "20% desct. · En peluquería y spa.",
-   "Pagando el total con tu Tarjeta Cencosud",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of",
-    "url": "https://www.tarjetacencosud.pe/promotion/montalvo-for-men/"
-   }
-  ],
-  [
    "Mr. Sushi",
    "Tarjeta Cencosud",
    "porcentaje",
@@ -9300,23 +9153,6 @@
    }
   ],
   [
-   "Probela",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   25,
-   0,
-   "2026-03-16",
-   "2026-12-30",
-   "Hasta 25% desct. · En marcas seleccionadas. Válido en tiendas físicas y web.",
-   "Pagando el total con tu Tarjeta Cencosud",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of",
-    "cat": "Piel y belleza",
-    "url": "https://www.tarjetacencosud.pe/promotion/probela/"
-   }
-  ],
-  [
    "Rally Kart",
    "Tarjeta Cencosud",
    "porcentaje",
@@ -9437,56 +9273,6 @@
     "cat": "Varios",
     "ciudad": "Lima",
     "url": "https://www.tarjetacencosud.pe/promotion/shi-nua/"
-   }
-  ],
-  [
-   "Soho.color",
-   "Tarjeta Cencosud",
-   "precio",
-   180.0,
-   230.0,
-   "2026-01-02",
-   "2026-12-30",
-   "S/188 · Botox Orgánico Premium + manicure + pedicure a S/180.00. Precio regular S/230.00.",
-   "Pagando el total con tu Tarjeta Cencosud",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of",
-    "url": "https://www.tarjetacencosud.pe/promotion/soho-color-botox-japones/"
-   }
-  ],
-  [
-   "Soho.color",
-   "Tarjeta Cencosud",
-   "precio",
-   92.0,
-   115.0,
-   "2026-01-02",
-   "2026-12-30",
-   "S/92 · Manicure básica + corte en capas + cepillado mujer. Precio regular S/115",
-   "Pagando el total con tu Tarjeta Cencosud",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of",
-    "url": "https://www.tarjetacencosud.pe/promotion/soho-color-manicure/"
-   }
-  ],
-  [
-   "Sorprende Lima",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   20,
-   0,
-   "2026-03-17",
-   "2026-12-30",
-   "Hasta 20% desct. · En flores y detalles. Válido en la web con el código: CENCOSL20.",
-   "Pagando el total con tu Tarjeta Cencosud",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of",
-    "cat": "Hogar y regalos",
-    "como": "Usa el código CENCOSL20",
-    "url": "https://www.tarjetacencosud.pe/promotion/sorprende-lima-2/"
    }
   ],
   [
@@ -10053,7 +9839,7 @@
    69.9,
    150.0,
    "",
-   "",
+   "2027-12-31",
    "Full Day AREQUIPA al Cañón del Colca + Desayuno + Guía y Más",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
@@ -10582,23 +10368,6 @@
    "Cuponatic",
    "Cuponatic",
    "precio",
-   145.0,
-   159.0,
-   "",
-   "2026-12-30",
-   "Año Nuevo en Huarmey Frente al Mar: Tuquillo, Pocitas y Mas",
-   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "url": "https://www.cuponatic.com.pe/descuento/ano-nuevo-en-huarmey-frente-al-mar-tuquillo-pocitas-y-mas?m=viajes-y-turismo&id_descuento=120682"
-   }
-  ],
-  [
-   "Cuponatic",
-   "Cuponatic",
-   "precio",
    17.9,
    29.9,
    "",
@@ -10873,7 +10642,7 @@
    139.9,
    200.0,
    "",
-   "",
+   "2027-12-31",
    "Tour Valle Sagrado VIP + Transporte + Almuerzo.",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
@@ -14403,7 +14172,7 @@
    89.9,
    94.9,
    "",
-   "",
+   "2027-12-31",
    "Buffet de Carnes ILIMITADAS + Salad Bar - RODIZIO",
    "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
    "Cuponatic",
@@ -14933,6 +14702,24 @@
     "cat": "Tours de un día",
     "dest": "Lima",
     "url": "https://www.cuponatic.com.pe/descuento/full-day-paseo-en-yate-en-islas-palomino-con-tours-myg?m=viajes-y-turismo&id_descuento=118780"
+   }
+  ],
+  [
+   "Vicky Paz Producciones (Usar)",
+   "Cuponatic",
+   "precio",
+   14.9,
+   30.0,
+   "",
+   "2027-02-28",
+   "EL SUEÑO DE MICKEY MOUSE en JAZZ ZONE - Miraflores",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Parques y juegos",
+    "url": "https://www.cuponatic.com.pe/descuento/el-sueno-de-mickey-mouse-en-jazz-zone-miraflores?m=entretenimiento&id_descuento=120696",
+    "ciudad": "Lima"
    }
   ],
   [
@@ -15911,58 +15698,6 @@
      6
     ],
     "url": "https://cuponidad.pe/lavado-de-muebles-a-domicilio-de-3-o-5-cuerpos-41824",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Atc Automotriz",
-   "Cuponidad",
-   "precio",
-   119.9,
-   0,
-   "",
-   "",
-   "Aire Acondicionado Automotriz + Mantenimiento Preventivo & Más",
-   "Compra el cupón en Cuponidad · no vale en feriados",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "cat": "Auto",
-    "dias": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6
-    ],
-    "url": "https://cuponidad.pe/aire-acondicionado-automotriz-mantenimiento-preventivo-mas-36929",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Atc Automotriz",
-   "Cuponidad",
-   "precio",
-   199.9,
-   0,
-   "",
-   "",
-   "Tratamiento de Pintura Nanoceramico - Premium Coating!",
-   "Compra el cupón en Cuponidad · no vale en feriados",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "cat": "Otros",
-    "dias": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6
-    ],
-    "url": "https://cuponidad.pe/tratamiento-de-pintura-nanoceramico-premium-coating-40261",
     "ciudad": "Lima"
    }
   ],
@@ -16954,86 +16689,6 @@
      5
     ],
     "url": "https://cuponidad.pe/tea-time-navideno-en-camerino-caffe-barranco-46326",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Casa Andina Hoteles",
-   "Cuponidad",
-   "precio",
-   61.9,
-   0,
-   "",
-   "",
-   "Buffet Almuerzo Criollo Marino: Casa Andina Select Miraflores en Restaurante La Plaza",
-   "Compra el cupón en Cuponidad · no vale en feriados",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "cat": "Buffet",
-    "url": "https://cuponidad.pe/almuerzo-buffet-criollo-marino-en-restaurante-la-plaza-en-casa-andina-select-miraflores-lunes-a-domingo-45562",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Casa Andina Hoteles",
-   "Cuponidad",
-   "precio",
-   74.9,
-   0,
-   "",
-   "",
-   "Buffet Criollo - Marino: Casa Andina Premium Miraflores en Restaurante Alma",
-   "Compra el cupón en Cuponidad · no vale en feriados",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "cat": "Buffet",
-    "url": "https://cuponidad.pe/buffet-criollo-arequipeno-con-estacion-de-ceviche-en-vivo-en-restaurante-alma-casa-andina-45563",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Casa Andina Hoteles",
-   "Cuponidad",
-   "precio",
-   76.9,
-   0,
-   "",
-   "",
-   "Buffet Almuerzo Criollo Marino: Casa Andina Premiun San Isidro",
-   "Compra el cupón en Cuponidad · no vale en feriados",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "cat": "Buffet",
-    "dias": [
-     0,
-     6
-    ],
-    "url": "https://cuponidad.pe/almuerzo-buffet-criollo-marino-en-casa-andina-premium-san-isidro-sabados-y-domingos-45565",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Casa Andina Hoteles",
-   "Cuponidad",
-   "precio",
-   84.9,
-   0,
-   "",
-   "",
-   "Buffet Almuerzo Criollo Marino: Casa Andina Premium Golf Los Incas en el restaurante Alma Bar",
-   "Compra el cupón en Cuponidad · no vale en feriados",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "cat": "Buffet",
-    "dias": [
-     0,
-     6
-    ],
-    "url": "https://cuponidad.pe/almuerzo-buffet-marino-criollo-para-1-persona-en-casa-andina-premium-golf-los-incas-sabados-y-domingos-45564",
     "ciudad": "Lima"
    }
   ],
@@ -20141,28 +19796,6 @@
    }
   ],
   [
-   "Fiesta Blanca Año Nuevo 2027",
-   "Cuponidad",
-   "precio",
-   64.9,
-   0,
-   "",
-   "",
-   "Fiesta Blanca Año Nuevo 2027. Brunella Torpoco, Los Ecos, Percy & Beto Cuestas, Michel Robles y más artistas",
-   "Compra el cupón en Cuponidad · no vale en feriados",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "cat": "Shows y circo",
-    "dias": [
-     4,
-     5
-    ],
-    "url": "https://cuponidad.pe/fiesta-blanca-ano-nuevo-2027-brunella-torpoco-san-juan-de-lurigancho-46387",
-    "ciudad": "Lima"
-   }
-  ],
-  [
    "Fiodent",
    "Cuponidad",
    "precio",
@@ -20267,7 +19900,7 @@
    "",
    "",
    "FLYING SQUIRREL ACUÁTICO : 2 horas de Lunes a Domingo en Jockey Plaza, San Miguel e Independencia",
-   "Compra el cupón en Cuponidad · no vale en feriados",
+   "Compra el cupón en Cuponidad",
    "Cuponidad",
    {
     "conf": "of",
@@ -20687,7 +20320,8 @@
     "conf": "of",
     "cat": "Shows y circo",
     "dias": [
-     4
+     4,
+     5
     ],
     "url": "https://cuponidad.pe/fiesta-de-fin-de-ano-2027-con-barrio-fino-los-olivos-46406",
     "ciudad": "Lima"
@@ -21380,50 +21014,6 @@
    }
   ],
   [
-   "Hotel Estelar Bellavista",
-   "Cuponidad",
-   "precio",
-   59.9,
-   0,
-   "",
-   "",
-   "DESAYUNO BUFFET NAVIDEÑO en Estelar Bellavista - MIRAFLORES",
-   "Compra el cupón en Cuponidad · no vale en feriados",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "cat": "Buffet",
-    "dias": [
-     0,
-     6
-    ],
-    "url": "https://cuponidad.pe/desayuno-buffet-navideno-en-estelar-bellavista-miraflores-46362",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Hotel Estelar Bellavista",
-   "Cuponidad",
-   "precio",
-   63.9,
-   0,
-   "",
-   "",
-   "BRUNCH NAVIDEÑO en Estelar Bellavista",
-   "Compra el cupón en Cuponidad · no vale en feriados",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "cat": "Varios",
-    "dias": [
-     0,
-     6
-    ],
-    "url": "https://cuponidad.pe/brunch-navideno-en-estelar-apartamentos-bellavista-46364",
-    "ciudad": "Lima"
-   }
-  ],
-  [
    "Hotel Fundador by Robles",
    "Cuponidad",
    "precio",
@@ -21856,12 +21446,12 @@
    "Infinity Gaming",
    "Cuponidad",
    "precio",
-   34.9,
+   35.0,
    0,
    "",
    "",
    "INFINITY GAMING CENTER : Disfruta 180 minutos o Full Day en Real Plaza Puruchuco-Ate",
-   "Compra el cupón en Cuponidad · no vale en feriados",
+   "Compra el cupón en Cuponidad",
    "Cuponidad",
    {
     "conf": "of",
@@ -21898,7 +21488,7 @@
    "Cuponidad",
    "precio",
    40.0,
-   74.0,
+   0,
    "",
    "",
    "Pulsera Full Pass de 60 minutos + 3 juegos interactivos + Garra humana. Válido para adulto o niño",
@@ -22003,6 +21593,24 @@
      6
     ],
     "url": "https://cuponidad.pe/rizado-permanente-de-pestanas-tinte-protector-33719",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Juego Mania Park",
+   "Cuponidad",
+   "precio",
+   44.9,
+   0,
+   "",
+   "",
+   "JUEGO MANIA PARK: Pulsera Full Day para Juegos ilimitados de Lunes a Domingo",
+   "Compra el cupón en Cuponidad",
+   "Cuponidad",
+   {
+    "conf": "of",
+    "cat": "Parques y juegos",
+    "url": "https://cuponidad.pe/juego-mania-park-pulsera-para-juegos-ilimitados-de-lunes-a-domingo-46412",
     "ciudad": "Lima"
    }
   ],
@@ -22705,31 +22313,6 @@
     "cat": "Paquetes y tours",
     "dest": "Lima",
     "url": "https://cuponidad.pe/tour-nocturno-a-la-fortaleza-real-felipe-con-lima-viajes-y-turismo-callao-45412"
-   }
-  ],
-  [
-   "Los Andes Club Resort",
-   "Cuponidad",
-   "precio",
-   290.0,
-   0,
-   "",
-   "",
-   "D / 1N en Habitación Matrimonial o Familiar en Los Andes Club Resort de Cieneguilla",
-   "Compra el cupón en Cuponidad · no vale en feriados",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "cat": "Hospedaje",
-    "dest": "Lima",
-    "dias": [
-     1,
-     2,
-     3,
-     4,
-     5
-    ],
-    "url": "https://cuponidad.pe/d-1n-en-hab-matrimonial-o-familiar-en-los-andes-club-resort-de-cieneguilla-45791"
    }
   ],
   [
@@ -23740,11 +23323,11 @@
    "Cuponidad",
    "precio",
    42.9,
-   0,
+   70.0,
    "",
    "",
-   "PARAISO DEL SUR: Entrada general full day para Niño o Adulto LUNES A SABADOS",
-   "Compra el cupón en Cuponidad · no vale en feriados",
+   "PARAISO DEL SUR: Entrada general Full Day para Niño o Adulto. Elige tu fecha",
+   "Compra el cupón en Cuponidad",
    "Cuponidad",
    {
     "conf": "of",
@@ -23856,28 +23439,6 @@
     "conf": "of",
     "cat": "Parques y juegos",
     "url": "https://cuponidad.pe/entrada-full-day-en-perulandia-piscinas-perusaurus-y-mas-46337",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Piso 21",
-   "Cuponidad",
-   "precio",
-   73.9,
-   0,
-   "",
-   "",
-   "DESAYUNO BUFFET NAVIDEÑO en Piso 21 ,Miraflores ¡Sáb y Dom de 6 a 11 am!",
-   "Compra el cupón en Cuponidad · no vale en feriados",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "cat": "Buffet",
-    "dias": [
-     0,
-     6
-    ],
-    "url": "https://cuponidad.pe/desayuno-buffet-navideno-en-piso-21-miraflores-46368",
     "ciudad": "Lima"
    }
   ],
@@ -25192,6 +24753,27 @@
    "Round Trip",
    "Cuponidad",
    "precio",
+   49.9,
+   0,
+   "",
+   "2026-12-31",
+   "Fiesta Pacífico Año Nuevo 2027: Incluye barra libre, 2 escenarios 31 de Diciembre, Casa Blanca Villa",
+   "Compra el cupón en Cuponidad",
+   "Cuponidad",
+   {
+    "conf": "of",
+    "cat": "Shows y circo",
+    "dias": [
+     4
+    ],
+    "url": "https://cuponidad.pe/fiesta-pacifico-ano-nuevo-2027-incluye-barra-libre-casa-blanca-villa-46397",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Round Trip",
+   "Cuponidad",
+   "precio",
    69.9,
    0,
    "",
@@ -25644,28 +25226,6 @@
     "conf": "of",
     "cat": "Parques y juegos",
     "url": "https://cuponidad.pe/splash-jungle-asia-full-day-para-1-persona-46323",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Status",
-   "Cuponidad",
-   "precio",
-   120.0,
-   0,
-   "",
-   "",
-   "Fiesta Concierto Edición Mónaco Gold Año Nuevo 2027. BARRA LIBRE Caloré",
-   "Compra el cupón en Cuponidad · no vale en feriados",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "cat": "Shows y circo",
-    "dias": [
-     3,
-     4
-    ],
-    "url": "https://cuponidad.pe/fiesta-concierto-edicion-monaco-gold-ano-nuevo-2027-calore-46333",
     "ciudad": "Lima"
    }
   ],
@@ -26145,14 +25705,32 @@
    19.9,
    32.0,
    "",
-   "",
-   "Vacilandia Park: Full Day para niños, adultos o pack familiar, incluye alimentación.",
+   "2026-12-31",
+   "Vacilandia Park: Full Day para niños, adultos o pack familiar, incluye alimentación. (solo hasta 31 Diciembre)",
    "Compra el cupón en Cuponidad",
    "Cuponidad",
    {
     "conf": "of",
     "cat": "Parques y juegos",
     "url": "https://cuponidad.pe/vacilandia-park-full-day-para-ninos-o-adultos-46233",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Vacilandia Park",
+   "Cuponidad",
+   "precio",
+   34.9,
+   0,
+   "2027-01-01",
+   "",
+   "Vacilandia Park: Full Day para niños, adultos o pack familiar. Válida desde el 1 de ENERO",
+   "Compra el cupón en Cuponidad",
+   "Cuponidad",
+   {
+    "conf": "of",
+    "cat": "Parques y juegos",
+    "url": "https://cuponidad.pe/vacilandia-park-full-day-para-ninos-adultos-o-pack-familiar-valida-desde-el-1-de-enero-46409",
     "ciudad": "Lima"
    }
   ],
@@ -26912,6 +26490,23 @@
    "Papa Johns",
    "Web/app de la marca",
    "precio",
+   49.9,
+   99.7,
+   "",
+   "",
+   "Dúo Grande con Gaseosa: 2 Pizzas grandes clásicas + 1 Gaseosa 1L (gratis)",
+   "Promo de la web y app de Papa Johns",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.papajohns.com.pe/duo-grande-con-gaseosa"
+   }
+  ],
+  [
+   "Papa Johns",
+   "Web/app de la marca",
+   "precio",
    54.9,
    99.7,
    "",
@@ -26947,6 +26542,40 @@
    "Web/app de la marca",
    "precio",
    59.9,
+   119.7,
+   "",
+   "",
+   "Dúo Familiar con Gaseosa: 2 Pizzas familiares clásicas + 1 Gaseosa 1L (gratis)",
+   "Promo de la web y app de Papa Johns",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.papajohns.com.pe/duo-familiar-con-gaseosa"
+   }
+  ],
+  [
+   "Papa Johns",
+   "Web/app de la marca",
+   "precio",
+   59.9,
+   129.8,
+   "",
+   "",
+   "Duo Verano Familiar: 2 Pizzas Familiares Verano",
+   "Promo de la web y app de Papa Johns",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.papajohns.com.pe/duo-verano-familiar"
+   }
+  ],
+  [
+   "Papa Johns",
+   "Web/app de la marca",
+   "precio",
+   59.9,
    81.7,
    "",
    "",
@@ -26957,6 +26586,23 @@
     "conf": "of",
     "canal": "A",
     "url": "https://www.papajohns.com.pe/combo-superfamiliar-navideno"
+   }
+  ],
+  [
+   "Papa Johns",
+   "Web/app de la marca",
+   "precio",
+   69.9,
+   157.7,
+   "",
+   "",
+   "Dúo Familiar con Grande: 2 Pizzas familiares clásicas + 1 grande clásica (gratis)",
+   "Promo de la web y app de Papa Johns",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.papajohns.com.pe/duo-familiar-con-grande"
    }
   ],
   [
@@ -26994,6 +26640,23 @@
     "conf": "of",
     "canal": "A",
     "url": "https://www.papajohns.com.pe/duo-superfamiliar-navideno"
+   }
+  ],
+  [
+   "Papa Johns",
+   "Web/app de la marca",
+   "precio",
+   79.9,
+   139.8,
+   "",
+   "",
+   "Tripack Verano Familiar: 1 Pizza Familiar Verano + 2 Pizzas Familiares Clásicas",
+   "Promo de la web y app de Papa Johns",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.papajohns.com.pe/tripack-verano-familiar"
    }
   ],
   [
@@ -27309,6 +26972,27 @@
    "Bembos",
    "Web/app de la marca",
    "precio",
+   25.9,
+   53.6,
+   "",
+   "",
+   "Martes y Jueves: 1 Queso Tocino regular, 1 Cheese regular, 2 papas regulares, Nuggets x4",
+   "Promo de la web y app de Bembos",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "dias": [
+     2,
+     4
+    ],
+    "canal": "A",
+    "url": "https://www.bembos.com.pe/martes-y-jueves"
+   }
+  ],
+  [
+   "Bembos",
+   "Web/app de la marca",
+   "precio",
    27.9,
    56.4,
    "",
@@ -27517,23 +27201,6 @@
    "Popeyes",
    "Web/app de la marca",
    "precio",
-   17.9,
-   44.75,
-   "",
-   "",
-   "Pausa de Alitas Power: 8 Alitas, 1 Papa Cajún Regular y 1 Gaseosa 500ml",
-   "Promo de la web y app de Popeyes",
-   "Web/app de la marca",
-   {
-    "conf": "of",
-    "canal": "A",
-    "url": "https://www.popeyes.com.pe/pausa-de-alitas-power"
-   }
-  ],
-  [
-   "Popeyes",
-   "Web/app de la marca",
-   "precio",
    19.9,
    26.9,
    "",
@@ -27551,102 +27218,20 @@
    "Popeyes",
    "Web/app de la marca",
    "precio",
-   19.9,
-   34.9,
-   "",
-   "",
-   "Pausa Crujiente Power: 4 piezas de pollo. Agregale +5 soles una papa familiar y +3.9 soles la experiencia Salsatón",
-   "Promo de la web y app de Popeyes",
-   "Web/app de la marca",
-   {
-    "conf": "of",
-    "canal": "A",
-    "url": "https://www.popeyes.com.pe/pausa-crujiente-power"
-   }
-  ],
-  [
-   "Popeyes",
-   "Web/app de la marca",
-   "precio",
-   19.9,
-   49.75,
-   "",
-   "",
-   "Pausa de Alitas Personal: 10 Alitas y 1 Papa Cajún Regular",
-   "Promo de la web y app de Popeyes",
-   "Web/app de la marca",
-   {
-    "conf": "of",
-    "canal": "A",
-    "url": "https://www.popeyes.com.pe/pausa-de-alitas-personal"
-   }
-  ],
-  [
-   "Popeyes",
-   "Web/app de la marca",
-   "precio",
-   23.9,
-   47.5,
-   "",
-   "",
-   "Pausa Crujiente 5 Piezas: 5 piezas de pollo crujiente. Añade +5 soles 1 papa cajún familiar",
-   "Promo de la web y app de Popeyes",
-   "Web/app de la marca",
-   {
-    "conf": "of",
-    "canal": "A",
-    "url": "https://www.popeyes.com.pe/pausa-crujiente-5pz"
-   }
-  ],
-  [
-   "Popeyes",
-   "Web/app de la marca",
-   "precio",
-   29.9,
-   48.9,
-   "",
-   "",
-   "Pausa Crujiente Festi: 6 piezas de pollo. Agregale +5 soles una papa familiar y +3.90 soles la experiencia Salsatón",
-   "Promo de la web y app de Popeyes",
-   "Web/app de la marca",
-   {
-    "conf": "of",
-    "canal": "A",
-    "url": "https://www.popeyes.com.pe/pausa-crujiente-festi"
-   }
-  ],
-  [
-   "Popeyes",
-   "Web/app de la marca",
-   "precio",
-   32.9,
-   66.5,
-   "",
-   "",
-   "Pausa Crujiente 7 Piezas: 7 piezas de pollo crujiente. Añade +5 soles 1 papa cajún familiar",
-   "Promo de la web y app de Popeyes",
-   "Web/app de la marca",
-   {
-    "conf": "of",
-    "canal": "A",
-    "url": "https://www.popeyes.com.pe/pausa-crujiente-7pz"
-   }
-  ],
-  [
-   "Popeyes",
-   "Web/app de la marca",
-   "precio",
    39.9,
-   62.9,
+   108.8,
    "",
    "",
-   "Pausa Crujiente XL: 8 piezas de pollo. Agregale +5 soles una papa familiar y +3.9 soles la experiencia Salsatón",
+   "Miércoles de Popeyes: Llevate 12 piezas de pollo crujiente, No incluye salsas. Agrega +8 soles 1 papa familiar. Válido solo los miércoles.",
    "Promo de la web y app de Popeyes",
    "Web/app de la marca",
    {
     "conf": "of",
+    "dias": [
+     3
+    ],
     "canal": "A",
-    "url": "https://www.popeyes.com.pe/pausa-crujiente-xl"
+    "url": "https://www.popeyes.com.pe/miercoles-de-popeyes"
    }
   ],
   [
@@ -27671,6 +27256,23 @@
    "Web/app de la marca",
    "precio",
    39.9,
+   79.0,
+   "",
+   "",
+   "Finde Crujiente Bomba: 8 piezas de pollo. Agrégale +1 soles una papa familiar.",
+   "Promo de la web y app de Popeyes",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.popeyes.com.pe/finde-crujiente-bomba"
+   }
+  ],
+  [
+   "Popeyes",
+   "Web/app de la marca",
+   "precio",
+   39.9,
    97.92,
    "",
    "",
@@ -27681,40 +27283,6 @@
     "conf": "of",
     "canal": "A",
     "url": "https://www.popeyes.com.pe/la-ultima-6-piezas"
-   }
-  ],
-  [
-   "Popeyes",
-   "Web/app de la marca",
-   "precio",
-   39.9,
-   99.75,
-   "",
-   "",
-   "Pausa de Alitas Dúo: 18 alitas y 1 papa cajún familiar",
-   "Promo de la web y app de Popeyes",
-   "Web/app de la marca",
-   {
-    "conf": "of",
-    "canal": "A",
-    "url": "https://www.popeyes.com.pe/pausa-de-alitas-duo"
-   }
-  ],
-  [
-   "Popeyes",
-   "Web/app de la marca",
-   "precio",
-   41.9,
-   85.5,
-   "",
-   "",
-   "Pausa Crujiente 9 Piezas: 9 piezas de pollo crujiente. Añade +5 soles 1 papa cajún familiar",
-   "Promo de la web y app de Popeyes",
-   "Web/app de la marca",
-   {
-    "conf": "of",
-    "canal": "A",
-    "url": "https://www.popeyes.com.pe/pausa-crujiente-9pz"
    }
   ],
   [
@@ -27732,6 +27300,74 @@
     "conf": "of",
     "canal": "A",
     "url": "https://www.popeyes.com.pe/la-ultima-8-piezas"
+   }
+  ],
+  [
+   "Popeyes",
+   "Web/app de la marca",
+   "precio",
+   49.9,
+   89.0,
+   "",
+   "",
+   "Finde Crujiente: 10 piezas de pollo. Agrégale +1 sol una papa familiar.",
+   "Promo de la web y app de Popeyes",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.popeyes.com.pe/finde-crujiente"
+   }
+  ],
+  [
+   "Popeyes",
+   "Web/app de la marca",
+   "precio",
+   59.9,
+   99.0,
+   "",
+   "",
+   "Finde Crujiente Pack x12: 12 piezas de pollo. Agrégale +1 sol una papa familiar.",
+   "Promo de la web y app de Popeyes",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.popeyes.com.pe/finde-crujiente-pack-x12"
+   }
+  ],
+  [
+   "Popeyes",
+   "Web/app de la marca",
+   "precio",
+   69.9,
+   109.0,
+   "",
+   "",
+   "Finde Crujiente Pack x14: 14 piezas de pollo. Agrégale +1 sol una papa familiar.",
+   "Promo de la web y app de Popeyes",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.popeyes.com.pe/finde-crujiente-pack-x14"
+   }
+  ],
+  [
+   "Popeyes",
+   "Web/app de la marca",
+   "precio",
+   99.9,
+   199.9,
+   "",
+   "",
+   "Finde Crujiente XL: 16 piezas de pollo crujiente, 8 nuggets, 2 vasotes de 9oz, 1 papa cajún super familiar y 1 gaseosa de 1 litro.",
+   "Promo de la web y app de Popeyes",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.popeyes.com.pe/finde-crujiente-xl"
    }
   ],
   [
@@ -27944,6 +27580,23 @@
    "Don Belisario",
    "Web/app de la marca",
    "precio",
+   16.9,
+   28.9,
+   "",
+   "",
+   "Arma tu 1/4: 1/4 pollo a la brasa, escoge tu guarnición menú a elección, salsas.",
+   "Promo de la web y app de Don Belisario",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.donbelisario.com.pe/arma-tu-cuarto-pollo"
+   }
+  ],
+  [
+   "Don Belisario",
+   "Web/app de la marca",
+   "precio",
    17.9,
    25.9,
    "",
@@ -27955,27 +27608,6 @@
     "conf": "of",
     "canal": "A",
     "url": "https://www.donbelisario.com.pe/promo-personal"
-   }
-  ],
-  [
-   "Don Belisario",
-   "Web/app de la marca",
-   "precio",
-   19.9,
-   34.9,
-   "",
-   "",
-   "Lunes y Miércoles de Mostrito: 1/4 de pollo a la brasa + papas fritas + arroz chaufa + salsas. Presa bajo disponibilidad.",
-   "Promo de la web y app de Don Belisario",
-   "Web/app de la marca",
-   {
-    "conf": "of",
-    "dias": [
-     1,
-     3
-    ],
-    "canal": "A",
-    "url": "https://www.donbelisario.com.pe/lunes-y-miercoles-de-mostrito"
    }
   ],
   [
@@ -28050,20 +27682,17 @@
    "Don Belisario",
    "Web/app de la marca",
    "precio",
-   29.9,
-   63.7,
+   30.9,
+   57.9,
    "",
    "",
-   "Miércoles de Brasa: 1/2 pollo a la brasa + 1 papas fritas med + 2 gaseosa 500ml + salsas",
+   "Arma tu 1/2: 1/2 pollo a la brasa, escoge tu guarnición mediana a elección, salsas.",
    "Promo de la web y app de Don Belisario",
    "Web/app de la marca",
    {
     "conf": "of",
-    "dias": [
-     3
-    ],
     "canal": "A",
-    "url": "https://www.donbelisario.com.pe/miercoles-de-brasa"
+    "url": "https://www.donbelisario.com.pe/arma-tu-medio-pollo"
    }
   ],
   [
@@ -28304,6 +27933,27 @@
     "conf": "of",
     "canal": "A",
     "url": "https://www.chinawok.com.pe/clasico-duo-al-wok"
+   }
+  ],
+  [
+   "China Wok",
+   "Web/app de la marca",
+   "precio",
+   24.9,
+   49.8,
+   "",
+   "",
+   "Lunes y Miércoles de Chinawok: 2 Sabor al Wok a elección",
+   "Promo de la web y app de China Wok",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "dias": [
+     1,
+     3
+    ],
+    "canal": "A",
+    "url": "https://www.chinawok.com.pe/lunes-y-miercoles-de-chinawok"
    }
   ],
   [
@@ -29556,6 +29206,25 @@
    "Promo del local",
    "precio",
    109.9,
+   149.9,
+   "",
+   "",
+   "Isdin · Fotoprotector Pediatrics Transparent Spray Wet Skin SPF50 250 ml",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Protector solar",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/16416900/fotop-pediatrics-transparent-spray-wet-skin",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Falabella",
+   "Promo del local",
+   "precio",
+   109.9,
    204.0,
    "",
    "",
@@ -29566,6 +29235,25 @@
     "conf": "of",
     "cat": "Calzado",
     "url": "https://www.falabella.com.pe/falabella-pe/product/159003588/zapatos-de-cuero-para-cabellero-aloha-de-charol",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Falabella",
+   "Promo del local",
+   "precio",
+   111.0,
+   179.0,
+   "",
+   "",
+   "Puma · Zapatilla Niño Running Flyer 3 - 401528-03",
+   "Lo vende Boutique Boys dentro de falabella.com, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Calzado",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/156657784/zapatilla-puma-nino-running-flyer-3-401528-03",
     "canal": "WEB",
     "prod": 1
    }
@@ -29650,44 +29338,6 @@
    "Falabella",
    "Promo del local",
    "precio",
-   117.0,
-   179.0,
-   "",
-   "",
-   "Puma · Zapatilla Court Classic Clean AC+ Inf 403752 04 Blanco-Verde para Niños",
-   "Lo vende Punto Sportivo dentro de falabella.com, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Calzado",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/158505402/zapatilla-puma-court-classic-clean-ac-inf-403752-04-blanco-verde-para-ninos",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Falabella",
-   "Promo del local",
-   "precio",
-   119.4,
-   199.0,
-   "",
-   "",
-   "Adidas · Zapatillas Running Mujer Duramo Rc2",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Calzado",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/80077786/duramo-rc2-w",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Falabella",
-   "Promo del local",
-   "precio",
    119.9,
    198.99,
    "",
@@ -29699,25 +29349,6 @@
     "conf": "of",
     "cat": "Calzado",
     "url": "https://www.falabella.com.pe/falabella-pe/product/158982187/zapatillas-franding-ultraflex-unisex",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Falabella",
-   "Promo del local",
-   "precio",
-   119.9,
-   212.0,
-   "",
-   "",
-   "Bashira · Zapatilla Dallas White Horma Normal Plataforma Baja",
-   "Lo vende Bashira dentro de falabella.com, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Calzado",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/115232693/Zapatilla-Bashira-Dallas-White-Horma-Normal-Plataforma-Baja",
     "canal": "WEB",
     "prod": 1
    }
@@ -29802,6 +29433,25 @@
    "Falabella",
    "Promo del local",
    "precio",
+   137.9,
+   229.9,
+   "",
+   "",
+   "Puma · Zapatillas Urbano Hombre Rebound V6 Low",
+   "Lo vende Triathlon dentro de falabella.com, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Calzado",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/139705780/Zapatillas-Urbano-Hombre-Puma-Rebound-V6-Low",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Falabella",
+   "Promo del local",
+   "precio",
    137.94,
    229.9,
    "",
@@ -29813,25 +29463,6 @@
     "conf": "of",
     "cat": "Calzado",
     "url": "https://www.falabella.com.pe/falabella-pe/product/20212001/Zapatos-Casuales-Hombre-Aldo",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Falabella",
-   "Promo del local",
-   "precio",
-   139.0,
-   206.0,
-   "",
-   "",
-   "Wella · Shampoo Nutritivo 250ml +Mascarilla Invigo Nutri Enrich",
-   "Lo vende Jemma dentro de falabella.com, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Shampoo y cabello",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/120563336/Shampoo-Nutritivo-250ml-+Mascarilla-Invigo-Nutri-Enrich-Wella",
     "canal": "WEB",
     "prod": 1
    }
@@ -29935,25 +29566,6 @@
    "Falabella",
    "Promo del local",
    "precio",
-   149.9,
-   229.0,
-   "",
-   "",
-   "Puma · Zapatillas Urbanas Hombre Lifestyle Easy",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Calzado",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/20770179/zapatillas-urbanas-hombre-puma-lifestyle-easy",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Falabella",
-   "Promo del local",
-   "precio",
    149.94,
    249.9,
    "",
@@ -29992,17 +29604,17 @@
    "Falabella",
    "Promo del local",
    "precio",
-   159.0,
-   309.0,
+   155.4,
+   259.0,
    "",
    "",
-   "Optimum Nutrition · Proteína Whey Gourmet Series 900 g",
-   "Lo vende Luc Nutrition dentro de falabella.com, que pone el precio de antes",
+   "Adidas · Zapatillas Running Mujer Response 2",
+   "",
    "Tienda online",
    {
     "conf": "of",
-    "cat": "Proteínas y creatina",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/154939005/proteina-whey-gourmet-series-900-g-optimum-nutrition-vainilla-ice-cream-straps",
+    "cat": "Calzado",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/80065548/zapatillas-running-mujer-adidas-response-2",
     "canal": "WEB",
     "prod": 1
    }
@@ -30040,64 +29652,7 @@
    {
     "conf": "of",
     "cat": "Calzado",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/20774900/zapatillas-urbanas-mujer-puma-carina-3-0",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Falabella",
-   "Promo del local",
-   "precio",
-   159.9,
-   229.0,
-   "",
-   "",
-   "Zapatillas Urbanas Unisex Adulto Puma Club II",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Calzado",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/80118655/zap-puma-club-ii-sd",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Falabella",
-   "Promo del local",
-   "precio",
-   159.9,
-   239.0,
-   "",
-   "",
-   "Puma · Zapatillas Urbanas Hombre CC Park Vulc",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Calzado",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/21385302/zapatillas-urbanas-hombre-puma-cc-park-vulc",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Falabella",
-   "Promo del local",
-   "precio",
-   159.9,
-   259.9,
-   "",
-   "",
-   "Isdinceutics Retinal Eyes 20 ml",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Piel y belleza",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/80001350/isdinceutics-retinal-eyes-20-m",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/20774884/zapatillas-urbanas-mujer-puma-carina-3-0",
     "canal": "WEB",
     "prod": 1
    }
@@ -30334,6 +29889,25 @@
    "Falabella",
    "Promo del local",
    "precio",
+   205.0,
+   300.0,
+   "",
+   "",
+   "Wella · Shampoo 1000ml Fusion Professional",
+   "Lo vende Jemma dentro de falabella.com, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/120528873/Shampoo-1000ml-Fusion-Reparacion-Intensa-Wella-Professional",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Falabella",
+   "Promo del local",
+   "precio",
    209.0,
    313.0,
    "",
@@ -30345,6 +29919,25 @@
     "conf": "of",
     "cat": "Shampoo y cabello",
     "url": "https://www.falabella.com.pe/falabella-pe/product/120564648/Shampoo-250ml-+Acondicionador-+Mascarilla-Invigo-Nutri-Enrich-Wella",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Falabella",
+   "Promo del local",
+   "precio",
+   209.4,
+   349.0,
+   "",
+   "",
+   "Adidas Originals · Zapatillas Urbanas Hombre NY 90",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Calzado",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/21207756/zapatillas-urbanas-hombre-adidas-originals-ny-90",
     "canal": "WEB",
     "prod": 1
    }
@@ -30459,25 +30052,6 @@
     "conf": "of",
     "cat": "Calzado",
     "url": "https://www.falabella.com.pe/falabella-pe/product/21048435/zapatos-de-vestir-hombre-aldo",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Falabella",
-   "Promo del local",
-   "precio",
-   257.4,
-   429.0,
-   "",
-   "",
-   "Adidas Originals · Zapatillas Urbanas Hombre Campus 00s",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Calzado",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/20568595/zapatillas-urbanas-hombre-adidas-originals-campus-00s",
     "canal": "WEB",
     "prod": 1
    }
@@ -30610,7 +30184,7 @@
    {
     "conf": "of",
     "cat": "Calzado",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/883905202/sand-inf-o-sa-classic",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/883904481/sand-inf-o-sa-classic",
     "canal": "WEB",
     "prod": 1
    }
@@ -30630,6 +30204,25 @@
     "conf": "of",
     "cat": "Calzado",
     "url": "https://www.falabella.com.pe/falabella-pe/product/138291539/velez-mocasines-oporto-cuero-hombre-efecto-tamponado-cafe",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Falabella",
+   "Promo del local",
+   "precio",
+   329.9,
+   599.9,
+   "",
+   "",
+   "CAT · Botines Hombre Disrupt",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Calzado",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/80020429/botines-hombre-cat-disrupt",
     "canal": "WEB",
     "prod": 1
    }
@@ -30668,25 +30261,6 @@
     "conf": "of",
     "cat": "Vitaminas",
     "url": "https://www.falabella.com.pe/falabella-pe/product/155427494/shakra-omega-sacha-inchi-aceite",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Falabella",
-   "Promo del local",
-   "precio",
-   419.93,
-   599.9,
-   "",
-   "",
-   "Caterpillar · Botines Hombre Surge Hiker Amarillo",
-   "Lo vende Coliseum dentro de falabella.com, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Calzado",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/155132702/botines-hombre-surge-hiker-amarillo",
     "canal": "WEB",
     "prod": 1
    }
@@ -30772,6 +30346,25 @@
    "Promo del local",
    "precio",
    49.9,
+   140.0,
+   "",
+   "",
+   "Aloha · Sandalias de Verano Modelo Anto",
+   "Lo vende Aloha Store dentro de falabella.com, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Calzado",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/159455896/sandalias-de-biocuero-modelo-anto",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Falabella",
+   "Promo del local",
+   "precio",
+   49.9,
    209.0,
    "",
    "",
@@ -30813,13 +30406,13 @@
    99.9,
    "",
    "",
-   "Newport · Sandalias Hombre",
+   "Bearcliff · Zapatillas Urbanas Hombre",
    "",
    "Tienda online",
    {
     "conf": "of",
     "cat": "Calzado",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/883905244/sandalia-hombre",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/883649952/zapatillas-urbanas-hombre-bearcliff",
     "canal": "WEB",
     "prod": 1
    }
@@ -31018,17 +30611,17 @@
    "Falabella",
    "Promo del local",
    "precio",
-   62.0,
-   96.0,
+   64.95,
+   129.9,
    "",
    "",
-   "La Brasiliana · Shampoo Tre Pos 500Gr 2 Unidades",
-   "Lo vende Dermo Sumak dentro de falabella.com, que pone el precio de antes",
+   "Newport · Zapatos Casuales Hombre",
+   "",
    "Tienda online",
    {
     "conf": "of",
-    "cat": "Shampoo y cabello",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/132521545/Shampoo-Tre-Pos-La-Brasiliana-500Gr-2-Unidades",
+    "cat": "Calzado",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/883472725/zapatos-casuales-hombre-newport",
     "canal": "WEB",
     "prod": 1
    }
@@ -31086,6 +30679,25 @@
     "conf": "of",
     "cat": "Vitaminas",
     "url": "https://www.falabella.com.pe/falabella-pe/product/155356781/omega-3-fish-oil-60-softgels",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Falabella",
+   "Promo del local",
+   "precio",
+   68.9,
+   199.0,
+   "",
+   "",
+   "Kevin Levrone · Creatina Monohidratada 500gr",
+   "Lo vende Scg Store dentro de falabella.com, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Proteínas y creatina",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/155444042/creatina-monohidratada-kevin-levrone-500gr-micronized-creatine-monohydrate",
     "canal": "WEB",
     "prod": 1
    }
@@ -31257,25 +30869,6 @@
     "conf": "of",
     "cat": "Calzado",
     "url": "https://www.falabella.com.pe/falabella-pe/product/80082796/sandalias-casuales-mujer-vizzano",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Falabella",
-   "Promo del local",
-   "precio",
-   79.9,
-   199.0,
-   "",
-   "",
-   "Kevin Levrone · Creatina Monohidratada 500gr",
-   "Lo vende Scg Store dentro de falabella.com, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Proteínas y creatina",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/155444042/creatina-monohidratada-kevin-levrone-500gr-micronized-creatine-monohydrate",
     "canal": "WEB",
     "prod": 1
    }
@@ -31474,6 +31067,44 @@
    "Falabella",
    "Promo del local",
    "precio",
+   99.0,
+   153.45,
+   "",
+   "",
+   "La Brasiliana · Shampoo Antiresiduo Limpieza Profunda 1Lt 3 Unidades",
+   "Lo vende Beauty Zone dentro de falabella.com, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/131522256/Shampoo-Antiresiduo-Limpieza-Profunda-La-Brasiliana-1Lt-3-Unidades",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Falabella",
+   "Promo del local",
+   "precio",
+   99.6,
+   249.0,
+   "",
+   "",
+   "Puma · Zapatillas Urbanas Mujer Court Bae Og",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Calzado",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/80118381/zap-court-bae-og",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Falabella",
+   "Promo del local",
+   "precio",
    99.9,
    149.0,
    "",
@@ -31547,25 +31178,6 @@
    }
   ],
   [
-   "Falabella",
-   "Tarjeta CMR Falabella",
-   "precio",
-   75.9,
-   199.0,
-   "",
-   "",
-   "Kevin Levrone · Creatina Monohidratada 500gr",
-   "Con otro medio de pago: S/79.9 · Lo vende Scg Store dentro de falabella.com, que pone el precio de antes",
-   "Tarjeta CMR Falabella",
-   {
-    "conf": "of",
-    "cat": "Proteínas y creatina",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/155444042/creatina-monohidratada-kevin-levrone-500gr-micronized-creatine-monohydrate",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
    "Oechsle",
    "Promo del local",
    "precio",
@@ -31580,6 +31192,44 @@
     "conf": "of",
     "cat": "Calzado",
     "url": "https://www.oechsle.pe/botines-urbanas-ninos-ocean-pacific-esha-n25q4-blanco-1001594295/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
+   104.0,
+   169.0,
+   "",
+   "",
+   "Aceite de pescado - Fish Oil Omega 3 Nutrabio - 150 cápsulas + Portaproteina",
+   "Lo vende Luc Nutrition dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Vitaminas",
+    "url": "https://www.oechsle.pe/aceite-de-pescado---fish-oil-omega-3-nutrabio---150-capsulas---portaproteina-1002068325/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
+   104.0,
+   169.0,
+   "",
+   "",
+   "Aceite de pescado - Fish Oil Omega 3 Nutrabio - 150 cápsulas + Straps",
+   "Lo vende Luc Nutrition dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Vitaminas",
+    "url": "https://www.oechsle.pe/aceite-de-pescado---fish-oil-omega-3-nutrabio---150-capsulas---straps-1002067556/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -32044,25 +31694,6 @@
    "Oechsle",
    "Promo del local",
    "precio",
-   215.0,
-   290.0,
-   "",
-   "",
-   "Nioxin system 1 pack antidebilitamiento shampoo 300 ml acondicionador 300 ml tratamiento 100 ml",
-   "Lo vende BEAUTY OUTLET Express dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Shampoo y cabello",
-    "url": "https://www.oechsle.pe/nioxin-system-1-pack-antidebilitamiento-shampoo-300-ml-acondicionador-300-ml-tratamiento-100-ml-1002144818/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
    245.0,
    399.0,
    "",
@@ -32253,25 +31884,6 @@
    "Oechsle",
    "Promo del local",
    "precio",
-   375.0,
-   709.0,
-   "",
-   "",
-   "PACK X 03 - Omega 3 Evogen 3000 MG - 90 Cápsulas",
-   "Lo vende Luc Nutrition dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Vitaminas",
-    "url": "https://www.oechsle.pe/pack-x-03---omega-3-evogen-3000-mg---90-capsulas-1002066848/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
    38.94,
    64.9,
    "",
@@ -32367,6 +31979,25 @@
    "Oechsle",
    "Promo del local",
    "precio",
+   44.94,
+   74.9,
+   "",
+   "",
+   "Sandalias Alianza Lima Hombre Azul Marino 2RDL5400033",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Calzado",
+    "url": "https://www.oechsle.pe/sandalias-alianza-lima-hombre-azul-marino-2rdl5400033-3204594/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
    45.0,
    65.0,
    "",
@@ -32454,6 +32085,25 @@
     "conf": "of",
     "cat": "Shampoo y cabello",
     "url": "https://www.oechsle.pe/minoxidil-5-por-ciento-shampoo-250ml-dermo-sumak-1001941225/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
+   59.9,
+   99.9,
+   "",
+   "",
+   "Muñeca Baby Alive Shampoo Snuggle Harper Rubia",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://www.oechsle.pe/muneca-baby-alive-shampoo-snuggle-harper-rubia-2664687/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -32606,25 +32256,6 @@
     "conf": "of",
     "cat": "Calzado",
     "url": "https://www.oechsle.pe/zapatos-de-vestir-hombre-negro-madison-borde-3054046/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
-   78.0,
-   209.0,
-   "",
-   "",
-   "PACK X 02 - OMEGA KIDS TMX Wellness - Gomitas Omega 3 Niños 70 Gomitas Maracuyá",
-   "Lo vende Luc Nutrition dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Vitaminas",
-    "url": "https://www.oechsle.pe/pack-x-02---omega-kids-tmx-wellness---gomitas-omega-3-niños-70-gomitas-maracuya-1002066465/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -33013,25 +32644,6 @@
    "Inkafarma",
    "Billetera Sip",
    "precio",
-   115.1,
-   139.9,
-   "",
-   "",
-   "Fotoprotector Gel Cream Isdin Wet Skin 50 SPF (tubo 250 ml)",
-   "Con otro medio de pago: S/119.9",
-   "Billetera Sip",
-   {
-    "conf": "of",
-    "cat": "Protector solar",
-    "url": "https://inkafarma.pe/producto/fotoprotector-gel-cream-isdin-wet-skin-50-spf/074118",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Billetera Sip",
-   "precio",
    151.8,
    199.8,
    "",
@@ -33176,6 +32788,25 @@
     "conf": "of",
     "cat": "Proteínas y creatina",
     "url": "https://inkafarma.pe/producto/iso-xp-100-proteina-isolatada-sabor-chocolate/069091",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Billetera Sip",
+   "precio",
+   29.9,
+   39.8,
+   "",
+   "",
+   "Pack Shampoo y Acondicionador Dove Bond Intense Repair (super pack)",
+   "Con otro medio de pago: S/31.9",
+   "Billetera Sip",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://inkafarma.pe/producto/pack-shampoo-y-acondicionador-dove-bond-intense/PACKCP320",
     "canal": "WEB",
     "prod": 1
    }
@@ -33530,13 +33161,13 @@
    129.9,
    "",
    "",
-   "Fotoprotector Compacto Isdin SPF50 Medium (pote 10 gr)",
+   "Fotoprotector Compacto Isdin SPF50 Light (pote 10 gr)",
    "Con otro medio de pago: S/99.9",
    "Billetera Sip",
    {
     "conf": "of",
     "cat": "Protector solar",
-    "url": "https://inkafarma.pe/producto/fotoprotector-compacto-isdin-spf-50-compact-medium/093122",
+    "url": "https://inkafarma.pe/producto/fotoprotector-compacto-isdin-spf-50-compact-light/093120",
     "canal": "WEB",
     "prod": 1
    }
@@ -33792,25 +33423,6 @@
    "Inkafarma",
    "Promo del local",
    "precio",
-   119.9,
-   139.9,
-   "",
-   "",
-   "Fotoprotector Gel Cream Isdin Wet Skin 50 SPF (tubo 250 ml)",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Protector solar",
-    "url": "https://inkafarma.pe/producto/fotoprotector-gel-cream-isdin-wet-skin-50-spf/074118",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Promo del local",
-   "precio",
    159.8,
    199.8,
    "",
@@ -33841,25 +33453,6 @@
     "conf": "of",
     "cat": "Shampoo y cabello",
     "url": "https://inkafarma.pe/producto/shampoo-anti-comezon-head-shoulders/071474",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Inkafarma",
-   "Promo del local",
-   "precio",
-   16.5,
-   21.5,
-   "",
-   "",
-   "Shampoo Head & Shoulders Old Spice para Hombres (frasco 375 ml)",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Shampoo y cabello",
-    "url": "https://inkafarma.pe/producto/shampoo-head-shoulders-old-spice-para-hombres/010945",
     "canal": "WEB",
     "prod": 1
    }
@@ -33955,6 +33548,25 @@
     "conf": "of",
     "cat": "Proteínas y creatina",
     "url": "https://inkafarma.pe/producto/suplemento-proteico-musclen-muscle-whey-vanilla/084501",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   199.9,
+   299.9,
+   "",
+   "",
+   "Serum Isdinceutics Retinal Intense (frasco 50 ml)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Piel y belleza",
+    "url": "https://inkafarma.pe/producto/serum-isdinceutics-retinal-intense/071866",
     "canal": "WEB",
     "prod": 1
    }
@@ -34069,6 +33681,25 @@
     "conf": "of",
     "cat": "Proteínas y creatina",
     "url": "https://inkafarma.pe/producto/100-hydrolyzed-whey-protein-isolate-vainilla/076932",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Inkafarma",
+   "Promo del local",
+   "precio",
+   31.9,
+   39.8,
+   "",
+   "",
+   "Pack Shampoo y Acondicionador Dove Bond Intense Repair (super pack)",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://inkafarma.pe/producto/pack-shampoo-y-acondicionador-dove-bond-intense/PACKCP320",
     "canal": "WEB",
     "prod": 1
    }
@@ -34461,13 +34092,13 @@
    129.9,
    "",
    "",
-   "Fotoprotector Compacto Isdin SPF50 Medium (pote 10 gr)",
+   "Fotoprotector Compacto Isdin SPF50 Light (pote 10 gr)",
    "",
    "Tienda online",
    {
     "conf": "of",
     "cat": "Protector solar",
-    "url": "https://inkafarma.pe/producto/fotoprotector-compacto-isdin-spf-50-compact-medium/093122",
+    "url": "https://inkafarma.pe/producto/fotoprotector-compacto-isdin-spf-50-compact-light/093120",
     "canal": "WEB",
     "prod": 1
    }
@@ -35863,25 +35494,6 @@
    "Footloose",
    "Promo del local",
    "precio",
-   44.9,
-   149.9,
-   "",
-   "",
-   "Zapatos De Vestir Footloose Kids Niños Ftk-Cd00010 · tallas 35, 37, 39",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Calzado",
-    "url": "https://www.footloose.pe/zapatos-de-vestir-footloose-kids-junior-ftk-cd00010/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Footloose",
-   "Promo del local",
-   "precio",
    47.9,
    159.9,
    "",
@@ -35943,25 +35555,6 @@
    159.9,
    "",
    "",
-   "Zapatillas Urbanas R18 Niñas R18K-Ad00002 · tallas 22 a 27",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Calzado",
-    "url": "https://www.footloose.pe/zapatillas-urbanas-r18-infante-r18k-ad00002/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Footloose",
-   "Promo del local",
-   "precio",
-   47.9,
-   159.9,
-   "",
-   "",
    "Zapatillas Urbanas R18 Niñas R18K-Cd00037 · tallas 22 a 27",
    "",
    "Tienda online",
@@ -36000,7 +35593,7 @@
    229.9,
    "",
    "",
-   "Zapatillas Urbanas R18 Mujeres R18-Wt00037 · tallas 35, 36, 37, 39, 40",
+   "Zapatillas Urbanas R18 Mujeres R18-Wt00037 · tallas 35, 37, 39, 40",
    "",
    "Tienda online",
    {
@@ -36026,6 +35619,25 @@
     "conf": "of",
     "cat": "Calzado",
     "url": "https://www.footloose.pe/zapatillas-urbano-r18-pre-escolar-ninos-r18k-wt00002-supernova/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Footloose",
+   "Promo del local",
+   "precio",
+   50.9,
+   169.9,
+   "",
+   "",
+   "Zapatillas Urbanas R18 Infante R18K-Qy0039 · tallas 22 a 27",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Calzado",
+    "url": "https://www.footloose.pe/zapatillas-urbano-r18-infante-r18k-qy0039/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -36083,6 +35695,25 @@
     "conf": "of",
     "cat": "Calzado",
     "url": "https://hushpuppies.pe/products/mocasines-mujer-west-i-hush-puppies-hp21001113471-211",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Hush Puppies",
+   "Promo del local",
+   "precio",
+   107.6,
+   269.0,
+   "",
+   "",
+   "Zapatilla Caty Mujer · tallas 35 a 40",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Calzado",
+    "url": "https://hushpuppies.pe/products/zapatillas-mujer-caty-hush-puppies-hp299011392-n11",
     "canal": "WEB",
     "prod": 1
    }
@@ -36167,25 +35798,6 @@
    "Hush Puppies",
    "Promo del local",
    "precio",
-   131.6,
-   329.0,
-   "",
-   "",
-   "Zapatilla Seventy8 Charlie Cuero Mujer · tallas 6, 6.5, 7, 7.5, 8",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Calzado",
-    "url": "https://hushpuppies.pe/products/zapatillas-mujer-seventy8-charlie-hush-puppies-hp228011794-aoi",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Hush Puppies",
-   "Promo del local",
-   "precio",
    139.6,
    349.0,
    "",
@@ -36209,7 +35821,7 @@
    359.0,
    "",
    "",
-   "Mocasin Blake Cuero Mujer · tallas 38 a 40",
+   "Mocasin Blake Cuero Mujer · tallas 35, 36, 38, 39, 40",
    "",
    "Tienda online",
    {
@@ -36563,24 +36175,6 @@
    "NutriPoint",
    "Promo del local",
    "precio",
-   189.0,
-   249.0,
-   "",
-   "",
-   "Pack runners | creatina 500g dymatize + 4 geles honey stinger",
-   "Precio de la tienda web de NutriPoint",
-   "Promo del local",
-   {
-    "conf": "of",
-    "canal": "A",
-    "prod": 1,
-    "url": "https://www.nutripoint.com.pe/creatina-500g-dymatize-geles-energeticos/p"
-   }
-  ],
-  [
-   "NutriPoint",
-   "Promo del local",
-   "precio",
    199.0,
    278.0,
    "",
@@ -36653,7 +36247,7 @@
    "NutriPoint",
    "Promo del local",
    "precio",
-   241.01,
+   249.0,
    268.0,
    "",
    "",
@@ -36762,7 +36356,7 @@
    "Promo del local",
    "precio",
    529.0,
-   608.0,
+   598.0,
    "",
    "",
    "Pack dymatize | iso 100 3lb + creatina creapure 300g + regalo",
@@ -36818,9 +36412,9 @@
    130.0,
    0,
    "",
-   "2027-01-20",
+   "2027-03-02",
    "Cusco → Arequipa · solo ida",
-   "Sale el 20 ene 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "Sale el 2 mar 2027 · no incluye tasas ni impuestos: el total sube al pagar",
    "JetSMART",
    {
     "conf": "of",
@@ -36828,8 +36422,29 @@
     "canal": "WEB",
     "ciudad": "Cusco",
     "dest": "Arequipa",
-    "tc": 3.492,
+    "tc": 3.508,
     "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-cusco"
+   }
+  ],
+  [
+   "JetSMART",
+   "Promo del local",
+   "precio",
+   130.0,
+   0,
+   "",
+   "2027-07-24",
+   "Arequipa → Cusco · solo ida",
+   "Sale el 24 jul 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "JetSMART",
+   {
+    "conf": "of",
+    "cat": "Vuelos",
+    "canal": "WEB",
+    "ciudad": "AQP",
+    "dest": "Cusco",
+    "tc": 3.509,
+    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-arequipa"
    }
   ],
   [
@@ -36839,9 +36454,9 @@
    140.0,
    0,
    "",
-   "2027-01-07",
+   "2027-01-16",
    "Lima → Chiclayo · solo ida",
-   "Sale el 7 ene 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "Sale el 16 ene 2027 · no incluye tasas ni impuestos: el total sube al pagar",
    "JetSMART",
    {
     "conf": "of",
@@ -36849,7 +36464,7 @@
     "canal": "WEB",
     "ciudad": "Lima",
     "dest": "Lambayeque",
-    "tc": 3.494,
+    "tc": 3.509,
     "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima"
    }
   ],
@@ -36860,9 +36475,9 @@
    140.0,
    0,
    "",
-   "2027-01-19",
+   "2027-01-25",
    "Lima → Cajamarca · solo ida",
-   "Sale el 9, 14, 16 y 19 ene 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "Sale el 13, 19, 21 y 25 ene 2027 · no incluye tasas ni impuestos: el total sube al pagar",
    "JetSMART",
    {
     "conf": "of",
@@ -36870,6 +36485,27 @@
     "canal": "WEB",
     "ciudad": "Lima",
     "dest": "Cajamarca",
+    "tc": 3.509,
+    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima"
+   }
+  ],
+  [
+   "JetSMART",
+   "Promo del local",
+   "precio",
+   1401.0,
+   0,
+   "",
+   "2027-01-02",
+   "Lima → Calama · solo ida",
+   "Sale el 2 ene 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "JetSMART",
+   {
+    "conf": "of",
+    "cat": "Vuelos",
+    "canal": "WEB",
+    "ciudad": "Lima",
+    "dest": "Extranjero",
     "tc": 3.493,
     "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima"
    }
@@ -36881,9 +36517,9 @@
    144.0,
    0,
    "",
-   "2027-01-06",
+   "2027-01-11",
    "Lima → Piura · solo ida",
-   "Sale el 6 ene 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "Sale el 11 ene 2027 · no incluye tasas ni impuestos: el total sube al pagar",
    "JetSMART",
    {
     "conf": "of",
@@ -36891,7 +36527,7 @@
     "canal": "WEB",
     "ciudad": "Lima",
     "dest": "Piura",
-    "tc": 3.493,
+    "tc": 3.509,
     "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima"
    }
   ],
@@ -36902,9 +36538,9 @@
    147.0,
    0,
    "",
-   "2027-01-28",
+   "2027-01-24",
    "Tarapoto → Lima · solo ida",
-   "Sale el 25 y 28 ene 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "Sale el 19 y 24 ene 2027 · no incluye tasas ni impuestos: el total sube al pagar",
    "JetSMART",
    {
     "conf": "of",
@@ -36912,7 +36548,7 @@
     "canal": "WEB",
     "ciudad": "Otras",
     "dest": "Lima",
-    "tc": 3.491,
+    "tc": 3.509,
     "url": "https://jetsmart.com/ofertas/es-pe/vuelos-nacionales-peru"
    }
   ],
@@ -36923,9 +36559,9 @@
    147.0,
    0,
    "",
-   "2027-02-03",
+   "2027-02-07",
    "Lima → Tarapoto · solo ida",
-   "Sale el 11, 19 y 28 ene, 3 feb 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "Sale el 18, 23 y 25 ene, 7 feb 2027 · no incluye tasas ni impuestos: el total sube al pagar",
    "JetSMART",
    {
     "conf": "of",
@@ -36933,7 +36569,7 @@
     "canal": "WEB",
     "ciudad": "Lima",
     "dest": "San Martín",
-    "tc": 3.491,
+    "tc": 3.509,
     "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima"
    }
   ],
@@ -36944,30 +36580,9 @@
    151.0,
    0,
    "",
-   "2027-01-31",
-   "Lima → Cusco · solo ida",
-   "Sale el 13, 15, 29 y 31 ene 2027 · no incluye tasas ni impuestos: el total sube al pagar",
-   "JetSMART",
-   {
-    "conf": "of",
-    "cat": "Vuelos",
-    "canal": "WEB",
-    "ciudad": "Lima",
-    "dest": "Cusco",
-    "tc": 3.493,
-    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima"
-   }
-  ],
-  [
-   "JetSMART",
-   "Promo del local",
-   "precio",
-   151.0,
-   0,
-   "",
-   "2027-02-02",
+   "2027-01-23",
    "Cusco → Lima · solo ida",
-   "Sale el 25 y 26 ene, 2 feb 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "Sale el 20, 21, 22 y 23 ene 2027 · no incluye tasas ni impuestos: el total sube al pagar",
    "JetSMART",
    {
     "conf": "of",
@@ -36975,7 +36590,7 @@
     "canal": "WEB",
     "ciudad": "Cusco",
     "dest": "Lima",
-    "tc": 3.493,
+    "tc": 3.509,
     "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-cusco"
    }
   ],
@@ -36983,20 +36598,20 @@
    "JetSMART",
    "Promo del local",
    "precio",
-   161.0,
+   151.0,
    0,
    "",
-   "2027-02-18",
-   "Lima → Arequipa · solo ida",
-   "Sale el 21 y 29 ene, 18 feb 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "2027-02-07",
+   "Lima → Cusco · solo ida",
+   "Sale el 17, 20 y 23 ene, 7 feb 2027 · no incluye tasas ni impuestos: el total sube al pagar",
    "JetSMART",
    {
     "conf": "of",
     "cat": "Vuelos",
     "canal": "WEB",
     "ciudad": "Lima",
-    "dest": "Arequipa",
-    "tc": 3.494,
+    "dest": "Cusco",
+    "tc": 3.509,
     "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima"
    }
   ],
@@ -37007,9 +36622,9 @@
    161.0,
    0,
    "",
-   "2027-02-23",
+   "2027-02-07",
    "Arequipa → Lima · solo ida",
-   "Sale el 8, 10 y 23 feb 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "Sale el 30 ene, 2, 6 y 7 feb 2027 · no incluye tasas ni impuestos: el total sube al pagar",
    "JetSMART",
    {
     "conf": "of",
@@ -37017,6 +36632,48 @@
     "canal": "WEB",
     "ciudad": "AQP",
     "dest": "Lima",
+    "tc": 3.509,
+    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-arequipa"
+   }
+  ],
+  [
+   "JetSMART",
+   "Promo del local",
+   "precio",
+   161.0,
+   0,
+   "",
+   "2027-03-08",
+   "Lima → Arequipa · solo ida",
+   "Sale el 22 y 28 ene, 2 y 8 mar 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "JetSMART",
+   {
+    "conf": "of",
+    "cat": "Vuelos",
+    "canal": "WEB",
+    "ciudad": "Lima",
+    "dest": "Arequipa",
+    "tc": 3.509,
+    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima"
+   }
+  ],
+  [
+   "JetSMART",
+   "Promo del local",
+   "precio",
+   1631.0,
+   0,
+   "",
+   "2027-01-03",
+   "Arequipa → Cartagena · solo ida",
+   "Sale el 3 ene 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "JetSMART",
+   {
+    "conf": "of",
+    "cat": "Vuelos",
+    "canal": "WEB",
+    "ciudad": "AQP",
+    "dest": "Extranjero",
     "tc": 3.493,
     "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-arequipa"
    }
@@ -37028,9 +36685,9 @@
    228.0,
    0,
    "",
-   "2027-03-03",
+   "2027-03-01",
    "Lima → Quito · solo ida",
-   "Sale el 3 mar 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "Sale el 1 mar 2027 · no incluye tasas ni impuestos: el total sube al pagar",
    "JetSMART",
    {
     "conf": "of",
@@ -37038,7 +36695,7 @@
     "canal": "WEB",
     "ciudad": "Lima",
     "dest": "Extranjero",
-    "tc": 3.491,
+    "tc": 3.509,
     "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima"
    }
   ],
@@ -37049,9 +36706,9 @@
    270.0,
    0,
    "",
-   "2027-03-20",
+   "2027-02-23",
    "Lima → Medellín · solo ida",
-   "Sale el 20 mar 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "Sale el 23 feb 2027 · no incluye tasas ni impuestos: el total sube al pagar",
    "JetSMART",
    {
     "conf": "of",
@@ -37059,8 +36716,29 @@
     "canal": "WEB",
     "ciudad": "Lima",
     "dest": "Extranjero",
-    "tc": 3.493,
+    "tc": 3.509,
     "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima"
+   }
+  ],
+  [
+   "JetSMART",
+   "Promo del local",
+   "precio",
+   291.0,
+   0,
+   "",
+   "2027-03-04",
+   "Cusco → Cajamarca · solo ida",
+   "Sale el 4 mar 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "JetSMART",
+   {
+    "conf": "of",
+    "cat": "Vuelos",
+    "canal": "WEB",
+    "ciudad": "Cusco",
+    "dest": "Cajamarca",
+    "tc": 3.508,
+    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-cusco"
    }
   ],
   [
@@ -37070,9 +36748,9 @@
    298.0,
    0,
    "",
-   "2027-05-10",
+   "2027-03-28",
    "Lima → Cartagena · solo ida",
-   "Sale el 10 may 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "Sale el 28 mar 2027 · no incluye tasas ni impuestos: el total sube al pagar",
    "JetSMART",
    {
     "conf": "of",
@@ -37080,7 +36758,7 @@
     "canal": "WEB",
     "ciudad": "Lima",
     "dest": "Extranjero",
-    "tc": 3.491,
+    "tc": 3.509,
     "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima"
    }
   ],
@@ -37091,9 +36769,9 @@
    301.0,
    0,
    "",
-   "2027-02-11",
+   "2027-01-28",
    "Arequipa → Cajamarca · solo ida",
-   "Sale el 11 feb 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "Sale el 28 ene 2027 · no incluye tasas ni impuestos: el total sube al pagar",
    "JetSMART",
    {
     "conf": "of",
@@ -37112,9 +36790,9 @@
    308.0,
    0,
    "",
-   "2027-02-23",
+   "2027-02-21",
    "Arequipa → Tarapoto · solo ida",
-   "Sale el 23 feb 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "Sale el 21 feb 2027 · no incluye tasas ni impuestos: el total sube al pagar",
    "JetSMART",
    {
     "conf": "of",
@@ -37133,9 +36811,9 @@
    312.0,
    0,
    "",
-   "2027-03-31",
+   "2027-03-26",
    "Lima → Santiago · solo ida",
-   "Sale el 31 mar 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "Sale el 26 mar 2027 · no incluye tasas ni impuestos: el total sube al pagar",
    "JetSMART",
    {
     "conf": "of",
@@ -37143,7 +36821,7 @@
     "canal": "WEB",
     "ciudad": "Lima",
     "dest": "Extranjero",
-    "tc": 3.493,
+    "tc": 3.509,
     "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima"
    }
   ],
@@ -37151,12 +36829,33 @@
    "JetSMART",
    "Promo del local",
    "precio",
-   314.0,
+   332.0,
    0,
    "",
-   "2027-05-11",
+   "2027-03-30",
    "Lima → Bogotá · solo ida",
-   "Sale el 11 may 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "Sale el 30 mar 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "JetSMART",
+   {
+    "conf": "of",
+    "cat": "Vuelos",
+    "canal": "WEB",
+    "ciudad": "Lima",
+    "dest": "Extranjero",
+    "tc": 3.493,
+    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima"
+   }
+  ],
+  [
+   "JetSMART",
+   "Promo del local",
+   "precio",
+   351.0,
+   0,
+   "",
+   "2027-01-28",
+   "Lima → Isla San Andrés · solo ida",
+   "Sale el 28 ene 2027 · no incluye tasas ni impuestos: el total sube al pagar",
    "JetSMART",
    {
     "conf": "of",
@@ -37175,9 +36874,9 @@
    378.0,
    0,
    "",
-   "2027-06-01",
+   "2027-09-28",
    "Lima → Buenos Aires · solo ida",
-   "Sale el 9 y 15 abr, 1 jun 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "Sale el 26 abr, 28 set 2027 · no incluye tasas ni impuestos: el total sube al pagar",
    "JetSMART",
    {
     "conf": "of",
@@ -37185,7 +36884,7 @@
     "canal": "WEB",
     "ciudad": "Lima",
     "dest": "Extranjero",
-    "tc": 3.491,
+    "tc": 3.509,
     "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima"
    }
   ],
@@ -37193,12 +36892,12 @@
    "JetSMART",
    "Promo del local",
    "precio",
-   378.0,
+   379.0,
    0,
    "",
-   "2027-09-29",
+   "2027-04-23",
    "Cusco → Quito · solo ida",
-   "Sale el 29 set 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "Sale el 23 abr 2027 · no incluye tasas ni impuestos: el total sube al pagar",
    "JetSMART",
    {
     "conf": "of",
@@ -37206,7 +36905,7 @@
     "canal": "WEB",
     "ciudad": "Cusco",
     "dest": "Extranjero",
-    "tc": 3.493,
+    "tc": 3.513,
     "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-cusco"
    }
   ],
@@ -37214,33 +36913,12 @@
    "JetSMART",
    "Promo del local",
    "precio",
-   419.0,
+   421.0,
    0,
    "",
-   "2027-06-06",
-   "Lima → Cali · solo ida",
-   "Sale el 6 jun 2027 · no incluye tasas ni impuestos: el total sube al pagar",
-   "JetSMART",
-   {
-    "conf": "of",
-    "cat": "Vuelos",
-    "canal": "WEB",
-    "ciudad": "Lima",
-    "dest": "Extranjero",
-    "tc": 3.493,
-    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima"
-   }
-  ],
-  [
-   "JetSMART",
-   "Promo del local",
-   "precio",
-   420.0,
-   0,
-   "",
-   "2027-09-20",
+   "2027-06-16",
    "Cusco → Medellín · solo ida",
-   "Sale el 20 set 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "Sale el 16 jun 2027 · no incluye tasas ni impuestos: el total sube al pagar",
    "JetSMART",
    {
     "conf": "of",
@@ -37248,7 +36926,7 @@
     "canal": "WEB",
     "ciudad": "Cusco",
     "dest": "Extranjero",
-    "tc": 3.493,
+    "tc": 3.508,
     "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-cusco"
    }
   ],
@@ -37256,138 +36934,12 @@
    "JetSMART",
    "Promo del local",
    "precio",
-   442.0,
+   529.0,
    0,
    "",
-   "2027-01-10",
-   "Lima → La Serena · solo ida",
-   "Sale el 10 ene 2027 · no incluye tasas ni impuestos: el total sube al pagar",
-   "JetSMART",
-   {
-    "conf": "of",
-    "cat": "Vuelos",
-    "canal": "WEB",
-    "ciudad": "Lima",
-    "dest": "Extranjero",
-    "tc": 3.493,
-    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima"
-   }
-  ],
-  [
-   "JetSMART",
-   "Promo del local",
-   "precio",
-   455.0,
-   0,
-   "",
-   "2027-03-01",
-   "Arequipa → Medellín · solo ida",
-   "Sale el 1 mar 2027 · no incluye tasas ni impuestos: el total sube al pagar",
-   "JetSMART",
-   {
-    "conf": "of",
-    "cat": "Vuelos",
-    "canal": "WEB",
-    "ciudad": "AQP",
-    "dest": "Extranjero",
-    "tc": 3.492,
-    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-arequipa"
-   }
-  ],
-  [
-   "JetSMART",
-   "Promo del local",
-   "precio",
-   462.0,
-   0,
-   "",
-   "2027-01-07",
-   "Cusco → Chiclayo · solo ida",
-   "Sale el 7 ene 2027 · no incluye tasas ni impuestos: el total sube al pagar",
-   "JetSMART",
-   {
-    "conf": "of",
-    "cat": "Vuelos",
-    "canal": "WEB",
-    "ciudad": "Cusco",
-    "dest": "Lambayeque",
-    "tc": 3.493,
-    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-cusco"
-   }
-  ],
-  [
-   "JetSMART",
-   "Promo del local",
-   "precio",
-   494.0,
-   0,
-   "",
-   "2027-01-29",
-   "Arequipa → Santiago · solo ida",
-   "Sale el 29 ene 2027 · no incluye tasas ni impuestos: el total sube al pagar",
-   "JetSMART",
-   {
-    "conf": "of",
-    "cat": "Vuelos",
-    "canal": "WEB",
-    "ciudad": "AQP",
-    "dest": "Extranjero",
-    "tc": 3.494,
-    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-arequipa"
-   }
-  ],
-  [
-   "JetSMART",
-   "Promo del local",
-   "precio",
-   501.0,
-   0,
-   "",
-   "2027-01-06",
-   "Arequipa → Piura · solo ida",
-   "Sale el 6 ene 2027 · no incluye tasas ni impuestos: el total sube al pagar",
-   "JetSMART",
-   {
-    "conf": "of",
-    "cat": "Vuelos",
-    "canal": "WEB",
-    "ciudad": "AQP",
-    "dest": "Piura",
-    "tc": 3.492,
-    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-arequipa"
-   }
-  ],
-  [
-   "JetSMART",
-   "Promo del local",
-   "precio",
-   543.0,
-   0,
-   "",
-   "2027-02-01",
-   "Arequipa → Cartagena · solo ida",
-   "Sale el 1 feb 2027 · no incluye tasas ni impuestos: el total sube al pagar",
-   "JetSMART",
-   {
-    "conf": "of",
-    "cat": "Vuelos",
-    "canal": "WEB",
-    "ciudad": "AQP",
-    "dest": "Extranjero",
-    "tc": 3.493,
-    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-arequipa"
-   }
-  ],
-  [
-   "JetSMART",
-   "Promo del local",
-   "precio",
-   627.0,
-   0,
-   "",
-   "2027-02-23",
+   "2027-04-02",
    "Cusco → Buenos Aires · solo ida",
-   "Sale el 23 feb 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "Sale el 2 abr 2027 · no incluye tasas ni impuestos: el total sube al pagar",
    "JetSMART",
    {
     "conf": "of",
@@ -37395,7 +36947,7 @@
     "canal": "WEB",
     "ciudad": "Cusco",
     "dest": "Extranjero",
-    "tc": 3.493,
+    "tc": 3.509,
     "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-cusco"
    }
   ],
@@ -37403,19 +36955,40 @@
    "JetSMART",
    "Promo del local",
    "precio",
-   67.0,
+   686.0,
    0,
    "",
-   "2027-08-07",
-   "Arequipa → Cusco · solo ida",
-   "Sale el 7 ago 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "2027-01-18",
+   "Arequipa → Medellín · solo ida",
+   "Sale el 18 ene 2027 · no incluye tasas ni impuestos: el total sube al pagar",
    "JetSMART",
    {
     "conf": "of",
     "cat": "Vuelos",
     "canal": "WEB",
     "ciudad": "AQP",
-    "dest": "Cusco",
+    "dest": "Extranjero",
+    "tc": 3.493,
+    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-arequipa"
+   }
+  ],
+  [
+   "JetSMART",
+   "Promo del local",
+   "precio",
+   795.0,
+   0,
+   "",
+   "2027-01-18",
+   "Arequipa → Buenos Aires · solo ida",
+   "Sale el 18 ene 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "JetSMART",
+   {
+    "conf": "of",
+    "cat": "Vuelos",
+    "canal": "WEB",
+    "ciudad": "AQP",
+    "dest": "Extranjero",
     "tc": 3.493,
     "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-arequipa"
    }
@@ -37448,9 +37021,9 @@
    816.0,
    0,
    "",
-   "2027-06-10",
+   "2027-05-08",
    "Lima → Río de Janeiro · solo ida",
-   "Sale el 10 jun 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "Sale el 8 may 2027 · no incluye tasas ni impuestos: el total sube al pagar",
    "JetSMART",
    {
     "conf": "of",
@@ -37458,29 +37031,8 @@
     "canal": "WEB",
     "ciudad": "Lima",
     "dest": "Extranjero",
-    "tc": 3.494,
-    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima"
-   }
-  ],
-  [
-   "JetSMART",
-   "Promo del local",
-   "precio",
-   955.0,
-   0,
-   "",
-   "2027-01-04",
-   "Cusco → Tarapoto · solo ida",
-   "Sale el 4 ene 2027 · no incluye tasas ni impuestos: el total sube al pagar",
-   "JetSMART",
-   {
-    "conf": "of",
-    "cat": "Vuelos",
-    "canal": "WEB",
-    "ciudad": "Cusco",
-    "dest": "San Martín",
     "tc": 3.493,
-    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-cusco"
+    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima"
    }
   ],
   [
@@ -37490,9 +37042,9 @@
    100.0,
    0,
    "",
-   "2027-02-16",
+   "2027-03-29",
    "Arequipa → Trujillo · solo ida",
-   "Sale el 16 feb 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 29 mar 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -37511,30 +37063,9 @@
    101.0,
    0,
    "",
-   "2027-02-15",
-   "Cusco → Iquitos · solo ida",
-   "Sale el 15 feb 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
-   "SKY Airline",
-   {
-    "conf": "of",
-    "cat": "Vuelos",
-    "canal": "WEB",
-    "ciudad": "Cusco",
-    "dest": "Loreto",
-    "mon": "USD",
-    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-cusco"
-   }
-  ],
-  [
-   "SKY Airline",
-   "Promo del local",
-   "precio",
-   101.0,
-   0,
-   "",
-   "2027-02-22",
+   "2027-02-02",
    "Cusco → Piura · solo ida",
-   "Sale el 22 feb 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 2 feb 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -37550,12 +37081,33 @@
    "SKY Airline",
    "Promo del local",
    "precio",
+   101.0,
+   0,
+   "",
+   "2027-06-13",
+   "Cusco → Iquitos · solo ida",
+   "Sale el 2 mar, 13 jun 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "SKY Airline",
+   {
+    "conf": "of",
+    "cat": "Vuelos",
+    "canal": "WEB",
+    "ciudad": "Cusco",
+    "dest": "Loreto",
+    "mon": "USD",
+    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-cusco"
+   }
+  ],
+  [
+   "SKY Airline",
+   "Promo del local",
+   "precio",
    102.0,
    0,
    "",
-   "2027-05-28",
+   "2027-05-27",
    "Cusco → Tumbes · solo ida",
-   "Sale el 27 mar, 28 may 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 27 may 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -37574,30 +37126,9 @@
    105.0,
    0,
    "",
-   "2027-01-26",
-   "Arequipa → Iquitos · solo ida",
-   "Sale el 26 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
-   "SKY Airline",
-   {
-    "conf": "of",
-    "cat": "Vuelos",
-    "canal": "WEB",
-    "ciudad": "AQP",
-    "dest": "Loreto",
-    "mon": "USD",
-    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-arequipa"
-   }
-  ],
-  [
-   "SKY Airline",
-   "Promo del local",
-   "precio",
-   105.0,
-   0,
-   "",
-   "2027-03-29",
+   "2027-02-11",
    "Arequipa → Piura · solo ida",
-   "Sale el 29 mar 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 11 feb 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -37616,9 +37147,9 @@
    109.0,
    0,
    "",
-   "2027-06-25",
+   "2027-02-04",
    "Cusco → Trujillo · solo ida",
-   "Sale el 29 ene, 25 jun 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 4 feb 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -37637,9 +37168,9 @@
    110.0,
    0,
    "",
-   "2027-02-09",
+   "2027-02-18",
    "Cusco → Ayacucho · solo ida",
-   "Sale el 9 feb 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 18 feb 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -37647,27 +37178,6 @@
     "canal": "WEB",
     "ciudad": "Cusco",
     "dest": "Ayacucho",
-    "mon": "USD",
-    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-cusco"
-   }
-  ],
-  [
-   "SKY Airline",
-   "Promo del local",
-   "precio",
-   111.0,
-   0,
-   "",
-   "2027-02-09",
-   "Cusco → Cajamarca · solo ida",
-   "Sale el 9 feb 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
-   "SKY Airline",
-   {
-    "conf": "of",
-    "cat": "Vuelos",
-    "canal": "WEB",
-    "ciudad": "Cusco",
-    "dest": "Cajamarca",
     "mon": "USD",
     "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-cusco"
    }
@@ -37700,9 +37210,9 @@
    113.0,
    0,
    "",
-   "2027-02-22",
+   "2027-02-12",
    "Cusco → Chiclayo · solo ida",
-   "Sale el 22 feb 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 12 feb 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -37721,9 +37231,9 @@
    114.0,
    0,
    "",
-   "2027-02-16",
+   "2027-03-18",
    "Cusco → Tarapoto · solo ida",
-   "Sale el 16 feb 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 18 mar 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -37742,9 +37252,9 @@
    118.0,
    0,
    "",
-   "2027-01-30",
+   "2027-02-09",
    "Arequipa → Ayacucho · solo ida",
-   "Sale el 30 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 9 feb 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -37763,9 +37273,9 @@
    119.0,
    0,
    "",
-   "2027-02-07",
+   "2027-02-13",
    "Arequipa → Cajamarca · solo ida",
-   "Sale el 7 feb 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 13 feb 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -37784,9 +37294,9 @@
    120.0,
    0,
    "",
-   "2027-01-09",
+   "2027-01-11",
    "Arequipa → Pucallpa · solo ida",
-   "Sale el 9 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 11 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -37805,9 +37315,9 @@
    120.0,
    0,
    "",
-   "2027-02-22",
+   "2027-01-28",
    "Arequipa → Chiclayo · solo ida",
-   "Sale el 22 feb 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 28 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -37826,9 +37336,9 @@
    121.0,
    0,
    "",
-   "2027-04-02",
+   "2027-02-01",
    "Arequipa → Tarapoto · solo ida",
-   "Sale el 6 feb, 2 abr 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 1 feb 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -37847,9 +37357,9 @@
    125.0,
    0,
    "",
-   "2027-02-25",
+   "2027-01-30",
    "Cusco → Tacna · solo ida",
-   "Sale el 25 feb 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 30 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -37868,9 +37378,9 @@
    127.0,
    0,
    "",
-   "2027-01-27",
+   "2027-01-23",
    "Arequipa → Tumbes · solo ida",
-   "Sale el 27 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 23 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -37889,9 +37399,9 @@
    129.0,
    0,
    "",
-   "2027-01-11",
+   "2027-02-08",
    "Cusco → Juliaca · solo ida",
-   "Sale el 11 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 8 feb 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -37910,9 +37420,9 @@
    133.0,
    0,
    "",
-   "2027-01-12",
+   "2027-02-15",
    "Arequipa → Tacna · solo ida",
-   "Sale el 12 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 15 feb 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -37931,9 +37441,9 @@
    137.0,
    0,
    "",
-   "2027-01-09",
+   "2027-01-31",
    "Arequipa → Juliaca · solo ida",
-   "Sale el 9 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 31 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -37949,33 +37459,12 @@
    "SKY Airline",
    "Promo del local",
    "precio",
-   259.0,
-   0,
-   "",
-   "2027-01-04",
-   "Arequipa → Talara · solo ida",
-   "Sale el 4 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
-   "SKY Airline",
-   {
-    "conf": "of",
-    "cat": "Vuelos",
-    "canal": "WEB",
-    "ciudad": "AQP",
-    "dest": "Piura",
-    "mon": "USD",
-    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-arequipa"
-   }
-  ],
-  [
-   "SKY Airline",
-   "Promo del local",
-   "precio",
    358.0,
    0,
    "",
    "2027-03-04",
    "Lima → Santiago · ida y vuelta",
-   "Sale el 4 mar 2027, vuelve el 8 mar 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 4 mar 2027, vuelve el 6 mar 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -37984,7 +37473,7 @@
     "ciudad": "Lima",
     "dest": "Extranjero",
     "mon": "USD",
-    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-lima"
+    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-peru"
    }
   ],
   [
@@ -37994,9 +37483,9 @@
    368.0,
    0,
    "",
-   "2027-01-28",
+   "2027-01-21",
    "Cusco → Santiago · ida y vuelta",
-   "Sale el 28 ene 2027, vuelve el 1 feb 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 21 ene 2027, vuelve el 25 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -38012,12 +37501,33 @@
    "SKY Airline",
    "Promo del local",
    "precio",
+   38.0,
+   0,
+   "",
+   "2027-02-16",
+   "Cusco → Puerto Maldonado · solo ida",
+   "Sale el 16 feb 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "SKY Airline",
+   {
+    "conf": "of",
+    "cat": "Vuelos",
+    "canal": "WEB",
+    "ciudad": "Cusco",
+    "dest": "Madre de Dios",
+    "mon": "USD",
+    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-cusco"
+   }
+  ],
+  [
+   "SKY Airline",
+   "Promo del local",
+   "precio",
    39.0,
    0,
    "",
-   "2027-06-01",
+   "2027-05-24",
    "Cusco → Arequipa · solo ida",
-   "Sale el 12 mar, 1 jun 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 19 mar, 24 may 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -38033,12 +37543,54 @@
    "SKY Airline",
    "Promo del local",
    "precio",
+   390.0,
+   0,
+   "",
+   "2027-01-13",
+   "Lima → Sao Paulo · ida y vuelta",
+   "Sale el 13 ene 2027, vuelve el 15 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "SKY Airline",
+   {
+    "conf": "of",
+    "cat": "Vuelos",
+    "canal": "WEB",
+    "ciudad": "Lima",
+    "dest": "Extranjero",
+    "mon": "USD",
+    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-lima"
+   }
+  ],
+  [
+   "SKY Airline",
+   "Promo del local",
+   "precio",
+   398.0,
+   0,
+   "",
+   "2027-01-28",
+   "Arequipa → Santiago · ida y vuelta",
+   "Sale el 28 ene 2027, vuelve el 2 feb 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "SKY Airline",
+   {
+    "conf": "of",
+    "cat": "Vuelos",
+    "canal": "WEB",
+    "ciudad": "AQP",
+    "dest": "Extranjero",
+    "mon": "USD",
+    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-arequipa"
+   }
+  ],
+  [
+   "SKY Airline",
+   "Promo del local",
+   "precio",
    41.0,
    0,
    "",
-   "2027-05-12",
+   "2027-02-05",
    "Arequipa → Cusco · solo ida",
-   "Sale el 5 feb, 12 may 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 5 feb 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -38054,75 +37606,12 @@
    "SKY Airline",
    "Promo del local",
    "precio",
-   410.0,
-   0,
-   "",
-   "2027-01-31",
-   "Arequipa → Sao Paulo · ida y vuelta",
-   "Sale el 31 ene 2027, vuelve el 9 feb 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
-   "SKY Airline",
-   {
-    "conf": "of",
-    "cat": "Vuelos",
-    "canal": "WEB",
-    "ciudad": "AQP",
-    "dest": "Extranjero",
-    "mon": "USD",
-    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-arequipa"
-   }
-  ],
-  [
-   "SKY Airline",
-   "Promo del local",
-   "precio",
-   44.0,
-   0,
-   "",
-   "2027-01-30",
-   "Lima → Chiclayo · solo ida",
-   "Sale el 30 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
-   "SKY Airline",
-   {
-    "conf": "of",
-    "cat": "Vuelos",
-    "canal": "WEB",
-    "ciudad": "Lima",
-    "dest": "Lambayeque",
-    "mon": "USD",
-    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-lima"
-   }
-  ],
-  [
-   "SKY Airline",
-   "Promo del local",
-   "precio",
-   44.0,
-   0,
-   "",
-   "2027-02-12",
-   "Chiclayo → Lima · solo ida",
-   "Sale el 12 feb 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
-   "SKY Airline",
-   {
-    "conf": "of",
-    "cat": "Vuelos",
-    "canal": "WEB",
-    "ciudad": "Otras",
-    "dest": "Lima",
-    "mon": "USD",
-    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-peru"
-   }
-  ],
-  [
-   "SKY Airline",
-   "Promo del local",
-   "precio",
    442.0,
    0,
    "",
-   "2027-01-12",
+   "2027-01-11",
    "Lima → Buenos Aires · ida y vuelta",
-   "Sale el 12 ene 2027, vuelve el 22 feb 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 11 ene 2027, vuelve el 12 feb 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -38138,21 +37627,21 @@
    "SKY Airline",
    "Promo del local",
    "precio",
-   45.0,
+   460.0,
    0,
    "",
-   "2027-01-22",
-   "Tarapoto → Lima · solo ida",
-   "Sale el 21 y 22 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "2027-03-31",
+   "Cusco → Buenos Aires · ida y vuelta",
+   "Sale el 31 mar 2027, vuelve el 2 abr 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
     "cat": "Vuelos",
     "canal": "WEB",
-    "ciudad": "Otras",
-    "dest": "Lima",
+    "ciudad": "Cusco",
+    "dest": "Extranjero",
     "mon": "USD",
-    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-peru"
+    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-cusco"
    }
   ],
   [
@@ -38180,12 +37669,54 @@
    "SKY Airline",
    "Promo del local",
    "precio",
-   498.0,
+   507.0,
    0,
    "",
-   "2027-01-13",
-   "Arequipa → Santiago · ida y vuelta",
-   "Sale el 13 ene 2027, vuelve el 15 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "2027-02-11",
+   "Cusco → Punta Arenas · ida y vuelta",
+   "Sale el 11 feb 2027, vuelve el 17 feb 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "SKY Airline",
+   {
+    "conf": "of",
+    "cat": "Vuelos",
+    "canal": "WEB",
+    "ciudad": "Cusco",
+    "dest": "Extranjero",
+    "mon": "USD",
+    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-cusco"
+   }
+  ],
+  [
+   "SKY Airline",
+   "Promo del local",
+   "precio",
+   513.0,
+   0,
+   "",
+   "2027-01-27",
+   "Cusco → Sao Paulo · ida y vuelta",
+   "Sale el 27 ene 2027, vuelve el 29 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "SKY Airline",
+   {
+    "conf": "of",
+    "cat": "Vuelos",
+    "canal": "WEB",
+    "ciudad": "Cusco",
+    "dest": "Extranjero",
+    "mon": "USD",
+    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-cusco"
+   }
+  ],
+  [
+   "SKY Airline",
+   "Promo del local",
+   "precio",
+   538.0,
+   0,
+   "",
+   "2027-02-24",
+   "Arequipa → Sao Paulo · ida y vuelta",
+   "Sale el 24 feb 2027, vuelve el 1 mar 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -38201,96 +37732,12 @@
    "SKY Airline",
    "Promo del local",
    "precio",
-   51.0,
-   0,
-   "",
-   "2027-06-17",
-   "Cusco → Puerto Maldonado · solo ida",
-   "Sale el 5 feb, 17 jun 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
-   "SKY Airline",
-   {
-    "conf": "of",
-    "cat": "Vuelos",
-    "canal": "WEB",
-    "ciudad": "Cusco",
-    "dest": "Madre de Dios",
-    "mon": "USD",
-    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-cusco"
-   }
-  ],
-  [
-   "SKY Airline",
-   "Promo del local",
-   "precio",
-   513.0,
-   0,
-   "",
-   "2027-01-21",
-   "Cusco → Sao Paulo · ida y vuelta",
-   "Sale el 21 ene 2027, vuelve el 23 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
-   "SKY Airline",
-   {
-    "conf": "of",
-    "cat": "Vuelos",
-    "canal": "WEB",
-    "ciudad": "Cusco",
-    "dest": "Extranjero",
-    "mon": "USD",
-    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-cusco"
-   }
-  ],
-  [
-   "SKY Airline",
-   "Promo del local",
-   "precio",
-   517.0,
-   0,
-   "",
-   "2027-02-09",
-   "Cusco → Buenos Aires · ida y vuelta",
-   "Sale el 9 feb 2027, vuelve el 2 mar 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
-   "SKY Airline",
-   {
-    "conf": "of",
-    "cat": "Vuelos",
-    "canal": "WEB",
-    "ciudad": "Cusco",
-    "dest": "Extranjero",
-    "mon": "USD",
-    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-cusco"
-   }
-  ],
-  [
-   "SKY Airline",
-   "Promo del local",
-   "precio",
-   518.0,
-   0,
-   "",
-   "2027-01-26",
-   "Lima → Sao Paulo · ida y vuelta",
-   "Sale el 26 ene 2027, vuelve el 9 feb 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
-   "SKY Airline",
-   {
-    "conf": "of",
-    "cat": "Vuelos",
-    "canal": "WEB",
-    "ciudad": "Lima",
-    "dest": "Extranjero",
-    "mon": "USD",
-    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-lima"
-   }
-  ],
-  [
-   "SKY Airline",
-   "Promo del local",
-   "precio",
    551.0,
    0,
    "",
    "2027-03-26",
    "Lima → Miami · ida y vuelta",
-   "Sale el 26 mar 2027, vuelve el 2 abr 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 26 mar 2027, vuelve el 7 abr 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -38306,12 +37753,54 @@
    "SKY Airline",
    "Promo del local",
    "precio",
-   60.0,
+   56.0,
    0,
    "",
-   "2027-06-15",
-   "Jauja → Lima · solo ida",
-   "Sale el 30 abr, 15 jun 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "2027-04-30",
+   "Ayacucho → Lima · solo ida",
+   "Sale el 28 y 30 abr 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "SKY Airline",
+   {
+    "conf": "of",
+    "cat": "Vuelos",
+    "canal": "WEB",
+    "ciudad": "Otras",
+    "dest": "Lima",
+    "mon": "USD",
+    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-peru"
+   }
+  ],
+  [
+   "SKY Airline",
+   "Promo del local",
+   "precio",
+   564.0,
+   0,
+   "",
+   "2027-01-14",
+   "Arequipa → Iquique · ida y vuelta",
+   "Sale el 14 ene 2027, vuelve el 21 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "SKY Airline",
+   {
+    "conf": "of",
+    "cat": "Vuelos",
+    "canal": "WEB",
+    "ciudad": "AQP",
+    "dest": "Extranjero",
+    "mon": "USD",
+    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-arequipa"
+   }
+  ],
+  [
+   "SKY Airline",
+   "Promo del local",
+   "precio",
+   58.0,
+   0,
+   "",
+   "2027-03-24",
+   "Juliaca → Lima · solo ida",
+   "Sale el 24 mar 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -38330,30 +37819,9 @@
    61.0,
    0,
    "",
-   "2027-05-08",
-   "Cusco → Lima · solo ida",
-   "Sale el 5 y 8 mar, 11 abr, 8 may 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
-   "SKY Airline",
-   {
-    "conf": "of",
-    "cat": "Vuelos",
-    "canal": "WEB",
-    "ciudad": "Cusco",
-    "dest": "Lima",
-    "mon": "USD",
-    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-cusco"
-   }
-  ],
-  [
-   "SKY Airline",
-   "Promo del local",
-   "precio",
-   61.0,
-   0,
-   "",
-   "2027-06-03",
+   "2027-04-02",
    "Lima → Trujillo · solo ida",
-   "Sale el 29 mar, 3 jun 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 20 feb, 2 abr 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -38369,12 +37837,54 @@
    "SKY Airline",
    "Promo del local",
    "precio",
+   61.0,
+   0,
+   "",
+   "2027-05-26",
+   "Tarapoto → Lima · solo ida",
+   "Sale el 24 y 26 may 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "SKY Airline",
+   {
+    "conf": "of",
+    "cat": "Vuelos",
+    "canal": "WEB",
+    "ciudad": "Otras",
+    "dest": "Lima",
+    "mon": "USD",
+    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-peru"
+   }
+  ],
+  [
+   "SKY Airline",
+   "Promo del local",
+   "precio",
+   61.0,
+   0,
+   "",
+   "2027-06-25",
+   "Cusco → Lima · solo ida",
+   "Sale el 24 feb, 9, 20 y 25 jun 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "SKY Airline",
+   {
+    "conf": "of",
+    "cat": "Vuelos",
+    "canal": "WEB",
+    "ciudad": "Cusco",
+    "dest": "Lima",
+    "mon": "USD",
+    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-cusco"
+   }
+  ],
+  [
+   "SKY Airline",
+   "Promo del local",
+   "precio",
    63.0,
    0,
    "",
-   "2027-04-06",
+   "2027-06-08",
    "Piura → Lima · solo ida",
-   "Sale el 5 y 6 abr 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 27 mar, 8 jun 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -38393,9 +37903,9 @@
    63.0,
    0,
    "",
-   "2027-06-17",
+   "2027-06-11",
    "Lima → Ayacucho · solo ida",
-   "Sale el 13 mar, 15 y 17 jun 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 9 mar, 8 abr, 11 jun 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -38414,9 +37924,9 @@
    64.0,
    0,
    "",
-   "2027-03-17",
+   "2027-06-20",
    "Lima → Cajamarca · solo ida",
-   "Sale el 17 mar 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 23 mar, 20 jun 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -38435,9 +37945,9 @@
    647.0,
    0,
    "",
-   "2027-02-14",
+   "2027-01-15",
    "Lima → Río de Janeiro · ida y vuelta",
-   "Sale el 14 feb 2027, vuelve el 1 mar 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 15 ene 2027, vuelve el 20 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -38456,9 +37966,9 @@
    65.0,
    0,
    "",
-   "2027-06-19",
+   "2027-04-01",
    "Lima → Pucallpa · solo ida",
-   "Sale el 15 mar, 17 y 19 jun 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 12 mar, 1 abr 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -38474,12 +37984,54 @@
    "SKY Airline",
    "Promo del local",
    "precio",
+   65.0,
+   0,
+   "",
+   "2027-06-03",
+   "Lima → Chiclayo · solo ida",
+   "Sale el 29 mar, 18 abr, 3 jun 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "SKY Airline",
+   {
+    "conf": "of",
+    "cat": "Vuelos",
+    "canal": "WEB",
+    "ciudad": "Lima",
+    "dest": "Lambayeque",
+    "mon": "USD",
+    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-lima"
+   }
+  ],
+  [
+   "SKY Airline",
+   "Promo del local",
+   "precio",
    66.0,
    0,
    "",
    "2027-06-05",
+   "Tumbes → Lima · solo ida",
+   "Sale el 27 may, 5 jun 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "SKY Airline",
+   {
+    "conf": "of",
+    "cat": "Vuelos",
+    "canal": "WEB",
+    "ciudad": "Otras",
+    "dest": "Lima",
+    "mon": "USD",
+    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-peru"
+   }
+  ],
+  [
+   "SKY Airline",
+   "Promo del local",
+   "precio",
+   66.0,
+   0,
+   "",
+   "2027-06-10",
    "Lima → Tarapoto · solo ida",
-   "Sale el 18 mar, 3 y 5 jun 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 29 mar, 16 may, 8 y 10 jun 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -38495,33 +38047,12 @@
    "SKY Airline",
    "Promo del local",
    "precio",
-   667.0,
-   0,
-   "",
-   "2027-03-10",
-   "Arequipa → Río de Janeiro · ida y vuelta",
-   "Sale el 10 mar 2027, vuelve el 12 mar 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
-   "SKY Airline",
-   {
-    "conf": "of",
-    "cat": "Vuelos",
-    "canal": "WEB",
-    "ciudad": "AQP",
-    "dest": "Extranjero",
-    "mon": "USD",
-    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-arequipa"
-   }
-  ],
-  [
-   "SKY Airline",
-   "Promo del local",
-   "precio",
    67.0,
    0,
    "",
-   "2027-06-24",
+   "2027-06-10",
    "Lima → Cusco · solo ida",
-   "Sale el 1 mar, 5 y 24 jun 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 10 mar, 8 y 10 jun 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -38540,9 +38071,9 @@
    68.0,
    0,
    "",
-   "2027-05-27",
+   "2027-06-14",
    "Arequipa → Lima · solo ida",
-   "Sale el 22 mar, 24 y 27 may 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 29 mar, 22 may, 9 y 14 jun 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -38561,30 +38092,9 @@
    69.0,
    0,
    "",
-   "2027-05-17",
-   "Lima → Piura · solo ida",
-   "Sale el 5 feb, 16 y 17 may 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
-   "SKY Airline",
-   {
-    "conf": "of",
-    "cat": "Vuelos",
-    "canal": "WEB",
-    "ciudad": "Lima",
-    "dest": "Piura",
-    "mon": "USD",
-    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-lima"
-   }
-  ],
-  [
-   "SKY Airline",
-   "Promo del local",
-   "precio",
-   69.0,
-   0,
-   "",
-   "2027-05-31",
+   "2027-05-19",
    "Lima → Jauja · solo ida",
-   "Sale el 18 mar, 25 y 31 may 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 28 mar, 28 abr, 19 may 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -38600,12 +38110,33 @@
    "SKY Airline",
    "Promo del local",
    "precio",
+   69.0,
+   0,
+   "",
+   "2027-06-18",
+   "Lima → Piura · solo ida",
+   "Sale el 5 mar, 17 may, 12 y 18 jun 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "SKY Airline",
+   {
+    "conf": "of",
+    "cat": "Vuelos",
+    "canal": "WEB",
+    "ciudad": "Lima",
+    "dest": "Piura",
+    "mon": "USD",
+    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-lima"
+   }
+  ],
+  [
+   "SKY Airline",
+   "Promo del local",
+   "precio",
    72.0,
    0,
    "",
-   "2027-04-09",
+   "2027-06-07",
    "Lima → Tumbes · solo ida",
-   "Sale el 29 mar, 9 abr 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 28 y 29 mar, 1 may, 7 jun 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -38624,9 +38155,9 @@
    73.0,
    0,
    "",
-   "2027-05-10",
+   "2027-06-08",
    "Lima → Arequipa · solo ida",
-   "Sale el 15 mar, 9 y 10 may 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 27 feb, 6 y 8 jun 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -38645,9 +38176,9 @@
    73.0,
    0,
    "",
-   "2027-05-13",
+   "2027-06-14",
    "Tacna → Lima · solo ida",
-   "Sale el 8 y 13 may 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 22 abr, 14 jun 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -38666,9 +38197,9 @@
    76.0,
    0,
    "",
-   "2027-03-04",
+   "2027-03-10",
    "Lima → Puerto Maldonado · solo ida",
-   "Sale el 4 mar 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 10 mar 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -38687,9 +38218,9 @@
    77.0,
    0,
    "",
-   "2027-06-13",
+   "2027-06-28",
    "Lima → Iquitos · solo ida",
-   "Sale el 18 mar, 10 y 13 jun 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 30 mar, 23 may, 28 jun 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -38705,33 +38236,12 @@
    "SKY Airline",
    "Promo del local",
    "precio",
-   77.0,
-   0,
-   "",
-   "2027-06-23",
-   "Juliaca → Lima · solo ida",
-   "Sale el 23 jun 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
-   "SKY Airline",
-   {
-    "conf": "of",
-    "cat": "Vuelos",
-    "canal": "WEB",
-    "ciudad": "Otras",
-    "dest": "Lima",
-    "mon": "USD",
-    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-peru"
-   }
-  ],
-  [
-   "SKY Airline",
-   "Promo del local",
-   "precio",
    774.0,
    0,
    "",
-   "2027-02-17",
+   "2027-03-13",
    "Cusco → Río de Janeiro · ida y vuelta",
-   "Sale el 17 feb 2027, vuelve el 24 feb 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 13 mar 2027, vuelve el 15 mar 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -38750,9 +38260,9 @@
    78.0,
    0,
    "",
-   "2027-04-19",
+   "2027-06-07",
    "Lima → Tacna · solo ida",
-   "Sale el 29 mar, 4 y 19 abr 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 30 mar, 5 abr, 29 may, 7 jun 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -38771,9 +38281,9 @@
    81.0,
    0,
    "",
-   "2027-02-17",
+   "2027-04-30",
    "Lima → Juliaca · solo ida",
-   "Sale el 8 y 9 ene, 17 feb 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 17 y 30 abr 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -38783,6 +38293,27 @@
     "dest": "Puno",
     "mon": "USD",
     "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-lima"
+   }
+  ],
+  [
+   "SKY Airline",
+   "Promo del local",
+   "precio",
+   82.0,
+   0,
+   "",
+   "2027-02-26",
+   "Arequipa → Iquitos · solo ida",
+   "Sale el 26 feb 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "SKY Airline",
+   {
+    "conf": "of",
+    "cat": "Vuelos",
+    "canal": "WEB",
+    "ciudad": "AQP",
+    "dest": "Loreto",
+    "mon": "USD",
+    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-arequipa"
    }
   ],
   [
@@ -38808,44 +38339,6 @@
    "Amazonas",
    "Promo del local",
    "precio",
-   1500.0,
-   1670.0,
-   "",
-   "",
-   "Trekking Gran Vilaya · 4 días / 3 noches",
-   "La ofrece Turismo Explorer · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Amazonas",
-    "url": "https://www.ytuqueplanes.com/ofertas/trekking-gran-vilaya--102"
-   }
-  ],
-  [
-   "Amazonas",
-   "Promo del local",
-   "precio",
-   1500.0,
-   1850.0,
-   "",
-   "",
-   "Chachapoyas Completísimo 4D · 4 días / 3 noches",
-   "La ofrece Perú Together Travel · mínimo 2 personas · precio por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Amazonas",
-    "url": "https://www.ytuqueplanes.com/ofertas/chachapoyas-completisimo-4d-276"
-   }
-  ],
-  [
-   "Amazonas",
-   "Promo del local",
-   "precio",
    389.0,
    550.0,
    "",
@@ -38859,25 +38352,6 @@
     "canal": "WEB",
     "dest": "Amazonas",
     "url": "https://www.ytuqueplanes.com/ofertas/chachapoyas-expedition-kuelap-360o"
-   }
-  ],
-  [
-   "Amazonas",
-   "Promo del local",
-   "precio",
-   599.0,
-   670.0,
-   "",
-   "",
-   "Full Day Avistamiento de Aves en la Foresta de Gocta · día completo",
-   "La ofrece Turismo Explorer · mínimo 2 personas · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Amazonas",
-    "url": "https://www.ytuqueplanes.com/ofertas/full-day-avistamiento-de-aves-en-la-foresta-de-gocta-98"
    }
   ],
   [
@@ -38916,82 +38390,6 @@
     "canal": "WEB",
     "dest": "Amazonas",
     "url": "https://www.ytuqueplanes.com/ofertas/chachapoyas-deslumbrante975518453"
-   }
-  ],
-  [
-   "Amazonas",
-   "Promo del local",
-   "precio",
-   650.0,
-   890.0,
-   "",
-   "",
-   "Chachapoyas Express 2D · 2 días / 1 noche",
-   "La ofrece Perú Together Travel · precio por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Amazonas",
-    "url": "https://www.ytuqueplanes.com/ofertas/chachapoyas-express-2d-274"
-   }
-  ],
-  [
-   "Amazonas",
-   "Promo del local",
-   "precio",
-   840.0,
-   934.0,
-   "",
-   "",
-   "Chachapoyas esencial · 5 días / 4 noches",
-   "La ofrece Más que vacaciones · mínimo 2 personas · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Amazonas",
-    "url": "https://www.ytuqueplanes.com/ofertas/tarapoto-y-laguna-azul-1673"
-   }
-  ],
-  [
-   "Amazonas",
-   "Promo del local",
-   "precio",
-   850.0,
-   1100.0,
-   "",
-   "",
-   "Chachapoyas Clásica 3D · 3 días / 2 noches",
-   "La ofrece Perú Together Travel · mínimo 2 personas · precio por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Amazonas",
-    "url": "https://www.ytuqueplanes.com/ofertas/chachapoyas-clasica-3d-275"
-   }
-  ],
-  [
-   "Amazonas",
-   "Promo del local",
-   "precio",
-   955.0,
-   1065.0,
-   "",
-   "",
-   "Chachapoyas desde Gocta Andes Lodge · 3 días / 2 noches",
-   "La ofrece Turismo Explorer · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Amazonas",
-    "url": "https://www.ytuqueplanes.com/ofertas/chachapoyas-desde-gocta-andes-lodge-101"
    }
   ],
   [
@@ -39055,44 +38453,6 @@
    "Arequipa",
    "Promo del local",
    "precio",
-   140.0,
-   170.0,
-   "",
-   "2026-12-31",
-   "Colca 2D/1N desde Arequipa · 2 días / 1 noche",
-   "La ofrece Expotravel Perú · pregunta si el precio es por persona · no vale en feriados",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Arequipa",
-    "url": "https://www.ytuqueplanes.com/ofertas/colca-2d1n-desde-arequipa-1507"
-   }
-  ],
-  [
-   "Arequipa",
-   "Promo del local",
-   "precio",
-   185.0,
-   220.0,
-   "",
-   "2026-12-31",
-   "Arequipa esencial · día completo",
-   "La ofrece Sky Viajes Arequipa · mínimo 2 personas · pregunta si el precio es por persona",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Arequipa",
-    "url": "https://www.ytuqueplanes.com/ofertas/arequipa-esencial-241"
-   }
-  ],
-  [
-   "Arequipa",
-   "Promo del local",
-   "precio",
    195.0,
    230.0,
    "",
@@ -39106,101 +38466,6 @@
     "canal": "WEB",
     "dest": "Arequipa",
     "url": "https://www.ytuqueplanes.com/ofertas/canon-del-colca-ruta-collagua9541309261915d709-affe-4793-8a11-fc0ba9e09a34"
-   }
-  ],
-  [
-   "Arequipa",
-   "Promo del local",
-   "precio",
-   250.0,
-   300.0,
-   "",
-   "",
-   "Cañón del Colca Inolvidable · 2 días / 1 noche",
-   "La ofrece UI Travel · mínimo 2 personas · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Arequipa",
-    "url": "https://www.ytuqueplanes.com/ofertas/canon-del-colca-inolvidable-1546"
-   }
-  ],
-  [
-   "Arequipa",
-   "Promo del local",
-   "precio",
-   378.0,
-   420.0,
-   "",
-   "2026-12-31",
-   "Arequipa Encantadora · 3 días / 2 noches",
-   "La ofrece Expotravel Perú · mínimo 2 personas · pregunta si el precio es por persona · no vale en feriados",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Arequipa",
-    "url": "https://www.ytuqueplanes.com/ofertas/arequipa-encantadora-1473"
-   }
-  ],
-  [
-   "Arequipa",
-   "Promo del local",
-   "precio",
-   385.0,
-   470.0,
-   "",
-   "2026-12-31",
-   "Entre Volcanes y Campiña · 3 días / 2 noches",
-   "La ofrece Sky Viajes Arequipa · mínimo 2 personas · pregunta si el precio es por persona · no vale en feriados",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Arequipa",
-    "url": "https://www.ytuqueplanes.com/ofertas/entre-volcanes-y-campina-239"
-   }
-  ],
-  [
-   "Arequipa",
-   "Promo del local",
-   "precio",
-   433.0,
-   482.0,
-   "",
-   "",
-   "Arequipa Mágico · 3 días / 2 noches",
-   "La ofrece Más que vacaciones · mínimo 2 personas · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Arequipa",
-    "url": "https://www.ytuqueplanes.com/ofertas/arequipa-magico-1681"
-   }
-  ],
-  [
-   "Arequipa",
-   "Promo del local",
-   "precio",
-   45.0,
-   50.0,
-   "",
-   "2026-12-31",
-   "City Tour Campiña · medio día",
-   "La ofrece Expotravel Perú · pregunta si el precio es por persona · no vale en feriados",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Arequipa",
-    "url": "https://www.ytuqueplanes.com/ofertas/city-tour-campina-1503"
    }
   ],
   [
@@ -39226,44 +38491,6 @@
    "Arequipa",
    "Promo del local",
    "precio",
-   530.0,
-   590.0,
-   "",
-   "2026-12-31",
-   "Arequipa Mágica · 4 días / 3 noches",
-   "La ofrece Expotravel Perú · pregunta si el precio es por persona · no vale en feriados",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Arequipa",
-    "url": "https://www.ytuqueplanes.com/ofertas/arequipa-magica-1500"
-   }
-  ],
-  [
-   "Arequipa",
-   "Promo del local",
-   "precio",
-   535.0,
-   650.0,
-   "",
-   "2026-12-31",
-   "Encántate de Arequipa · 3 días / 2 noches",
-   "La ofrece Sky Viajes Arequipa · mínimo 2 personas · pregunta si el precio es por persona · no vale en feriados",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Arequipa",
-    "url": "https://www.ytuqueplanes.com/ofertas/encantate-de-arequipa-240"
-   }
-  ],
-  [
-   "Arequipa",
-   "Promo del local",
-   "precio",
    54.9,
    69.0,
    "",
@@ -39277,25 +38504,6 @@
     "canal": "WEB",
     "dest": "Arequipa",
     "url": "https://www.ytuqueplanes.com/ofertas/canon-del-colca-cuna-de-condores-181"
-   }
-  ],
-  [
-   "Arequipa",
-   "Promo del local",
-   "precio",
-   570.0,
-   791.0,
-   "",
-   "2026-12-31",
-   "Tras los Secretos de Arequipa · 4 días / 3 noches",
-   "La ofrece PVTravel · mínimo 2 personas · precio por persona",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Arequipa",
-    "url": "https://www.ytuqueplanes.com/ofertas/tras-los-secretos-de-arequipa-84"
    }
   ],
   [
@@ -39353,25 +38561,6 @@
     "canal": "WEB",
     "dest": "Arequipa",
     "url": "https://www.ytuqueplanes.com/ofertas/arequipa-extrema-1383"
-   }
-  ],
-  [
-   "Arequipa",
-   "Promo del local",
-   "precio",
-   70.0,
-   100.0,
-   "",
-   "",
-   "Salinas FullDay desde Arequipa · día completo",
-   "La ofrece Expotravel Perú · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Arequipa",
-    "url": "https://www.ytuqueplanes.com/ofertas/salinas-fullday-desde-arequipa-1511"
    }
   ],
   [
@@ -39511,25 +38700,6 @@
    "Ayacucho",
    "Promo del local",
    "precio",
-   468.0,
-   520.0,
-   "",
-   "",
-   "Ayacucho Mágico cultura y naturaleza · 3 días / 2 noches",
-   "La ofrece Viajes Italo Perú · precio por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Ayacucho",
-    "url": "https://www.ytuqueplanes.com/ofertas/ayacucho-magico-cultura-y-naturaleza-177"
-   }
-  ],
-  [
-   "Ayacucho",
-   "Promo del local",
-   "precio",
    50.0,
    60.0,
    "",
@@ -39590,25 +38760,6 @@
    70.0,
    90.0,
    "",
-   "",
-   "Ruta Imperial de Vilcashuamán · medio día",
-   "La ofrece Morochucos Reps · pregunta si el precio es por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Ayacucho",
-    "url": "https://www.ytuqueplanes.com/ofertas/ruta-imperial-de-vilcashuaman-1695"
-   }
-  ],
-  [
-   "Ayacucho",
-   "Promo del local",
-   "precio",
-   70.0,
-   90.0,
-   "",
    "2026-12-31",
    "Tour Vilcashuamán e Intihuatana · día completo",
    "La ofrece Huancaraylla Tours Peru · precio por persona",
@@ -39638,44 +38789,6 @@
     "canal": "WEB",
     "dest": "Cajamarca",
     "url": "https://www.ytuqueplanes.com/ofertas/ruta-dorada-del-jequetepeque-1645"
-   }
-  ],
-  [
-   "Cajamarca",
-   "Promo del local",
-   "precio",
-   1500.0,
-   1700.0,
-   "",
-   "",
-   "Cajamarca Imperial 5D · 5 días / 4 noches",
-   "La ofrece Perú Together Travel · precio por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Cajamarca",
-    "url": "https://www.ytuqueplanes.com/ofertas/cajamarca-imperial-5d-273"
-   }
-  ],
-  [
-   "Cajamarca",
-   "Promo del local",
-   "precio",
-   1800.0,
-   2100.0,
-   "",
-   "",
-   "Semana Santa en Cajamarca 4D 2026 · 4 días / 3 noches",
-   "La ofrece Perú Together Travel · precio por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Cajamarca",
-    "url": "https://www.ytuqueplanes.com/ofertas/semana-santa-en-cajamarca-4d-2026-272"
    }
   ],
   [
@@ -39739,25 +38852,6 @@
    "Cajamarca",
    "Promo del local",
    "precio",
-   380.0,
-   430.0,
-   "",
-   "",
-   "Cajamarca a tu alcance · 3 días / 2 noches",
-   "La ofrece Sierra Dorada Viajes y Turismo · mínimo 2 personas · precio por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Cajamarca",
-    "url": "https://www.ytuqueplanes.com/ofertas/cajamarca-a-tu-alcance-49"
-   }
-  ],
-  [
-   "Cajamarca",
-   "Promo del local",
-   "precio",
    410.0,
    460.0,
    "",
@@ -39790,82 +38884,6 @@
     "canal": "WEB",
     "dest": "Cajamarca",
     "url": "https://www.ytuqueplanes.com/ofertas/cajamarca-majestuosa538862276"
-   }
-  ],
-  [
-   "Cajamarca",
-   "Promo del local",
-   "precio",
-   490.0,
-   570.0,
-   "",
-   "",
-   "Cajamarca Te Espera · 4 días / 3 noches",
-   "La ofrece Sierra Dorada Viajes y Turismo · mínimo 2 personas · precio por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Cajamarca",
-    "url": "https://www.ytuqueplanes.com/ofertas/cajamarca-te-espera-48"
-   }
-  ],
-  [
-   "Cajamarca",
-   "Promo del local",
-   "precio",
-   640.0,
-   715.0,
-   "",
-   "",
-   "Descubre Cajamarca · 5 días / 4 noches",
-   "La ofrece Sierra Dorada Viajes y Turismo · mínimo 2 personas · precio por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Cajamarca",
-    "url": "https://www.ytuqueplanes.com/ofertas/descubre-cajamarca-61"
-   }
-  ],
-  [
-   "Cajamarca",
-   "Promo del local",
-   "precio",
-   850.0,
-   960.0,
-   "",
-   "",
-   "Cajamarca Clásica 3D · 3 días / 2 noches",
-   "La ofrece Perú Together Travel · mínimo 2 personas · precio por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Cajamarca",
-    "url": "https://www.ytuqueplanes.com/ofertas/cajamarca-clasica-3d-271"
-   }
-  ],
-  [
-   "Cajamarca",
-   "Promo del local",
-   "precio",
-   979.0,
-   1299.0,
-   "",
-   "",
-   "Cajamarca Inolvidable · 5 días / 4 noches",
-   "La ofrece Elizabetravel · mínimo 2 personas · pregunta si el precio es por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Cajamarca",
-    "url": "https://www.ytuqueplanes.com/ofertas/cajamarca-inolvidable-5d-i-4n-1636"
    }
   ],
   [
@@ -40100,25 +39118,6 @@
    "Cusco",
    "Promo del local",
    "precio",
-   1350.0,
-   1550.0,
-   "",
-   "",
-   "Cusco Mágico · 4 días / 3 noches",
-   "La ofrece Una Sola Ruta · mínimo 2 personas · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Cusco",
-    "url": "https://www.ytuqueplanes.com/ofertas/cusco-magico-67"
-   }
-  ],
-  [
-   "Cusco",
-   "Promo del local",
-   "precio",
    1370.0,
    1570.0,
    "",
@@ -40151,25 +39150,6 @@
     "canal": "WEB",
     "dest": "Cusco",
     "url": "https://www.ytuqueplanes.com/ofertas/cusco-machupicchu-de-tus-suenos"
-   }
-  ],
-  [
-   "Cusco",
-   "Promo del local",
-   "precio",
-   1400.0,
-   1600.0,
-   "",
-   "2027-12-31",
-   "Cusco inolvidable · 3 días / 2 noches",
-   "La ofrece Amazon Tours · mínimo 2 personas · pregunta si el precio es por persona",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Cusco",
-    "url": "https://www.ytuqueplanes.com/ofertas/cusco-inolvidable-1790363295"
    }
   ],
   [
@@ -40227,25 +39207,6 @@
     "canal": "WEB",
     "dest": "Cusco",
     "url": "https://www.ytuqueplanes.com/ofertas/cusco-de-tus-suenos-con-montana-de-colores-de-palcoyo"
-   }
-  ],
-  [
-   "Cusco",
-   "Promo del local",
-   "precio",
-   1500.0,
-   1666.7,
-   "",
-   "",
-   "Cusco Tradicional 4D · 4 días / 3 noches",
-   "La ofrece Perú Together Travel · precio por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Cusco",
-    "url": "https://www.ytuqueplanes.com/ofertas/cusco-tradicional-4d-291"
    }
   ],
   [
@@ -40366,44 +39327,6 @@
    "Cusco",
    "Promo del local",
    "precio",
-   168.0,
-   187.0,
-   "",
-   "",
-   "Tasty Pass – Pasaporte Gastronómico · día completo",
-   "La ofrece Escápate · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Cusco",
-    "url": "https://www.ytuqueplanes.com/ofertas/tasty-pass-pasaporte-gastronomico-1489"
-   }
-  ],
-  [
-   "Cusco",
-   "Promo del local",
-   "precio",
-   1891.0,
-   2103.0,
-   "",
-   "",
-   "Cusco Imperial · 5 días / 4 noches",
-   "La ofrece Más que vacaciones · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Cusco",
-    "url": "https://www.ytuqueplanes.com/ofertas/cusco-imperial-1687"
-   }
-  ],
-  [
-   "Cusco",
-   "Promo del local",
-   "precio",
    2088.0,
    2320.0,
    "",
@@ -40417,25 +39340,6 @@
     "canal": "WEB",
     "dest": "Cusco",
     "url": "https://www.ytuqueplanes.com/ofertas/valle-de-lares-nuna-andino71093933"
-   }
-  ],
-  [
-   "Cusco",
-   "Promo del local",
-   "precio",
-   2800.0,
-   3111.1,
-   "",
-   "2026-12-31",
-   "Cusco Imperial 5D · 5 días / 4 noches",
-   "La ofrece Perú Together Travel · precio por persona",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Cusco",
-    "url": "https://www.ytuqueplanes.com/ofertas/cusco-imperial-5d-292"
    }
   ],
   [
@@ -40493,25 +39397,6 @@
     "canal": "WEB",
     "dest": "Cusco",
     "url": "https://www.ytuqueplanes.com/ofertas/machupicchu-con-alojamiento"
-   }
-  ],
-  [
-   "Cusco",
-   "Promo del local",
-   "precio",
-   450.0,
-   500.0,
-   "",
-   "",
-   "Gastronomia ancestral: Preparación de Pachamanca · medio día",
-   "La ofrece Nassf Travel · mínimo 4 personas · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Cusco",
-    "url": "https://www.ytuqueplanes.com/ofertas/gastronomia-ancestral-preparacion-de-pachamanca-1614"
    }
   ],
   [
@@ -40708,25 +39593,6 @@
    "Cusco",
    "Promo del local",
    "precio",
-   600.0,
-   850.0,
-   "",
-   "2026-12-31",
-   "Machu Picchu Nacional · 3 días / 2 noches",
-   "La ofrece Amazon Tours · mínimo 2 personas · pregunta si el precio es por persona",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Cusco",
-    "url": "https://www.ytuqueplanes.com/ofertas/machu-picchu-nacional"
-   }
-  ],
-  [
-   "Cusco",
-   "Promo del local",
-   "precio",
    609.0,
    739.0,
    "",
@@ -40841,25 +39707,6 @@
    "Cusco",
    "Promo del local",
    "precio",
-   88.2,
-   98.0,
-   "",
-   "",
-   "Laguna Humantay – Imperdible Full Day · día completo",
-   "La ofrece Samex Tours Perú · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Cusco",
-    "url": "https://www.ytuqueplanes.com/ofertas/laguna-humantay-–-imperdible-full-day-27"
-   }
-  ],
-  [
-   "Cusco",
-   "Promo del local",
-   "precio",
    889.0,
    988.0,
    "",
@@ -40968,82 +39815,6 @@
     "canal": "WEB",
     "dest": "Cusco",
     "url": "https://www.ytuqueplanes.com/ofertas/manu-cultural-4d-1815"
-   }
-  ],
-  [
-   "Huancavelica",
-   "Promo del local",
-   "precio",
-   115.0,
-   129.0,
-   "",
-   "",
-   "La Ruta de la Alpaca · día completo",
-   "La ofrece Paccari Tours · mínimo 3 personas · precio por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Huancavelica",
-    "url": "https://www.ytuqueplanes.com/ofertas/la-ruta-de-la-alpaca-225"
-   }
-  ],
-  [
-   "Huancavelica",
-   "Promo del local",
-   "precio",
-   60.0,
-   67.0,
-   "",
-   "",
-   "Huancavelica Histórica · medio día",
-   "La ofrece Kusca Tours · mínimo 2 personas · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Huancavelica",
-    "url": "https://www.ytuqueplanes.com/ofertas/huancavelica-historica-335"
-   }
-  ],
-  [
-   "Huancavelica",
-   "Promo del local",
-   "precio",
-   99.0,
-   110.0,
-   "",
-   "",
-   "Espejo de Lagunas · día completo",
-   "La ofrece Kusca Tours · mínimo 3 personas · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Huancavelica",
-    "url": "https://www.ytuqueplanes.com/ofertas/espejo-de-lagunas-1340"
-   }
-  ],
-  [
-   "Huánuco",
-   "Promo del local",
-   "precio",
-   175.0,
-   200.0,
-   "",
-   "",
-   "Tingo María en 48 horas – Viaje corto, experiencia grande · 2 días / 1 noche",
-   "La ofrece Turismo en Ruedas · mínimo 2 personas · precio por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Huánuco",
-    "url": "https://www.ytuqueplanes.com/ofertas/tingo-maria-en-48-horas-viaje-corto-experiencia-grande-338"
    }
   ],
   [
@@ -41320,25 +40091,6 @@
    169.0,
    "",
    "2026-12-31",
-   "Ica y Paracas · día completo",
-   "La ofrece Explora 365 · pregunta si el precio es por persona · no vale en feriados",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Ica",
-    "url": "https://www.ytuqueplanes.com/ofertas/ica-y-paracas-168"
-   }
-  ],
-  [
-   "Ica",
-   "Promo del local",
-   "precio",
-   149.0,
-   169.0,
-   "",
-   "2026-12-31",
    "Paracas y Huacachina · día completo",
    "La ofrece Huella Perú Tours · precio por persona · no vale en feriados",
    "Y tú qué planes",
@@ -41405,25 +40157,6 @@
     "canal": "WEB",
     "dest": "Ica",
     "url": "https://www.ytuqueplanes.com/ofertas/full-day-paracas-ica-sol-y-diversion"
-   }
-  ],
-  [
-   "Ica",
-   "Promo del local",
-   "precio",
-   150.0,
-   250.0,
-   "",
-   "",
-   "City Tour en Ica y Huacachina · medio día",
-   "La ofrece Perú Together Travel · precio por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Ica",
-    "url": "https://www.ytuqueplanes.com/ofertas/city-tour-en-ica-y-huacachina-279"
    }
   ],
   [
@@ -41506,25 +40239,6 @@
    "Ica",
    "Promo del local",
    "precio",
-   190.0,
-   250.0,
-   "",
-   "",
-   "Escápate a Ica y disfruta en Serenity Lodge · 1 noche",
-   "La ofrece Serenity · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Hospedaje",
-    "canal": "WEB",
-    "dest": "Ica",
-    "url": "https://www.ytuqueplanes.com/ofertas/escapate-a-ica-y-disfruta-en-serenity-lodge-1610"
-   }
-  ],
-  [
-   "Ica",
-   "Promo del local",
-   "precio",
    195.0,
    220.0,
    "",
@@ -41563,25 +40277,6 @@
    "Ica",
    "Promo del local",
    "precio",
-   200.0,
-   300.0,
-   "",
-   "2026-12-31",
-   "Fin de Semana en Chincha · 2 días / 1 noche",
-   "La ofrece Qallwa Chincha · pregunta si el precio es por persona · no vale en feriados",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Hospedaje",
-    "canal": "WEB",
-    "dest": "Ica",
-    "url": "https://www.ytuqueplanes.com/ofertas/regalate-el-descanso-que-mereces-bajo-el-sol-de-chincha-219"
-   }
-  ],
-  [
-   "Ica",
-   "Promo del local",
-   "precio",
    225.0,
    255.0,
    "",
@@ -41614,25 +40309,6 @@
     "canal": "WEB",
     "dest": "Ica",
     "url": "https://www.ytuqueplanes.com/ofertas/aventura-en-ica-y-paracas-1135907338f2469872-827d-4122-bb82-8571bca36844"
-   }
-  ],
-  [
-   "Ica",
-   "Promo del local",
-   "precio",
-   250.0,
-   278.0,
-   "",
-   "",
-   "Ica - Paracas, la Magia del desierto y el mar · 2 días / 1 noche",
-   "La ofrece Viñas Travel Peru · mínimo 2 personas · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Ica",
-    "url": "https://www.ytuqueplanes.com/ofertas/ica-paracas-la-magia-del-desierto-y-el-mar-30"
    }
   ],
   [
@@ -41753,63 +40429,6 @@
    "Ica",
    "Promo del local",
    "precio",
-   450.0,
-   570.0,
-   "",
-   "",
-   "Escapada Romántica · 1 noche",
-   "La ofrece Serenity · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Hospedaje",
-    "canal": "WEB",
-    "dest": "Ica",
-    "url": "https://www.ytuqueplanes.com/ofertas/escapada-romantica-1684"
-   }
-  ],
-  [
-   "Ica",
-   "Promo del local",
-   "precio",
-   450.0,
-   580.0,
-   "",
-   "2027-12-31",
-   "Ica inolvidable · 3 días / 2 noches",
-   "La ofrece Amazon Tours · mínimo 2 personas · pregunta si el precio es por persona",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Ica",
-    "url": "https://www.ytuqueplanes.com/ofertas/ica-inolvidable"
-   }
-  ],
-  [
-   "Ica",
-   "Promo del local",
-   "precio",
-   470.0,
-   590.0,
-   "",
-   "",
-   "Caballos, Calma y Serenity Lodge · 1 noche",
-   "La ofrece Serenity · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Hospedaje",
-    "canal": "WEB",
-    "dest": "Ica",
-    "url": "https://www.ytuqueplanes.com/ofertas/caballos-calma-y-serenity-lodge-1669"
-   }
-  ],
-  [
-   "Ica",
-   "Promo del local",
-   "precio",
    595.0,
    665.0,
    "",
@@ -41823,25 +40442,6 @@
     "canal": "WEB",
     "dest": "Ica",
     "url": "https://www.ytuqueplanes.com/ofertas/ica-magica-desierto-dromedarios-y-mar-1828"
-   }
-  ],
-  [
-   "Ica",
-   "Promo del local",
-   "precio",
-   610.0,
-   890.0,
-   "",
-   "",
-   "Ica Express 2D · 2 días / 1 noche",
-   "La ofrece Perú Together Travel · mínimo 2 personas · precio por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Ica",
-    "url": "https://www.ytuqueplanes.com/ofertas/ica-express-2d-277"
    }
   ],
   [
@@ -41867,63 +40467,6 @@
    "Ica",
    "Promo del local",
    "precio",
-   805.0,
-   875.0,
-   "",
-   "",
-   "Pisco, mar y emociones: Ica y Paracas · 3 días / 2 noches",
-   "La ofrece Genesis Travel Reps · mínimo 2 personas · pregunta si el precio es por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Ica",
-    "url": "https://www.ytuqueplanes.com/ofertas/pisco-mar-y-emociones-ica-y-paracas"
-   }
-  ],
-  [
-   "Ica",
-   "Promo del local",
-   "precio",
-   890.0,
-   1100.0,
-   "",
-   "",
-   "Ica Clásica 3D · 3 días / 2 noches",
-   "La ofrece Perú Together Travel · mínimo 2 personas · precio por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Ica",
-    "url": "https://www.ytuqueplanes.com/ofertas/ica-clasica-3d-278"
-   }
-  ],
-  [
-   "Ica",
-   "Promo del local",
-   "precio",
-   95.0,
-   120.0,
-   "",
-   "",
-   "Aventura completa en Paracas: Islas Ballestas + Reserva Nacional · día completo",
-   "La ofrece Guia2 · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Ica",
-    "url": "https://www.ytuqueplanes.com/ofertas/aventura-completa-en-paracas-islas-ballestas-reserva-nacional-1776"
-   }
-  ],
-  [
-   "Ica",
-   "Promo del local",
-   "precio",
    99.0,
    120.0,
    "",
@@ -41937,25 +40480,6 @@
     "canal": "WEB",
     "dest": "Ica",
     "url": "https://www.ytuqueplanes.com/ofertas/dia-de-sol-en-playa-la-mina"
-   }
-  ],
-  [
-   "Junín",
-   "Promo del local",
-   "precio",
-   120.0,
-   150.0,
-   "",
-   "",
-   "Catarata Boca Tigre · día completo",
-   "La ofrece Tviajes · mínimo 2 personas · pregunta si el precio es por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Junín",
-    "url": "https://www.ytuqueplanes.com/ofertas/catarata-boca-tigre-1757"
    }
   ],
   [
@@ -42000,25 +40524,6 @@
    "Junín",
    "Promo del local",
    "precio",
-   135.0,
-   170.0,
-   "",
-   "2026-12-31",
-   "Selva Central Mágica · 2 días / 1 noche",
-   "La ofrece Ángel Aventura Tours · mínimo 2 personas · pregunta si el precio es por persona · no vale en feriados",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Junín",
-    "url": "https://www.ytuqueplanes.com/ofertas/selva-central-magica-142"
-   }
-  ],
-  [
-   "Junín",
-   "Promo del local",
-   "precio",
    1600.0,
    2200.0,
    "",
@@ -42038,44 +40543,6 @@
    "Junín",
    "Promo del local",
    "precio",
-   220.0,
-   260.0,
-   "",
-   "2026-12-31",
-   "Selva Central Herencia · 3 días / 2 noches",
-   "La ofrece Ángel Aventura Tours · mínimo 2 personas · pregunta si el precio es por persona · no vale en feriados",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Junín",
-    "url": "https://www.ytuqueplanes.com/ofertas/selva-central-herencia-144"
-   }
-  ],
-  [
-   "Junín",
-   "Promo del local",
-   "precio",
-   220.0,
-   260.0,
-   "",
-   "2026-12-31",
-   "Selva Central Tradicional · 3 días / 2 noches",
-   "La ofrece Ángel Aventura Tours · mínimo 2 personas · pregunta si el precio es por persona · no vale en feriados",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Junín",
-    "url": "https://www.ytuqueplanes.com/ofertas/selva-central-tradicional-143"
-   }
-  ],
-  [
-   "Junín",
-   "Promo del local",
-   "precio",
    2520.0,
    2800.0,
    "",
@@ -42089,44 +40556,6 @@
     "canal": "WEB",
     "dest": "Junín",
     "url": "https://www.ytuqueplanes.com/ofertas/selva-central-1782"
-   }
-  ],
-  [
-   "Junín",
-   "Promo del local",
-   "precio",
-   395.0,
-   455.0,
-   "",
-   "2026-12-31",
-   "Selva Central Maravillosa · 4 días / 3 noches",
-   "La ofrece Ángel Aventura Tours · pregunta si el precio es por persona · no vale en feriados",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Junín",
-    "url": "https://www.ytuqueplanes.com/ofertas/selva-central-maravillosa-145"
-   }
-  ],
-  [
-   "Junín",
-   "Promo del local",
-   "precio",
-   45.0,
-   55.0,
-   "",
-   "",
-   "Full day Tarma · día completo",
-   "La ofrece Max Aventura · pregunta si el precio es por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Junín",
-    "url": "https://www.ytuqueplanes.com/ofertas/full-day-en-tarma-171"
    }
   ],
   [
@@ -42206,63 +40635,6 @@
    }
   ],
   [
-   "Junín",
-   "Promo del local",
-   "precio",
-   80.0,
-   100.0,
-   "",
-   "",
-   "Experiencia Perené · día completo",
-   "La ofrece Tviajes · pregunta si el precio es por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Junín",
-    "url": "https://www.ytuqueplanes.com/ofertas/experiencia-perene-1759"
-   }
-  ],
-  [
-   "La Libertad",
-   "Promo del local",
-   "precio",
-   1100.0,
-   1222.2,
-   "",
-   "",
-   "Ruta Moche: Historia y Misterio 4D · 4 días / 3 noches",
-   "La ofrece Perú Together Travel · precio por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "La Libertad",
-    "url": "https://www.ytuqueplanes.com/ofertas/ruta-moche-historia-y-misterio-4d-238"
-   }
-  ],
-  [
-   "La Libertad",
-   "Promo del local",
-   "precio",
-   130.0,
-   170.0,
-   "",
-   "",
-   "Salpo Mágico · medio día",
-   "La ofrece Perú Together Travel · precio por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "La Libertad",
-    "url": "https://www.ytuqueplanes.com/ofertas/salpo-magico-309"
-   }
-  ],
-  [
    "La Libertad",
    "Promo del local",
    "precio",
@@ -42317,25 +40689,6 @@
     "canal": "WEB",
     "dest": "La Libertad",
     "url": "https://www.ytuqueplanes.com/ofertas/canoncillo-bosque-de-vida"
-   }
-  ],
-  [
-   "La Libertad",
-   "Promo del local",
-   "precio",
-   1800.0,
-   2000.0,
-   "",
-   "",
-   "Ruta Nororiental: Trujillo y Cajamarca deluxe · 6 días / 5 noches",
-   "La ofrece TM Travel · mínimo 4 personas · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "La Libertad",
-    "url": "https://www.ytuqueplanes.com/ofertas/ruta-nororiental-trujillo-y-cajamarca-de-luxe-1487"
    }
   ],
   [
@@ -42412,25 +40765,6 @@
     "canal": "WEB",
     "dest": "La Libertad",
     "url": "https://www.ytuqueplanes.com/ofertas/chan-chan-por-la-manana-127"
-   }
-  ],
-  [
-   "La Libertad",
-   "Promo del local",
-   "precio",
-   50.0,
-   70.0,
-   "",
-   "",
-   "City Tour Trujillo · medio día",
-   "La ofrece Perú Together Travel · mínimo 2 personas · precio por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "La Libertad",
-    "url": "https://www.ytuqueplanes.com/ofertas/city-tour-trujillo-304"
    }
   ],
   [
@@ -42533,25 +40867,6 @@
    "Promo del local",
    "precio",
    60.0,
-   66.7,
-   "",
-   "2026-12-31",
-   "Full Day Trujillo Tradicional · día completo",
-   "La ofrece Perú Together Travel · precio por persona",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "La Libertad",
-    "url": "https://www.ytuqueplanes.com/ofertas/full-day-trujillo-tradicional--253"
-   }
-  ],
-  [
-   "La Libertad",
-   "Promo del local",
-   "precio",
-   60.0,
    70.0,
    "",
    "",
@@ -42564,25 +40879,6 @@
     "canal": "WEB",
     "dest": "La Libertad",
     "url": "https://www.ytuqueplanes.com/ofertas/los-secretos-de-la-dama-de-cao"
-   }
-  ],
-  [
-   "La Libertad",
-   "Promo del local",
-   "precio",
-   60.0,
-   70.0,
-   "",
-   "2026-12-31",
-   "Tour Trujillo Full Day · día completo",
-   "La ofrece Perú Together Travel · precio por persona",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "La Libertad",
-    "url": "https://www.ytuqueplanes.com/ofertas/tour-trujillo-full-day-1452"
    }
   ],
   [
@@ -42640,44 +40936,6 @@
     "canal": "WEB",
     "dest": "La Libertad",
     "url": "https://www.ytuqueplanes.com/ofertas/trujillo-en-su-esplendor"
-   }
-  ],
-  [
-   "La Libertad",
-   "Promo del local",
-   "precio",
-   690.0,
-   766.7,
-   "",
-   "2026-12-31",
-   "Trujillo Milenario 4D · 4 días / 3 noches",
-   "La ofrece Perú Together Travel · precio por persona",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "La Libertad",
-    "url": "https://www.ytuqueplanes.com/ofertas/trujillo-milenario-4d-237"
-   }
-  ],
-  [
-   "La Libertad",
-   "Promo del local",
-   "precio",
-   740.0,
-   0,
-   "",
-   "2027-12-31",
-   "Trujillo inolvidable · 3 días / 2 noches",
-   "La ofrece Amazon Tours · pregunta si el precio es por persona",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "La Libertad",
-    "url": "https://www.ytuqueplanes.com/ofertas/trujillo-inolvidable"
    }
   ],
   [
@@ -42754,63 +41012,6 @@
     "canal": "WEB",
     "dest": "La Libertad",
     "url": "https://www.ytuqueplanes.com/ofertas/cascas-un-encanto-visitalo"
-   }
-  ],
-  [
-   "La Libertad",
-   "Promo del local",
-   "precio",
-   90.0,
-   135.0,
-   "",
-   "",
-   "El Brujo y Dama de Cao · medio día",
-   "La ofrece Perú Together Travel · precio por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "La Libertad",
-    "url": "https://www.ytuqueplanes.com/ofertas/el-brujo-y-dama-de-cao-305"
-   }
-  ],
-  [
-   "La Libertad",
-   "Promo del local",
-   "precio",
-   95.0,
-   120.0,
-   "",
-   "",
-   "Full Day Cascas, La Ruta del Vino · día completo",
-   "La ofrece Ayni Forest · precio por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "La Libertad",
-    "url": "https://www.ytuqueplanes.com/ofertas/full-day-cascas-la-ruta-del-vino-1651"
-   }
-  ],
-  [
-   "La Libertad",
-   "Promo del local",
-   "precio",
-   950.0,
-   1100.0,
-   "",
-   "",
-   "Ruta Clásica Nororiental: Trujillo y Cajamarca · 4 días / 3 noches",
-   "La ofrece TM Travel · pregunta si el precio es por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "La Libertad",
-    "url": "https://www.ytuqueplanes.com/ofertas/ruta-clasica-nororiental-trujillo-y-cajamarca-1488"
    }
   ],
   [
@@ -42963,101 +41164,6 @@
     "canal": "WEB",
     "dest": "Lambayeque",
     "url": "https://www.ytuqueplanes.com/ofertas/la-ruta-del-papa-leon-xiv-en-chiclayo-1653"
-   }
-  ],
-  [
-   "Lambayeque",
-   "Promo del local",
-   "precio",
-   240.0,
-   270.0,
-   "",
-   "",
-   "Ruta de la Gracia: Pasos del Papa León XIV en Chiclayo · día completo",
-   "La ofrece Millones Tours · mínimo 2 personas · pregunta si el precio es por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Lambayeque",
-    "url": "https://www.ytuqueplanes.com/ofertas/ruta-de-la-gracia-pasos-del-papa-leon-xiv-en-chiclayo-56"
-   }
-  ],
-  [
-   "Lambayeque",
-   "Promo del local",
-   "precio",
-   250.0,
-   280.0,
-   "",
-   "",
-   "Ruta de León: El Milagro de la Fe y la Tradición Etenana · día completo",
-   "La ofrece Millones Tours · mínimo 2 personas · pregunta si el precio es por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Lambayeque",
-    "url": "https://www.ytuqueplanes.com/ofertas/ruta-de-leon-el-milagro-de-la-fe-y-la-tradicion-etenana-195"
-   }
-  ],
-  [
-   "Lambayeque",
-   "Promo del local",
-   "precio",
-   70.0,
-   80.0,
-   "",
-   "",
-   "Tesoro de Sipán · día completo",
-   "La ofrece Moche Tours Chiclayo · pregunta si el precio es por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Lambayeque",
-    "url": "https://www.ytuqueplanes.com/ofertas/tesoro-de-sipan-1388"
-   }
-  ],
-  [
-   "Lambayeque",
-   "Promo del local",
-   "precio",
-   80.0,
-   110.0,
-   "",
-   "",
-   "El Camino del Papa en Chiclayo · día completo",
-   "La ofrece Munay-ki Travel y Tours · mínimo 3 personas · pregunta si el precio es por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Lambayeque",
-    "url": "https://www.ytuqueplanes.com/ofertas/el-camino-del-papa-en-chiclayo-211"
-   }
-  ],
-  [
-   "Lambayeque",
-   "Promo del local",
-   "precio",
-   85.0,
-   110.0,
-   "",
-   "",
-   "Huellas del Señor de Sipán · día completo",
-   "La ofrece Munay-ki Travel y Tours · mínimo 2 personas · pregunta si el precio es por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Lambayeque",
-    "url": "https://www.ytuqueplanes.com/ofertas/huellas-del-senor-de-sipan-208"
    }
   ],
   [
@@ -43254,25 +41360,6 @@
    "Lima",
    "Promo del local",
    "precio",
-   269.0,
-   369.0,
-   "",
-   "",
-   "¡Desconexión y Aventura en San Buenaventura! · 1 noche",
-   "La ofrece Hotel El Paraíso de San Buenaventura · mínimo 2 personas · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Hospedaje",
-    "canal": "WEB",
-    "dest": "Lima",
-    "url": "https://www.ytuqueplanes.com/ofertas/aventura-en-san-buenaventura-89"
-   }
-  ],
-  [
-   "Lima",
-   "Promo del local",
-   "precio",
    305.0,
    339.0,
    "",
@@ -43349,44 +41436,6 @@
    "Lima",
    "Promo del local",
    "precio",
-   602.0,
-   700.0,
-   "",
-   "",
-   "Tour privado Caral · día completo",
-   "La ofrece Blue Turist · pregunta si el precio es por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Lima",
-    "url": "https://www.ytuqueplanes.com/ofertas/full-day---tour-privado-caral-1324"
-   }
-  ],
-  [
-   "Lima",
-   "Promo del local",
-   "precio",
-   799.0,
-   1199.0,
-   "",
-   "",
-   "¡Conoce Machu Picchu Limeño! · 3 noches",
-   "La ofrece Hotel El Paraíso de San Buenaventura · mínimo 2 personas · pregunta si el precio es por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Hospedaje",
-    "canal": "WEB",
-    "dest": "Lima",
-    "url": "https://www.ytuqueplanes.com/ofertas/semana-santa-en-machu-picchu-limeno-94"
-   }
-  ],
-  [
-   "Lima",
-   "Promo del local",
-   "precio",
    99.0,
    115.0,
    "",
@@ -43419,82 +41468,6 @@
     "canal": "WEB",
     "dest": "Lima",
     "url": "https://www.ytuqueplanes.com/ofertas/bicitour-entre-olivos-y-el-mar"
-   }
-  ],
-  [
-   "Loreto",
-   "Promo del local",
-   "precio",
-   1689.0,
-   1899.0,
-   "",
-   "",
-   "Boat Camp · 4 días / 3 noches",
-   "La ofrece Iquitos 24 · mínimo 4 personas · pregunta si el precio es por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Loreto",
-    "url": "https://www.ytuqueplanes.com/ofertas/boat-camp-120"
-   }
-  ],
-  [
-   "Loreto",
-   "Promo del local",
-   "precio",
-   1820.0,
-   2023.0,
-   "",
-   "",
-   "Iquitos: vive la magia de la Amazonía · 4 días / 3 noches",
-   "La ofrece Más que vacaciones · mínimo 2 personas · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Loreto",
-    "url": "https://www.ytuqueplanes.com/ofertas/tarapoto-y-laguna-azul-1670"
-   }
-  ],
-  [
-   "Loreto",
-   "Promo del local",
-   "precio",
-   195.0,
-   225.0,
-   "",
-   "2026-12-31",
-   "Full day - Río Amazonas · día completo",
-   "La ofrece Ecological Jungle Trips · pregunta si el precio es por persona",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Loreto",
-    "url": "https://www.ytuqueplanes.com/ofertas/full-days--rio-amazonas-62"
-   }
-  ],
-  [
-   "Loreto",
-   "Promo del local",
-   "precio",
-   1985.0,
-   2206.0,
-   "",
-   "",
-   "Irapay: aventura y cultura en Iquitos · 4 días / 3 noches",
-   "La ofrece Más que vacaciones · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Loreto",
-    "url": "https://www.ytuqueplanes.com/ofertas/irapay-selva-rio-y-comunidad-nativa-en-iquitos-1682"
    }
   ],
   [
@@ -43558,44 +41531,6 @@
    "Loreto",
    "Promo del local",
    "precio",
-   450.0,
-   500.0,
-   "",
-   "",
-   "Avatar Canopy Park certificado en Loreto · 2 días / 1 noche",
-   "La ofrece Avatar Amazon Lodge & Canopy Park · mínimo 2 personas · pregunta si el precio es por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Loreto",
-    "url": "https://www.ytuqueplanes.com/ofertas/avatar-canopy-park-certificado-en-loreto"
-   }
-  ],
-  [
-   "Loreto",
-   "Promo del local",
-   "precio",
-   450.0,
-   750.0,
-   "",
-   "2027-12-31",
-   "Iquitos inolvidable · 3 días / 2 noches",
-   "La ofrece Amazon Tours · mínimo 2 personas · precio por persona",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Loreto",
-    "url": "https://www.ytuqueplanes.com/ofertas/iquitos-inolvidable"
-   }
-  ],
-  [
-   "Loreto",
-   "Promo del local",
-   "precio",
    550.0,
    700.0,
    "",
@@ -43647,25 +41582,6 @@
     "canal": "WEB",
     "dest": "Loreto",
     "url": "https://www.ytuqueplanes.com/ofertas/paquete-aventurero-3d-2n-65"
-   }
-  ],
-  [
-   "Loreto",
-   "Promo del local",
-   "precio",
-   720.0,
-   800.0,
-   "",
-   "",
-   "Naturaleza, deportes y aventura · 3 días / 2 noches",
-   "La ofrece Avatar Amazon Lodge & Canopy Park · pregunta si el precio es por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Loreto",
-    "url": "https://www.ytuqueplanes.com/ofertas/naturaleza-deportes-y-aventura"
    }
   ],
   [
@@ -43742,82 +41658,6 @@
     "canal": "WEB",
     "dest": "Madre de Dios",
     "url": "https://www.ytuqueplanes.com/ofertas/rumbo-a-tambopata-aventura-pura"
-   }
-  ],
-  [
-   "Madre de Dios",
-   "Promo del local",
-   "precio",
-   1598.0,
-   1776.0,
-   "",
-   "",
-   "Rumbo a Tambopata · 4 días / 3 noches",
-   "La ofrece Más que vacaciones · mínimo 2 personas · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Madre de Dios",
-    "url": "https://www.ytuqueplanes.com/ofertas/rumbo-a-tambopata-1686"
-   }
-  ],
-  [
-   "Madre de Dios",
-   "Promo del local",
-   "precio",
-   2601.9,
-   2891.0,
-   "",
-   "",
-   "Aventura Tropical en Madre de Dios · 5 días / 4 noches",
-   "La ofrece Hacienda Herrera Tambopata · mínimo 2 personas · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Madre de Dios",
-    "url": "https://www.ytuqueplanes.com/ofertas/aventura-tropical-325"
-   }
-  ],
-  [
-   "Madre de Dios",
-   "Promo del local",
-   "precio",
-   450.0,
-   500.0,
-   "",
-   "",
-   "Disfruta la Selva Sur en Monte Amazónico · 2 días / 1 noche",
-   "La ofrece Monte Amazónico · pregunta si el precio es por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Hospedaje",
-    "canal": "WEB",
-    "dest": "Madre de Dios",
-    "url": "https://www.ytuqueplanes.com/ofertas/eco-jungle-01-tour-2-dias--1-noche-115"
-   }
-  ],
-  [
-   "Madre de Dios",
-   "Promo del local",
-   "precio",
-   630.0,
-   700.0,
-   "",
-   "",
-   "Pernocta en la selva Sur · 3 días / 2 noches",
-   "La ofrece Monte Amazónico · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Hospedaje",
-    "canal": "WEB",
-    "dest": "Madre de Dios",
-    "url": "https://www.ytuqueplanes.com/ofertas/pernocta-en-la-selva-sur--138"
    }
   ],
   [
@@ -43916,44 +41756,6 @@
    }
   ],
   [
-   "Moquegua",
-   "Promo del local",
-   "precio",
-   650.0,
-   790.0,
-   "",
-   "2026-12-31",
-   "Moquegua inolvidable · 3 días / 2 noches",
-   "La ofrece Amazon Tours · mínimo 2 personas · pregunta si el precio es por persona",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Moquegua",
-    "url": "https://www.ytuqueplanes.com/ofertas/moquegua-inolvidable"
-   }
-  ],
-  [
-   "Pasco",
-   "Promo del local",
-   "precio",
-   100.0,
-   180.0,
-   "",
-   "2026-12-31",
-   "Yanachaga Chemillen · medio día",
-   "La ofrece Amazon Tours · pregunta si el precio es por persona",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Pasco",
-    "url": "https://www.ytuqueplanes.com/ofertas/yanachaga-chemillen"
-   }
-  ],
-  [
    "Pasco",
    "Promo del local",
    "precio",
@@ -43989,25 +41791,6 @@
     "canal": "WEB",
     "dest": "Pasco",
     "url": "https://www.ytuqueplanes.com/ofertas/oxapampa-inolvidable7576408114ca7b21a-06fa-4513-b85a-2f67c84069ae"
-   }
-  ],
-  [
-   "Pasco",
-   "Promo del local",
-   "precio",
-   230.0,
-   270.0,
-   "",
-   "",
-   "Oxapampa para Aventureros · 3 días / 2 noches",
-   "La ofrece Oxatours Nuevas Rutas · mínimo 2 personas · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Pasco",
-    "url": "https://www.ytuqueplanes.com/ofertas/oxapampa-para-aventureros-1364"
    }
   ],
   [
@@ -44071,25 +41854,6 @@
    "Pasco",
    "Promo del local",
    "precio",
-   680.0,
-   860.0,
-   "",
-   "",
-   "Hola Oxapampa · 3 días / 2 noches",
-   "La ofrece Una Sola Ruta · mínimo 2 personas · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Pasco",
-    "url": "https://www.ytuqueplanes.com/ofertas/hola-oxapampa-66"
-   }
-  ],
-  [
-   "Pasco",
-   "Promo del local",
-   "precio",
    782.0,
    869.0,
    "",
@@ -44103,44 +41867,6 @@
     "canal": "WEB",
     "dest": "Pasco",
     "url": "https://www.ytuqueplanes.com/ofertas/colonias-austriaco-aleman-319"
-   }
-  ],
-  [
-   "Piura",
-   "Promo del local",
-   "precio",
-   100.0,
-   140.0,
-   "",
-   "",
-   "Ruta Corta del León XIV - Chulucanas · medio día",
-   "La ofrece Ideas Piura Tours · pregunta si el precio es por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Piura",
-    "url": "https://www.ytuqueplanes.com/ofertas/ruta-corta-del-papa-leon-xiv---half-day-179"
-   }
-  ],
-  [
-   "Piura",
-   "Promo del local",
-   "precio",
-   120.0,
-   140.0,
-   "",
-   "",
-   "Piura Colonial y Catacaos artesanal · día completo",
-   "La ofrece Canechi Tours · mínimo 2 personas · precio por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Piura",
-    "url": "https://www.ytuqueplanes.com/ofertas/piura-colonial-y-catacaos-artesanal-200"
    }
   ],
   [
@@ -44198,44 +41924,6 @@
     "canal": "WEB",
     "dest": "Piura",
     "url": "https://www.ytuqueplanes.com/ofertas/piura-y-tumbes-un-viaje-al-corazon-del-verano-eterno-136"
-   }
-  ],
-  [
-   "Piura",
-   "Promo del local",
-   "precio",
-   354.0,
-   394.0,
-   "",
-   "",
-   "Máncora, Punta Sal y Zorritos · 4 días / 3 noches",
-   "La ofrece Más que vacaciones · mínimo 2 personas · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Piura",
-    "url": "https://www.ytuqueplanes.com/ofertas/entre-playas-y-atardeceres-mancora-punta-sal-y-zorritos-1685"
-   }
-  ],
-  [
-   "Piura",
-   "Promo del local",
-   "precio",
-   520.0,
-   720.0,
-   "",
-   "",
-   "Costa Natural · 3 días / 2 noches",
-   "La ofrece Una Sola Ruta · mínimo 2 personas · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Piura",
-    "url": "https://www.ytuqueplanes.com/ofertas/costa-natural-91"
    }
   ],
   [
@@ -44318,25 +42006,6 @@
    "Puno",
    "Promo del local",
    "precio",
-   1305.0,
-   1450.0,
-   "",
-   "",
-   "Titicaca 360° · 4 días / 3 noches",
-   "La ofrece Titicaca Experiences · precio por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Puno",
-    "url": "https://www.ytuqueplanes.com/ofertas/titicaca-360-152"
-   }
-  ],
-  [
-   "Puno",
-   "Promo del local",
-   "precio",
    148.0,
    165.0,
    "",
@@ -44350,25 +42019,6 @@
     "canal": "WEB",
     "dest": "Puno",
     "url": "https://www.ytuqueplanes.com/ofertas/city-tour-puno-avistamiento-de-colibries-1515"
-   }
-  ],
-  [
-   "Puno",
-   "Promo del local",
-   "precio",
-   1534.5,
-   1705.0,
-   "",
-   "",
-   "Puno Te Sorprende · 5 días / 4 noches",
-   "La ofrece GESAM Viajes y Turismo · mínimo 2 personas · pregunta si el precio es por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Puno",
-    "url": "https://www.ytuqueplanes.com/ofertas/puno-te-sorprende-57"
    }
   ],
   [
@@ -44508,44 +42158,6 @@
    "Puno",
    "Promo del local",
    "precio",
-   40.0,
-   60.0,
-   "",
-   "",
-   "City Tour Puno · medio día",
-   "La ofrece GESAM Viajes y Turismo · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Puno",
-    "url": "https://www.ytuqueplanes.com/ofertas/city-tour-puno-213"
-   }
-  ],
-  [
-   "Puno",
-   "Promo del local",
-   "precio",
-   54.0,
-   60.0,
-   "",
-   "",
-   "Sillustani · medio día",
-   "La ofrece GESAM Viajes y Turismo · mínimo 2 personas · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Puno",
-    "url": "https://www.ytuqueplanes.com/ofertas/sillustani-214"
-   }
-  ],
-  [
-   "Puno",
-   "Promo del local",
-   "precio",
    655.0,
    786.0,
    "",
@@ -44584,25 +42196,6 @@
    "Puno",
    "Promo del local",
    "precio",
-   720.0,
-   800.0,
-   "",
-   "",
-   "Puno Tradicional · 4 días / 3 noches",
-   "La ofrece GESAM Viajes y Turismo · mínimo 2 personas · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Puno",
-    "url": "https://www.ytuqueplanes.com/ofertas/puno-tradicional-73"
-   }
-  ],
-  [
-   "Puno",
-   "Promo del local",
-   "precio",
    789.0,
    950.0,
    "",
@@ -44622,25 +42215,6 @@
    "Puno",
    "Promo del local",
    "precio",
-   872.5,
-   970.0,
-   "",
-   "",
-   "Puno Tradicional Glamuroso · 4 días / 3 noches",
-   "La ofrece GESAM Viajes y Turismo · mínimo 2 personas · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Puno",
-    "url": "https://www.ytuqueplanes.com/ofertas/puno-tradicional-glamuroso-218"
-   }
-  ],
-  [
-   "Puno",
-   "Promo del local",
-   "precio",
    995.0,
    1194.0,
    "",
@@ -44654,63 +42228,6 @@
     "canal": "WEB",
     "dest": "Puno",
     "url": "https://www.ytuqueplanes.com/ofertas/anapia-inolvidable"
-   }
-  ],
-  [
-   "San Martín",
-   "Promo del local",
-   "precio",
-   1103.0,
-   1226.0,
-   "",
-   "",
-   "Tarapoto: cataratas, Lamas y Laguna Azul · 4 días / 3 noches",
-   "La ofrece Más que vacaciones · mínimo 2 personas · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "San Martín",
-    "url": "https://www.ytuqueplanes.com/ofertas/tarapoto-y-laguna-azul-1672"
-   }
-  ],
-  [
-   "San Martín",
-   "Promo del local",
-   "precio",
-   1180.0,
-   1312.0,
-   "",
-   "",
-   "Tarapoto y Sauce: 2 noches de aventura · 4 días / 3 noches",
-   "La ofrece Más que vacaciones · mínimo 2 personas · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "San Martín",
-    "url": "https://www.ytuqueplanes.com/ofertas/tarapoto-y-laguna-azul-1670"
-   }
-  ],
-  [
-   "San Martín",
-   "Promo del local",
-   "precio",
-   128.0,
-   150.0,
-   "",
-   "",
-   "Full Day Apu Samay · 2 días / 1 noche",
-   "La ofrece Apu Samay Nature Lodge · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Hospedaje",
-    "canal": "WEB",
-    "dest": "San Martín",
-    "url": "https://www.ytuqueplanes.com/ofertas/full-day-apu-samay-153"
    }
   ],
   [
@@ -44749,25 +42266,6 @@
     "canal": "WEB",
     "dest": "San Martín",
     "url": "https://www.ytuqueplanes.com/ofertas/escapadita-de-soltero-a-tarapoto"
-   }
-  ],
-  [
-   "San Martín",
-   "Promo del local",
-   "precio",
-   230.0,
-   256.0,
-   "",
-   "",
-   "Noche de Selva Apu Samay · 2 días / 1 noche",
-   "La ofrece Apu Samay Nature Lodge · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Hospedaje",
-    "canal": "WEB",
-    "dest": "San Martín",
-    "url": "https://www.ytuqueplanes.com/ofertas/noche-de-selva-apu-samay-154"
    }
   ],
   [
@@ -44831,25 +42329,6 @@
    "San Martín",
    "Promo del local",
    "precio",
-   460.0,
-   512.0,
-   "",
-   "",
-   "Desconexión en Apu Samay · 3 días / 2 noches",
-   "La ofrece Apu Samay Nature Lodge · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Hospedaje",
-    "canal": "WEB",
-    "dest": "San Martín",
-    "url": "https://www.ytuqueplanes.com/ofertas/desconexion-apu-samay-147"
-   }
-  ],
-  [
-   "San Martín",
-   "Promo del local",
-   "precio",
    485.0,
    515.0,
    "",
@@ -44882,63 +42361,6 @@
     "canal": "WEB",
     "dest": "San Martín",
     "url": "https://www.ytuqueplanes.com/ofertas/tarapoto-deslumbrante1079866983"
-   }
-  ],
-  [
-   "San Martín",
-   "Promo del local",
-   "precio",
-   666.0,
-   740.0,
-   "",
-   "",
-   "Alto Mayo fascinante: entre aguas cristalinas y tradiciones · 3 días / 2 noches",
-   "La ofrece Selene Tours · mínimo 3 personas · pregunta si el precio es por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "San Martín",
-    "url": "https://www.ytuqueplanes.com/ofertas/alto-mayo-fascinante-entre-aguas-cristalinas-y-tradiciones-1768"
-   }
-  ],
-  [
-   "San Martín",
-   "Promo del local",
-   "precio",
-   690.0,
-   768.0,
-   "",
-   "",
-   "Desconexión Profunda Apu Samay · 4 días / 3 noches",
-   "La ofrece Apu Samay Nature Lodge · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Hospedaje",
-    "canal": "WEB",
-    "dest": "San Martín",
-    "url": "https://www.ytuqueplanes.com/ofertas/desconexion-profunda-apu-samay-155"
-   }
-  ],
-  [
-   "Tacna",
-   "Promo del local",
-   "precio",
-   100.0,
-   150.0,
-   "",
-   "2026-12-31",
-   "Ruta de las Artesanías Tacneñas · día completo",
-   "La ofrece Descumbre operador de turismo · mínimo 4 personas · pregunta si el precio es por persona",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Tacna",
-    "url": "https://www.ytuqueplanes.com/ofertas/ruta-de-las-artesanias-tacnenas-45"
    }
   ],
   [
@@ -45021,25 +42443,6 @@
    "Tumbes",
    "Promo del local",
    "precio",
-   108.0,
-   120.0,
-   "",
-   "",
-   "Manglares de Tumbes + cocodrilos + cooking class · medio día",
-   "La ofrece Like in House Tumbes · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Tumbes",
-    "url": "https://www.ytuqueplanes.com/ofertas/manglares-de-tumbes-cocodrilos-cooking-class-1654"
-   }
-  ],
-  [
-   "Tumbes",
-   "Promo del local",
-   "precio",
    145.0,
    155.0,
    "",
@@ -45053,25 +42456,6 @@
     "canal": "WEB",
     "dest": "Tumbes",
     "url": "https://www.ytuqueplanes.com/ofertas/cerros-de-amotape-un-tesoro-natural"
-   }
-  ],
-  [
-   "Tumbes",
-   "Promo del local",
-   "precio",
-   1460.0,
-   1622.2,
-   "",
-   "",
-   "Tumbes Impresionante 4D · 4 días / 3 noches",
-   "La ofrece Perú Together Travel · precio por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Tumbes",
-    "url": "https://www.ytuqueplanes.com/ofertas/tumbes-impresionante-4d-289"
    }
   ],
   [
@@ -45227,25 +42611,6 @@
    }
   ],
   [
-   "Tumbes",
-   "Promo del local",
-   "precio",
-   780.0,
-   860.0,
-   "",
-   "2026-12-31",
-   "Tumbes Inolvidable · 3 días / 2 noches",
-   "La ofrece Amazon Tours · mínimo 2 personas · precio por persona",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Tumbes",
-    "url": "https://www.ytuqueplanes.com/ofertas/tumbes-inolvidable"
-   }
-  ],
-  [
    "Ucayali",
    "Promo del local",
    "precio",
@@ -45268,25 +42633,6 @@
    "Ucayali",
    "Promo del local",
    "precio",
-   300.0,
-   400.0,
-   "",
-   "2026-12-31",
-   "Paquete 3D/2N Pucallpa Inolvidable · 3 días / 2 noches",
-   "La ofrece Qallwa Pucallpa · mínimo 2 personas · pregunta si el precio es por persona · no vale en feriados",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Hospedaje",
-    "canal": "WEB",
-    "dest": "Ucayali",
-    "url": "https://www.ytuqueplanes.com/ofertas/paquete-3d2n-pucallpa-inolvidable--186"
-   }
-  ],
-  [
-   "Ucayali",
-   "Promo del local",
-   "precio",
    370.0,
    480.0,
    "",
@@ -45300,82 +42646,6 @@
     "canal": "WEB",
     "dest": "Ucayali",
     "url": "https://www.ytuqueplanes.com/ofertas/ruteando-por-pucallpa"
-   }
-  ],
-  [
-   "Ucayali",
-   "Promo del local",
-   "precio",
-   780.0,
-   870.0,
-   "",
-   "2026-12-31",
-   "Pucallpa Relax · 4 días / 3 noches",
-   "La ofrece Pucallpa Amazon Tours · mínimo 2 personas · pregunta si el precio es por persona",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Ucayali",
-    "url": "https://www.ytuqueplanes.com/ofertas/pucallpa-relax-1325"
-   }
-  ],
-  [
-   "Áncash",
-   "Promo del local",
-   "precio",
-   165.0,
-   250.0,
-   "",
-   "2026-12-31",
-   "Casma Ciudad del Eterno Sol te espera · 2 días / 1 noche",
-   "La ofrece Qallwa Casma · pregunta si el precio es por persona · no vale en feriados",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Hospedaje",
-    "canal": "WEB",
-    "dest": "Áncash",
-    "url": "https://www.ytuqueplanes.com/ofertas/casma-ciudad-del-eterno-sol-te-espera-216"
-   }
-  ],
-  [
-   "Áncash",
-   "Promo del local",
-   "precio",
-   180.0,
-   200.0,
-   "",
-   "",
-   "Escalada en Roca - Los Olivos · día completo",
-   "La ofrece Climber Land · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Áncash",
-    "url": "https://www.ytuqueplanes.com/ofertas/escalada-en-roca---los-olivos-71"
-   }
-  ],
-  [
-   "Áncash",
-   "Promo del local",
-   "precio",
-   225.0,
-   260.0,
-   "",
-   "",
-   "Huaraz incomparable · 2 días / 1 noche",
-   "La ofrece Perú Servicios Turísticos · mínimo 2 personas · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Áncash",
-    "url": "https://www.ytuqueplanes.com/ofertas/huaraz-incomparable-64"
    }
   ],
   [
@@ -45420,25 +42690,6 @@
    "Áncash",
    "Promo del local",
    "precio",
-   359.0,
-   620.0,
-   "",
-   "",
-   "Huaraz Paraíso Andino · 3 días / 2 noches",
-   "La ofrece Peruvian Caminos · mínimo 2 personas · pregunta si el precio es por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Áncash",
-    "url": "https://www.ytuqueplanes.com/ofertas/huaraz-paraiso-andino-3d2n-194"
-   }
-  ],
-  [
-   "Áncash",
-   "Promo del local",
-   "precio",
    400.0,
    650.0,
    "",
@@ -45452,63 +42703,6 @@
     "canal": "WEB",
     "dest": "Áncash",
     "url": "https://www.ytuqueplanes.com/ofertas/ancash-inolvidable-"
-   }
-  ],
-  [
-   "Áncash",
-   "Promo del local",
-   "precio",
-   440.0,
-   490.0,
-   "",
-   "",
-   "Huaraz Maravilloso · 4 días / 3 noches",
-   "La ofrece Perú Servicios Turísticos · mínimo 2 personas · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Áncash",
-    "url": "https://www.ytuqueplanes.com/ofertas/huaraz-maravilloso-92"
-   }
-  ],
-  [
-   "Áncash",
-   "Promo del local",
-   "precio",
-   520.0,
-   580.0,
-   "",
-   "",
-   "Aventura por Huaraz · 3 días / 2 noches",
-   "La ofrece Yanapaccha Perú · mínimo 2 personas · pregunta si el precio es por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Áncash",
-    "url": "https://www.ytuqueplanes.com/ofertas/aventura-oor-huaraz--207"
-   }
-  ],
-  [
-   "Áncash",
-   "Promo del local",
-   "precio",
-   60.0,
-   70.0,
-   "",
-   "",
-   "Chavín Arqueológico · día completo",
-   "La ofrece First Class Huaraz · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Áncash",
-    "url": "https://www.ytuqueplanes.com/ofertas/chavin-arqueologico-full-day-263"
    }
   ],
   [
@@ -45534,25 +42728,6 @@
    "Áncash",
    "Promo del local",
    "precio",
-   600.0,
-   900.0,
-   "",
-   "",
-   "Confort en los Andes – Cordillera Hotel · 3 días / 2 noches",
-   "La ofrece Cordillera Hotel · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Hospedaje",
-    "canal": "WEB",
-    "dest": "Áncash",
-    "url": "https://www.ytuqueplanes.com/ofertas/confort-en-los-andes-cordillera-hotel-te-espera--226"
-   }
-  ],
-  [
-   "Áncash",
-   "Promo del local",
-   "precio",
    750.0,
    760.0,
    "",
@@ -45566,25 +42741,6 @@
     "canal": "WEB",
     "dest": "Áncash",
     "url": "https://www.ytuqueplanes.com/ofertas/tour-al-callejon-de-huaylas"
-   }
-  ],
-  [
-   "Áncash",
-   "Promo del local",
-   "precio",
-   800.0,
-   900.0,
-   "",
-   "",
-   "Huaraz Mágico · 4 días / 3 noches",
-   "La ofrece Magicperú · mínimo 2 personas · pregunta si el precio es por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Áncash",
-    "url": "https://www.ytuqueplanes.com/ofertas/huaraz-magico610388700"
    }
   ],
   [
@@ -45888,37 +43044,34 @@
  "relampago": [],
  "ver": {
   "Plin Interbank": "2026-12-27",
-  "Tarjeta Caja Arequipa": "2026-12-30",
-  "Tarjeta CMR Falabella": "2026-12-30",
-  "Cuenta sueldo Falabella": "2026-12-30",
-  "Tarjeta Cencosud": "2026-12-30",
-  "Cuponatic": "2026-12-30",
-  "Cuponidad": "2026-12-30",
-  "Web/app de la marca": "2026-12-30",
+  "Tarjeta Caja Arequipa": "2026-12-31",
+  "Tarjeta CMR Falabella": "2026-12-31",
+  "Cuenta sueldo Falabella": "2026-12-31",
+  "Tarjeta Cencosud": "2026-12-31",
+  "Cuponatic": "2026-12-31",
+  "Cuponidad": "2026-12-31",
+  "Web/app de la marca": "2026-12-31",
   "Yape": "2026-12-28",
-  "Tienda online": "2026-12-30",
-  "JetSMART": "2026-12-30",
-  "SKY Airline": "2026-12-30",
-  "Y tú qué planes": "2026-12-30",
-  "Diners Club": "2026-12-30"
+  "Tienda online": "2026-12-31",
+  "JetSMART": "2026-12-31",
+  "SKY Airline": "2026-12-31",
+  "Y tú qué planes": "2026-12-31",
+  "Diners Club": "2026-12-31"
  },
  "estado": {
   "interbank": {
    "ok": false,
    "filas": 89,
    "leido": "2026-12-27T15:38",
-   "intento": "2026-12-30T01:12",
+   "intento": "2026-12-31T01:10",
    "error": "interbank.pe no deja entrar a programas automáticos (403)",
-   "historial": [
-    89,
-    89
-   ],
+   "historial": [],
    "bloqueada": true
   },
   "telegram": {
    "ok": true,
    "filas": 0,
-   "leido": "2026-12-30T01:12",
+   "leido": "2026-12-31T01:10",
    "error": "",
    "historial": [
     0,
@@ -45933,7 +43086,7 @@
    "ok": false,
    "filas": 0,
    "leido": "",
-   "intento": "2026-12-30T01:12",
+   "intento": "2026-12-31T01:10",
    "error": "www.bbva.pe no deja entrar a programas automáticos (403)",
    "historial": [],
    "bloqueada": true
@@ -45941,11 +43094,11 @@
   "caja_arequipa": {
    "ok": true,
    "filas": 26,
-   "leido": "2026-12-30T01:12",
+   "leido": "2026-12-31T01:10",
    "error": "",
    "historial": [
-    26,
     27,
+    26,
     26,
     26,
     26
@@ -45956,45 +43109,44 @@
   },
   "falabella": {
    "ok": true,
-   "filas": 235,
-   "leido": "2026-12-30T01:12",
+   "filas": 229,
+   "leido": "2026-12-31T01:10",
    "error": "",
    "historial": [
     235,
     235,
     235,
     235,
-    235
+    229
    ],
    "fuera": {}
   },
   "cencosud": {
    "ok": true,
-   "filas": 115,
-   "leido": "2026-12-30T01:12",
+   "filas": 109,
+   "leido": "2026-12-31T01:10",
    "error": "",
    "historial": [
     116,
-    116,
     115,
     115,
-    115
+    115,
+    109
    ],
    "fuera": {
-    "vencida": 2,
-    "repetida": 1
+    "vencida": 2
    }
   },
   "cuponatic": {
    "ok": true,
    "filas": 285,
-   "leido": "2026-12-30T01:12",
+   "leido": "2026-12-31T01:10",
    "error": "",
    "historial": [
-    269,
     268,
     270,
     285,
+    286,
     285
    ],
    "fuera": {
@@ -46004,59 +43156,59 @@
   },
   "cuponidad": {
    "ok": true,
-   "filas": 513,
-   "leido": "2026-12-30T01:12",
+   "filas": 504,
+   "leido": "2026-12-31T01:10",
    "error": "",
    "historial": [
     526,
-    526,
     518,
     524,
-    513
+    513,
+    504
    ],
    "fuera": {
-    "repetida": 2
+    "repetida": 1
    }
   },
   "papajohns": {
    "ok": true,
-   "filas": 27,
-   "leido": "2026-12-30T01:12",
+   "filas": 32,
+   "leido": "2026-12-31T01:10",
    "error": "",
    "historial": [
-    32,
     29,
     29,
     27,
-    27
+    29,
+    32
    ],
    "fuera": {}
   },
   "bembos": {
    "ok": true,
-   "filas": 22,
-   "leido": "2026-12-30T01:12",
+   "filas": 23,
+   "leido": "2026-12-31T01:10",
    "error": "",
    "historial": [
-    34,
     24,
     22,
     23,
-    22
+    22,
+    23
    ],
    "fuera": {}
   },
   "popeyes": {
    "ok": true,
-   "filas": 24,
-   "leido": "2026-12-30T01:12",
+   "filas": 21,
+   "leido": "2026-12-31T01:10",
    "error": "",
    "historial": [
     21,
-    21,
     25,
     18,
-    24
+    25,
+    21
    ],
    "fuera": {
     "repetida": 2
@@ -46065,28 +43217,28 @@
   "donbelisario": {
    "ok": true,
    "filas": 13,
-   "leido": "2026-12-30T01:12",
+   "leido": "2026-12-31T01:10",
    "error": "",
    "historial": [
     13,
-    13,
     12,
     14,
+    13,
     13
    ],
    "fuera": {}
   },
   "chinawok": {
    "ok": true,
-   "filas": 22,
-   "leido": "2026-12-30T01:12",
+   "filas": 23,
+   "leido": "2026-12-31T01:10",
    "error": "",
    "historial": [
-    22,
     18,
     18,
     22,
-    22
+    23,
+    23
    ],
    "fuera": {}
   },
@@ -46094,12 +43246,12 @@
    "ok": false,
    "filas": 52,
    "leido": "2026-12-28T21:56",
-   "intento": "2026-12-30T01:12",
+   "intento": "2026-12-31T01:10",
    "error": "solo 2 filas (mínimo 15)",
    "historial": [
-    3,
     54,
     52,
+    2,
     2,
     2
    ],
@@ -46107,44 +43259,44 @@
   },
   "saga": {
    "ok": true,
-   "filas": 111,
-   "leido": "2026-12-30T01:12",
+   "filas": 109,
+   "leido": "2026-12-31T01:10",
    "error": "",
    "historial": [
-    110,
     109,
     115,
     111,
-    111
+    109,
+    109
    ],
    "fuera": {}
   },
   "oechsle": {
    "ok": true,
-   "filas": 72,
-   "leido": "2026-12-30T01:12",
+   "filas": 73,
+   "leido": "2026-12-31T01:10",
    "error": "",
    "historial": [
     76,
     76,
-    76,
     63,
-    72
+    73,
+    73
    ],
    "fuera": {
-    "repetida": 2
+    "repetida": 1
    }
   },
   "inkafarma": {
    "ok": true,
    "filas": 81,
-   "leido": "2026-12-30T01:12",
+   "leido": "2026-12-31T01:10",
    "error": "",
    "historial": [
     72,
-    72,
     81,
     80,
+    97,
     81
    ],
    "fuera": {}
@@ -46152,12 +43304,12 @@
   "mifarma": {
    "ok": true,
    "filas": 67,
-   "leido": "2026-12-30T01:12",
+   "leido": "2026-12-31T01:10",
    "error": "",
    "historial": [
     58,
-    58,
     68,
+    67,
     67,
     67
    ],
@@ -46167,22 +43319,22 @@
   },
   "footloose": {
    "ok": true,
-   "filas": 16,
-   "leido": "2026-12-30T01:12",
+   "filas": 15,
+   "leido": "2026-12-31T01:10",
    "error": "",
    "historial": [
     16,
     16,
     16,
-    16,
-    16
+    15,
+    15
    ],
    "fuera": {}
   },
   "hushpuppies": {
    "ok": true,
    "filas": 24,
-   "leido": "2026-12-30T01:12",
+   "leido": "2026-12-31T01:10",
    "error": "",
    "historial": [
     24,
@@ -46195,72 +43347,72 @@
   },
   "nutripoint": {
    "ok": true,
-   "filas": 17,
-   "leido": "2026-12-30T01:12",
+   "filas": 16,
+   "leido": "2026-12-31T01:10",
    "error": "",
    "historial": [
-    17,
     16,
     18,
     17,
-    17
+    16,
+    16
    ],
    "fuera": {}
   },
   "jetsmart": {
    "ok": true,
-   "filas": 32,
-   "leido": "2026-12-30T01:12",
+   "filas": 30,
+   "leido": "2026-12-31T01:10",
    "error": "",
    "historial": [
-    37,
     38,
     39,
     35,
-    32
+    30,
+    30
    ],
    "fuera": {}
   },
   "sky": {
    "ok": true,
-   "filas": 62,
-   "leido": "2026-12-30T01:12",
+   "filas": 61,
+   "leido": "2026-12-31T01:10",
    "error": "",
    "historial": [
     65,
-    65,
     64,
     64,
-    62
+    63,
+    61
    ],
    "fuera": {}
   },
   "ytuqueplanes": {
    "ok": true,
-   "filas": 358,
-   "leido": "2026-12-30T01:12",
+   "filas": 233,
+   "leido": "2026-12-31T01:10",
    "error": "",
    "historial": [
-    379,
     376,
     376,
     374,
-    358
+    358,
+    233
    ],
    "fuera": {
-    "vencida": 16
+    "vencida": 15
    }
   },
   "diners": {
    "ok": true,
    "filas": 16,
-   "leido": "2026-12-30T01:12",
+   "leido": "2026-12-31T01:10",
    "error": "",
    "historial": [
     20,
     20,
-    20,
     17,
+    16,
     16
    ],
    "fuera": {
@@ -46268,6 +43420,6 @@
    }
   }
  },
- "tc": 3.49,
+ "tc": 3.51,
  "afiliados": {}
 }

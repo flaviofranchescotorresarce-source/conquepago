@@ -1,6 +1,6 @@
 {
  "id": "cencosud",
- "leido": "2026-12-30T17:03",
+ "leido": "2026-12-31T01:10",
  "filas": [
   [
    "Baco & Vaca",
@@ -817,24 +817,6 @@
    }
   ],
   [
-   "Makoto",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   20,
-   0,
-   "2026-10-01",
-   "2026-12-30",
-   "20% desct. · En la carta. Válido de lunes a domingo.",
-   "Pagando el total con tu Tarjeta Cencosud",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of",
-    "cat": "Varios",
-    "ciudad": "Lima",
-    "url": "https://www.tarjetacencosud.pe/promotion/makoto/"
-   }
-  ],
-  [
    "Mamma Tomato",
    "Tarjeta Cencosud",
    "porcentaje",
@@ -1203,22 +1185,6 @@
    }
   ],
   [
-   "Montalvo",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   20,
-   0,
-   "2026-01-02",
-   "2026-12-30",
-   "20% desct. · En peluquería y spa.",
-   "Pagando el total con tu Tarjeta Cencosud",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of",
-    "url": "https://www.tarjetacencosud.pe/promotion/montalvo-for-men/"
-   }
-  ],
-  [
    "Mr. Sushi",
    "Tarjeta Cencosud",
    "porcentaje",
@@ -1459,23 +1425,6 @@
    }
   ],
   [
-   "Probela",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   25,
-   0,
-   "2026-03-16",
-   "2026-12-30",
-   "Hasta 25% desct. · En marcas seleccionadas. Válido en tiendas físicas y web.",
-   "Pagando el total con tu Tarjeta Cencosud",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of",
-    "cat": "Piel y belleza",
-    "url": "https://www.tarjetacencosud.pe/promotion/probela/"
-   }
-  ],
-  [
    "Rally Kart",
    "Tarjeta Cencosud",
    "porcentaje",
@@ -1596,56 +1545,6 @@
     "cat": "Varios",
     "ciudad": "Lima",
     "url": "https://www.tarjetacencosud.pe/promotion/shi-nua/"
-   }
-  ],
-  [
-   "Soho.color",
-   "Tarjeta Cencosud",
-   "precio",
-   180.0,
-   230.0,
-   "2026-01-02",
-   "2026-12-30",
-   "S/188 · Botox Orgánico Premium + manicure + pedicure a S/180.00. Precio regular S/230.00.",
-   "Pagando el total con tu Tarjeta Cencosud",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of",
-    "url": "https://www.tarjetacencosud.pe/promotion/soho-color-botox-japones/"
-   }
-  ],
-  [
-   "Soho.color",
-   "Tarjeta Cencosud",
-   "precio",
-   92.0,
-   115.0,
-   "2026-01-02",
-   "2026-12-30",
-   "S/92 · Manicure básica + corte en capas + cepillado mujer. Precio regular S/115",
-   "Pagando el total con tu Tarjeta Cencosud",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of",
-    "url": "https://www.tarjetacencosud.pe/promotion/soho-color-manicure/"
-   }
-  ],
-  [
-   "Sorprende Lima",
-   "Tarjeta Cencosud",
-   "porcentaje",
-   20,
-   0,
-   "2026-03-17",
-   "2026-12-30",
-   "Hasta 20% desct. · En flores y detalles. Válido en la web con el código: CENCOSL20.",
-   "Pagando el total con tu Tarjeta Cencosud",
-   "Tarjeta Cencosud",
-   {
-    "conf": "of",
-    "cat": "Hogar y regalos",
-    "como": "Usa el código CENCOSL20",
-    "url": "https://www.tarjetacencosud.pe/promotion/sorprende-lima-2/"
    }
   ],
   [

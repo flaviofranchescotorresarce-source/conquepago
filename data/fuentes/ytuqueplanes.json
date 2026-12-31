@@ -1,6 +1,6 @@
 {
  "id": "ytuqueplanes",
- "leido": "2026-12-30T17:03",
+ "leido": "2026-12-31T01:10",
  "filas": [
   [
    "Amazonas",
@@ -25,44 +25,6 @@
    "Amazonas",
    "Promo del local",
    "precio",
-   1500.0,
-   1670.0,
-   "",
-   "",
-   "Trekking Gran Vilaya · 4 días / 3 noches",
-   "La ofrece Turismo Explorer · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Amazonas",
-    "url": "https://www.ytuqueplanes.com/ofertas/trekking-gran-vilaya--102"
-   }
-  ],
-  [
-   "Amazonas",
-   "Promo del local",
-   "precio",
-   1500.0,
-   1850.0,
-   "",
-   "",
-   "Chachapoyas Completísimo 4D · 4 días / 3 noches",
-   "La ofrece Perú Together Travel · mínimo 2 personas · precio por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Amazonas",
-    "url": "https://www.ytuqueplanes.com/ofertas/chachapoyas-completisimo-4d-276"
-   }
-  ],
-  [
-   "Amazonas",
-   "Promo del local",
-   "precio",
    389.0,
    550.0,
    "",
@@ -76,25 +38,6 @@
     "canal": "WEB",
     "dest": "Amazonas",
     "url": "https://www.ytuqueplanes.com/ofertas/chachapoyas-expedition-kuelap-360o"
-   }
-  ],
-  [
-   "Amazonas",
-   "Promo del local",
-   "precio",
-   599.0,
-   670.0,
-   "",
-   "",
-   "Full Day Avistamiento de Aves en la Foresta de Gocta · día completo",
-   "La ofrece Turismo Explorer · mínimo 2 personas · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Amazonas",
-    "url": "https://www.ytuqueplanes.com/ofertas/full-day-avistamiento-de-aves-en-la-foresta-de-gocta-98"
    }
   ],
   [
@@ -133,82 +76,6 @@
     "canal": "WEB",
     "dest": "Amazonas",
     "url": "https://www.ytuqueplanes.com/ofertas/chachapoyas-deslumbrante975518453"
-   }
-  ],
-  [
-   "Amazonas",
-   "Promo del local",
-   "precio",
-   650.0,
-   890.0,
-   "",
-   "",
-   "Chachapoyas Express 2D · 2 días / 1 noche",
-   "La ofrece Perú Together Travel · precio por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Amazonas",
-    "url": "https://www.ytuqueplanes.com/ofertas/chachapoyas-express-2d-274"
-   }
-  ],
-  [
-   "Amazonas",
-   "Promo del local",
-   "precio",
-   840.0,
-   934.0,
-   "",
-   "",
-   "Chachapoyas esencial · 5 días / 4 noches",
-   "La ofrece Más que vacaciones · mínimo 2 personas · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Amazonas",
-    "url": "https://www.ytuqueplanes.com/ofertas/tarapoto-y-laguna-azul-1673"
-   }
-  ],
-  [
-   "Amazonas",
-   "Promo del local",
-   "precio",
-   850.0,
-   1100.0,
-   "",
-   "",
-   "Chachapoyas Clásica 3D · 3 días / 2 noches",
-   "La ofrece Perú Together Travel · mínimo 2 personas · precio por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Amazonas",
-    "url": "https://www.ytuqueplanes.com/ofertas/chachapoyas-clasica-3d-275"
-   }
-  ],
-  [
-   "Amazonas",
-   "Promo del local",
-   "precio",
-   955.0,
-   1065.0,
-   "",
-   "",
-   "Chachapoyas desde Gocta Andes Lodge · 3 días / 2 noches",
-   "La ofrece Turismo Explorer · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Amazonas",
-    "url": "https://www.ytuqueplanes.com/ofertas/chachapoyas-desde-gocta-andes-lodge-101"
    }
   ],
   [
@@ -272,44 +139,6 @@
    "Arequipa",
    "Promo del local",
    "precio",
-   140.0,
-   170.0,
-   "",
-   "2026-12-31",
-   "Colca 2D/1N desde Arequipa · 2 días / 1 noche",
-   "La ofrece Expotravel Perú · pregunta si el precio es por persona · no vale en feriados",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Arequipa",
-    "url": "https://www.ytuqueplanes.com/ofertas/colca-2d1n-desde-arequipa-1507"
-   }
-  ],
-  [
-   "Arequipa",
-   "Promo del local",
-   "precio",
-   185.0,
-   220.0,
-   "",
-   "2026-12-31",
-   "Arequipa esencial · día completo",
-   "La ofrece Sky Viajes Arequipa · mínimo 2 personas · pregunta si el precio es por persona",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Arequipa",
-    "url": "https://www.ytuqueplanes.com/ofertas/arequipa-esencial-241"
-   }
-  ],
-  [
-   "Arequipa",
-   "Promo del local",
-   "precio",
    195.0,
    230.0,
    "",
@@ -323,101 +152,6 @@
     "canal": "WEB",
     "dest": "Arequipa",
     "url": "https://www.ytuqueplanes.com/ofertas/canon-del-colca-ruta-collagua9541309261915d709-affe-4793-8a11-fc0ba9e09a34"
-   }
-  ],
-  [
-   "Arequipa",
-   "Promo del local",
-   "precio",
-   250.0,
-   300.0,
-   "",
-   "",
-   "Cañón del Colca Inolvidable · 2 días / 1 noche",
-   "La ofrece UI Travel · mínimo 2 personas · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Arequipa",
-    "url": "https://www.ytuqueplanes.com/ofertas/canon-del-colca-inolvidable-1546"
-   }
-  ],
-  [
-   "Arequipa",
-   "Promo del local",
-   "precio",
-   378.0,
-   420.0,
-   "",
-   "2026-12-31",
-   "Arequipa Encantadora · 3 días / 2 noches",
-   "La ofrece Expotravel Perú · mínimo 2 personas · pregunta si el precio es por persona · no vale en feriados",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Arequipa",
-    "url": "https://www.ytuqueplanes.com/ofertas/arequipa-encantadora-1473"
-   }
-  ],
-  [
-   "Arequipa",
-   "Promo del local",
-   "precio",
-   385.0,
-   470.0,
-   "",
-   "2026-12-31",
-   "Entre Volcanes y Campiña · 3 días / 2 noches",
-   "La ofrece Sky Viajes Arequipa · mínimo 2 personas · pregunta si el precio es por persona · no vale en feriados",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Arequipa",
-    "url": "https://www.ytuqueplanes.com/ofertas/entre-volcanes-y-campina-239"
-   }
-  ],
-  [
-   "Arequipa",
-   "Promo del local",
-   "precio",
-   433.0,
-   482.0,
-   "",
-   "",
-   "Arequipa Mágico · 3 días / 2 noches",
-   "La ofrece Más que vacaciones · mínimo 2 personas · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Arequipa",
-    "url": "https://www.ytuqueplanes.com/ofertas/arequipa-magico-1681"
-   }
-  ],
-  [
-   "Arequipa",
-   "Promo del local",
-   "precio",
-   45.0,
-   50.0,
-   "",
-   "2026-12-31",
-   "City Tour Campiña · medio día",
-   "La ofrece Expotravel Perú · pregunta si el precio es por persona · no vale en feriados",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Arequipa",
-    "url": "https://www.ytuqueplanes.com/ofertas/city-tour-campina-1503"
    }
   ],
   [
@@ -443,44 +177,6 @@
    "Arequipa",
    "Promo del local",
    "precio",
-   530.0,
-   590.0,
-   "",
-   "2026-12-31",
-   "Arequipa Mágica · 4 días / 3 noches",
-   "La ofrece Expotravel Perú · pregunta si el precio es por persona · no vale en feriados",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Arequipa",
-    "url": "https://www.ytuqueplanes.com/ofertas/arequipa-magica-1500"
-   }
-  ],
-  [
-   "Arequipa",
-   "Promo del local",
-   "precio",
-   535.0,
-   650.0,
-   "",
-   "2026-12-31",
-   "Encántate de Arequipa · 3 días / 2 noches",
-   "La ofrece Sky Viajes Arequipa · mínimo 2 personas · pregunta si el precio es por persona · no vale en feriados",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Arequipa",
-    "url": "https://www.ytuqueplanes.com/ofertas/encantate-de-arequipa-240"
-   }
-  ],
-  [
-   "Arequipa",
-   "Promo del local",
-   "precio",
    54.9,
    69.0,
    "",
@@ -494,25 +190,6 @@
     "canal": "WEB",
     "dest": "Arequipa",
     "url": "https://www.ytuqueplanes.com/ofertas/canon-del-colca-cuna-de-condores-181"
-   }
-  ],
-  [
-   "Arequipa",
-   "Promo del local",
-   "precio",
-   570.0,
-   791.0,
-   "",
-   "2026-12-31",
-   "Tras los Secretos de Arequipa · 4 días / 3 noches",
-   "La ofrece PVTravel · mínimo 2 personas · precio por persona",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Arequipa",
-    "url": "https://www.ytuqueplanes.com/ofertas/tras-los-secretos-de-arequipa-84"
    }
   ],
   [
@@ -570,25 +247,6 @@
     "canal": "WEB",
     "dest": "Arequipa",
     "url": "https://www.ytuqueplanes.com/ofertas/arequipa-extrema-1383"
-   }
-  ],
-  [
-   "Arequipa",
-   "Promo del local",
-   "precio",
-   70.0,
-   100.0,
-   "",
-   "",
-   "Salinas FullDay desde Arequipa · día completo",
-   "La ofrece Expotravel Perú · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Arequipa",
-    "url": "https://www.ytuqueplanes.com/ofertas/salinas-fullday-desde-arequipa-1511"
    }
   ],
   [
@@ -728,25 +386,6 @@
    "Ayacucho",
    "Promo del local",
    "precio",
-   468.0,
-   520.0,
-   "",
-   "",
-   "Ayacucho Mágico cultura y naturaleza · 3 días / 2 noches",
-   "La ofrece Viajes Italo Perú · precio por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Ayacucho",
-    "url": "https://www.ytuqueplanes.com/ofertas/ayacucho-magico-cultura-y-naturaleza-177"
-   }
-  ],
-  [
-   "Ayacucho",
-   "Promo del local",
-   "precio",
    50.0,
    60.0,
    "",
@@ -807,25 +446,6 @@
    70.0,
    90.0,
    "",
-   "",
-   "Ruta Imperial de Vilcashuamán · medio día",
-   "La ofrece Morochucos Reps · pregunta si el precio es por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Ayacucho",
-    "url": "https://www.ytuqueplanes.com/ofertas/ruta-imperial-de-vilcashuaman-1695"
-   }
-  ],
-  [
-   "Ayacucho",
-   "Promo del local",
-   "precio",
-   70.0,
-   90.0,
-   "",
    "2026-12-31",
    "Tour Vilcashuamán e Intihuatana · día completo",
    "La ofrece Huancaraylla Tours Peru · precio por persona",
@@ -855,44 +475,6 @@
     "canal": "WEB",
     "dest": "Cajamarca",
     "url": "https://www.ytuqueplanes.com/ofertas/ruta-dorada-del-jequetepeque-1645"
-   }
-  ],
-  [
-   "Cajamarca",
-   "Promo del local",
-   "precio",
-   1500.0,
-   1700.0,
-   "",
-   "",
-   "Cajamarca Imperial 5D · 5 días / 4 noches",
-   "La ofrece Perú Together Travel · precio por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Cajamarca",
-    "url": "https://www.ytuqueplanes.com/ofertas/cajamarca-imperial-5d-273"
-   }
-  ],
-  [
-   "Cajamarca",
-   "Promo del local",
-   "precio",
-   1800.0,
-   2100.0,
-   "",
-   "",
-   "Semana Santa en Cajamarca 4D 2026 · 4 días / 3 noches",
-   "La ofrece Perú Together Travel · precio por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Cajamarca",
-    "url": "https://www.ytuqueplanes.com/ofertas/semana-santa-en-cajamarca-4d-2026-272"
    }
   ],
   [
@@ -956,25 +538,6 @@
    "Cajamarca",
    "Promo del local",
    "precio",
-   380.0,
-   430.0,
-   "",
-   "",
-   "Cajamarca a tu alcance · 3 días / 2 noches",
-   "La ofrece Sierra Dorada Viajes y Turismo · mínimo 2 personas · precio por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Cajamarca",
-    "url": "https://www.ytuqueplanes.com/ofertas/cajamarca-a-tu-alcance-49"
-   }
-  ],
-  [
-   "Cajamarca",
-   "Promo del local",
-   "precio",
    410.0,
    460.0,
    "",
@@ -1007,82 +570,6 @@
     "canal": "WEB",
     "dest": "Cajamarca",
     "url": "https://www.ytuqueplanes.com/ofertas/cajamarca-majestuosa538862276"
-   }
-  ],
-  [
-   "Cajamarca",
-   "Promo del local",
-   "precio",
-   490.0,
-   570.0,
-   "",
-   "",
-   "Cajamarca Te Espera · 4 días / 3 noches",
-   "La ofrece Sierra Dorada Viajes y Turismo · mínimo 2 personas · precio por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Cajamarca",
-    "url": "https://www.ytuqueplanes.com/ofertas/cajamarca-te-espera-48"
-   }
-  ],
-  [
-   "Cajamarca",
-   "Promo del local",
-   "precio",
-   640.0,
-   715.0,
-   "",
-   "",
-   "Descubre Cajamarca · 5 días / 4 noches",
-   "La ofrece Sierra Dorada Viajes y Turismo · mínimo 2 personas · precio por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Cajamarca",
-    "url": "https://www.ytuqueplanes.com/ofertas/descubre-cajamarca-61"
-   }
-  ],
-  [
-   "Cajamarca",
-   "Promo del local",
-   "precio",
-   850.0,
-   960.0,
-   "",
-   "",
-   "Cajamarca Clásica 3D · 3 días / 2 noches",
-   "La ofrece Perú Together Travel · mínimo 2 personas · precio por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Cajamarca",
-    "url": "https://www.ytuqueplanes.com/ofertas/cajamarca-clasica-3d-271"
-   }
-  ],
-  [
-   "Cajamarca",
-   "Promo del local",
-   "precio",
-   979.0,
-   1299.0,
-   "",
-   "",
-   "Cajamarca Inolvidable · 5 días / 4 noches",
-   "La ofrece Elizabetravel · mínimo 2 personas · pregunta si el precio es por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Cajamarca",
-    "url": "https://www.ytuqueplanes.com/ofertas/cajamarca-inolvidable-5d-i-4n-1636"
    }
   ],
   [
@@ -1317,25 +804,6 @@
    "Cusco",
    "Promo del local",
    "precio",
-   1350.0,
-   1550.0,
-   "",
-   "",
-   "Cusco Mágico · 4 días / 3 noches",
-   "La ofrece Una Sola Ruta · mínimo 2 personas · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Cusco",
-    "url": "https://www.ytuqueplanes.com/ofertas/cusco-magico-67"
-   }
-  ],
-  [
-   "Cusco",
-   "Promo del local",
-   "precio",
    1370.0,
    1570.0,
    "",
@@ -1368,25 +836,6 @@
     "canal": "WEB",
     "dest": "Cusco",
     "url": "https://www.ytuqueplanes.com/ofertas/cusco-machupicchu-de-tus-suenos"
-   }
-  ],
-  [
-   "Cusco",
-   "Promo del local",
-   "precio",
-   1400.0,
-   1600.0,
-   "",
-   "2027-12-31",
-   "Cusco inolvidable · 3 días / 2 noches",
-   "La ofrece Amazon Tours · mínimo 2 personas · pregunta si el precio es por persona",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Cusco",
-    "url": "https://www.ytuqueplanes.com/ofertas/cusco-inolvidable-1790363295"
    }
   ],
   [
@@ -1444,25 +893,6 @@
     "canal": "WEB",
     "dest": "Cusco",
     "url": "https://www.ytuqueplanes.com/ofertas/cusco-de-tus-suenos-con-montana-de-colores-de-palcoyo"
-   }
-  ],
-  [
-   "Cusco",
-   "Promo del local",
-   "precio",
-   1500.0,
-   1666.7,
-   "",
-   "",
-   "Cusco Tradicional 4D · 4 días / 3 noches",
-   "La ofrece Perú Together Travel · precio por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Cusco",
-    "url": "https://www.ytuqueplanes.com/ofertas/cusco-tradicional-4d-291"
    }
   ],
   [
@@ -1583,44 +1013,6 @@
    "Cusco",
    "Promo del local",
    "precio",
-   168.0,
-   187.0,
-   "",
-   "",
-   "Tasty Pass – Pasaporte Gastronómico · día completo",
-   "La ofrece Escápate · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Cusco",
-    "url": "https://www.ytuqueplanes.com/ofertas/tasty-pass-pasaporte-gastronomico-1489"
-   }
-  ],
-  [
-   "Cusco",
-   "Promo del local",
-   "precio",
-   1891.0,
-   2103.0,
-   "",
-   "",
-   "Cusco Imperial · 5 días / 4 noches",
-   "La ofrece Más que vacaciones · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Cusco",
-    "url": "https://www.ytuqueplanes.com/ofertas/cusco-imperial-1687"
-   }
-  ],
-  [
-   "Cusco",
-   "Promo del local",
-   "precio",
    2088.0,
    2320.0,
    "",
@@ -1634,25 +1026,6 @@
     "canal": "WEB",
     "dest": "Cusco",
     "url": "https://www.ytuqueplanes.com/ofertas/valle-de-lares-nuna-andino71093933"
-   }
-  ],
-  [
-   "Cusco",
-   "Promo del local",
-   "precio",
-   2800.0,
-   3111.1,
-   "",
-   "2026-12-31",
-   "Cusco Imperial 5D · 5 días / 4 noches",
-   "La ofrece Perú Together Travel · precio por persona",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Cusco",
-    "url": "https://www.ytuqueplanes.com/ofertas/cusco-imperial-5d-292"
    }
   ],
   [
@@ -1710,25 +1083,6 @@
     "canal": "WEB",
     "dest": "Cusco",
     "url": "https://www.ytuqueplanes.com/ofertas/machupicchu-con-alojamiento"
-   }
-  ],
-  [
-   "Cusco",
-   "Promo del local",
-   "precio",
-   450.0,
-   500.0,
-   "",
-   "",
-   "Gastronomia ancestral: Preparación de Pachamanca · medio día",
-   "La ofrece Nassf Travel · mínimo 4 personas · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Cusco",
-    "url": "https://www.ytuqueplanes.com/ofertas/gastronomia-ancestral-preparacion-de-pachamanca-1614"
    }
   ],
   [
@@ -1925,25 +1279,6 @@
    "Cusco",
    "Promo del local",
    "precio",
-   600.0,
-   850.0,
-   "",
-   "2026-12-31",
-   "Machu Picchu Nacional · 3 días / 2 noches",
-   "La ofrece Amazon Tours · mínimo 2 personas · pregunta si el precio es por persona",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Cusco",
-    "url": "https://www.ytuqueplanes.com/ofertas/machu-picchu-nacional"
-   }
-  ],
-  [
-   "Cusco",
-   "Promo del local",
-   "precio",
    609.0,
    739.0,
    "",
@@ -2058,25 +1393,6 @@
    "Cusco",
    "Promo del local",
    "precio",
-   88.2,
-   98.0,
-   "",
-   "",
-   "Laguna Humantay – Imperdible Full Day · día completo",
-   "La ofrece Samex Tours Perú · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Cusco",
-    "url": "https://www.ytuqueplanes.com/ofertas/laguna-humantay-–-imperdible-full-day-27"
-   }
-  ],
-  [
-   "Cusco",
-   "Promo del local",
-   "precio",
    889.0,
    988.0,
    "",
@@ -2185,82 +1501,6 @@
     "canal": "WEB",
     "dest": "Cusco",
     "url": "https://www.ytuqueplanes.com/ofertas/manu-cultural-4d-1815"
-   }
-  ],
-  [
-   "Huancavelica",
-   "Promo del local",
-   "precio",
-   115.0,
-   129.0,
-   "",
-   "",
-   "La Ruta de la Alpaca · día completo",
-   "La ofrece Paccari Tours · mínimo 3 personas · precio por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Huancavelica",
-    "url": "https://www.ytuqueplanes.com/ofertas/la-ruta-de-la-alpaca-225"
-   }
-  ],
-  [
-   "Huancavelica",
-   "Promo del local",
-   "precio",
-   60.0,
-   67.0,
-   "",
-   "",
-   "Huancavelica Histórica · medio día",
-   "La ofrece Kusca Tours · mínimo 2 personas · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Huancavelica",
-    "url": "https://www.ytuqueplanes.com/ofertas/huancavelica-historica-335"
-   }
-  ],
-  [
-   "Huancavelica",
-   "Promo del local",
-   "precio",
-   99.0,
-   110.0,
-   "",
-   "",
-   "Espejo de Lagunas · día completo",
-   "La ofrece Kusca Tours · mínimo 3 personas · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Huancavelica",
-    "url": "https://www.ytuqueplanes.com/ofertas/espejo-de-lagunas-1340"
-   }
-  ],
-  [
-   "Huánuco",
-   "Promo del local",
-   "precio",
-   175.0,
-   200.0,
-   "",
-   "",
-   "Tingo María en 48 horas – Viaje corto, experiencia grande · 2 días / 1 noche",
-   "La ofrece Turismo en Ruedas · mínimo 2 personas · precio por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Huánuco",
-    "url": "https://www.ytuqueplanes.com/ofertas/tingo-maria-en-48-horas-viaje-corto-experiencia-grande-338"
    }
   ],
   [
@@ -2537,25 +1777,6 @@
    169.0,
    "",
    "2026-12-31",
-   "Ica y Paracas · día completo",
-   "La ofrece Explora 365 · pregunta si el precio es por persona · no vale en feriados",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Ica",
-    "url": "https://www.ytuqueplanes.com/ofertas/ica-y-paracas-168"
-   }
-  ],
-  [
-   "Ica",
-   "Promo del local",
-   "precio",
-   149.0,
-   169.0,
-   "",
-   "2026-12-31",
    "Paracas y Huacachina · día completo",
    "La ofrece Huella Perú Tours · precio por persona · no vale en feriados",
    "Y tú qué planes",
@@ -2622,25 +1843,6 @@
     "canal": "WEB",
     "dest": "Ica",
     "url": "https://www.ytuqueplanes.com/ofertas/full-day-paracas-ica-sol-y-diversion"
-   }
-  ],
-  [
-   "Ica",
-   "Promo del local",
-   "precio",
-   150.0,
-   250.0,
-   "",
-   "",
-   "City Tour en Ica y Huacachina · medio día",
-   "La ofrece Perú Together Travel · precio por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Ica",
-    "url": "https://www.ytuqueplanes.com/ofertas/city-tour-en-ica-y-huacachina-279"
    }
   ],
   [
@@ -2723,25 +1925,6 @@
    "Ica",
    "Promo del local",
    "precio",
-   190.0,
-   250.0,
-   "",
-   "",
-   "Escápate a Ica y disfruta en Serenity Lodge · 1 noche",
-   "La ofrece Serenity · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Hospedaje",
-    "canal": "WEB",
-    "dest": "Ica",
-    "url": "https://www.ytuqueplanes.com/ofertas/escapate-a-ica-y-disfruta-en-serenity-lodge-1610"
-   }
-  ],
-  [
-   "Ica",
-   "Promo del local",
-   "precio",
    195.0,
    220.0,
    "",
@@ -2780,25 +1963,6 @@
    "Ica",
    "Promo del local",
    "precio",
-   200.0,
-   300.0,
-   "",
-   "2026-12-31",
-   "Fin de Semana en Chincha · 2 días / 1 noche",
-   "La ofrece Qallwa Chincha · pregunta si el precio es por persona · no vale en feriados",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Hospedaje",
-    "canal": "WEB",
-    "dest": "Ica",
-    "url": "https://www.ytuqueplanes.com/ofertas/regalate-el-descanso-que-mereces-bajo-el-sol-de-chincha-219"
-   }
-  ],
-  [
-   "Ica",
-   "Promo del local",
-   "precio",
    225.0,
    255.0,
    "",
@@ -2831,25 +1995,6 @@
     "canal": "WEB",
     "dest": "Ica",
     "url": "https://www.ytuqueplanes.com/ofertas/aventura-en-ica-y-paracas-1135907338f2469872-827d-4122-bb82-8571bca36844"
-   }
-  ],
-  [
-   "Ica",
-   "Promo del local",
-   "precio",
-   250.0,
-   278.0,
-   "",
-   "",
-   "Ica - Paracas, la Magia del desierto y el mar · 2 días / 1 noche",
-   "La ofrece Viñas Travel Peru · mínimo 2 personas · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Ica",
-    "url": "https://www.ytuqueplanes.com/ofertas/ica-paracas-la-magia-del-desierto-y-el-mar-30"
    }
   ],
   [
@@ -2970,63 +2115,6 @@
    "Ica",
    "Promo del local",
    "precio",
-   450.0,
-   570.0,
-   "",
-   "",
-   "Escapada Romántica · 1 noche",
-   "La ofrece Serenity · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Hospedaje",
-    "canal": "WEB",
-    "dest": "Ica",
-    "url": "https://www.ytuqueplanes.com/ofertas/escapada-romantica-1684"
-   }
-  ],
-  [
-   "Ica",
-   "Promo del local",
-   "precio",
-   450.0,
-   580.0,
-   "",
-   "2027-12-31",
-   "Ica inolvidable · 3 días / 2 noches",
-   "La ofrece Amazon Tours · mínimo 2 personas · pregunta si el precio es por persona",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Ica",
-    "url": "https://www.ytuqueplanes.com/ofertas/ica-inolvidable"
-   }
-  ],
-  [
-   "Ica",
-   "Promo del local",
-   "precio",
-   470.0,
-   590.0,
-   "",
-   "",
-   "Caballos, Calma y Serenity Lodge · 1 noche",
-   "La ofrece Serenity · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Hospedaje",
-    "canal": "WEB",
-    "dest": "Ica",
-    "url": "https://www.ytuqueplanes.com/ofertas/caballos-calma-y-serenity-lodge-1669"
-   }
-  ],
-  [
-   "Ica",
-   "Promo del local",
-   "precio",
    595.0,
    665.0,
    "",
@@ -3040,25 +2128,6 @@
     "canal": "WEB",
     "dest": "Ica",
     "url": "https://www.ytuqueplanes.com/ofertas/ica-magica-desierto-dromedarios-y-mar-1828"
-   }
-  ],
-  [
-   "Ica",
-   "Promo del local",
-   "precio",
-   610.0,
-   890.0,
-   "",
-   "",
-   "Ica Express 2D · 2 días / 1 noche",
-   "La ofrece Perú Together Travel · mínimo 2 personas · precio por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Ica",
-    "url": "https://www.ytuqueplanes.com/ofertas/ica-express-2d-277"
    }
   ],
   [
@@ -3084,63 +2153,6 @@
    "Ica",
    "Promo del local",
    "precio",
-   805.0,
-   875.0,
-   "",
-   "",
-   "Pisco, mar y emociones: Ica y Paracas · 3 días / 2 noches",
-   "La ofrece Genesis Travel Reps · mínimo 2 personas · pregunta si el precio es por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Ica",
-    "url": "https://www.ytuqueplanes.com/ofertas/pisco-mar-y-emociones-ica-y-paracas"
-   }
-  ],
-  [
-   "Ica",
-   "Promo del local",
-   "precio",
-   890.0,
-   1100.0,
-   "",
-   "",
-   "Ica Clásica 3D · 3 días / 2 noches",
-   "La ofrece Perú Together Travel · mínimo 2 personas · precio por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Ica",
-    "url": "https://www.ytuqueplanes.com/ofertas/ica-clasica-3d-278"
-   }
-  ],
-  [
-   "Ica",
-   "Promo del local",
-   "precio",
-   95.0,
-   120.0,
-   "",
-   "",
-   "Aventura completa en Paracas: Islas Ballestas + Reserva Nacional · día completo",
-   "La ofrece Guia2 · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Ica",
-    "url": "https://www.ytuqueplanes.com/ofertas/aventura-completa-en-paracas-islas-ballestas-reserva-nacional-1776"
-   }
-  ],
-  [
-   "Ica",
-   "Promo del local",
-   "precio",
    99.0,
    120.0,
    "",
@@ -3154,25 +2166,6 @@
     "canal": "WEB",
     "dest": "Ica",
     "url": "https://www.ytuqueplanes.com/ofertas/dia-de-sol-en-playa-la-mina"
-   }
-  ],
-  [
-   "Junín",
-   "Promo del local",
-   "precio",
-   120.0,
-   150.0,
-   "",
-   "",
-   "Catarata Boca Tigre · día completo",
-   "La ofrece Tviajes · mínimo 2 personas · pregunta si el precio es por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Junín",
-    "url": "https://www.ytuqueplanes.com/ofertas/catarata-boca-tigre-1757"
    }
   ],
   [
@@ -3217,25 +2210,6 @@
    "Junín",
    "Promo del local",
    "precio",
-   135.0,
-   170.0,
-   "",
-   "2026-12-31",
-   "Selva Central Mágica · 2 días / 1 noche",
-   "La ofrece Ángel Aventura Tours · mínimo 2 personas · pregunta si el precio es por persona · no vale en feriados",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Junín",
-    "url": "https://www.ytuqueplanes.com/ofertas/selva-central-magica-142"
-   }
-  ],
-  [
-   "Junín",
-   "Promo del local",
-   "precio",
    1600.0,
    2200.0,
    "",
@@ -3255,44 +2229,6 @@
    "Junín",
    "Promo del local",
    "precio",
-   220.0,
-   260.0,
-   "",
-   "2026-12-31",
-   "Selva Central Herencia · 3 días / 2 noches",
-   "La ofrece Ángel Aventura Tours · mínimo 2 personas · pregunta si el precio es por persona · no vale en feriados",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Junín",
-    "url": "https://www.ytuqueplanes.com/ofertas/selva-central-herencia-144"
-   }
-  ],
-  [
-   "Junín",
-   "Promo del local",
-   "precio",
-   220.0,
-   260.0,
-   "",
-   "2026-12-31",
-   "Selva Central Tradicional · 3 días / 2 noches",
-   "La ofrece Ángel Aventura Tours · mínimo 2 personas · pregunta si el precio es por persona · no vale en feriados",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Junín",
-    "url": "https://www.ytuqueplanes.com/ofertas/selva-central-tradicional-143"
-   }
-  ],
-  [
-   "Junín",
-   "Promo del local",
-   "precio",
    2520.0,
    2800.0,
    "",
@@ -3306,44 +2242,6 @@
     "canal": "WEB",
     "dest": "Junín",
     "url": "https://www.ytuqueplanes.com/ofertas/selva-central-1782"
-   }
-  ],
-  [
-   "Junín",
-   "Promo del local",
-   "precio",
-   395.0,
-   455.0,
-   "",
-   "2026-12-31",
-   "Selva Central Maravillosa · 4 días / 3 noches",
-   "La ofrece Ángel Aventura Tours · pregunta si el precio es por persona · no vale en feriados",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Junín",
-    "url": "https://www.ytuqueplanes.com/ofertas/selva-central-maravillosa-145"
-   }
-  ],
-  [
-   "Junín",
-   "Promo del local",
-   "precio",
-   45.0,
-   55.0,
-   "",
-   "",
-   "Full day Tarma · día completo",
-   "La ofrece Max Aventura · pregunta si el precio es por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Junín",
-    "url": "https://www.ytuqueplanes.com/ofertas/full-day-en-tarma-171"
    }
   ],
   [
@@ -3423,63 +2321,6 @@
    }
   ],
   [
-   "Junín",
-   "Promo del local",
-   "precio",
-   80.0,
-   100.0,
-   "",
-   "",
-   "Experiencia Perené · día completo",
-   "La ofrece Tviajes · pregunta si el precio es por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Junín",
-    "url": "https://www.ytuqueplanes.com/ofertas/experiencia-perene-1759"
-   }
-  ],
-  [
-   "La Libertad",
-   "Promo del local",
-   "precio",
-   1100.0,
-   1222.2,
-   "",
-   "",
-   "Ruta Moche: Historia y Misterio 4D · 4 días / 3 noches",
-   "La ofrece Perú Together Travel · precio por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "La Libertad",
-    "url": "https://www.ytuqueplanes.com/ofertas/ruta-moche-historia-y-misterio-4d-238"
-   }
-  ],
-  [
-   "La Libertad",
-   "Promo del local",
-   "precio",
-   130.0,
-   170.0,
-   "",
-   "",
-   "Salpo Mágico · medio día",
-   "La ofrece Perú Together Travel · precio por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "La Libertad",
-    "url": "https://www.ytuqueplanes.com/ofertas/salpo-magico-309"
-   }
-  ],
-  [
    "La Libertad",
    "Promo del local",
    "precio",
@@ -3534,25 +2375,6 @@
     "canal": "WEB",
     "dest": "La Libertad",
     "url": "https://www.ytuqueplanes.com/ofertas/canoncillo-bosque-de-vida"
-   }
-  ],
-  [
-   "La Libertad",
-   "Promo del local",
-   "precio",
-   1800.0,
-   2000.0,
-   "",
-   "",
-   "Ruta Nororiental: Trujillo y Cajamarca deluxe · 6 días / 5 noches",
-   "La ofrece TM Travel · mínimo 4 personas · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "La Libertad",
-    "url": "https://www.ytuqueplanes.com/ofertas/ruta-nororiental-trujillo-y-cajamarca-de-luxe-1487"
    }
   ],
   [
@@ -3629,25 +2451,6 @@
     "canal": "WEB",
     "dest": "La Libertad",
     "url": "https://www.ytuqueplanes.com/ofertas/chan-chan-por-la-manana-127"
-   }
-  ],
-  [
-   "La Libertad",
-   "Promo del local",
-   "precio",
-   50.0,
-   70.0,
-   "",
-   "",
-   "City Tour Trujillo · medio día",
-   "La ofrece Perú Together Travel · mínimo 2 personas · precio por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "La Libertad",
-    "url": "https://www.ytuqueplanes.com/ofertas/city-tour-trujillo-304"
    }
   ],
   [
@@ -3750,25 +2553,6 @@
    "Promo del local",
    "precio",
    60.0,
-   66.7,
-   "",
-   "2026-12-31",
-   "Full Day Trujillo Tradicional · día completo",
-   "La ofrece Perú Together Travel · precio por persona",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "La Libertad",
-    "url": "https://www.ytuqueplanes.com/ofertas/full-day-trujillo-tradicional--253"
-   }
-  ],
-  [
-   "La Libertad",
-   "Promo del local",
-   "precio",
-   60.0,
    70.0,
    "",
    "",
@@ -3781,25 +2565,6 @@
     "canal": "WEB",
     "dest": "La Libertad",
     "url": "https://www.ytuqueplanes.com/ofertas/los-secretos-de-la-dama-de-cao"
-   }
-  ],
-  [
-   "La Libertad",
-   "Promo del local",
-   "precio",
-   60.0,
-   70.0,
-   "",
-   "2026-12-31",
-   "Tour Trujillo Full Day · día completo",
-   "La ofrece Perú Together Travel · precio por persona",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "La Libertad",
-    "url": "https://www.ytuqueplanes.com/ofertas/tour-trujillo-full-day-1452"
    }
   ],
   [
@@ -3857,44 +2622,6 @@
     "canal": "WEB",
     "dest": "La Libertad",
     "url": "https://www.ytuqueplanes.com/ofertas/trujillo-en-su-esplendor"
-   }
-  ],
-  [
-   "La Libertad",
-   "Promo del local",
-   "precio",
-   690.0,
-   766.7,
-   "",
-   "2026-12-31",
-   "Trujillo Milenario 4D · 4 días / 3 noches",
-   "La ofrece Perú Together Travel · precio por persona",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "La Libertad",
-    "url": "https://www.ytuqueplanes.com/ofertas/trujillo-milenario-4d-237"
-   }
-  ],
-  [
-   "La Libertad",
-   "Promo del local",
-   "precio",
-   740.0,
-   0,
-   "",
-   "2027-12-31",
-   "Trujillo inolvidable · 3 días / 2 noches",
-   "La ofrece Amazon Tours · pregunta si el precio es por persona",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "La Libertad",
-    "url": "https://www.ytuqueplanes.com/ofertas/trujillo-inolvidable"
    }
   ],
   [
@@ -3971,63 +2698,6 @@
     "canal": "WEB",
     "dest": "La Libertad",
     "url": "https://www.ytuqueplanes.com/ofertas/cascas-un-encanto-visitalo"
-   }
-  ],
-  [
-   "La Libertad",
-   "Promo del local",
-   "precio",
-   90.0,
-   135.0,
-   "",
-   "",
-   "El Brujo y Dama de Cao · medio día",
-   "La ofrece Perú Together Travel · precio por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "La Libertad",
-    "url": "https://www.ytuqueplanes.com/ofertas/el-brujo-y-dama-de-cao-305"
-   }
-  ],
-  [
-   "La Libertad",
-   "Promo del local",
-   "precio",
-   95.0,
-   120.0,
-   "",
-   "",
-   "Full Day Cascas, La Ruta del Vino · día completo",
-   "La ofrece Ayni Forest · precio por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "La Libertad",
-    "url": "https://www.ytuqueplanes.com/ofertas/full-day-cascas-la-ruta-del-vino-1651"
-   }
-  ],
-  [
-   "La Libertad",
-   "Promo del local",
-   "precio",
-   950.0,
-   1100.0,
-   "",
-   "",
-   "Ruta Clásica Nororiental: Trujillo y Cajamarca · 4 días / 3 noches",
-   "La ofrece TM Travel · pregunta si el precio es por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "La Libertad",
-    "url": "https://www.ytuqueplanes.com/ofertas/ruta-clasica-nororiental-trujillo-y-cajamarca-1488"
    }
   ],
   [
@@ -4180,101 +2850,6 @@
     "canal": "WEB",
     "dest": "Lambayeque",
     "url": "https://www.ytuqueplanes.com/ofertas/la-ruta-del-papa-leon-xiv-en-chiclayo-1653"
-   }
-  ],
-  [
-   "Lambayeque",
-   "Promo del local",
-   "precio",
-   240.0,
-   270.0,
-   "",
-   "",
-   "Ruta de la Gracia: Pasos del Papa León XIV en Chiclayo · día completo",
-   "La ofrece Millones Tours · mínimo 2 personas · pregunta si el precio es por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Lambayeque",
-    "url": "https://www.ytuqueplanes.com/ofertas/ruta-de-la-gracia-pasos-del-papa-leon-xiv-en-chiclayo-56"
-   }
-  ],
-  [
-   "Lambayeque",
-   "Promo del local",
-   "precio",
-   250.0,
-   280.0,
-   "",
-   "",
-   "Ruta de León: El Milagro de la Fe y la Tradición Etenana · día completo",
-   "La ofrece Millones Tours · mínimo 2 personas · pregunta si el precio es por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Lambayeque",
-    "url": "https://www.ytuqueplanes.com/ofertas/ruta-de-leon-el-milagro-de-la-fe-y-la-tradicion-etenana-195"
-   }
-  ],
-  [
-   "Lambayeque",
-   "Promo del local",
-   "precio",
-   70.0,
-   80.0,
-   "",
-   "",
-   "Tesoro de Sipán · día completo",
-   "La ofrece Moche Tours Chiclayo · pregunta si el precio es por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Lambayeque",
-    "url": "https://www.ytuqueplanes.com/ofertas/tesoro-de-sipan-1388"
-   }
-  ],
-  [
-   "Lambayeque",
-   "Promo del local",
-   "precio",
-   80.0,
-   110.0,
-   "",
-   "",
-   "El Camino del Papa en Chiclayo · día completo",
-   "La ofrece Munay-ki Travel y Tours · mínimo 3 personas · pregunta si el precio es por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Lambayeque",
-    "url": "https://www.ytuqueplanes.com/ofertas/el-camino-del-papa-en-chiclayo-211"
-   }
-  ],
-  [
-   "Lambayeque",
-   "Promo del local",
-   "precio",
-   85.0,
-   110.0,
-   "",
-   "",
-   "Huellas del Señor de Sipán · día completo",
-   "La ofrece Munay-ki Travel y Tours · mínimo 2 personas · pregunta si el precio es por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Lambayeque",
-    "url": "https://www.ytuqueplanes.com/ofertas/huellas-del-senor-de-sipan-208"
    }
   ],
   [
@@ -4471,25 +3046,6 @@
    "Lima",
    "Promo del local",
    "precio",
-   269.0,
-   369.0,
-   "",
-   "",
-   "¡Desconexión y Aventura en San Buenaventura! · 1 noche",
-   "La ofrece Hotel El Paraíso de San Buenaventura · mínimo 2 personas · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Hospedaje",
-    "canal": "WEB",
-    "dest": "Lima",
-    "url": "https://www.ytuqueplanes.com/ofertas/aventura-en-san-buenaventura-89"
-   }
-  ],
-  [
-   "Lima",
-   "Promo del local",
-   "precio",
    305.0,
    339.0,
    "",
@@ -4566,44 +3122,6 @@
    "Lima",
    "Promo del local",
    "precio",
-   602.0,
-   700.0,
-   "",
-   "",
-   "Tour privado Caral · día completo",
-   "La ofrece Blue Turist · pregunta si el precio es por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Lima",
-    "url": "https://www.ytuqueplanes.com/ofertas/full-day---tour-privado-caral-1324"
-   }
-  ],
-  [
-   "Lima",
-   "Promo del local",
-   "precio",
-   799.0,
-   1199.0,
-   "",
-   "",
-   "¡Conoce Machu Picchu Limeño! · 3 noches",
-   "La ofrece Hotel El Paraíso de San Buenaventura · mínimo 2 personas · pregunta si el precio es por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Hospedaje",
-    "canal": "WEB",
-    "dest": "Lima",
-    "url": "https://www.ytuqueplanes.com/ofertas/semana-santa-en-machu-picchu-limeno-94"
-   }
-  ],
-  [
-   "Lima",
-   "Promo del local",
-   "precio",
    99.0,
    115.0,
    "",
@@ -4636,82 +3154,6 @@
     "canal": "WEB",
     "dest": "Lima",
     "url": "https://www.ytuqueplanes.com/ofertas/bicitour-entre-olivos-y-el-mar"
-   }
-  ],
-  [
-   "Loreto",
-   "Promo del local",
-   "precio",
-   1689.0,
-   1899.0,
-   "",
-   "",
-   "Boat Camp · 4 días / 3 noches",
-   "La ofrece Iquitos 24 · mínimo 4 personas · pregunta si el precio es por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Loreto",
-    "url": "https://www.ytuqueplanes.com/ofertas/boat-camp-120"
-   }
-  ],
-  [
-   "Loreto",
-   "Promo del local",
-   "precio",
-   1820.0,
-   2023.0,
-   "",
-   "",
-   "Iquitos: vive la magia de la Amazonía · 4 días / 3 noches",
-   "La ofrece Más que vacaciones · mínimo 2 personas · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Loreto",
-    "url": "https://www.ytuqueplanes.com/ofertas/tarapoto-y-laguna-azul-1670"
-   }
-  ],
-  [
-   "Loreto",
-   "Promo del local",
-   "precio",
-   195.0,
-   225.0,
-   "",
-   "2026-12-31",
-   "Full day - Río Amazonas · día completo",
-   "La ofrece Ecological Jungle Trips · pregunta si el precio es por persona",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Loreto",
-    "url": "https://www.ytuqueplanes.com/ofertas/full-days--rio-amazonas-62"
-   }
-  ],
-  [
-   "Loreto",
-   "Promo del local",
-   "precio",
-   1985.0,
-   2206.0,
-   "",
-   "",
-   "Irapay: aventura y cultura en Iquitos · 4 días / 3 noches",
-   "La ofrece Más que vacaciones · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Loreto",
-    "url": "https://www.ytuqueplanes.com/ofertas/irapay-selva-rio-y-comunidad-nativa-en-iquitos-1682"
    }
   ],
   [
@@ -4775,44 +3217,6 @@
    "Loreto",
    "Promo del local",
    "precio",
-   450.0,
-   500.0,
-   "",
-   "",
-   "Avatar Canopy Park certificado en Loreto · 2 días / 1 noche",
-   "La ofrece Avatar Amazon Lodge & Canopy Park · mínimo 2 personas · pregunta si el precio es por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Loreto",
-    "url": "https://www.ytuqueplanes.com/ofertas/avatar-canopy-park-certificado-en-loreto"
-   }
-  ],
-  [
-   "Loreto",
-   "Promo del local",
-   "precio",
-   450.0,
-   750.0,
-   "",
-   "2027-12-31",
-   "Iquitos inolvidable · 3 días / 2 noches",
-   "La ofrece Amazon Tours · mínimo 2 personas · precio por persona",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Loreto",
-    "url": "https://www.ytuqueplanes.com/ofertas/iquitos-inolvidable"
-   }
-  ],
-  [
-   "Loreto",
-   "Promo del local",
-   "precio",
    550.0,
    700.0,
    "",
@@ -4864,25 +3268,6 @@
     "canal": "WEB",
     "dest": "Loreto",
     "url": "https://www.ytuqueplanes.com/ofertas/paquete-aventurero-3d-2n-65"
-   }
-  ],
-  [
-   "Loreto",
-   "Promo del local",
-   "precio",
-   720.0,
-   800.0,
-   "",
-   "",
-   "Naturaleza, deportes y aventura · 3 días / 2 noches",
-   "La ofrece Avatar Amazon Lodge & Canopy Park · pregunta si el precio es por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Loreto",
-    "url": "https://www.ytuqueplanes.com/ofertas/naturaleza-deportes-y-aventura"
    }
   ],
   [
@@ -4959,82 +3344,6 @@
     "canal": "WEB",
     "dest": "Madre de Dios",
     "url": "https://www.ytuqueplanes.com/ofertas/rumbo-a-tambopata-aventura-pura"
-   }
-  ],
-  [
-   "Madre de Dios",
-   "Promo del local",
-   "precio",
-   1598.0,
-   1776.0,
-   "",
-   "",
-   "Rumbo a Tambopata · 4 días / 3 noches",
-   "La ofrece Más que vacaciones · mínimo 2 personas · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Madre de Dios",
-    "url": "https://www.ytuqueplanes.com/ofertas/rumbo-a-tambopata-1686"
-   }
-  ],
-  [
-   "Madre de Dios",
-   "Promo del local",
-   "precio",
-   2601.9,
-   2891.0,
-   "",
-   "",
-   "Aventura Tropical en Madre de Dios · 5 días / 4 noches",
-   "La ofrece Hacienda Herrera Tambopata · mínimo 2 personas · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Madre de Dios",
-    "url": "https://www.ytuqueplanes.com/ofertas/aventura-tropical-325"
-   }
-  ],
-  [
-   "Madre de Dios",
-   "Promo del local",
-   "precio",
-   450.0,
-   500.0,
-   "",
-   "",
-   "Disfruta la Selva Sur en Monte Amazónico · 2 días / 1 noche",
-   "La ofrece Monte Amazónico · pregunta si el precio es por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Hospedaje",
-    "canal": "WEB",
-    "dest": "Madre de Dios",
-    "url": "https://www.ytuqueplanes.com/ofertas/eco-jungle-01-tour-2-dias--1-noche-115"
-   }
-  ],
-  [
-   "Madre de Dios",
-   "Promo del local",
-   "precio",
-   630.0,
-   700.0,
-   "",
-   "",
-   "Pernocta en la selva Sur · 3 días / 2 noches",
-   "La ofrece Monte Amazónico · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Hospedaje",
-    "canal": "WEB",
-    "dest": "Madre de Dios",
-    "url": "https://www.ytuqueplanes.com/ofertas/pernocta-en-la-selva-sur--138"
    }
   ],
   [
@@ -5133,44 +3442,6 @@
    }
   ],
   [
-   "Moquegua",
-   "Promo del local",
-   "precio",
-   650.0,
-   790.0,
-   "",
-   "2026-12-31",
-   "Moquegua inolvidable · 3 días / 2 noches",
-   "La ofrece Amazon Tours · mínimo 2 personas · pregunta si el precio es por persona",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Moquegua",
-    "url": "https://www.ytuqueplanes.com/ofertas/moquegua-inolvidable"
-   }
-  ],
-  [
-   "Pasco",
-   "Promo del local",
-   "precio",
-   100.0,
-   180.0,
-   "",
-   "2026-12-31",
-   "Yanachaga Chemillen · medio día",
-   "La ofrece Amazon Tours · pregunta si el precio es por persona",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Pasco",
-    "url": "https://www.ytuqueplanes.com/ofertas/yanachaga-chemillen"
-   }
-  ],
-  [
    "Pasco",
    "Promo del local",
    "precio",
@@ -5206,25 +3477,6 @@
     "canal": "WEB",
     "dest": "Pasco",
     "url": "https://www.ytuqueplanes.com/ofertas/oxapampa-inolvidable7576408114ca7b21a-06fa-4513-b85a-2f67c84069ae"
-   }
-  ],
-  [
-   "Pasco",
-   "Promo del local",
-   "precio",
-   230.0,
-   270.0,
-   "",
-   "",
-   "Oxapampa para Aventureros · 3 días / 2 noches",
-   "La ofrece Oxatours Nuevas Rutas · mínimo 2 personas · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Pasco",
-    "url": "https://www.ytuqueplanes.com/ofertas/oxapampa-para-aventureros-1364"
    }
   ],
   [
@@ -5288,25 +3540,6 @@
    "Pasco",
    "Promo del local",
    "precio",
-   680.0,
-   860.0,
-   "",
-   "",
-   "Hola Oxapampa · 3 días / 2 noches",
-   "La ofrece Una Sola Ruta · mínimo 2 personas · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Pasco",
-    "url": "https://www.ytuqueplanes.com/ofertas/hola-oxapampa-66"
-   }
-  ],
-  [
-   "Pasco",
-   "Promo del local",
-   "precio",
    782.0,
    869.0,
    "",
@@ -5320,44 +3553,6 @@
     "canal": "WEB",
     "dest": "Pasco",
     "url": "https://www.ytuqueplanes.com/ofertas/colonias-austriaco-aleman-319"
-   }
-  ],
-  [
-   "Piura",
-   "Promo del local",
-   "precio",
-   100.0,
-   140.0,
-   "",
-   "",
-   "Ruta Corta del León XIV - Chulucanas · medio día",
-   "La ofrece Ideas Piura Tours · pregunta si el precio es por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Piura",
-    "url": "https://www.ytuqueplanes.com/ofertas/ruta-corta-del-papa-leon-xiv---half-day-179"
-   }
-  ],
-  [
-   "Piura",
-   "Promo del local",
-   "precio",
-   120.0,
-   140.0,
-   "",
-   "",
-   "Piura Colonial y Catacaos artesanal · día completo",
-   "La ofrece Canechi Tours · mínimo 2 personas · precio por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Piura",
-    "url": "https://www.ytuqueplanes.com/ofertas/piura-colonial-y-catacaos-artesanal-200"
    }
   ],
   [
@@ -5415,44 +3610,6 @@
     "canal": "WEB",
     "dest": "Piura",
     "url": "https://www.ytuqueplanes.com/ofertas/piura-y-tumbes-un-viaje-al-corazon-del-verano-eterno-136"
-   }
-  ],
-  [
-   "Piura",
-   "Promo del local",
-   "precio",
-   354.0,
-   394.0,
-   "",
-   "",
-   "Máncora, Punta Sal y Zorritos · 4 días / 3 noches",
-   "La ofrece Más que vacaciones · mínimo 2 personas · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Piura",
-    "url": "https://www.ytuqueplanes.com/ofertas/entre-playas-y-atardeceres-mancora-punta-sal-y-zorritos-1685"
-   }
-  ],
-  [
-   "Piura",
-   "Promo del local",
-   "precio",
-   520.0,
-   720.0,
-   "",
-   "",
-   "Costa Natural · 3 días / 2 noches",
-   "La ofrece Una Sola Ruta · mínimo 2 personas · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Piura",
-    "url": "https://www.ytuqueplanes.com/ofertas/costa-natural-91"
    }
   ],
   [
@@ -5535,25 +3692,6 @@
    "Puno",
    "Promo del local",
    "precio",
-   1305.0,
-   1450.0,
-   "",
-   "",
-   "Titicaca 360° · 4 días / 3 noches",
-   "La ofrece Titicaca Experiences · precio por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Puno",
-    "url": "https://www.ytuqueplanes.com/ofertas/titicaca-360-152"
-   }
-  ],
-  [
-   "Puno",
-   "Promo del local",
-   "precio",
    148.0,
    165.0,
    "",
@@ -5567,25 +3705,6 @@
     "canal": "WEB",
     "dest": "Puno",
     "url": "https://www.ytuqueplanes.com/ofertas/city-tour-puno-avistamiento-de-colibries-1515"
-   }
-  ],
-  [
-   "Puno",
-   "Promo del local",
-   "precio",
-   1534.5,
-   1705.0,
-   "",
-   "",
-   "Puno Te Sorprende · 5 días / 4 noches",
-   "La ofrece GESAM Viajes y Turismo · mínimo 2 personas · pregunta si el precio es por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Puno",
-    "url": "https://www.ytuqueplanes.com/ofertas/puno-te-sorprende-57"
    }
   ],
   [
@@ -5725,44 +3844,6 @@
    "Puno",
    "Promo del local",
    "precio",
-   40.0,
-   60.0,
-   "",
-   "",
-   "City Tour Puno · medio día",
-   "La ofrece GESAM Viajes y Turismo · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Puno",
-    "url": "https://www.ytuqueplanes.com/ofertas/city-tour-puno-213"
-   }
-  ],
-  [
-   "Puno",
-   "Promo del local",
-   "precio",
-   54.0,
-   60.0,
-   "",
-   "",
-   "Sillustani · medio día",
-   "La ofrece GESAM Viajes y Turismo · mínimo 2 personas · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Puno",
-    "url": "https://www.ytuqueplanes.com/ofertas/sillustani-214"
-   }
-  ],
-  [
-   "Puno",
-   "Promo del local",
-   "precio",
    655.0,
    786.0,
    "",
@@ -5801,25 +3882,6 @@
    "Puno",
    "Promo del local",
    "precio",
-   720.0,
-   800.0,
-   "",
-   "",
-   "Puno Tradicional · 4 días / 3 noches",
-   "La ofrece GESAM Viajes y Turismo · mínimo 2 personas · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Puno",
-    "url": "https://www.ytuqueplanes.com/ofertas/puno-tradicional-73"
-   }
-  ],
-  [
-   "Puno",
-   "Promo del local",
-   "precio",
    789.0,
    950.0,
    "",
@@ -5839,25 +3901,6 @@
    "Puno",
    "Promo del local",
    "precio",
-   872.5,
-   970.0,
-   "",
-   "",
-   "Puno Tradicional Glamuroso · 4 días / 3 noches",
-   "La ofrece GESAM Viajes y Turismo · mínimo 2 personas · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Puno",
-    "url": "https://www.ytuqueplanes.com/ofertas/puno-tradicional-glamuroso-218"
-   }
-  ],
-  [
-   "Puno",
-   "Promo del local",
-   "precio",
    995.0,
    1194.0,
    "",
@@ -5871,63 +3914,6 @@
     "canal": "WEB",
     "dest": "Puno",
     "url": "https://www.ytuqueplanes.com/ofertas/anapia-inolvidable"
-   }
-  ],
-  [
-   "San Martín",
-   "Promo del local",
-   "precio",
-   1103.0,
-   1226.0,
-   "",
-   "",
-   "Tarapoto: cataratas, Lamas y Laguna Azul · 4 días / 3 noches",
-   "La ofrece Más que vacaciones · mínimo 2 personas · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "San Martín",
-    "url": "https://www.ytuqueplanes.com/ofertas/tarapoto-y-laguna-azul-1672"
-   }
-  ],
-  [
-   "San Martín",
-   "Promo del local",
-   "precio",
-   1180.0,
-   1312.0,
-   "",
-   "",
-   "Tarapoto y Sauce: 2 noches de aventura · 4 días / 3 noches",
-   "La ofrece Más que vacaciones · mínimo 2 personas · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "San Martín",
-    "url": "https://www.ytuqueplanes.com/ofertas/tarapoto-y-laguna-azul-1670"
-   }
-  ],
-  [
-   "San Martín",
-   "Promo del local",
-   "precio",
-   128.0,
-   150.0,
-   "",
-   "",
-   "Full Day Apu Samay · 2 días / 1 noche",
-   "La ofrece Apu Samay Nature Lodge · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Hospedaje",
-    "canal": "WEB",
-    "dest": "San Martín",
-    "url": "https://www.ytuqueplanes.com/ofertas/full-day-apu-samay-153"
    }
   ],
   [
@@ -5966,25 +3952,6 @@
     "canal": "WEB",
     "dest": "San Martín",
     "url": "https://www.ytuqueplanes.com/ofertas/escapadita-de-soltero-a-tarapoto"
-   }
-  ],
-  [
-   "San Martín",
-   "Promo del local",
-   "precio",
-   230.0,
-   256.0,
-   "",
-   "",
-   "Noche de Selva Apu Samay · 2 días / 1 noche",
-   "La ofrece Apu Samay Nature Lodge · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Hospedaje",
-    "canal": "WEB",
-    "dest": "San Martín",
-    "url": "https://www.ytuqueplanes.com/ofertas/noche-de-selva-apu-samay-154"
    }
   ],
   [
@@ -6048,25 +4015,6 @@
    "San Martín",
    "Promo del local",
    "precio",
-   460.0,
-   512.0,
-   "",
-   "",
-   "Desconexión en Apu Samay · 3 días / 2 noches",
-   "La ofrece Apu Samay Nature Lodge · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Hospedaje",
-    "canal": "WEB",
-    "dest": "San Martín",
-    "url": "https://www.ytuqueplanes.com/ofertas/desconexion-apu-samay-147"
-   }
-  ],
-  [
-   "San Martín",
-   "Promo del local",
-   "precio",
    485.0,
    515.0,
    "",
@@ -6099,63 +4047,6 @@
     "canal": "WEB",
     "dest": "San Martín",
     "url": "https://www.ytuqueplanes.com/ofertas/tarapoto-deslumbrante1079866983"
-   }
-  ],
-  [
-   "San Martín",
-   "Promo del local",
-   "precio",
-   666.0,
-   740.0,
-   "",
-   "",
-   "Alto Mayo fascinante: entre aguas cristalinas y tradiciones · 3 días / 2 noches",
-   "La ofrece Selene Tours · mínimo 3 personas · pregunta si el precio es por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "San Martín",
-    "url": "https://www.ytuqueplanes.com/ofertas/alto-mayo-fascinante-entre-aguas-cristalinas-y-tradiciones-1768"
-   }
-  ],
-  [
-   "San Martín",
-   "Promo del local",
-   "precio",
-   690.0,
-   768.0,
-   "",
-   "",
-   "Desconexión Profunda Apu Samay · 4 días / 3 noches",
-   "La ofrece Apu Samay Nature Lodge · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Hospedaje",
-    "canal": "WEB",
-    "dest": "San Martín",
-    "url": "https://www.ytuqueplanes.com/ofertas/desconexion-profunda-apu-samay-155"
-   }
-  ],
-  [
-   "Tacna",
-   "Promo del local",
-   "precio",
-   100.0,
-   150.0,
-   "",
-   "2026-12-31",
-   "Ruta de las Artesanías Tacneñas · día completo",
-   "La ofrece Descumbre operador de turismo · mínimo 4 personas · pregunta si el precio es por persona",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Tacna",
-    "url": "https://www.ytuqueplanes.com/ofertas/ruta-de-las-artesanias-tacnenas-45"
    }
   ],
   [
@@ -6238,25 +4129,6 @@
    "Tumbes",
    "Promo del local",
    "precio",
-   108.0,
-   120.0,
-   "",
-   "",
-   "Manglares de Tumbes + cocodrilos + cooking class · medio día",
-   "La ofrece Like in House Tumbes · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Tumbes",
-    "url": "https://www.ytuqueplanes.com/ofertas/manglares-de-tumbes-cocodrilos-cooking-class-1654"
-   }
-  ],
-  [
-   "Tumbes",
-   "Promo del local",
-   "precio",
    145.0,
    155.0,
    "",
@@ -6270,25 +4142,6 @@
     "canal": "WEB",
     "dest": "Tumbes",
     "url": "https://www.ytuqueplanes.com/ofertas/cerros-de-amotape-un-tesoro-natural"
-   }
-  ],
-  [
-   "Tumbes",
-   "Promo del local",
-   "precio",
-   1460.0,
-   1622.2,
-   "",
-   "",
-   "Tumbes Impresionante 4D · 4 días / 3 noches",
-   "La ofrece Perú Together Travel · precio por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Tumbes",
-    "url": "https://www.ytuqueplanes.com/ofertas/tumbes-impresionante-4d-289"
    }
   ],
   [
@@ -6444,25 +4297,6 @@
    }
   ],
   [
-   "Tumbes",
-   "Promo del local",
-   "precio",
-   780.0,
-   860.0,
-   "",
-   "2026-12-31",
-   "Tumbes Inolvidable · 3 días / 2 noches",
-   "La ofrece Amazon Tours · mínimo 2 personas · precio por persona",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Tumbes",
-    "url": "https://www.ytuqueplanes.com/ofertas/tumbes-inolvidable"
-   }
-  ],
-  [
    "Ucayali",
    "Promo del local",
    "precio",
@@ -6485,25 +4319,6 @@
    "Ucayali",
    "Promo del local",
    "precio",
-   300.0,
-   400.0,
-   "",
-   "2026-12-31",
-   "Paquete 3D/2N Pucallpa Inolvidable · 3 días / 2 noches",
-   "La ofrece Qallwa Pucallpa · mínimo 2 personas · pregunta si el precio es por persona · no vale en feriados",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Hospedaje",
-    "canal": "WEB",
-    "dest": "Ucayali",
-    "url": "https://www.ytuqueplanes.com/ofertas/paquete-3d2n-pucallpa-inolvidable--186"
-   }
-  ],
-  [
-   "Ucayali",
-   "Promo del local",
-   "precio",
    370.0,
    480.0,
    "",
@@ -6517,82 +4332,6 @@
     "canal": "WEB",
     "dest": "Ucayali",
     "url": "https://www.ytuqueplanes.com/ofertas/ruteando-por-pucallpa"
-   }
-  ],
-  [
-   "Ucayali",
-   "Promo del local",
-   "precio",
-   780.0,
-   870.0,
-   "",
-   "2026-12-31",
-   "Pucallpa Relax · 4 días / 3 noches",
-   "La ofrece Pucallpa Amazon Tours · mínimo 2 personas · pregunta si el precio es por persona",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Ucayali",
-    "url": "https://www.ytuqueplanes.com/ofertas/pucallpa-relax-1325"
-   }
-  ],
-  [
-   "Áncash",
-   "Promo del local",
-   "precio",
-   165.0,
-   250.0,
-   "",
-   "2026-12-31",
-   "Casma Ciudad del Eterno Sol te espera · 2 días / 1 noche",
-   "La ofrece Qallwa Casma · pregunta si el precio es por persona · no vale en feriados",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Hospedaje",
-    "canal": "WEB",
-    "dest": "Áncash",
-    "url": "https://www.ytuqueplanes.com/ofertas/casma-ciudad-del-eterno-sol-te-espera-216"
-   }
-  ],
-  [
-   "Áncash",
-   "Promo del local",
-   "precio",
-   180.0,
-   200.0,
-   "",
-   "",
-   "Escalada en Roca - Los Olivos · día completo",
-   "La ofrece Climber Land · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Áncash",
-    "url": "https://www.ytuqueplanes.com/ofertas/escalada-en-roca---los-olivos-71"
-   }
-  ],
-  [
-   "Áncash",
-   "Promo del local",
-   "precio",
-   225.0,
-   260.0,
-   "",
-   "",
-   "Huaraz incomparable · 2 días / 1 noche",
-   "La ofrece Perú Servicios Turísticos · mínimo 2 personas · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Áncash",
-    "url": "https://www.ytuqueplanes.com/ofertas/huaraz-incomparable-64"
    }
   ],
   [
@@ -6637,25 +4376,6 @@
    "Áncash",
    "Promo del local",
    "precio",
-   359.0,
-   620.0,
-   "",
-   "",
-   "Huaraz Paraíso Andino · 3 días / 2 noches",
-   "La ofrece Peruvian Caminos · mínimo 2 personas · pregunta si el precio es por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Áncash",
-    "url": "https://www.ytuqueplanes.com/ofertas/huaraz-paraiso-andino-3d2n-194"
-   }
-  ],
-  [
-   "Áncash",
-   "Promo del local",
-   "precio",
    400.0,
    650.0,
    "",
@@ -6669,63 +4389,6 @@
     "canal": "WEB",
     "dest": "Áncash",
     "url": "https://www.ytuqueplanes.com/ofertas/ancash-inolvidable-"
-   }
-  ],
-  [
-   "Áncash",
-   "Promo del local",
-   "precio",
-   440.0,
-   490.0,
-   "",
-   "",
-   "Huaraz Maravilloso · 4 días / 3 noches",
-   "La ofrece Perú Servicios Turísticos · mínimo 2 personas · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Áncash",
-    "url": "https://www.ytuqueplanes.com/ofertas/huaraz-maravilloso-92"
-   }
-  ],
-  [
-   "Áncash",
-   "Promo del local",
-   "precio",
-   520.0,
-   580.0,
-   "",
-   "",
-   "Aventura por Huaraz · 3 días / 2 noches",
-   "La ofrece Yanapaccha Perú · mínimo 2 personas · pregunta si el precio es por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Áncash",
-    "url": "https://www.ytuqueplanes.com/ofertas/aventura-oor-huaraz--207"
-   }
-  ],
-  [
-   "Áncash",
-   "Promo del local",
-   "precio",
-   60.0,
-   70.0,
-   "",
-   "",
-   "Chavín Arqueológico · día completo",
-   "La ofrece First Class Huaraz · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Tours de un día",
-    "canal": "WEB",
-    "dest": "Áncash",
-    "url": "https://www.ytuqueplanes.com/ofertas/chavin-arqueologico-full-day-263"
    }
   ],
   [
@@ -6751,25 +4414,6 @@
    "Áncash",
    "Promo del local",
    "precio",
-   600.0,
-   900.0,
-   "",
-   "",
-   "Confort en los Andes – Cordillera Hotel · 3 días / 2 noches",
-   "La ofrece Cordillera Hotel · pregunta si el precio es por persona · no vale en feriados · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Hospedaje",
-    "canal": "WEB",
-    "dest": "Áncash",
-    "url": "https://www.ytuqueplanes.com/ofertas/confort-en-los-andes-cordillera-hotel-te-espera--226"
-   }
-  ],
-  [
-   "Áncash",
-   "Promo del local",
-   "precio",
    750.0,
    760.0,
    "",
@@ -6783,25 +4427,6 @@
     "canal": "WEB",
     "dest": "Áncash",
     "url": "https://www.ytuqueplanes.com/ofertas/tour-al-callejon-de-huaylas"
-   }
-  ],
-  [
-   "Áncash",
-   "Promo del local",
-   "precio",
-   800.0,
-   900.0,
-   "",
-   "",
-   "Huaraz Mágico · 4 días / 3 noches",
-   "La ofrece Magicperú · mínimo 2 personas · pregunta si el precio es por persona · no dice hasta cuándo vale: confirma antes de pagar",
-   "Y tú qué planes",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "canal": "WEB",
-    "dest": "Áncash",
-    "url": "https://www.ytuqueplanes.com/ofertas/huaraz-magico610388700"
    }
   ]
  ]

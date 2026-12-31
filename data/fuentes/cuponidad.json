@@ -1,6 +1,6 @@
 {
  "id": "cuponidad",
- "leido": "2026-12-30T17:03",
+ "leido": "2026-12-31T01:10",
  "filas": [
   [
    "1click.pe",
@@ -1879,86 +1879,6 @@
      5
     ],
     "url": "https://cuponidad.pe/tea-time-navideno-en-camerino-caffe-barranco-46326",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Casa Andina Hoteles",
-   "Cuponidad",
-   "precio",
-   61.9,
-   0,
-   "",
-   "",
-   "Buffet Almuerzo Criollo Marino: Casa Andina Select Miraflores en Restaurante La Plaza",
-   "Compra el cupón en Cuponidad · no vale en feriados",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "cat": "Buffet",
-    "url": "https://cuponidad.pe/almuerzo-buffet-criollo-marino-en-restaurante-la-plaza-en-casa-andina-select-miraflores-lunes-a-domingo-45562",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Casa Andina Hoteles",
-   "Cuponidad",
-   "precio",
-   74.9,
-   0,
-   "",
-   "",
-   "Buffet Criollo - Marino: Casa Andina Premium Miraflores en Restaurante Alma",
-   "Compra el cupón en Cuponidad · no vale en feriados",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "cat": "Buffet",
-    "url": "https://cuponidad.pe/buffet-criollo-arequipeno-con-estacion-de-ceviche-en-vivo-en-restaurante-alma-casa-andina-45563",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Casa Andina Hoteles",
-   "Cuponidad",
-   "precio",
-   76.9,
-   0,
-   "",
-   "",
-   "Buffet Almuerzo Criollo Marino: Casa Andina Premiun San Isidro",
-   "Compra el cupón en Cuponidad · no vale en feriados",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "cat": "Buffet",
-    "dias": [
-     0,
-     6
-    ],
-    "url": "https://cuponidad.pe/almuerzo-buffet-criollo-marino-en-casa-andina-premium-san-isidro-sabados-y-domingos-45565",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Casa Andina Hoteles",
-   "Cuponidad",
-   "precio",
-   84.9,
-   0,
-   "",
-   "",
-   "Buffet Almuerzo Criollo Marino: Casa Andina Premium Golf Los Incas en el restaurante Alma Bar",
-   "Compra el cupón en Cuponidad · no vale en feriados",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "cat": "Buffet",
-    "dias": [
-     0,
-     6
-    ],
-    "url": "https://cuponidad.pe/almuerzo-buffet-marino-criollo-para-1-persona-en-casa-andina-premium-golf-los-incas-sabados-y-domingos-45564",
     "ciudad": "Lima"
    }
   ],
@@ -5066,28 +4986,6 @@
    }
   ],
   [
-   "Fiesta Blanca Año Nuevo 2027",
-   "Cuponidad",
-   "precio",
-   64.9,
-   0,
-   "",
-   "",
-   "Fiesta Blanca Año Nuevo 2027. Brunella Torpoco, Los Ecos, Percy & Beto Cuestas, Michel Robles y más artistas",
-   "Compra el cupón en Cuponidad · no vale en feriados",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "cat": "Shows y circo",
-    "dias": [
-     4,
-     5
-    ],
-    "url": "https://cuponidad.pe/fiesta-blanca-ano-nuevo-2027-brunella-torpoco-san-juan-de-lurigancho-46387",
-    "ciudad": "Lima"
-   }
-  ],
-  [
    "Fiodent",
    "Cuponidad",
    "precio",
@@ -6306,50 +6204,6 @@
    }
   ],
   [
-   "Hotel Estelar Bellavista",
-   "Cuponidad",
-   "precio",
-   59.9,
-   0,
-   "",
-   "",
-   "DESAYUNO BUFFET NAVIDEÑO en Estelar Bellavista - MIRAFLORES",
-   "Compra el cupón en Cuponidad · no vale en feriados",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "cat": "Buffet",
-    "dias": [
-     0,
-     6
-    ],
-    "url": "https://cuponidad.pe/desayuno-buffet-navideno-en-estelar-bellavista-miraflores-46362",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Hotel Estelar Bellavista",
-   "Cuponidad",
-   "precio",
-   63.9,
-   0,
-   "",
-   "",
-   "BRUNCH NAVIDEÑO en Estelar Bellavista",
-   "Compra el cupón en Cuponidad · no vale en feriados",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "cat": "Varios",
-    "dias": [
-     0,
-     6
-    ],
-    "url": "https://cuponidad.pe/brunch-navideno-en-estelar-apartamentos-bellavista-46364",
-    "ciudad": "Lima"
-   }
-  ],
-  [
    "Hotel Fundador by Robles",
    "Cuponidad",
    "precio",
@@ -6824,7 +6678,7 @@
    "Cuponidad",
    "precio",
    40.0,
-   74.0,
+   0,
    "",
    "",
    "Pulsera Full Pass de 60 minutos + 3 juegos interactivos + Garra humana. Válido para adulto o niño",
@@ -8659,11 +8513,11 @@
    "Cuponidad",
    "precio",
    42.9,
-   0,
+   70.0,
    "",
    "",
-   "PARAISO DEL SUR: Entrada general full day para Niño o Adulto LUNES A SABADOS elige tu fecha",
-   "Compra el cupón en Cuponidad · no vale en feriados",
+   "PARAISO DEL SUR: Entrada general Full Day para Niño o Adulto. Elige tu fecha",
+   "Compra el cupón en Cuponidad",
    "Cuponidad",
    {
     "conf": "of",
@@ -8775,28 +8629,6 @@
     "conf": "of",
     "cat": "Parques y juegos",
     "url": "https://cuponidad.pe/entrada-full-day-en-perulandia-piscinas-perusaurus-y-mas-46337",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Piso 21",
-   "Cuponidad",
-   "precio",
-   73.9,
-   0,
-   "",
-   "",
-   "DESAYUNO BUFFET NAVIDEÑO en Piso 21 ,Miraflores ¡Sáb y Dom de 6 a 11 am!",
-   "Compra el cupón en Cuponidad · no vale en feriados",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "cat": "Buffet",
-    "dias": [
-     0,
-     6
-    ],
-    "url": "https://cuponidad.pe/desayuno-buffet-navideno-en-piso-21-miraflores-46368",
     "ciudad": "Lima"
    }
   ],
@@ -10584,28 +10416,6 @@
     "conf": "of",
     "cat": "Parques y juegos",
     "url": "https://cuponidad.pe/splash-jungle-asia-full-day-para-1-persona-46323",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Status",
-   "Cuponidad",
-   "precio",
-   120.0,
-   0,
-   "",
-   "",
-   "Fiesta Concierto Edición Mónaco Gold Año Nuevo 2027. BARRA LIBRE Caloré",
-   "Compra el cupón en Cuponidad · no vale en feriados",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "cat": "Shows y circo",
-    "dias": [
-     4,
-     5
-    ],
-    "url": "https://cuponidad.pe/fiesta-concierto-edicion-monaco-gold-ano-nuevo-2027-calore-46333",
     "ciudad": "Lima"
    }
   ],
