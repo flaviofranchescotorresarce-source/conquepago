@@ -1,6 +1,6 @@
 {
  "id": "oechsle",
- "leido": "2026-12-31T01:10",
+ "leido": "2026-12-31T11:22",
  "filas": [
   [
    "Oechsle",
@@ -1109,6 +1109,25 @@
    "Promo del local",
    "precio",
    79.9,
+   114.9,
+   "",
+   "",
+   "Fotoprotector Isdin Hydro Oil SPF 30 - Frasco 200 ML",
+   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Protector solar",
+    "url": "https://www.oechsle.pe/fotoprotector-isdin-hydro-oil-spf-30-frasco-200-ml-1000207675/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
+   79.9,
    124.9,
    "",
    "",
@@ -1233,25 +1252,6 @@
     "conf": "of",
     "cat": "Shampoo y cabello",
     "url": "https://www.oechsle.pe/shampoo-selsun-blue-medicated-325ml-1001994062/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
-   93.9,
-   114.9,
-   "",
-   "",
-   "Fotoprotector ISDIN Fusion Water Magic SPF50",
-   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Protector solar",
-    "url": "https://www.oechsle.pe/fotoprotector-isdin-fusion-water-magic-spf50-1000818706/p",
     "canal": "WEB",
     "prod": 1
    }

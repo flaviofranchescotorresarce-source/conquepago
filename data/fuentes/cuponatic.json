@@ -1,6 +1,6 @@
 {
  "id": "cuponatic",
- "leido": "2026-12-31T01:10",
+ "leido": "2026-12-31T11:22",
  "filas": [
   [
    "A Mar Cevichería",
@@ -805,6 +805,24 @@
     "conf": "of",
     "cat": "Sushi",
     "url": "https://www.cuponatic.com.pe/descuento/almuerzo-buffet-makis-comida-marina-oriental-y-mas?m=gastronomia&id_descuento=120149",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Cuponatic",
+   "Cuponatic",
+   "precio",
+   44.9,
+   59.0,
+   "",
+   "",
+   "Full Day en Granja Interactiva Fundo San Vicente",
+   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Parques y juegos",
+    "url": "https://www.cuponatic.com.pe/descuento/full-day-en-granja-interactiva-fundo-san-vicente?m=entretenimiento&id_descuento=120646",
     "ciudad": "Lima"
    }
   ],
@@ -1952,24 +1970,6 @@
    }
   ],
   [
-   "Forasteros Travel Tours",
-   "Cuponatic",
-   "precio",
-   125.0,
-   139.0,
-   "",
-   "2026-12-31",
-   "Recibe Año Nuevo en Lunahuaná: Fiesta Blanca, Fogata y Mas",
-   "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "cat": "Paquetes y tours",
-    "dest": "Lima",
-    "url": "https://www.cuponatic.com.pe/descuento/recibe-ano-nuevo-en-lunahuana-fiesta-blanca-fogata-y-mas?m=viajes-y-turismo&id_descuento=120683"
-   }
-  ],
-  [
    "Futbol Fest X",
    "Cuponatic",
    "precio",
@@ -2918,24 +2918,6 @@
     "conf": "of",
     "url": "https://www.cuponatic.com.pe/descuento/30-o-60-minutos-full-diversion-en-jump-spot-kids-3-sedes?m=entretenimiento&id_descuento=119423",
     "ciudad": "AQP,Lima"
-   }
-  ],
-  [
-   "Kaia Massages",
-   "Cuponatic",
-   "precio",
-   44.9,
-   0,
-   "",
-   "",
-   "1 Hora de Masajes ¡Elige el Tuyo! + Servicios Adicionales",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "cat": "Belleza y bienestar",
-    "url": "https://www.cuponatic.com.pe/descuento/1-hora-de-masajes-elige-el-tuyo-servicios-adicionales?id_descuento=118663",
-    "ciudad": "Lima"
    }
   ],
   [
@@ -5062,32 +5044,14 @@
    60.0,
    "",
    "",
-   "60 o 120 Minutos o Full Day en Yakupark - TARAPOTO",
+   "60 o 120 Minutos en Yakupark - TARAPOTO",
    "Compra el cupón en Cuponatic · el precio cambia según la opción que elijas",
    "Cuponatic",
    {
     "conf": "of",
     "cat": "Parques y juegos",
-    "url": "https://www.cuponatic.com.pe/descuento/60-o-120-minutos-o-full-day-en-yakupark-tarapoto?m=entretenimiento&id_descuento=120676",
+    "url": "https://www.cuponatic.com.pe/descuento/60-o-120-minutos-en-yakupark-tarapoto?m=entretenimiento&id_descuento=120676",
     "ciudad": "Otras"
-   }
-  ],
-  [
-   "Yorifer Café",
-   "Cuponatic",
-   "precio",
-   29.9,
-   35.0,
-   "",
-   "",
-   "2 Panes con Chicharrón de 250 g + 2 Jugos o 2 Cafés",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "cat": "Café y dulces",
-    "url": "https://www.cuponatic.com.pe/descuento/2-panes-con-chicharron-de-250-g-2-jugos-o-2-cafes?m=gastronomia&id_descuento=120255",
-    "ciudad": "Lima"
    }
   ],
   [

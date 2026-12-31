@@ -1,6 +1,6 @@
 {
  "id": "cuponidad",
- "leido": "2026-12-31T01:10",
+ "leido": "2026-12-31T11:22",
  "filas": [
   [
    "1click.pe",
@@ -9256,29 +9256,6 @@
    }
   ],
   [
-   "Rancho Aventura Park - Cieneguilla",
-   "Cuponidad",
-   "precio",
-   49.9,
-   0,
-   "",
-   "",
-   "Rancho Aventura Park: Pulsera para juegos con opción a Piscina. Cieneguilla",
-   "Compra el cupón en Cuponidad",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "cat": "Parques y juegos",
-    "dias": [
-     0,
-     5,
-     6
-    ],
-    "url": "https://cuponidad.pe/rancho-aventura-park-pulsera-para-juegos-cieneguilla-46339",
-    "ciudad": "Lima"
-   }
-  ],
-  [
    "Red Ganesh Spa Miraflores",
    "Cuponidad",
    "precio",
@@ -10416,6 +10393,28 @@
     "conf": "of",
     "cat": "Parques y juegos",
     "url": "https://cuponidad.pe/splash-jungle-asia-full-day-para-1-persona-46323",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Status",
+   "Cuponidad",
+   "precio",
+   120.0,
+   0,
+   "",
+   "",
+   "Fiesta Concierto Edición Mónaco Gold Año Nuevo 2027. BARRA LIBRE Caloré",
+   "Compra el cupón en Cuponidad · no vale en feriados",
+   "Cuponidad",
+   {
+    "conf": "of",
+    "cat": "Shows y circo",
+    "dias": [
+     4,
+     5
+    ],
+    "url": "https://cuponidad.pe/fiesta-concierto-edicion-monaco-gold-ano-nuevo-2027-calore-46333",
     "ciudad": "Lima"
    }
   ],
