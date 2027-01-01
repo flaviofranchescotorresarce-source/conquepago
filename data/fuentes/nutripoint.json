@@ -1,6 +1,6 @@
 {
  "id": "nutripoint",
- "leido": "2026-12-31T20:22",
+ "leido": "2027-01-01T07:44",
  "filas": [
   [
    "NutriPoint",
@@ -24,18 +24,54 @@
    "NutriPoint",
    "Promo del local",
    "precio",
-   135.0,
-   158.0,
+   118.94,
+   134.0,
    "",
    "",
-   "Pack melatonina 180 gomitas nutricost + tiras nasales wayra",
+   "Pack creatina 300g nutrex + bebible proteico carnivor",
    "Precio de la tienda web de NutriPoint",
    "Promo del local",
    {
     "conf": "of",
     "canal": "A",
     "prod": 1,
-    "url": "https://www.nutripoint.com.pe/pack-melatonina-gomitas-nutricost-tiras-nasales-wayra/p"
+    "url": "https://www.nutripoint.com.pe/pack-creatina-300g-nutrex-bebible-carnivor/p"
+   }
+  ],
+  [
+   "NutriPoint",
+   "Promo del local",
+   "precio",
+   129.0,
+   178.0,
+   "",
+   "",
+   "Pack dúo l-carnitine 3000 465 ml - nutrex",
+   "Precio de la tienda web de NutriPoint",
+   "Promo del local",
+   {
+    "conf": "of",
+    "canal": "A",
+    "prod": 1,
+    "url": "https://www.nutripoint.com.pe/pack-duo-l-carnitine-465-ml-nutrex/p"
+   }
+  ],
+  [
+   "NutriPoint",
+   "Promo del local",
+   "precio",
+   149.0,
+   298.0,
+   "",
+   "",
+   "Control peso | pack duo lipo-6 black ultra concentrate 60 caps",
+   "Precio de la tienda web de NutriPoint",
+   "Promo del local",
+   {
+    "conf": "of",
+    "canal": "A",
+    "prod": 1,
+    "url": "https://www.nutripoint.com.pe/duo-lipo-6-black-ultra-concentrate-60-caps/p"
    }
   ],
   [
@@ -43,53 +79,71 @@
    "Promo del local",
    "precio",
    159.0,
+   218.0,
+   "",
+   "",
+   "Pack hair skin & nails 120 caps + omega-3 90 caps - ultimate nutrition",
+   "Precio de la tienda web de NutriPoint",
+   "Promo del local",
+   {
+    "conf": "of",
+    "canal": "A",
+    "prod": 1,
+    "url": "https://www.nutripoint.com.pe/pack-hairskinnails-omega3-ultimate-nutrition/p"
+   }
+  ],
+  [
+   "NutriPoint",
+   "Promo del local",
+   "precio",
+   159.0,
+   288.0,
+   "",
+   "",
+   "Pack lipo-6 black uc 60 caps + l-citrulina 180 caps",
+   "Precio de la tienda web de NutriPoint",
+   "Promo del local",
+   {
+    "conf": "of",
+    "canal": "A",
+    "prod": 1,
+    "url": "https://www.nutripoint.com.pe/pack-lipo-6-uc-lcitrulina-180caps/p"
+   }
+  ],
+  [
+   "NutriPoint",
+   "Promo del local",
+   "precio",
+   179.0,
    248.0,
    "",
    "",
-   "Pack lipo-6 black uc 60 caps + cla 180 caps - nutrex",
+   "Control de peso | pack lipo-6 black ultra concentrate 60 caps + l-carnitine 3000 465 ml",
    "Precio de la tienda web de NutriPoint",
    "Promo del local",
    {
     "conf": "of",
     "canal": "A",
     "prod": 1,
-    "url": "https://www.nutripoint.com.pe/pack-lipo6uc-60caps-cla-180caps/p"
+    "url": "https://www.nutripoint.com.pe/lipo6-60caps-lcarnitine-465ml/p"
    }
   ],
   [
    "NutriPoint",
    "Promo del local",
    "precio",
-   199.0,
-   278.0,
+   179.0,
+   248.0,
    "",
    "",
-   "Pack creatina monohidratada 300g nutrex + omega 3 fish oil 180 caps - windmill",
+   "Definición y termogénico | pack lipo-6 intense ultra concentrate 60 caps + l-carnitine 3000 465 ml",
    "Precio de la tienda web de NutriPoint",
    "Promo del local",
    {
     "conf": "of",
     "canal": "A",
     "prod": 1,
-    "url": "https://www.nutripoint.com.pe/creatina-nutrex-300-omega3-180-windmill/p"
-   }
-  ],
-  [
-   "NutriPoint",
-   "Promo del local",
-   "precio",
-   199.0,
-   318.0,
-   "",
-   "",
-   "Pack duo lipo-6 intense ultra concentrate 60 capsulas - nutrex",
-   "Precio de la tienda web de NutriPoint",
-   "Promo del local",
-   {
-    "conf": "of",
-    "canal": "A",
-    "prod": 1,
-    "url": "https://www.nutripoint.com.pe/pack-x2-lipo6-intense-ultra-concentrate-60caps/p"
+    "url": "https://www.nutripoint.com.pe/pacl-lipo-uc-l-carnitina300ml/p"
    }
   ],
   [
@@ -150,6 +204,24 @@
    "NutriPoint",
    "Promo del local",
    "precio",
+   25.0,
+   25.8,
+   "",
+   "",
+   "Pack x2 barra proteíca protein crisp 55g - bsn",
+   "Precio de la tienda web de NutriPoint",
+   "Promo del local",
+   {
+    "conf": "of",
+    "canal": "A",
+    "prod": 1,
+    "url": "https://www.nutripoint.com.pe/pack-x2-barra-proteica-bsn/p"
+   }
+  ],
+  [
+   "NutriPoint",
+   "Promo del local",
+   "precio",
    259.0,
    408.0,
    "",
@@ -168,18 +240,18 @@
    "NutriPoint",
    "Promo del local",
    "precio",
-   309.0,
-   354.0,
+   265.0,
+   368.0,
    "",
    "",
-   "Pack carnivor beef 4.19lb + bebibles + shaker - musclemeds",
+   "Pack gold standard whey 2 lb on + omega-3 90 caps",
    "Precio de la tienda web de NutriPoint",
    "Promo del local",
    {
     "conf": "of",
     "canal": "A",
     "prod": 1,
-    "url": "https://www.nutripoint.com.pe/pack-carnivor-beef-bebible-shaker/p"
+    "url": "https://www.nutripoint.com.pe/pack-whey-2lb-on-omega-90caps/p"
    }
   ],
   [
@@ -187,53 +259,71 @@
    "Promo del local",
    "precio",
    309.0,
-   388.0,
+   348.0,
    "",
    "",
-   "Pack syntrax - goliath proteina gainer 12 lb + creatina 300g ultimate nutrition",
+   "Pack serious mass 6 lb + creatina 300g + shaker - optimum nutrition",
    "Precio de la tienda web de NutriPoint",
    "Promo del local",
    {
     "conf": "of",
     "canal": "A",
     "prod": 1,
-    "url": "https://www.nutripoint.com.pe/pack-syntrax-goliath-12lb-creatina-300g-ultimate-nutrition/p"
+    "url": "https://www.nutripoint.com.pe/pack-seriousmass-6lb-creatina300g-shaker/p"
    }
   ],
   [
    "NutriPoint",
    "Promo del local",
    "precio",
-   349.0,
+   309.0,
+   423.0,
+   "",
+   "",
+   "Masa muscular | optimum nutrition gold standard whey 2lb + creatina 300g + shaker",
+   "Precio de la tienda web de NutriPoint",
+   "Promo del local",
+   {
+    "conf": "of",
+    "canal": "A",
+    "prod": 1,
+    "url": "https://www.nutripoint.com.pe/pack-whey-2lb-creatina-300g-shaker/p"
+   }
+  ],
+  [
+   "NutriPoint",
+   "Promo del local",
+   "precio",
+   35.0,
+   37.8,
+   "",
+   "",
+   "Pack x2 protein milkshake 414 ml - quest",
+   "Precio de la tienda web de NutriPoint",
+   "Promo del local",
+   {
+    "conf": "of",
+    "canal": "A",
+    "prod": 1,
+    "url": "https://www.nutripoint.com.pe/pack-x2-protein-milkshake-quest/p"
+   }
+  ],
+  [
+   "NutriPoint",
+   "Promo del local",
+   "precio",
+   385.0,
    448.0,
    "",
    "",
-   "Definición y rendimiento | pack proteína isofit 2 lb + creatina 600g on",
+   "Pack whey shake 5lb syntrax + omega-3 90 caps windmill",
    "Precio de la tienda web de NutriPoint",
    "Promo del local",
    {
     "conf": "of",
     "canal": "A",
     "prod": 1,
-    "url": "https://www.nutripoint.com.pe/pack-isofit-2lb-creatina-600g-on/p"
-   }
-  ],
-  [
-   "NutriPoint",
-   "Promo del local",
-   "precio",
-   419.0,
-   518.0,
-   "",
-   "",
-   "Pack platinum hydrowhey turbo 3.61 lb + creatina 300g nutrex",
-   "Precio de la tienda web de NutriPoint",
-   "Promo del local",
-   {
-    "conf": "of",
-    "canal": "A",
-    "prod": 1,
-    "url": "https://www.nutripoint.com.pe/pack-platinum-hydrowhey-3-61lb---creatina-nutrex-300g-|-masa-muscular/p"
+    "url": "https://www.nutripoint.com.pe/pack-whey-shake-5lb-omega3-90caps/p"
    }
   ],
   [
@@ -258,25 +348,43 @@
    "NutriPoint",
    "Promo del local",
    "precio",
-   529.0,
-   638.0,
+   539.0,
+   628.0,
    "",
    "",
-   "Pack gold standard whey 5lb + creatina 300g - optimum nutrition",
+   "Pack prostar 100% whey protein 5.28 lb + creatina 300g fruit punch - ultimate nutrition",
    "Precio de la tienda web de NutriPoint",
    "Promo del local",
    {
     "conf": "of",
     "canal": "A",
     "prod": 1,
-    "url": "https://www.nutripoint.com.pe/pack-gold-standard-whey-5lb-creatina-300g-optimum-nutrition/p"
+    "url": "https://www.nutripoint.com.pe/pack-prostar-5lb-creatina-300g-fruit-punch-ultimate-nutrition/p"
    }
   ],
   [
    "NutriPoint",
    "Promo del local",
    "precio",
-   599.0,
+   579.0,
+   618.0,
+   "",
+   "",
+   "Pack iso cool 5 lb + creatina monohidratada 120g - ultimate nutrition",
+   "Precio de la tienda web de NutriPoint",
+   "Promo del local",
+   {
+    "conf": "of",
+    "canal": "A",
+    "prod": 1,
+    "url": "https://www.nutripoint.com.pe/pack-isocool5lb-creatina120g-ultimate/p"
+   }
+  ],
+  [
+   "NutriPoint",
+   "Promo del local",
+   "precio",
+   659.0,
    778.0,
    "",
    "",

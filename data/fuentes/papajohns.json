@@ -1,6 +1,6 @@
 {
  "id": "papajohns",
- "leido": "2026-12-31T20:22",
+ "leido": "2027-01-01T07:44",
  "filas": [
   [
    "Papa Johns",
@@ -176,6 +176,23 @@
    "Papa Johns",
    "Web/app de la marca",
    "precio",
+   39.9,
+   91.8,
+   "",
+   "",
+   "Papa Finde Dúo Grande Clásico: 2 Pizzas Grandes Clásicas",
+   "Promo de la web y app de Papa Johns",
+   "Web/app de la marca",
+   {
+    "conf": "of",
+    "canal": "A",
+    "url": "https://www.papajohns.com.pe/papa-finde-duo-grande-clasico"
+   }
+  ],
+  [
+   "Papa Johns",
+   "Web/app de la marca",
+   "precio",
    45.9,
    71.7,
    "",
@@ -211,43 +228,6 @@
    "Web/app de la marca",
    "precio",
    49.9,
-   79.7,
-   "",
-   "",
-   "Combo Dúo Grande Power: 1 Pizza Grande Clásica + 1 Pizza Grande Power Pepperoni + 1 Gaseosa 1 L",
-   "Promo de la web y app de Papa Johns",
-   "Web/app de la marca",
-   {
-    "conf": "of",
-    "canal": "A",
-    "url": "https://www.papajohns.com.pe/como-duo-grande-power"
-   }
-  ],
-  [
-   "Papa Johns",
-   "Web/app de la marca",
-   "precio",
-   49.9,
-   83.8,
-   "",
-   "",
-   "Miercoles de Signature Grande: 2 Pizzas Grandes Signature",
-   "Promo de la web y app de Papa Johns",
-   "Web/app de la marca",
-   {
-    "conf": "of",
-    "dias": [
-     3
-    ],
-    "canal": "A",
-    "url": "https://www.papajohns.com.pe/miercoles-de-signature-grande"
-   }
-  ],
-  [
-   "Papa Johns",
-   "Web/app de la marca",
-   "precio",
-   49.9,
    91.8,
    "",
    "",
@@ -258,23 +238,6 @@
     "conf": "of",
     "canal": "A",
     "url": "https://www.papajohns.com.pe/dupla-perfecta"
-   }
-  ],
-  [
-   "Papa Johns",
-   "Web/app de la marca",
-   "precio",
-   49.9,
-   99.7,
-   "",
-   "",
-   "Dúo Grande con Gaseosa: 2 Pizzas grandes clásicas + 1 Gaseosa 1L (gratis)",
-   "Promo de la web y app de Papa Johns",
-   "Web/app de la marca",
-   {
-    "conf": "of",
-    "canal": "A",
-    "url": "https://www.papajohns.com.pe/duo-grande-con-gaseosa"
    }
   ],
   [
@@ -299,40 +262,6 @@
    "Web/app de la marca",
    "precio",
    59.9,
-   112.6,
-   "",
-   "",
-   "Combo Trio Grande Power: 2 Pizzas Grandes Clásicas + 1 Pizza Grande Power Pepperoni",
-   "Promo de la web y app de Papa Johns",
-   "Web/app de la marca",
-   {
-    "conf": "of",
-    "canal": "A",
-    "url": "https://www.papajohns.com.pe/combo-trio-grande-power"
-   }
-  ],
-  [
-   "Papa Johns",
-   "Web/app de la marca",
-   "precio",
-   59.9,
-   119.7,
-   "",
-   "",
-   "Dúo Familiar con Gaseosa: 2 Pizzas familiares clásicas + 1 Gaseosa 1L (gratis)",
-   "Promo de la web y app de Papa Johns",
-   "Web/app de la marca",
-   {
-    "conf": "of",
-    "canal": "A",
-    "url": "https://www.papajohns.com.pe/duo-familiar-con-gaseosa"
-   }
-  ],
-  [
-   "Papa Johns",
-   "Web/app de la marca",
-   "precio",
-   59.9,
    129.8,
    "",
    "",
@@ -350,33 +279,16 @@
    "Web/app de la marca",
    "precio",
    59.9,
-   81.7,
+   83.8,
    "",
    "",
-   "Combo SuperFamiliar Navideño: 1 Pizza Familiar Clásica + Pack de salsas + 1 Gaseosa de 1L",
+   "Dúo Power Signature: Disfruta de 2 pizzas grandes signature",
    "Promo de la web y app de Papa Johns",
    "Web/app de la marca",
    {
     "conf": "of",
     "canal": "A",
-    "url": "https://www.papajohns.com.pe/combo-superfamiliar-navideno"
-   }
-  ],
-  [
-   "Papa Johns",
-   "Web/app de la marca",
-   "precio",
-   69.9,
-   157.7,
-   "",
-   "",
-   "Dúo Familiar con Grande: 2 Pizzas familiares clásicas + 1 grande clásica (gratis)",
-   "Promo de la web y app de Papa Johns",
-   "Web/app de la marca",
-   {
-    "conf": "of",
-    "canal": "A",
-    "url": "https://www.papajohns.com.pe/duo-familiar-con-grande"
+    "url": "https://www.papajohns.com.pe/duo-power-signature"
    }
   ],
   [
@@ -400,37 +312,17 @@
    "Papa Johns",
    "Web/app de la marca",
    "precio",
-   69.9,
-   99.8,
-   "",
-   "",
-   "Miercoles de Signature Familiar: 2 Pizzas Familiares Signature",
-   "Promo de la web y app de Papa Johns",
-   "Web/app de la marca",
-   {
-    "conf": "of",
-    "dias": [
-     3
-    ],
-    "canal": "A",
-    "url": "https://www.papajohns.com.pe/miercoles-de-signature-familiar"
-   }
-  ],
-  [
-   "Papa Johns",
-   "Web/app de la marca",
-   "precio",
    79.9,
-   137.7,
+   103.8,
    "",
    "",
-   "Duo SuperFamiliar Navideño: 2 Superfamiliares Clásicas + 1 Pack de Salsas",
+   "Dúo Power Signature Familiar: 2 pizzas familiares signature.",
    "Promo de la web y app de Papa Johns",
    "Web/app de la marca",
    {
     "conf": "of",
     "canal": "A",
-    "url": "https://www.papajohns.com.pe/duo-superfamiliar-navideno"
+    "url": "https://www.papajohns.com.pe/duo-power-signature-familiar"
    }
   ],
   [
@@ -448,23 +340,6 @@
     "conf": "of",
     "canal": "A",
     "url": "https://www.papajohns.com.pe/tripack-verano-familiar"
-   }
-  ],
-  [
-   "Papa Johns",
-   "Web/app de la marca",
-   "precio",
-   79.9,
-   142.6,
-   "",
-   "",
-   "Combo Trio Familiar Power: 2 Pizzas Familiares Clásicas + 1 Pizza Familiar Power Pepperoni",
-   "Promo de la web y app de Papa Johns",
-   "Web/app de la marca",
-   {
-    "conf": "of",
-    "canal": "A",
-    "url": "https://www.papajohns.com.pe/combo-trio-familiar-power"
    }
   ],
   [

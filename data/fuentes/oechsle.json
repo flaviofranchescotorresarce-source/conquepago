@@ -1,6 +1,6 @@
 {
  "id": "oechsle",
- "leido": "2026-12-31T20:22",
+ "leido": "2027-01-01T07:44",
  "filas": [
   [
    "Oechsle",
@@ -120,101 +120,6 @@
    "Oechsle",
    "Promo del local",
    "precio",
-   109.9,
-   139.9,
-   "",
-   "",
-   "FotoUltra Spot Prevent Fusión Fluid SPF 100+ Isdin - Frasco 50 ML",
-   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Protector solar",
-    "url": "https://www.oechsle.pe/fotoultra-spot-prevent-fusion-fluid-spf-100-isdin-frasco-50-ml-1000207875/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
-   109.9,
-   139.9,
-   "",
-   "",
-   "Fotoultra Isdin Redness SPF50",
-   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Protector solar",
-    "url": "https://www.oechsle.pe/fotoultra-isdin-redness-spf50-1000958489/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
-   109.9,
-   139.9,
-   "",
-   "",
-   "Fotoultra100 Isdin Previene Manchas Solares SPF50",
-   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Protector solar",
-    "url": "https://www.oechsle.pe/fotoultra100-isdin-previene-manchas-solares-spf50-1000958454/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
-   109.9,
-   189.9,
-   "",
-   "",
-   "Universe Nutrition · Omega 3 fish oil 60 cápsulas universe",
-   "Lo vende Jcl Import dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Vitaminas",
-    "url": "https://www.oechsle.pe/omega-3-fish-oil-60-capsulas-universe--1002092418/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
-   115.0,
-   199.9,
-   "",
-   "",
-   "Creatina 500 g Level Pro",
-   "Lo vende Jcl Import dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Proteínas y creatina",
-    "url": "https://www.oechsle.pe/creatina--500-g--level-pro-1002092421/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
    116.0,
    309.0,
    "",
@@ -272,25 +177,6 @@
    "Oechsle",
    "Promo del local",
    "precio",
-   150.0,
-   285.0,
-   "",
-   "",
-   "Wella PACK Nutri Enrich Shampoo 250ml Acondicionador 200ml Mascarilla 150ml",
-   "Lo vende BEAUTY OUTLET Express dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Shampoo y cabello",
-    "url": "https://www.oechsle.pe/wella-pack-nutri-enrich-shampoo-250ml-acondicionador-200ml-mascarilla-150ml-1001460012/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
    157.9,
    198.0,
    "",
@@ -310,36 +196,17 @@
    "Oechsle",
    "Promo del local",
    "precio",
-   169.0,
-   260.0,
+   160.0,
+   285.0,
    "",
    "",
-   "Wella professionals fusion reparación pack shampoo 250 ml conditioner 200 ml mask 150 ml",
-   "Lo vende Beauty Outlet dentro de oechsle.pe, que pone el precio de antes",
+   "Wella PACK Nutri Enrich Shampoo 250ml Acondicionador 200ml Mascarilla 150ml",
+   "Lo vende BEAUTY OUTLET Express dentro de oechsle.pe, que pone el precio de antes",
    "Tienda online",
    {
     "conf": "of",
     "cat": "Shampoo y cabello",
-    "url": "https://www.oechsle.pe/wella-professionals-fusion-reparacion-pack-shampoo-250-ml-conditioner-200-ml-mask-150-ml-1001998680/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
-   179.0,
-   249.0,
-   "",
-   "",
-   "Loreal professionnel vitamino color spectrum pack color shampoo 300 ml mascarilla 250 ml neceser",
-   "Lo vende Beauty Outlet dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Shampoo y cabello",
-    "url": "https://www.oechsle.pe/loreal-professionnel-vitamino-color-spectrum-pack-color-shampoo-300-ml-mascarilla-250-ml-neceser-1001998024/p",
+    "url": "https://www.oechsle.pe/wella-pack-nutri-enrich-shampoo-250ml-acondicionador-200ml-mascarilla-150ml-1001460012/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -378,6 +245,25 @@
     "conf": "of",
     "cat": "Vitaminas",
     "url": "https://www.oechsle.pe/omega-3---babys-dha-nordic-naturals-60-ml---made-in-usa-sin-sabor-1002150569/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
+   185.0,
+   260.0,
+   "",
+   "",
+   "Wella professionals fusion reparación pack shampoo 250 ml conditioner 200 ml mask 150 ml",
+   "Lo vende Beauty Outlet dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://www.oechsle.pe/wella-professionals-fusion-reparacion-pack-shampoo-250-ml-conditioner-200-ml-mask-150-ml-1001998680/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -462,44 +348,6 @@
    "Oechsle",
    "Promo del local",
    "precio",
-   199.9,
-   279.9,
-   "",
-   "",
-   "Serum Isdinceutics Melaclear Advanced",
-   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Piel y belleza",
-    "url": "https://www.oechsle.pe/serum-isdinceutics-melaclear-advanced-1000850778/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
-   199.9,
-   299.9,
-   "",
-   "",
-   "Serum Isdinceutics Retinal Intense",
-   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Piel y belleza",
-    "url": "https://www.oechsle.pe/serum-isdinceutics-retinal-intense-1000850776/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
    207.9,
    297.0,
    "",
@@ -530,6 +378,63 @@
     "conf": "of",
     "cat": "Shampoo y cabello",
     "url": "https://www.oechsle.pe/nioxin-system-1-pack-antidebilitamiento-shampoo-300-ml-acondicionador-300-ml-tratamiento-100-ml-1002144818/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
+   215.0,
+   290.0,
+   "",
+   "",
+   "Nioxin system 2 pack antidebilitamiento shampoo 300 ml acondicionador 300 ml tratamiento 100 ml",
+   "Lo vende BEAUTY OUTLET Express dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://www.oechsle.pe/nioxin-system-2-pack-antidebilitamiento-shampoo-300-ml-acondicionador-300-ml-tratamiento-100-ml-1002144742/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
+   219.0,
+   349.0,
+   "",
+   "",
+   "Omega 3 Childrens Xtra Dha y Epa para Niños Nordic Naturals 880 Mg X 60 ML",
+   "Lo vende Feligna Store dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Vitaminas",
+    "url": "https://www.oechsle.pe/omega-3-childrens-xtra-dha-y-epa-para-niños-nordic-naturals-880-mg-x-60-ml-1002150567/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
+   219.0,
+   349.9,
+   "",
+   "",
+   "BOX NATURE'S TRUTH - Glicinato de Magnesio - Omega 3 1400mg - Ashwagandha",
+   "Lo vende Luc Nutrition dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Vitaminas",
+    "url": "https://www.oechsle.pe/box-nature-s-truth---glicinato-de-magnesio---omega-3-1400mg---ashwagandha-1002159407/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -975,25 +880,6 @@
    "Oechsle",
    "Promo del local",
    "precio",
-   69.95,
-   139.9,
-   "",
-   "",
-   "Sandalias Para Mujer BEIRA RIO Negro 8379.221.9569.15745 · ['35', '36', '34']",
-   "Lo vende Lazzos Comerciales dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Calzado",
-    "url": "https://www.oechsle.pe/sandalias-para-mujer-beira-rio-negro-8379-221-9569-15745-1001055642/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
    70.0,
    150.0,
    "",
@@ -1005,25 +891,6 @@
     "conf": "of",
     "cat": "Proteínas y creatina",
     "url": "https://www.oechsle.pe/proteina-fem-pro-whey-1-1kg-fit-fem-chocolate-1001935544/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
-   75.0,
-   180.0,
-   "",
-   "",
-   "Omega 3 1000mg 90 Cápsulas Ultimate Nutrition",
-   "Lo vende Planeta Fitness dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Vitaminas",
-    "url": "https://www.oechsle.pe/omega-3-1000mg-90-capsulas-ultimate-nutrition-1002089663/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -1109,44 +976,6 @@
    "Promo del local",
    "precio",
    79.9,
-   114.9,
-   "",
-   "",
-   "Fotoprotector Isdin Hydro Oil SPF 30 - Frasco 200 ML",
-   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Protector solar",
-    "url": "https://www.oechsle.pe/fotoprotector-isdin-hydro-oil-spf-30-frasco-200-ml-1000207675/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
-   79.9,
-   124.9,
-   "",
-   "",
-   "Fotoprotector Isdin Hydrolotion SPF 50 - Frasco 200 Ml",
-   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Protector solar",
-    "url": "https://www.oechsle.pe/fotoprotector-isdin-hydrolotion-spf-50-frasco-200-ml-1000224366/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
-   79.9,
    209.0,
    "",
    "",
@@ -1157,25 +986,6 @@
     "conf": "of",
     "cat": "Proteínas y creatina",
     "url": "https://www.oechsle.pe/proteina-whey-pro-1-kg---chocolate---creatina-universe-nutrition-150-g-1002068365/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
-   79.9,
-   99.9,
-   "",
-   "",
-   "Crema Antiestrías ISDIN Woman",
-   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Piel y belleza",
-    "url": "https://www.oechsle.pe/crema-antiestrias-isdin-woman-1000850779/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -1222,25 +1032,6 @@
    "Oechsle",
    "Promo del local",
    "precio",
-   89.9,
-   114.9,
-   "",
-   "",
-   "Fotoprotector Isdin Extrem Fusion Fluido Ultraligero SPF 50+ Piel Normal a Seca - Tubo 50 ML",
-   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Protector solar",
-    "url": "https://www.oechsle.pe/fotoprotector-isdin-extrem-fusion-fluido-ultraligero-spf-50-piel-normal-a-seca-tubo-50-ml-1000207668/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
    90.0,
    129.0,
    "",
@@ -1260,6 +1051,25 @@
    "Oechsle",
    "Promo del local",
    "precio",
+   93.9,
+   114.9,
+   "",
+   "",
+   "Fotoprotector ISDIN Fusion Water Magic SPF50",
+   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Protector solar",
+    "url": "https://www.oechsle.pe/fotoprotector-isdin-fusion-water-magic-spf50-1000818706/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
    99.0,
    149.0,
    "",
@@ -1271,63 +1081,6 @@
     "conf": "of",
     "cat": "Shampoo y cabello",
     "url": "https://www.oechsle.pe/set-minis-shampoo-y-acondicionador-hidratante-hair-hydrators-40-ml-moroccanoil-1002157197/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
-   99.9,
-   124.9,
-   "",
-   "",
-   "Fotoprotector Isdin Fusión Water Medium SPF50",
-   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Protector solar",
-    "url": "https://www.oechsle.pe/fotoprotector-isdin-fusion-water-medium-spf50-1000958487/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
-   99.9,
-   124.9,
-   "",
-   "",
-   "Fotoprotector Isdin Fusión Water Pediatrics SPF50",
-   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Protector solar",
-    "url": "https://www.oechsle.pe/fotoprotector-isdin-fusion-water-pediatrics-spf50-1000958483/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
-   99.9,
-   129.9,
-   "",
-   "",
-   "Fotoprotector Isdin Fusión Water Alcaraz SPF50",
-   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Protector solar",
-    "url": "https://www.oechsle.pe/fotoprotector-isdin-fusion-water-alcaraz-spf50-1000958804/p",
     "canal": "WEB",
     "prod": 1
    }

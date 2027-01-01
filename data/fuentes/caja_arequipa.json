@@ -1,6 +1,6 @@
 {
  "id": "caja_arequipa",
- "leido": "2026-12-31T20:22",
+ "leido": "2027-01-01T07:44",
  "filas": [
   [
    "Alfa",
@@ -47,30 +47,13 @@
    }
   ],
   [
-   "Brunno Pizzería",
-   "Tarjeta Caja Arequipa",
-   "porcentaje",
-   25,
-   0,
-   "2026-03-09",
-   "2026-12-31",
-   "25%de descuento en precios de carta",
-   "Válido para servirse o llevar · No válido en Menus, combos y promociones · Promoción válida de lunes a domingo de 1:00 pm a 10:00 pm",
-   "Tarjeta Caja Arequipa",
-   {
-    "conf": "of",
-    "ciudad": "AQP",
-    "url": "https://www.cajaarequipa.pe/programa-de-beneficios/restaurantes/brunno-pizzeria/"
-   }
-  ],
-  [
    "Ccala restaurante",
    "Tarjeta Caja Arequipa",
    "variable",
    0,
    0,
    "2026-07-12",
-   "2026-12-31",
+   "2027-12-31",
    "1 plato de entrada gratis",
    "Válido para Ocopa arequipeña, Sarza de cabeza, empanaditas de queso o juegos inflables · No válido para locales express (Sede Palomar – C. el Palomar 103 7-B, Sede Cercado – C. San José 322, Sede…",
    "Tarjeta Caja Arequipa",
@@ -156,6 +139,24 @@
      5,
      6
     ]
+   }
+  ],
+  [
+   "Di Mazza",
+   "Tarjeta Caja Arequipa",
+   "porcentaje",
+   20,
+   0,
+   "2026-07-08",
+   "2027-07-08",
+   "20% de descuento en toda la carta",
+   "Válido para un descuento máximo de S/100 por mesa y/o pedido · Lunes a jueves de 12:00 pm a 10:00 pm · Viernes y sábados de 12:00 pm a 11:00 pm · Domingos de 12:00 pm a 9:00 pm",
+   "Tarjeta Caja Arequipa",
+   {
+    "conf": "of",
+    "ciudad": "AQP",
+    "url": "https://www.cajaarequipa.pe/programa-de-beneficios/restaurantes/di-mazza-2/",
+    "tope": 100.0
    }
   ],
   [
@@ -441,31 +442,13 @@
    }
   ],
   [
-   "Posho",
-   "Tarjeta Caja Arequipa",
-   "porcentaje",
-   20,
-   0,
-   "2026-07-30",
-   "2027-07-30",
-   "20% de descuento en toda la carta",
-   "Válido para un descuento máximo de S/100 por mesa y/o pedido · Promoción vigente los lunes a sábado: 12:30 pm a 10:00 pm y domingos: 12:00 pm a 10:00 pm",
-   "Tarjeta Caja Arequipa",
-   {
-    "conf": "of",
-    "ciudad": "AQP",
-    "url": "https://www.cajaarequipa.pe/programa-de-beneficios/restaurantes/posho-2/",
-    "tope": 100.0
-   }
-  ],
-  [
    "Puerto 92",
    "Tarjeta Caja Arequipa",
    "variable",
    0,
    0,
    "2026-07-12",
-   "2026-12-31",
+   "2027-12-31",
    "1 plato de entrada gratis",
    "Válido para Choritos a la Chalaca, Taquitos de mariscos o empanaditas de queso · No válido para locales express (Sede Palomar – C. el Palomar 103 7-B, Sede Cercado – C. San José 322, Sede Filtro –…",
    "Tarjeta Caja Arequipa",

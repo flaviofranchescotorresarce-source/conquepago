@@ -1,6 +1,6 @@
 {
  "id": "cuponidad",
- "leido": "2026-12-31T20:22",
+ "leido": "2027-01-01T07:44",
  "filas": [
   [
    "1click.pe",
@@ -1854,31 +1854,6 @@
      6
     ],
     "url": "https://cuponidad.pe/curso-de-ingles-on-line-120-240-o-360-horas-42279",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Camerino Caffe",
-   "Cuponidad",
-   "precio",
-   35.9,
-   0,
-   "",
-   "",
-   "Tea Time Navideño en Camerino Caffe de Barranco: Disfruta la Navidad",
-   "Compra el cupón en Cuponidad",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "cat": "Varios",
-    "dias": [
-     1,
-     2,
-     3,
-     4,
-     5
-    ],
-    "url": "https://cuponidad.pe/tea-time-navideno-en-camerino-caffe-barranco-46326",
     "ciudad": "Lima"
    }
   ],
@@ -5496,28 +5471,6 @@
    }
   ],
   [
-   "Grupo Palace",
-   "Cuponidad",
-   "precio",
-   36.9,
-   0,
-   "",
-   "",
-   "Entrada para FIESTA DE FIN DE AÑO 2027 con BARRIO FINO - Los Olivos",
-   "Compra el cupón en Cuponidad · no vale en feriados",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "cat": "Shows y circo",
-    "dias": [
-     4,
-     5
-    ],
-    "url": "https://cuponidad.pe/fiesta-de-fin-de-ano-2027-con-barrio-fino-los-olivos-46406",
-    "ciudad": "Lima"
-   }
-  ],
-  [
    "Hadas Spa & Beauty",
    "Cuponidad",
    "precio",
@@ -6266,32 +6219,6 @@
      4
     ],
     "url": "https://cuponidad.pe/2d1n-de-alojamiento-para-dos-desayuno-canotaje-piscina-welcome-drinks-40456"
-   }
-  ],
-  [
-   "Hotel Miramar",
-   "Cuponidad",
-   "precio",
-   39.9,
-   0,
-   "",
-   "",
-   "Tea Time Navideño en Hotel Miramar - Miraflores ¡Disfruta la Navidad con este delicioso Tea Time!",
-   "Compra el cupón en Cuponidad · no vale en feriados",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "cat": "Varios",
-    "dias": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6
-    ],
-    "url": "https://cuponidad.pe/time-navideno-en-hotel-miramar-46361",
-    "ciudad": "Lima"
    }
   ],
   [
@@ -9923,7 +9850,7 @@
    49.9,
    0,
    "",
-   "2026-12-31",
+   "2027-12-31",
    "Fiesta Pacífico Año Nuevo 2027: Incluye barra libre, 2 escenarios 31 de Diciembre, Casa Blanca Villa",
    "Compra el cupón en Cuponidad",
    "Cuponidad",
@@ -9934,27 +9861,6 @@
      4
     ],
     "url": "https://cuponidad.pe/fiesta-pacifico-ano-nuevo-2027-incluye-barra-libre-casa-blanca-villa-46397",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Round Trip",
-   "Cuponidad",
-   "precio",
-   69.9,
-   0,
-   "",
-   "",
-   "FIESTA DE AÑO NUEVO, MAJESTIC 2027, incluye barra libre. Miraflores (EL CUPÓN ES LA ENTRADA)",
-   "Compra el cupón en Cuponidad",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "cat": "Shows y circo",
-    "dias": [
-     4
-    ],
-    "url": "https://cuponidad.pe/fiesta-majestic-ano-nuevo-2027-46389",
     "ciudad": "Lima"
    }
   ],
