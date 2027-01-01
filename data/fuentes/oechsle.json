@@ -1,6 +1,6 @@
 {
  "id": "oechsle",
- "leido": "2026-12-31T11:22",
+ "leido": "2026-12-31T20:22",
  "filas": [
   [
    "Oechsle",
@@ -519,6 +519,25 @@
    "Oechsle",
    "Promo del local",
    "precio",
+   215.0,
+   290.0,
+   "",
+   "",
+   "Nioxin system 1 pack antidebilitamiento shampoo 300 ml acondicionador 300 ml tratamiento 100 ml",
+   "Lo vende BEAUTY OUTLET Express dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://www.oechsle.pe/nioxin-system-1-pack-antidebilitamiento-shampoo-300-ml-acondicionador-300-ml-tratamiento-100-ml-1002144818/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
    245.0,
    399.0,
    "",
@@ -891,25 +910,6 @@
     "conf": "of",
     "cat": "Proteínas y creatina",
     "url": "https://www.oechsle.pe/proteina-whey-pro-1-kg---chocolate---2-sachet-diabolus-1002068347/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
-   59.9,
-   89.0,
-   "",
-   "",
-   "Minoxidil 5 Por Ciento Shampoo 250ml - Dermo Sumak",
-   "Lo vende Importaciones Sumak dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Shampoo y cabello",
-    "url": "https://www.oechsle.pe/minoxidil-5-por-ciento-shampoo-250ml-dermo-sumak-1001941225/p",
     "canal": "WEB",
     "prod": 1
    }

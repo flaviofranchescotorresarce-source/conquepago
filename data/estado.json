@@ -3,7 +3,7 @@
   "ok": false,
   "filas": 89,
   "leido": "2026-12-27T15:38",
-  "intento": "2026-12-31T11:22",
+  "intento": "2026-12-31T20:22",
   "error": "interbank.pe no deja entrar a programas automáticos (403)",
   "historial": [],
   "bloqueada": true
@@ -11,7 +11,7 @@
  "telegram": {
   "ok": true,
   "filas": 0,
-  "leido": "2026-12-31T11:22",
+  "leido": "2026-12-31T20:22",
   "error": "",
   "historial": [
    0,
@@ -26,7 +26,7 @@
   "ok": false,
   "filas": 0,
   "leido": "",
-  "intento": "2026-12-31T11:22",
+  "intento": "2026-12-31T20:22",
   "error": "www.bbva.pe no deja entrar a programas automáticos (403)",
   "historial": [],
   "bloqueada": true
@@ -34,7 +34,7 @@
  "caja_arequipa": {
   "ok": true,
   "filas": 25,
-  "leido": "2026-12-31T11:22",
+  "leido": "2026-12-31T20:22",
   "error": "",
   "historial": [
    27,
@@ -49,38 +49,37 @@
  },
  "falabella": {
   "ok": true,
-  "filas": 229,
-  "leido": "2026-12-31T11:22",
+  "filas": 230,
+  "leido": "2026-12-31T20:22",
   "error": "",
   "historial": [
    235,
    235,
    235,
    235,
-   229
+   230
   ],
   "fuera": {}
  },
  "cencosud": {
-  "ok": true,
+  "ok": false,
   "filas": 109,
   "leido": "2026-12-31T11:22",
-  "error": "",
+  "intento": "2026-12-31T20:22",
+  "error": "solo 20 filas (mínimo 40)",
   "historial": [
    116,
    115,
    115,
    115,
-   109
+   20
   ],
-  "fuera": {
-   "vencida": 2
-  }
+  "bloqueada": false
  },
  "cuponatic": {
   "ok": true,
   "filas": 283,
-  "leido": "2026-12-31T11:22",
+  "leido": "2026-12-31T20:22",
   "error": "",
   "historial": [
    268,
@@ -96,15 +95,15 @@
  },
  "cuponidad": {
   "ok": true,
-  "filas": 504,
-  "leido": "2026-12-31T11:22",
+  "filas": 502,
+  "leido": "2026-12-31T20:22",
   "error": "",
   "historial": [
    526,
    518,
    524,
    513,
-   504
+   502
   ],
   "fuera": {
    "repetida": 1
@@ -113,7 +112,7 @@
  "papajohns": {
   "ok": true,
   "filas": 33,
-  "leido": "2026-12-31T11:22",
+  "leido": "2026-12-31T20:22",
   "error": "",
   "historial": [
    29,
@@ -127,7 +126,7 @@
  "bembos": {
   "ok": true,
   "filas": 23,
-  "leido": "2026-12-31T11:22",
+  "leido": "2026-12-31T20:22",
   "error": "",
   "historial": [
    24,
@@ -141,7 +140,7 @@
  "popeyes": {
   "ok": true,
   "filas": 20,
-  "leido": "2026-12-31T11:22",
+  "leido": "2026-12-31T20:22",
   "error": "",
   "historial": [
    21,
@@ -157,7 +156,7 @@
  "donbelisario": {
   "ok": true,
   "filas": 13,
-  "leido": "2026-12-31T11:22",
+  "leido": "2026-12-31T20:22",
   "error": "",
   "historial": [
    13,
@@ -171,7 +170,7 @@
  "chinawok": {
   "ok": true,
   "filas": 22,
-  "leido": "2026-12-31T11:22",
+  "leido": "2026-12-31T20:22",
   "error": "",
   "historial": [
    18,
@@ -183,38 +182,37 @@
   "fuera": {}
  },
  "yape": {
-  "ok": false,
-  "filas": 52,
-  "leido": "2026-12-28T21:56",
-  "intento": "2026-12-31T11:22",
-  "error": "solo 2 filas (mínimo 15)",
+  "ok": true,
+  "filas": 54,
+  "leido": "2026-12-31T20:22",
+  "error": "",
   "historial": [
    54,
    52,
    2,
    2,
-   2
+   54
   ],
-  "bloqueada": false
+  "fuera": {}
  },
  "saga": {
   "ok": true,
-  "filas": 110,
-  "leido": "2026-12-31T11:22",
+  "filas": 109,
+  "leido": "2026-12-31T20:22",
   "error": "",
   "historial": [
    109,
    115,
    111,
    109,
-   110
+   109
   ],
   "fuera": {}
  },
  "oechsle": {
   "ok": true,
   "filas": 73,
-  "leido": "2026-12-31T11:22",
+  "leido": "2026-12-31T20:22",
   "error": "",
   "historial": [
    76,
@@ -229,22 +227,22 @@
  },
  "inkafarma": {
   "ok": true,
-  "filas": 81,
-  "leido": "2026-12-31T11:22",
+  "filas": 82,
+  "leido": "2026-12-31T20:22",
   "error": "",
   "historial": [
    72,
    81,
    80,
    97,
-   81
+   82
   ],
   "fuera": {}
  },
  "mifarma": {
   "ok": true,
   "filas": 79,
-  "leido": "2026-12-31T11:22",
+  "leido": "2026-12-31T20:22",
   "error": "",
   "historial": [
    58,
@@ -260,7 +258,7 @@
  "footloose": {
   "ok": true,
   "filas": 15,
-  "leido": "2026-12-31T11:22",
+  "leido": "2026-12-31T20:22",
   "error": "",
   "historial": [
    16,
@@ -274,7 +272,7 @@
  "hushpuppies": {
   "ok": true,
   "filas": 24,
-  "leido": "2026-12-31T11:22",
+  "leido": "2026-12-31T20:22",
   "error": "",
   "historial": [
    24,
@@ -288,7 +286,7 @@
  "nutripoint": {
   "ok": true,
   "filas": 16,
-  "leido": "2026-12-31T11:22",
+  "leido": "2026-12-31T20:22",
   "error": "",
   "historial": [
    16,
@@ -301,36 +299,36 @@
  },
  "jetsmart": {
   "ok": true,
-  "filas": 29,
-  "leido": "2026-12-31T11:22",
+  "filas": 27,
+  "leido": "2026-12-31T20:22",
   "error": "",
   "historial": [
    38,
    39,
    35,
    30,
-   29
+   27
   ],
   "fuera": {}
  },
  "sky": {
   "ok": true,
-  "filas": 61,
-  "leido": "2026-12-31T11:22",
+  "filas": 63,
+  "leido": "2026-12-31T20:22",
   "error": "",
   "historial": [
    65,
    64,
    64,
    63,
-   61
+   63
   ],
   "fuera": {}
  },
  "ytuqueplanes": {
   "ok": true,
   "filas": 233,
-  "leido": "2026-12-31T11:22",
+  "leido": "2026-12-31T20:22",
   "error": "",
   "historial": [
    376,
@@ -344,19 +342,17 @@
   }
  },
  "diners": {
-  "ok": true,
+  "ok": false,
   "filas": 16,
   "leido": "2026-12-31T11:22",
-  "error": "",
+  "intento": "2026-12-31T20:22",
+  "error": "No se pudo descargar https://establecimientos.dinersclub.pe/modotravel: 404 Client Error: Not Found for url: https://establecimientos.dinersclub.pe/modotravel",
   "historial": [
    20,
    20,
    17,
-   16,
    16
   ],
-  "fuera": {
-   "vencida": 10
-  }
+  "bloqueada": false
  }
 }

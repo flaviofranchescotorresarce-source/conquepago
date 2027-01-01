@@ -1,6 +1,6 @@
 {
  "id": "falabella",
- "leido": "2026-12-31T11:22",
+ "leido": "2026-12-31T20:22",
  "filas": [
   [
    "Adex",
@@ -459,6 +459,25 @@
      5
     ],
     "url": "https://www.bancofalabella.pe/promociones/detalle/cuenta-para-todos-cabify"
+   }
+  ],
+  [
+   "Cabify",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   60,
+   0,
+   "2026-12-31",
+   "2026-12-31",
+   "60% en Cabify · Con tu CMR y Débito",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "dias": [
+     4
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/cabify-ny"
    }
   ],
   [

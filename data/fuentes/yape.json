@@ -1,7 +1,25 @@
 {
  "id": "yape",
- "leido": "2026-12-28T21:56",
+ "leido": "2026-12-31T20:22",
  "filas": [
+  [
+   "Bembos",
+   "Yape",
+   "precio",
+   12.9,
+   17.8,
+   "",
+   "2027-01-03",
+   "2 Sundaes Kitkat",
+   "Exclusiva para salón y para llevar · Máximo 3 promociones por Yapero",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "Pídela en caja y paga con Yape",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-bembos-2-sundaes-kitkat",
+    "max": 3
+   }
+  ],
   [
    "Bembos",
    "Yape",
@@ -26,7 +44,7 @@
    10.9,
    16.8,
    "",
-   "2026-12-31",
+   "2027-01-03",
    "1 Whopper Jr + Papas",
    "Válido en salón y para llevar · No aplica para delivery ni pick up telefónico.…",
    "Yape",
@@ -93,6 +111,24 @@
    "Yape",
    "precio",
    14.9,
+   20.8,
+   "",
+   "2026-12-31",
+   "1 Cheeseburger Jr + 1 Papa Jr + 1 Gaseosa de 12 Oz + 1 Sundae con Topping Adicio",
+   "Elige el topping adicional de tu Sundae entre: Chocolate, Fresa o Maracuyá · Aplica SOLO para consumo en SALÓN · Válido a nivel nacional en todos los locales de Burger King · Máximo 2 promociones…",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "Pídela en caja y paga con Yape",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-burger-king-1-cheeseburger-jr-1-papa-jr-1-gaseosa-de-12-oz-1-sundae-con-topping-adici",
+    "max": 2
+   }
+  ],
+  [
+   "Burger King",
+   "Yape",
+   "precio",
+   14.9,
    24.8,
    "",
    "2027-01-03",
@@ -135,6 +171,23 @@
    "Yape",
    "precio",
    13.9,
+   18.8,
+   "",
+   "2026-12-31",
+   "1 Encájate A Elección + 1 Gaseosa Jr",
+   "Válida en locales de Chinawok, excepto Jesús María y el Aeropuerto Jorge Chávez · Exclusiva para consumo en salón",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "Pídela en caja y paga con Yape",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-chinawok-1-encajate-a-eleccion-1-gaseosa-jr"
+   }
+  ],
+  [
+   "China Wok",
+   "Yape",
+   "precio",
+   13.9,
    24.9,
    "",
    "2026-12-31",
@@ -163,41 +216,6 @@
     "conf": "rep",
     "como": "Cómprala en la sección Promos de la app Yape y muestra el código en el local",
     "url": "https://eldaterocuponero.com/promos/comida/yape-chinawok-1-mostrazo-filete"
-   }
-  ],
-  [
-   "China Wok",
-   "Yape",
-   "precio",
-   14.9,
-   31.8,
-   "",
-   "2026-12-28",
-   "2 Encájates A Elección (Chijaukay O Tipakay)",
-   "Promoción válida a nivel nacional excepto en Local Aeropuerto y Jesus Maria · Válida solo para consumo en salón · Máximo 2 promociones por yapero",
-   "Yape",
-   {
-    "conf": "rep",
-    "como": "Cómprala en la sección Promos de la app Yape y muestra el código en el local",
-    "url": "https://eldaterocuponero.com/promos/comida/yape-chinawok-2-encajates-a-eleccion-chijaukay-o-tipakay",
-    "max": 2
-   }
-  ],
-  [
-   "China Wok",
-   "Yape",
-   "precio",
-   6.9,
-   15.9,
-   "",
-   "2026-12-30",
-   "1 Arroz Chaufa",
-   "Válido a Nivel Nacional excepto en Chinawok de Jesús María y local Aeropuerto · Válida solo para consumo en salón",
-   "Yape",
-   {
-    "conf": "rep",
-    "como": "Cómprala en la sección Promos de la app Yape y muestra el código en el local",
-    "url": "https://eldaterocuponero.com/promos/comida/yape-chinawok-1-arroz-chaufa"
    }
   ],
   [
@@ -286,7 +304,7 @@
    10.9,
    22.7,
    "",
-   "2026-12-31",
+   "2027-01-03",
    "1 Krunchy + 1 Papa Regular",
    "Válida para consumo en salón y para llevar; no aplica en delivery, auto rápido, kioscos digitales ni recojo en tienda · No aplica en el Aeropuerto Jorge Chávez",
    "Yape",
@@ -294,6 +312,83 @@
     "conf": "rep",
     "como": "Cómprala en la sección Promos de la app Yape y muestra el código en el local",
     "url": "https://eldaterocuponero.com/promos/comida/yape-kfc-1-krunchy-1-papa-regular"
+   }
+  ],
+  [
+   "KFC",
+   "Yape",
+   "precio",
+   11.9,
+   16.7,
+   "",
+   "2027-01-03",
+   "4 Nuggets + 1 papa regular",
+   "Válido en locales de KFC a nivel nacional, excepto KFC del Aeropuerto Jorge Chávez, únicamente para consumo en salón y para llevar · No aplica en delivery, Auto Rápido, kioscos digitales ni recojo…",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "Cómprala en la sección Promos de la app Yape y muestra el código en el local",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-kfc-4-nuggets-1-papa-regular"
+   }
+  ],
+  [
+   "KFC",
+   "Yape",
+   "precio",
+   9.9,
+   13.9,
+   "",
+   "2026-12-31",
+   "1 Krunchy BBQ",
+   "Válido para Consumo en Salon · No Válido para Canal Online · Máximo 2 promociones por usuario al día · No Valido en Local Aeropuerto Jorge Chavez, Cajamarca, Huánuco, Pucallpa, Tumbes e Iquitos",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "Pídela en caja y paga con Yape",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-kfc-1-krunchy-bbq",
+    "max": 2
+   }
+  ],
+  [
+   "Little Caesars",
+   "Yape",
+   "precio",
+   9.9,
+   14.9,
+   "",
+   "2027-01-03",
+   "Almuerzo Caesars: 1 Crazy Cheese Mediano + 1 Pepsi Personal",
+   "Valido de Lunes a Viernes · Escoge entre Tocino, Queso o Pepperoni · Máximo 2 promociones por Yapero",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "Cómprala en la sección Promos de la app Yape y muestra el código en el local",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-little-caesars-almuerzo-caesars-1-crazy-cheese-mediano-1-pepsi-personal",
+    "dias": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "max": 2
+   }
+  ],
+  [
+   "McDonald’s",
+   "Yape",
+   "precio",
+   10.9,
+   15.8,
+   "",
+   "2026-12-31",
+   "1 McFlurry Oreo Selva Negra y 1 McFlurry Oreo Menta",
+   "No aplica para Mc Donalds Mall Plaza Comas · El McFlurry Oreo Selva Negra contiene: base de vainilla, trozos de galleta Oreo y topping líquido de fresa · Válido en locales seleccionados, ver…",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "Cómprala en la sección Promos de la app Yape y muestra el código en el local",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-mcdonalds-1-mcflurry-oreo-selva-negra-y-1-mcflurry-oreo-menta"
    }
   ],
   [
@@ -305,7 +400,7 @@
    "",
    "2026-12-31",
    "1/4 Pollo + papas + gaseosa 500 ml",
-   "Válida en restaurantes y autoservicios (patios de comida) a nivel nacional, excepto en Norkys La Rambla, Norkys Puno Patio, Norkys Mall Aventura Iquitos, Norkys Mega Villa El Salvador Rest, Norkys…",
+   "No válido en el local de Tumbes · Válida en restaurantes y autoservicios (patios de comida) a nivel nacional, excepto en Norkys La Rambla, Norkys Puno Patio, Norkys Mall Aventura Iquitos, Norkys…",
    "Yape",
    {
     "conf": "rep",
@@ -322,7 +417,7 @@
    "",
    "2026-12-31",
    "1/4 Pollo + Papas + Ensalada",
-   "Máximo 2 promociones por usuario · Indica que utilizarás la promoción de Yape antes de realizar tu pedido; de lo contrario, se cobrará el precio regular y no podrá modificarse · Presa y stock…",
+   "No válido en el local de Tumbes · Máximo 2 promociones por usuario · Indica que utilizarás la promoción de Yape antes de realizar tu pedido; de lo contrario, se cobrará el precio regular y no podrá…",
    "Yape",
    {
     "conf": "rep",
@@ -403,6 +498,23 @@
    "OXXO",
    "Yape",
    "precio",
+   5.9,
+   7.98,
+   "",
+   "2026-12-31",
+   "Los Cuates De 100 g",
+   "",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "Pídela en caja y paga con Yape",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-oxxo-los-cuates-de-100-g"
+   }
+  ],
+  [
+   "OXXO",
+   "Yape",
+   "precio",
    8.9,
    15.8,
    "",
@@ -431,40 +543,6 @@
     "conf": "rep",
     "como": "Pídela en caja y paga con Yape",
     "url": "https://eldaterocuponero.com/promos/comida/yape-oxxo-2-helados-cucharables-nestle"
-   }
-  ],
-  [
-   "Papa Johns",
-   "Yape",
-   "precio",
-   14.9,
-   27.9,
-   "",
-   "2026-12-31",
-   "1 Pizza Grande (Americana, Pepperoni O Mozzarella)",
-   "Promoción válida a nivel nacional, excepto en el local del Aeropuerto y Foodtrucks · No incluye garlic ni pepperoncini · Sujeta a disponibilidad en tienda",
-   "Yape",
-   {
-    "conf": "rep",
-    "como": "Cómprala en la sección Promos de la app Yape y muestra el código en el local",
-    "url": "https://eldaterocuponero.com/promos/comida/yape-papa-johns-1-pizza-grande-americana-pepperoni-o-mozzarella"
-   }
-  ],
-  [
-   "Papa Johns",
-   "Yape",
-   "precio",
-   5.9,
-   9.9,
-   "",
-   "2026-12-30",
-   "1 Pizza Personal",
-   "Válida a nivel nacional, excepto en el local del Aeropuerto y foodtrucks",
-   "Yape",
-   {
-    "conf": "rep",
-    "como": "Cómprala en la sección Promos de la app Yape y muestra el código en el local",
-    "url": "https://eldaterocuponero.com/promos/comida/yape-papa-johns-1-pizza-personal"
    }
   ],
   [
@@ -525,10 +603,27 @@
    "Pizza Hut",
    "Yape",
    "precio",
+   14.9,
+   20.9,
+   "",
+   "2027-01-03",
+   "¡Yape Boom! 1 Pizza Mediana + Topping a Eleccion",
+   "Masa y sabor sujetos a disponibilidad de la tienda · No aplica para dos sabores en una sola pizza ni para masa Hut Cheese · Indica el código VCDYAPEMAR2PH al canjear · No aplica para pedidos de…",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "Cómprala en la sección Promos de la app Yape y muestra el código en el local",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-pizza-hut-yape-boom-1-pizza-mediana-topping-a-eleccion"
+   }
+  ],
+  [
+   "Pizza Hut",
+   "Yape",
+   "precio",
    7.9,
    13.8,
    "",
-   "2026-12-31",
+   "2027-01-03",
    "1 Pizza Personal Americana + Gaseosa Personal",
    "Exclusiva en masa Pan, según disponibilidad; no aplica para dos sabores ni masa Hut Cheese",
    "Yape",
@@ -568,24 +663,6 @@
    "Popeyes",
    "Yape",
    "precio",
-   10.9,
-   21.8,
-   "",
-   "2026-12-31",
-   "2 Piezas De Pollo + Papa Cajún Regular",
-   "Válido para SALÓN y para LLEVAR · Máximo 2 promociones por yapero",
-   "Yape",
-   {
-    "conf": "rep",
-    "como": "Cómprala en la sección Promos de la app Yape y muestra el código en el local",
-    "url": "https://eldaterocuponero.com/promos/comida/yape-popeyes-2-piezas-de-pollo-papa-cajun-regular",
-    "max": 2
-   }
-  ],
-  [
-   "Popeyes",
-   "Yape",
-   "precio",
    12.9,
    20.1,
    "",
@@ -603,23 +680,6 @@
    "Popeyes",
    "Yape",
    "precio",
-   12.9,
-   22.8,
-   "",
-   "2026-12-28",
-   "Bomba Sandwich + 1 Papa Cajún Regular",
-   "Promoción válida en establecimientos físicos de Popeyes",
-   "Yape",
-   {
-    "conf": "rep",
-    "como": "Pídela en caja y paga con Yape",
-    "url": "https://eldaterocuponero.com/promos/comida/yape-popeyes-bomba-sandwich-1-papa-cajun-regular"
-   }
-  ],
-  [
-   "Popeyes",
-   "Yape",
-   "precio",
    14.9,
    26.7,
    "",
@@ -631,23 +691,6 @@
     "conf": "rep",
     "como": "Pídela en caja y paga con Yape",
     "url": "https://eldaterocuponero.com/promos/comida/yape-popeyes-6-alitas-o-6-nuggets-1-papa-cajun-regular-1-gaseosa-jr"
-   }
-  ],
-  [
-   "Popeyes",
-   "Yape",
-   "precio",
-   7.9,
-   14.8,
-   "",
-   "2026-12-30",
-   "1 Pieza De Pollo + 1 Papa Cajún Regular",
-   "",
-   "Yape",
-   {
-    "conf": "rep",
-    "como": "Cómprala en la sección Promos de la app Yape y muestra el código en el local",
-    "url": "https://eldaterocuponero.com/promos/comida/yape-popeyes-1-pieza-de-pollo-1-papa-cajun-regular"
    }
   ],
   [
@@ -683,6 +726,24 @@
     "conf": "rep",
     "como": "Cómprala en la sección Promos de la app Yape y muestra el código en el local",
     "url": "https://eldaterocuponero.com/promos/comida/yape-taco-bell-yape-doble-capa",
+    "max": 2
+   }
+  ],
+  [
+   "Taco Bell",
+   "Yape",
+   "precio",
+   9.5,
+   13.8,
+   "",
+   "2027-01-03",
+   "Taco Pack",
+   "Incluye 1 Crunchy Taco Supreme + 1 Porción de Nachos · Máximo 2 promociones por yapero",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "Cómprala en la sección Promos de la app Yape y muestra el código en el local",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-taco-bell-taco-pack",
     "max": 2
    }
   ],
@@ -890,23 +951,6 @@
     "conf": "rep",
     "como": "En caja, di el código YAP1MDIC26 y paga con Yape",
     "url": "https://eldaterocuponero.com/promos/comida/yape-tambo-2-tortas-a-7-90-dic26"
-   }
-  ],
-  [
-   "Tambo",
-   "Yape",
-   "precio",
-   8.9,
-   10.99,
-   "",
-   "2026-12-31",
-   "1 Helado Gelatico Tricolor/Chocochips/Chocolate 930Ml",
-   "",
-   "Yape",
-   {
-    "conf": "rep",
-    "como": "En caja, di el código YAP1FDIC26 y paga con Yape",
-    "url": "https://eldaterocuponero.com/promos/comida/yape-tambo-1-helado-gelatico-tricolor-chocochips-chocolate-930ml-a-s-8-90"
    }
   ],
   [

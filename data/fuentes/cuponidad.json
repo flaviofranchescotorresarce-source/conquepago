@@ -1,6 +1,6 @@
 {
  "id": "cuponidad",
- "leido": "2026-12-31T11:22",
+ "leido": "2026-12-31T20:22",
  "filas": [
   [
    "1click.pe",
@@ -6678,7 +6678,7 @@
    "Cuponidad",
    "precio",
    40.0,
-   0,
+   74.0,
    "",
    "",
    "Pulsera Full Pass de 60 minutos + 3 juegos interactivos + Garra humana. Válido para adulto o niño",
@@ -8618,8 +8618,8 @@
    "Perulandia",
    "Cuponidad",
    "precio",
-   64.9,
    74.9,
+   84.9,
    "",
    "",
    "Perulandia Full Day + Piscinas + S/. 35 de Vale de Consumo + Perusaurus y más.",
@@ -8628,7 +8628,7 @@
    {
     "conf": "of",
     "cat": "Parques y juegos",
-    "url": "https://cuponidad.pe/entrada-full-day-en-perulandia-piscinas-perusaurus-y-mas-46337",
+    "url": "https://cuponidad.pe/entrada-full-day-en-perulandia-piscinas-perusaurus-y-mas-46413",
     "ciudad": "Lima"
    }
   ],
@@ -10397,28 +10397,6 @@
    }
   ],
   [
-   "Status",
-   "Cuponidad",
-   "precio",
-   120.0,
-   0,
-   "",
-   "",
-   "Fiesta Concierto Edición Mónaco Gold Año Nuevo 2027. BARRA LIBRE Caloré",
-   "Compra el cupón en Cuponidad · no vale en feriados",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "cat": "Shows y circo",
-    "dias": [
-     4,
-     5
-    ],
-    "url": "https://cuponidad.pe/fiesta-concierto-edicion-monaco-gold-ano-nuevo-2027-calore-46333",
-    "ciudad": "Lima"
-   }
-  ],
-  [
    "Stellarium Observatorio y Planetario",
    "Cuponidad",
    "precio",
@@ -10885,24 +10863,6 @@
      6
     ],
     "url": "https://cuponidad.pe/full-day-huaral-castillo-de-chancay-inc-tickets-de-ingreso-45621"
-   }
-  ],
-  [
-   "Vacilandia Park",
-   "Cuponidad",
-   "precio",
-   19.9,
-   32.0,
-   "",
-   "2026-12-31",
-   "Vacilandia Park: Full Day para niños, adultos o pack familiar, incluye alimentación. (solo hasta 31 Diciembre)",
-   "Compra el cupón en Cuponidad",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "cat": "Parques y juegos",
-    "url": "https://cuponidad.pe/vacilandia-park-full-day-para-ninos-o-adultos-46233",
-    "ciudad": "Lima"
    }
   ],
   [
