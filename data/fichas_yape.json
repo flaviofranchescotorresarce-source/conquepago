@@ -1,4 +1,17 @@
 {
+ "https://eldaterocuponero.com/promos/comida/yape-bembos-1-queso-tocino-1-papa-regular": {
+  "leida": "2027-01-01",
+  "pasos": "Abre Yape, entra a Promos y busca Bembos. Compra «1 Queso Tocino + 1 Papa Regular» pagando S/ 14.90 dentro de Yape. En «Mis compras» de Yape te sale el código y los pasos para canjearla. Ve al local de Bembos y muestra ese código para recibir tu pedido.",
+  "condiciones": [
+   "Se compra en la app de Yape y se canjea en el local con el código.",
+   "Promoción válida en establecimientos físicos participantes de Bembos a nivel nacional, incluidos los locales que inaugure durante la vigencia de la promoción.",
+   "Algunas tiendas podrían suspender temporalmente su atención debido a contingencias asociadas al Fenómeno El Niño (FEN).",
+   "No es válida para pedidos a través de terceros.",
+   "No aplica para cambios ni devoluciones.",
+   "Tiene stock limitado: puede agotarse antes de la fecha de fin.",
+   "Es una promo exclusiva para pagar con Yape."
+  ]
+ },
  "https://eldaterocuponero.com/promos/comida/yape-bembos-2-sundaes-kitkat": {
   "leida": "2026-12-31",
   "pasos": "Ve a un local de Bembos: esta promo no se compra dentro de la app. Pide «2 Sundaes Kitkat» en caja. Paga S/ 12.90 con Yape ahí mismo.",
@@ -11,15 +24,26 @@
    "Es una promo exclusiva para pagar con Yape."
   ]
  },
- "https://eldaterocuponero.com/promos/comida/yape-burger-king-1-doble-cheeseburger-jr-1-gaseosa-12oz": {
-  "leida": "2026-12-31",
-  "pasos": "Ve a un local de Burger King: esta promo no se compra dentro de la app. Pide «1 Doble Cheeseburger Jr. + 1 Gaseosa 12oz» en caja. Paga S/ 14.90 con Yape ahí mismo.",
+ "https://eldaterocuponero.com/promos/comida/yape-bembos-3-sundae": {
+  "leida": "2027-01-01",
+  "pasos": "Ve a un local de Bembos: esta promo no se compra dentro de la app. Pide «3 sundae» en caja. Paga S/ 12.90 con Yape ahí mismo.",
   "condiciones": [
    "Se paga con Yape en la caja del local.",
-   "Combo de 1 Doble Cheeseburger Jr.",
-   "y 1 Gaseosa 12oz.",
-   "Válido en locales participantes para consumo en salón y sujeto a disponibilidad de la tienda.",
-   "No aplica para delivery ni pick up telefónico.",
+   "Promoción válida exclusivamente en corners y módulos participantes de Bembos.",
+   "Sujeta a disponibilidad de tienda.",
+   "No aplica para ventas corporativas ni fiestas infantiles.",
+   "Imágenes referenciales.",
+   "Tiene stock limitado: puede agotarse antes de la fecha de fin.",
+   "Es una promo exclusiva para pagar con Yape."
+  ]
+ },
+ "https://eldaterocuponero.com/promos/comida/yape-bembos-viernes-de-bembos-queso-tocino-papa-regular": {
+  "leida": "2027-01-01",
+  "pasos": "Abre Yape, entra a Promos y busca Bembos. Compra «Viernes de Bembos: queso tocino + papa regular» pagando S/ 10.90 dentro de Yape. En «Mis compras» de Yape te sale el código y los pasos para canjearla. Ve al local de Bembos y muestra ese código para recibir tu pedido.",
+  "condiciones": [
+   "Se compra en la app de Yape y se canjea en el local con el código.",
+   "Válida los viernes a nivel nacional.",
+   "No aplica para cambios ni devoluciones ni pedidos a través de terceros.",
    "Tiene stock limitado: puede agotarse antes de la fecha de fin.",
    "Es una promo exclusiva para pagar con Yape."
   ]
@@ -36,13 +60,44 @@
    "Es una promo exclusiva para pagar con Yape."
   ]
  },
- "https://eldaterocuponero.com/promos/comida/yape-chilis-12-tostada-chips-2-gaseosas": {
-  "leida": "2026-12-31",
-  "pasos": "Ve a un local de Chili's: esta promo no se compra dentro de la app. Pide «½ Tostada Chips + 2 Gaseosas» en caja. Paga S/ 9.90 con Yape ahí mismo.",
+ "https://eldaterocuponero.com/promos/comida/yape-chinawok-1-encajate-chijaukay-tipakay-honey-mandarin": {
+  "leida": "2027-01-01",
+  "pasos": "Ve a un local de Chinawok: esta promo no se compra dentro de la app. Pide «1 encajate (chijaukay, tipakay, honey, mandarin)» en caja. Paga S/ 9.90 con Yape ahí mismo.",
   "condiciones": [
    "Se paga con Yape en la caja del local.",
-   "Válida en locales Chilis a nivel nacional para consumo en salón.",
-   "No aplica los domingos ni feriados y está sujeta a disponibilidad de cada establecimiento.",
+   "Válida en locales de Chinawok, excepto Jesús María y el Aeropuerto Jorge Chávez.",
+   "Exclusiva para consumo en salón.",
+   "Máximo 2 promociones por usuario.",
+   "Tiene stock limitado: puede agotarse antes de la fecha de fin.",
+   "Es una promo exclusiva para pagar con Yape."
+  ]
+ },
+ "https://eldaterocuponero.com/promos/comida/yape-don-belisario-1-4-de-mostrito-salsas-s-3-agrega-1-vaso-de-gaseosa-solo-de-lunes-a-vie": {
+  "leida": "2027-01-01",
+  "pasos": "Ve a un local de Don Belisario: esta promo no se compra dentro de la app. Pide «1/4 de mostrito + salsas (+S/3 agrega 1 vaso de gaseosa - solo de lunes a viernes)» en caja. Paga S/ 22.90 con Yape ahí mismo.",
+  "condiciones": [
+   "Se paga con Yape en la caja del local.",
+   "No aplica en feriados ni días festivos.",
+   "Válida a nivel nacional en tiendas físicas participantes de Don Belisario.",
+   "Disponible de lunes a viernes.",
+   "Exclusiva para salón o para llevar por S/2 adicionales.",
+   "Por S/3 adicionales, agrega 1 vaso de gaseosa.",
+   "Máximo 2 promociones por usuario.",
+   "Tiene stock limitado: puede agotarse antes de la fecha de fin.",
+   "Es una promo exclusiva para pagar con Yape."
+  ]
+ },
+ "https://eldaterocuponero.com/promos/comida/yape-don-belisario-1-4-de-pollo-a-la-brasa-papa-frita-s-3-agregas-1-vaso-de-gaseosa-solo-d": {
+  "leida": "2027-01-01",
+  "pasos": "Ve a un local de Don Belisario: esta promo no se compra dentro de la app. Pide «1/4 de pollo a la brasa + papa frita (+S/3 agregas 1 vaso de gaseosa - solo de lunes a viernes)» en caja. Paga S/ 19.90 con Yape ahí mismo.",
+  "condiciones": [
+   "Se paga con Yape en la caja del local.",
+   "No aplica en feriados ni días festivos.",
+   "Válida a nivel nacional en tiendas físicas participantes de Don Belisario.",
+   "Disponible de lunes a viernes.",
+   "Exclusiva para salón o para llevar por S/2 adicionales.",
+   "Por S/3 adicionales, agrega 1 vaso de gaseosa.",
+   "Máximo 2 promociones por usuario.",
    "Tiene stock limitado: puede agotarse antes de la fecha de fin.",
    "Es una promo exclusiva para pagar con Yape."
   ]
@@ -95,6 +150,35 @@
    "Escoge entre Tocino, Queso o Pepperoni.",
    "Promoción Válida a nivel nacional.",
    "Máximo 2 promociones por Yapero.",
+   "Tiene stock limitado: puede agotarse antes de la fecha de fin.",
+   "Es una promo exclusiva para pagar con Yape."
+  ]
+ },
+ "https://eldaterocuponero.com/promos/comida/yape-mcdonalds-helado-mcflurry-mini-m-m-mcflurry-oreo": {
+  "leida": "2027-01-01",
+  "pasos": "Ve a un local de McDonald's: esta promo no se compra dentro de la app. Pide «Helado Mcflurry Mini M&M + Mcflurry Oreo» en caja. Paga S/ 12.90 con Yape ahí mismo.",
+  "condiciones": [
+   "Se paga con Yape en la caja del local.",
+   "Helados con base de vainilla salvo solicitud distinta, sujeto a disponibilidad.",
+   "Válido desde las 11 a.",
+   "hasta el cierre del local, sujeto a disponibilidad, en Lima Metropolitana, Arequipa, Cusco, Trujillo y Chiclayo.",
+   "Aplica para consumo en salón, para llevar, centro de postres y Automac.",
+   "No aplica en kioscos digitales, Pide y Retira de la app McDonald’s ni delivery.",
+   "Tiene stock limitado: puede agotarse antes de la fecha de fin.",
+   "Es una promo exclusiva para pagar con Yape."
+  ]
+ },
+ "https://eldaterocuponero.com/promos/comida/yape-norkys-1-4-pollo-papas": {
+  "leida": "2027-01-01",
+  "pasos": "Ve a un local de Norky's: esta promo no se compra dentro de la app. Pide «1/4 Pollo + Papas» en caja. Paga S/ 19.90 con Yape ahí mismo.",
+  "condiciones": [
+   "Se paga con Yape en la caja del local.",
+   "No válido en el local de Tumbes.",
+   "Máximo 2 promociones por usuario.",
+   "Indica que utilizarás la promoción de Yape antes de realizar tu pedido; de lo contrario, se cobrará el precio regular y no podrá modificarse.",
+   "Presa y stock sujetos a disponibilidad de cada local.",
+   "Válido para consumo en salón y para llevar.",
+   "No aplica en Norkys La Rambla, Puno Patio, Mall Aventura Iquitos, Mega Villa El Salvador Rest, Mega Villa El Salvador Rest 2 ni Norkys Express.",
    "Tiene stock limitado: puede agotarse antes de la fecha de fin.",
    "Es una promo exclusiva para pagar con Yape."
   ]
@@ -153,6 +237,54 @@
    "Es una promo exclusiva para pagar con Yape."
   ]
  },
+ "https://eldaterocuponero.com/promos/comida/yape-popeyes-2-piezas-de-pollo-1-papa-cajun-regular-1-gaseosa-jr-pucallpa-chimbote-huanuco": {
+  "leida": "2027-01-01",
+  "pasos": "Ve a un local de Popeyes: esta promo no se compra dentro de la app. Pide «2 piezas de pollo + 1 papa cajún regular + 1 gaseosa jr (pucallpa, chimbote, huánuco, cajamarca, tacna, juliaca y arequipa)» en caja. Paga S/ 10.90 con Yape ahí mismo.",
+  "condiciones": [
+   "Se paga con Yape en la caja del local.",
+   "Promoción válida a nivel nacional en establecimientos físicos participantes de Popeyes, para consumo en salón o para llevar.",
+   "Válida exclusivamente en Pucallpa, Chimbote, Huánuco, Cajamarca, Tacna, Juliaca y Arequipa.",
+   "Máximo 2 promociones por usuario.",
+   "Tiene stock limitado: puede agotarse antes de la fecha de fin.",
+   "Es una promo exclusiva para pagar con Yape."
+  ]
+ },
+ "https://eldaterocuponero.com/promos/comida/yape-popeyes-2x1-splashie-frutos-rojos-frambuesa-azul-12-oz": {
+  "leida": "2027-01-01",
+  "pasos": "Ve a un local de Popeyes: esta promo no se compra dentro de la app. Pide «2x1 Splashie (Frutos Rojos / Frambuesa Azul) 12 oz» en caja. Paga S/ 5.90 con Yape ahí mismo.",
+  "condiciones": [
+   "Se paga con Yape en la caja del local.",
+   "¡Disfruta 2 Splashies de 12 oz en tus sabores favoritos: Frutos Rojos o Frambuesa Azul!",
+   "Promoción válida a nivel nacional.",
+   "Máximo 2 promociones por usuario.",
+   "Tiene stock limitado: puede agotarse antes de la fecha de fin.",
+   "Es una promo exclusiva para pagar con Yape."
+  ]
+ },
+ "https://eldaterocuponero.com/promos/comida/yape-popeyes-2x1-splashie-frutos-rojos-frambuesa-azul-16-oz": {
+  "leida": "2027-01-01",
+  "pasos": "Ve a un local de Popeyes: esta promo no se compra dentro de la app. Pide «2x1 Splashie (Frutos Rojos / Frambuesa Azul) 16 oz» en caja. Paga S/ 7.90 con Yape ahí mismo.",
+  "condiciones": [
+   "Se paga con Yape en la caja del local.",
+   "¡Disfruta 2 Splashies de 16 oz en tus sabores favoritos: Frutos Rojos o Frambuesa Azul!",
+   "Promoción válida a nivel nacional.",
+   "Máximo 2 promociones por usuario.",
+   "Tiene stock limitado: puede agotarse antes de la fecha de fin.",
+   "Es una promo exclusiva para pagar con Yape."
+  ]
+ },
+ "https://eldaterocuponero.com/promos/comida/yape-popeyes-max-chicken-wrap-original-o-bbq-o-sweet-chili-1-papa-cajun-regular-solo-los-v": {
+  "leida": "2027-01-01",
+  "pasos": "Ve a un local de Popeyes: esta promo no se compra dentro de la app. Pide «Max Chicken Wrap Original o BBQ o Sweet Chili + 1 papa cajún regular (solo los viernes)» en caja. Paga S/ 14.90 con Yape ahí mismo.",
+  "condiciones": [
+   "Se paga con Yape en la caja del local.",
+   "Promoción válida a nivel nacional en establecimientos físicos participantes de Popeyes, para consumo en salón o para llevar.",
+   "Válida solo los viernes.",
+   "Máximo 2 promociones por usuario.",
+   "Tiene stock limitado: puede agotarse antes de la fecha de fin.",
+   "Es una promo exclusiva para pagar con Yape."
+  ]
+ },
  "https://eldaterocuponero.com/promos/comida/yape-taco-bell-taco-pack": {
   "leida": "2026-12-31",
   "pasos": "Abre Yape, entra a Promos y busca Taco Bell. Compra «Taco Pack» pagando S/ 9.50 dentro de Yape. En «Mis compras» de Yape te sale el código y los pasos para canjearla. Ve al local de Taco Bell y muestra ese código para recibir tu pedido.",
@@ -177,14 +309,116 @@
    "Es una promo exclusiva para pagar con Yape."
   ]
  },
- "https://eldaterocuponero.com/promos/comida/yape-taco-bell-yape-pack-pollo-crispy": {
-  "leida": "2026-12-31",
-  "pasos": "Abre Yape, entra a Promos y busca Taco Bell. Compra «Yape Pack Pollo Crispy» pagando S/ 10.90 dentro de Yape. En «Mis compras» de Yape te sale el código y los pasos para canjearla. Ve al local de Taco Bell y muestra ese código para recibir tu pedido.",
+ "https://eldaterocuponero.com/promos/comida/yape-tambo-1-cafe-coolife-sabores-varios": {
+  "leida": "2027-01-01",
+  "pasos": "Ve a un local de Tambo: esta promo no se compra dentro de la app. Pide «1 Café Coolife Sabores Varios» en caja. Paga S/ 5.90 con Yape ahí mismo.",
   "condiciones": [
-   "Se compra en la app de Yape y se canjea en el local con el código.",
-   "Incluye 1 Soft Taco de Pollo Crispy + 1 Bebida Jr..",
-   "Válido a nivel nacional.",
-   "Máximo 2 promociones por yapero.",
+   "Se paga con Yape en la caja del local.",
+   "Presenta el cupón YAP1VENE27 en un establecimiento físico participante de Tambo y paga con Yape.",
+   "Tiene stock limitado: puede agotarse antes de la fecha de fin.",
+   "Es una promo exclusiva para pagar con Yape."
+  ]
+ },
+ "https://eldaterocuponero.com/promos/comida/yape-tambo-1-hamburguesa-prime": {
+  "leida": "2027-01-01",
+  "pasos": "Ve a un local de Tambo: esta promo no se compra dentro de la app. Pide «1 Hamburguesa Prime» en caja. Paga S/ 10.99 con Yape ahí mismo.",
+  "condiciones": [
+   "Se paga con Yape en la caja del local.",
+   "Presenta el cupón YAP1AENE27 en un establecimiento físico participante de Tambo y paga con Yape.",
+   "Tiene stock limitado: puede agotarse antes de la fecha de fin.",
+   "Es una promo exclusiva para pagar con Yape."
+  ]
+ },
+ "https://eldaterocuponero.com/promos/comida/yape-tambo-1-papa-chifles-inkachips-130-135-gr-sabores-varios": {
+  "leida": "2027-01-01",
+  "pasos": "Ve a un local de Tambo: esta promo no se compra dentro de la app. Pide «1 Papa/Chifles Inkachips 130/135 GR Sabores Varios» en caja. Paga S/ 6.90 con Yape ahí mismo.",
+  "condiciones": [
+   "Se paga con Yape en la caja del local.",
+   "Presenta el cupón YAP1ZENE27 en un establecimiento físico participante de Tambo y paga con Yape.",
+   "Tiene stock limitado: puede agotarse antes de la fecha de fin.",
+   "Es una promo exclusiva para pagar con Yape."
+  ]
+ },
+ "https://eldaterocuponero.com/promos/comida/yape-tambo-1-triple-de-jamon-queso-y-pollo-tambo": {
+  "leida": "2027-01-01",
+  "pasos": "Ve a un local de Tambo: esta promo no se compra dentro de la app. Pide «1 Triple de Jamon Queso y Pollo TAMBO» en caja. Paga S/ 4.99 con Yape ahí mismo.",
+  "condiciones": [
+   "Se paga con Yape en la caja del local.",
+   "Presenta el cupón YAP1QENE27 en un establecimiento físico participante de Tambo y paga con Yape.",
+   "Tiene stock limitado: puede agotarse antes de la fecha de fin.",
+   "Es una promo exclusiva para pagar con Yape."
+  ]
+ },
+ "https://eldaterocuponero.com/promos/comida/yape-tambo-2-cuchareables-alfajor-pistacho-pistacho-con-frambuesa": {
+  "leida": "2027-01-01",
+  "pasos": "Ve a un local de Tambo: esta promo no se compra dentro de la app. Pide «2 Cuchareables (alfajor/pistacho/pistacho con frambuesa)» en caja. Paga S/ 8.90 con Yape ahí mismo.",
+  "condiciones": [
+   "Se paga con Yape en la caja del local.",
+   "Presenta el código YAP1SENE27 en caja en un establecimiento físico participante de Tambo.",
+   "Válido en tiendas participantes de Lima y provincias.",
+   "Sabores sujetos a disponibilidad del establecimiento.",
+   "Tiene stock limitado: puede agotarse antes de la fecha de fin.",
+   "Es una promo exclusiva para pagar con Yape."
+  ]
+ },
+ "https://eldaterocuponero.com/promos/comida/yape-tambo-2-sandw-espec-1-gase-1lt-15-99": {
+  "leida": "2027-01-01",
+  "pasos": "Ve a un local de Tambo: esta promo no se compra dentro de la app. Pide «2 Sandw Espec+1 Gase 1Lt 15.99» en caja. Paga S/ 15.99 con Yape ahí mismo.",
+  "condiciones": [
+   "Se paga con Yape en la caja del local.",
+   "Presenta el código YAP1OENE27 en un establecimiento físico participante de Tambo y paga con Yape.",
+   "Tiene stock limitado: puede agotarse antes de la fecha de fin.",
+   "Es una promo exclusiva para pagar con Yape."
+  ]
+ },
+ "https://eldaterocuponero.com/promos/comida/yape-tambo-2-sandwiches-especiales": {
+  "leida": "2027-01-01",
+  "pasos": "Ve a un local de Tambo: esta promo no se compra dentro de la app. Pide «2 Sandwiches Especiales» en caja. Paga S/ 13.49 con Yape ahí mismo.",
+  "condiciones": [
+   "Se paga con Yape en la caja del local.",
+   "Presenta el cupón YAP1NENE27 en un establecimiento físico participante de Tambo y paga con Yape.",
+   "Tiene stock limitado: puede agotarse antes de la fecha de fin.",
+   "Es una promo exclusiva para pagar con Yape."
+  ]
+ },
+ "https://eldaterocuponero.com/promos/comida/yape-tambo-2-tortas": {
+  "leida": "2027-01-01",
+  "pasos": "Ve a un local de Tambo: esta promo no se compra dentro de la app. Pide «2 Tortas» en caja. Paga S/ 7.90 con Yape ahí mismo.",
+  "condiciones": [
+   "Se paga con Yape en la caja del local.",
+   "Presenta el código YAP1UENE27 en caja en un establecimiento físico participante de Tambo.",
+   "Válido en tiendas participantes de Lima y provincias.",
+   "Elige entre tres leches, chocolate, torta helada, pie de limón, red velvet o selva negra.",
+   "Tiene stock limitado: puede agotarse antes de la fecha de fin.",
+   "Es una promo exclusiva para pagar con Yape."
+  ]
+ },
+ "https://eldaterocuponero.com/promos/comida/yape-tambo-3-sandwiches-clasicos-carne-pollo-o-choriburger": {
+  "leida": "2027-01-01",
+  "pasos": "Ve a un local de Tambo: esta promo no se compra dentro de la app. Pide «3 Sandwiches Clasicos (carne, pollo o choriburger)» en caja. Paga S/ 12.49 con Yape ahí mismo.",
+  "condiciones": [
+   "Se paga con Yape en la caja del local.",
+   "Presenta el cupón YAP1KENE27 en un establecimiento físico participante de Tambo y paga con Yape.",
+   "Tiene stock limitado: puede agotarse antes de la fecha de fin.",
+   "Es una promo exclusiva para pagar con Yape."
+  ]
+ },
+ "https://eldaterocuponero.com/promos/comida/yape-tambo-3-sandwiches-clasicos-carne-pollo-o-choriburger-1-gaseosa-inca-kola-o-coca-cola": {
+  "leida": "2027-01-01",
+  "pasos": "Ve a un local de Tambo: esta promo no se compra dentro de la app. Pide «3 Sandwiches Clasicos (carne, pollo o choriburger) + 1 gaseosa Inca Kola o Coca-Cola 1LT» en caja. Paga S/ 14.99 con Yape ahí mismo.",
+  "condiciones": [
+   "Se paga con Yape en la caja del local.",
+   "Presenta el cupón YAP1MENE27 en un establecimiento físico participante de Tambo y paga con Yape.",
+   "Tiene stock limitado: puede agotarse antes de la fecha de fin.",
+   "Es una promo exclusiva para pagar con Yape."
+  ]
+ },
+ "https://eldaterocuponero.com/promos/comida/yape-tambo-3-yogurt-danlac-160gr-10-90": {
+  "leida": "2027-01-01",
+  "pasos": "Ve a un local de Tambo: esta promo no se compra dentro de la app. Pide «3 Yogurt Danlac 160Gr 10.90» en caja. Paga S/ 10.90 con Yape ahí mismo.",
+  "condiciones": [
+   "Se paga con Yape en la caja del local.",
+   "Presenta el código YAP1TENE27 en un establecimiento físico participante de Tambo y paga con Yape.",
    "Tiene stock limitado: puede agotarse antes de la fecha de fin.",
    "Es una promo exclusiva para pagar con Yape."
   ]

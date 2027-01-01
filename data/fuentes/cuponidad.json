@@ -1,6 +1,6 @@
 {
  "id": "cuponidad",
- "leido": "2027-01-01T07:44",
+ "leido": "2027-01-01T17:14",
  "filas": [
   [
    "1click.pe",
@@ -2570,7 +2570,7 @@
    "Cuponidad",
    "precio",
    47.9,
-   0,
+   104.0,
    "",
    "",
    "Cineplanet: 2 Entradas 2D + 2 Bebidas Grandes + Pop corn gigante. Lunes a Domingo",
@@ -6605,7 +6605,7 @@
    "Cuponidad",
    "precio",
    40.0,
-   74.0,
+   0,
    "",
    "",
    "Pulsera Full Pass de 60 minutos + 3 juegos interactivos + Garra humana. Válido para adulto o niño",
@@ -8449,14 +8449,6 @@
    {
     "conf": "of",
     "cat": "Parques y juegos",
-    "dias": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6
-    ],
     "url": "https://cuponidad.pe/paraiso-del-sur-entrada-general-full-day-para-nino-o-adulto-46394",
     "ciudad": "Lima"
    }
@@ -9844,27 +9836,6 @@
    }
   ],
   [
-   "Round Trip",
-   "Cuponidad",
-   "precio",
-   49.9,
-   0,
-   "",
-   "2027-12-31",
-   "Fiesta Pacífico Año Nuevo 2027: Incluye barra libre, 2 escenarios 31 de Diciembre, Casa Blanca Villa",
-   "Compra el cupón en Cuponidad",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "cat": "Shows y circo",
-    "dias": [
-     4
-    ],
-    "url": "https://cuponidad.pe/fiesta-pacifico-ano-nuevo-2027-incluye-barra-libre-casa-blanca-villa-46397",
-    "ciudad": "Lima"
-   }
-  ],
-  [
    "Safari Ranch",
    "Cuponidad",
    "precio",
@@ -10776,7 +10747,7 @@
    "Cuponidad",
    "precio",
    34.9,
-   0,
+   50.0,
    "2027-01-01",
    "",
    "Vacilandia Park: Full Day para niños, adultos o pack familiar. Válida desde el 1 de ENERO",

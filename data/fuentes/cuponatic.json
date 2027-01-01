@@ -1,6 +1,6 @@
 {
  "id": "cuponatic",
- "leido": "2027-01-01T07:44",
+ "leido": "2027-01-01T17:14",
  "filas": [
   [
    "A Mar Cevichería",
@@ -412,6 +412,24 @@
     "conf": "of",
     "cat": "Pollo frito",
     "url": "https://www.cuponatic.com.pe/descuento/10-alitas-1-litro-de-cerveza-sin-reserva?m=gastronomia&id_descuento=119542",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Blunt Spa",
+   "Cuponatic",
+   "precio",
+   79.0,
+   119.0,
+   "",
+   "",
+   "Limpieza Facial Profunda con Extracción en Blunt Spa",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Belleza y bienestar",
+    "url": "https://www.cuponatic.com.pe/descuento/limpieza-facial-profunda-con-extraccion-en-blunt-spa?id_descuento=118365",
     "ciudad": "Lima"
    }
   ],
@@ -4068,24 +4086,6 @@
    }
   ],
   [
-   "Podologos Delgado",
-   "Cuponatic",
-   "precio",
-   39.9,
-   100.0,
-   "",
-   "",
-   "Podología Completa: Corte, Exfoliación y Hidratación",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "cat": "Belleza y bienestar",
-    "url": "https://www.cuponatic.com.pe/descuento/podologia-completa-corte-exfoliacion-y-hidratacion?id_descuento=119532",
-    "ciudad": "Lima"
-   }
-  ],
-  [
    "Qallwa Asia / Chincha / Casma",
    "Cuponatic",
    "precio",
@@ -4747,6 +4747,24 @@
     "conf": "of",
     "cat": "Parques y juegos",
     "url": "https://www.cuponatic.com.pe/descuento/el-sueno-de-mickey-mouse-en-jazz-zone-miraflores?m=entretenimiento&id_descuento=120696",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Wine Spa Centro",
+   "Cuponatic",
+   "precio",
+   49.9,
+   129.0,
+   "",
+   "",
+   "Manicure con Efecto Aurora + Vino y Collarín Relax",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Belleza y bienestar",
+    "url": "https://www.cuponatic.com.pe/descuento/manicure-con-efecto-aurora-vino-y-collarin-relax?id_descuento=117695",
     "ciudad": "Lima"
    }
   ],

@@ -1,6 +1,6 @@
 {
  "id": "caja_arequipa",
- "leido": "2027-01-01T07:44",
+ "leido": "2027-01-01T17:14",
  "filas": [
   [
    "Alfa",
@@ -439,6 +439,24 @@
     "ciudad": "AQP",
     "cat": "Belleza y bienestar",
     "url": "https://www.cajaarequipa.pe/programa-de-beneficios/cuidado-personal/plenitud/"
+   }
+  ],
+  [
+   "Posho",
+   "Tarjeta Caja Arequipa",
+   "porcentaje",
+   20,
+   0,
+   "2026-07-30",
+   "2027-07-30",
+   "20% de descuento en toda la carta",
+   "Válido para un descuento máximo de S/100 por mesa y/o pedido · Promoción vigente los lunes a sábado: 12:30 pm a 10:00 pm y domingos: 12:00 pm a 10:00 pm",
+   "Tarjeta Caja Arequipa",
+   {
+    "conf": "of",
+    "ciudad": "AQP",
+    "url": "https://www.cajaarequipa.pe/programa-de-beneficios/restaurantes/posho-2/",
+    "tope": 100.0
    }
   ],
   [

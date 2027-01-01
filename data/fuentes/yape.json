@@ -1,7 +1,27 @@
 {
  "id": "yape",
- "leido": "2027-01-01T07:44",
+ "leido": "2027-01-01T17:14",
  "filas": [
+  [
+   "Bembos",
+   "Yape",
+   "precio",
+   10.9,
+   21.8,
+   "",
+   "2027-01-01",
+   "Viernes de Bembos: queso tocino + papa regular",
+   "",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "Cómprala en la sección Promos de la app Yape y muestra el código en el local",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-bembos-viernes-de-bembos-queso-tocino-papa-regular",
+    "dias": [
+     5
+    ]
+   }
+  ],
   [
    "Bembos",
    "Yape",
@@ -18,6 +38,40 @@
     "como": "Pídela en caja y paga con Yape",
     "url": "https://eldaterocuponero.com/promos/comida/yape-bembos-2-sundaes-kitkat",
     "max": 3
+   }
+  ],
+  [
+   "Bembos",
+   "Yape",
+   "precio",
+   12.9,
+   20.7,
+   "",
+   "2027-01-03",
+   "3 sundae",
+   "Sujeta a disponibilidad de tienda · No aplica para ventas corporativas ni fiestas infantiles",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "Pídela en caja y paga con Yape",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-bembos-3-sundae"
+   }
+  ],
+  [
+   "Bembos",
+   "Yape",
+   "precio",
+   14.9,
+   19.8,
+   "",
+   "2027-01-03",
+   "1 Queso Tocino + 1 Papa Regular",
+   "Algunas tiendas podrían suspender temporalmente su atención debido a contingencias asociadas al Fenómeno El Niño (FEN)",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "Cómprala en la sección Promos de la app Yape y muestra el código en el local",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-bembos-1-queso-tocino-1-papa-regular"
    }
   ],
   [
@@ -38,45 +92,71 @@
    }
   ],
   [
-   "Burger King",
-   "Yape",
-   "precio",
-   14.9,
-   24.8,
-   "",
-   "2027-01-03",
-   "1 Doble Cheeseburger Jr. + 1 Gaseosa 12oz",
-   "Combo de 1 Doble Cheeseburger Jr · y 1 Gaseosa 12oz · No aplica para delivery ni pick up telefónico",
-   "Yape",
-   {
-    "conf": "rep",
-    "como": "Pídela en caja y paga con Yape",
-    "url": "https://eldaterocuponero.com/promos/comida/yape-burger-king-1-doble-cheeseburger-jr-1-gaseosa-12oz"
-   }
-  ],
-  [
-   "Chili’s",
+   "China Wok",
    "Yape",
    "precio",
    9.9,
-   26.0,
+   12.9,
    "",
    "2027-01-03",
-   "½ Tostada Chips + 2 Gaseosas",
-   "Válida en locales Chilis a nivel nacional para consumo en salón · No aplica los domingos ni feriados y está sujeta a disponibilidad de cada establecimiento",
+   "1 encajate (chijaukay, tipakay, honey, mandarin)",
+   "Válida en locales de Chinawok, excepto Jesús María y el Aeropuerto Jorge Chávez · Exclusiva para consumo en salón · Máximo 2 promociones por usuario",
    "Yape",
    {
     "conf": "rep",
     "como": "Pídela en caja y paga con Yape",
-    "url": "https://eldaterocuponero.com/promos/comida/yape-chilis-12-tostada-chips-2-gaseosas",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-chinawok-1-encajate-chijaukay-tipakay-honey-mandarin",
+    "max": 2
+   }
+  ],
+  [
+   "Don Belisario",
+   "Yape",
+   "precio",
+   19.9,
+   31.8,
+   "",
+   "2027-01-01",
+   "1/4 de pollo a la brasa + papa frita (+S/3 agregas 1 vaso de gaseosa - solo de l",
+   "No aplica en feriados ni días festivos · Disponible de lunes a viernes · Exclusiva para salón o para llevar por S/2 adicionales · Por S/3 adicionales, agrega 1 vaso de gaseosa · Máximo 2 promociones…",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "Pídela en caja y paga con Yape",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-don-belisario-1-4-de-pollo-a-la-brasa-papa-frita-s-3-agregas-1-vaso-de-gaseosa-solo-d",
     "dias": [
      1,
      2,
      3,
      4,
-     5,
-     6
-    ]
+     5
+    ],
+    "max": 2
+   }
+  ],
+  [
+   "Don Belisario",
+   "Yape",
+   "precio",
+   22.9,
+   33.9,
+   "",
+   "2027-01-01",
+   "1/4 de mostrito + salsas (+S/3 agrega 1 vaso de gaseosa - solo de lunes a vierne",
+   "No aplica en feriados ni días festivos · Disponible de lunes a viernes · Exclusiva para salón o para llevar por S/2 adicionales · Por S/3 adicionales, agrega 1 vaso de gaseosa · Máximo 2 promociones…",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "Pídela en caja y paga con Yape",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-don-belisario-1-4-de-mostrito-salsas-s-3-agrega-1-vaso-de-gaseosa-solo-de-lunes-a-vie",
+    "dias": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "max": 2
    }
   ],
   [
@@ -157,6 +237,41 @@
    }
   ],
   [
+   "McDonald’s",
+   "Yape",
+   "precio",
+   12.9,
+   16.8,
+   "",
+   "2027-01-03",
+   "Helado Mcflurry Mini M&M + Mcflurry Oreo",
+   "Helados con base de vainilla salvo solicitud distinta, sujeto a disponibilidad · Válido desde las 11 a · hasta el cierre del local, sujeto a disponibilidad, en Lima Metropolitana, Arequipa, Cusco…",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "Pídela en caja y paga con Yape",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-mcdonalds-helado-mcflurry-mini-m-m-mcflurry-oreo"
+   }
+  ],
+  [
+   "Norky’s",
+   "Yape",
+   "precio",
+   19.9,
+   25.9,
+   "",
+   "2027-01-03",
+   "1/4 Pollo + Papas",
+   "No válido en el local de Tumbes · Máximo 2 promociones por usuario · Indica que utilizarás la promoción de Yape antes de realizar tu pedido; de lo contrario, se cobrará el precio regular y no podrá…",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "Pídela en caja y paga con Yape",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-norkys-1-4-pollo-papas",
+    "max": 2
+   }
+  ],
+  [
    "Pikalo",
    "Yape",
    "precio",
@@ -227,20 +342,77 @@
    }
   ],
   [
-   "Taco Bell",
+   "Popeyes",
    "Yape",
    "precio",
    10.9,
-   17.8,
+   69.9,
    "",
    "2027-01-03",
-   "Yape Pack Pollo Crispy",
-   "Incluye 1 Soft Taco de Pollo Crispy + 1 Bebida Jr · Máximo 2 promociones por yapero",
+   "2 piezas de pollo + 1 papa cajún regular + 1 gaseosa jr (pucallpa, chimbote, huá",
+   "Válida exclusivamente en Pucallpa, Chimbote, Huánuco, Cajamarca, Tacna, Juliaca y Arequipa · Máximo 2 promociones por usuario",
    "Yape",
    {
     "conf": "rep",
-    "como": "Cómprala en la sección Promos de la app Yape y muestra el código en el local",
-    "url": "https://eldaterocuponero.com/promos/comida/yape-taco-bell-yape-pack-pollo-crispy",
+    "como": "Pídela en caja y paga con Yape",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-popeyes-2-piezas-de-pollo-1-papa-cajun-regular-1-gaseosa-jr-pucallpa-chimbote-huanuco",
+    "max": 2
+   }
+  ],
+  [
+   "Popeyes",
+   "Yape",
+   "precio",
+   14.9,
+   69.9,
+   "",
+   "2027-01-01",
+   "Max Chicken Wrap Original o BBQ o Sweet Chili + 1 papa cajún regular (solo los v",
+   "Válida solo los viernes · Máximo 2 promociones por usuario",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "Pídela en caja y paga con Yape",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-popeyes-max-chicken-wrap-original-o-bbq-o-sweet-chili-1-papa-cajun-regular-solo-los-v",
+    "dias": [
+     5
+    ],
+    "max": 2
+   }
+  ],
+  [
+   "Popeyes",
+   "Yape",
+   "precio",
+   5.9,
+   11.8,
+   "",
+   "2027-01-03",
+   "2x1 Splashie (Frutos Rojos / Frambuesa Azul) 12 oz",
+   "¡Disfruta 2 Splashies de 12 oz en tus sabores favoritos: Frutos Rojos o Frambuesa Azul! · Máximo 2 promociones por usuario",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "Pídela en caja y paga con Yape",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-popeyes-2x1-splashie-frutos-rojos-frambuesa-azul-12-oz",
+    "max": 2
+   }
+  ],
+  [
+   "Popeyes",
+   "Yape",
+   "precio",
+   7.9,
+   15.8,
+   "",
+   "2027-01-03",
+   "2x1 Splashie (Frutos Rojos / Frambuesa Azul) 16 oz",
+   "¡Disfruta 2 Splashies de 16 oz en tus sabores favoritos: Frutos Rojos o Frambuesa Azul! · Máximo 2 promociones por usuario",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "Pídela en caja y paga con Yape",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-popeyes-2x1-splashie-frutos-rojos-frambuesa-azul-16-oz",
     "max": 2
    }
   ],
@@ -278,6 +450,195 @@
     "como": "Cómprala en la sección Promos de la app Yape y muestra el código en el local",
     "url": "https://eldaterocuponero.com/promos/comida/yape-taco-bell-taco-pack",
     "max": 2
+   }
+  ],
+  [
+   "Tambo",
+   "Yape",
+   "precio",
+   10.9,
+   14.9,
+   "",
+   "2027-01-03",
+   "3 Yogurt Danlac 160Gr 10.90",
+   "",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "En caja, di el código YAP1TENE27 y paga con Yape",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-tambo-3-yogurt-danlac-160gr-10-90"
+   }
+  ],
+  [
+   "Tambo",
+   "Yape",
+   "precio",
+   10.99,
+   13.99,
+   "",
+   "2027-01-03",
+   "1 Hamburguesa Prime",
+   "Presenta el cupón YAP1AENE27 en un establecimiento físico participante de Tambo y paga con Yape",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "En caja, di el código YAP1AENE27 y paga con Yape",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-tambo-1-hamburguesa-prime"
+   }
+  ],
+  [
+   "Tambo",
+   "Yape",
+   "precio",
+   12.49,
+   17.97,
+   "",
+   "2027-01-03",
+   "3 Sandwiches Clasicos (carne, pollo o choriburger)",
+   "Presenta el cupón YAP1KENE27 en un establecimiento físico participante de Tambo y paga con Yape",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "En caja, di el código YAP1KENE27 y paga con Yape",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-tambo-3-sandwiches-clasicos-carne-pollo-o-choriburger"
+   }
+  ],
+  [
+   "Tambo",
+   "Yape",
+   "precio",
+   13.49,
+   17.8,
+   "",
+   "2027-01-03",
+   "2 Sandwiches Especiales",
+   "Presenta el cupón YAP1NENE27 en un establecimiento físico participante de Tambo y paga con Yape",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "En caja, di el código YAP1NENE27 y paga con Yape",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-tambo-2-sandwiches-especiales"
+   }
+  ],
+  [
+   "Tambo",
+   "Yape",
+   "precio",
+   14.99,
+   23.76,
+   "",
+   "2027-01-03",
+   "3 Sandwiches Clasicos (carne, pollo o choriburger) + 1 gaseosa Inca Kola o Coca-",
+   "Presenta el cupón YAP1MENE27 en un establecimiento físico participante de Tambo y paga con Yape",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "En caja, di el código YAP1MENE27 y paga con Yape",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-tambo-3-sandwiches-clasicos-carne-pollo-o-choriburger-1-gaseosa-inca-kola-o-coca-cola"
+   }
+  ],
+  [
+   "Tambo",
+   "Yape",
+   "precio",
+   15.99,
+   18.99,
+   "",
+   "2027-01-03",
+   "2 Sandw Espec+1 Gase 1Lt 15.99",
+   "",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "En caja, di el código YAP1OENE27 y paga con Yape",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-tambo-2-sandw-espec-1-gase-1lt-15-99"
+   }
+  ],
+  [
+   "Tambo",
+   "Yape",
+   "precio",
+   4.99,
+   5.99,
+   "",
+   "2027-01-03",
+   "1 Triple de Jamon Queso y Pollo TAMBO",
+   "Presenta el cupón YAP1QENE27 en un establecimiento físico participante de Tambo y paga con Yape",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "En caja, di el código YAP1QENE27 y paga con Yape",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-tambo-1-triple-de-jamon-queso-y-pollo-tambo"
+   }
+  ],
+  [
+   "Tambo",
+   "Yape",
+   "precio",
+   5.9,
+   6.9,
+   "",
+   "2027-01-03",
+   "1 Café Coolife Sabores Varios",
+   "Presenta el cupón YAP1VENE27 en un establecimiento físico participante de Tambo y paga con Yape",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "En caja, di el código YAP1VENE27 y paga con Yape",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-tambo-1-cafe-coolife-sabores-varios"
+   }
+  ],
+  [
+   "Tambo",
+   "Yape",
+   "precio",
+   6.9,
+   8.99,
+   "",
+   "2027-01-03",
+   "1 Papa/Chifles Inkachips 130/135 GR Sabores Varios",
+   "Presenta el cupón YAP1ZENE27 en un establecimiento físico participante de Tambo y paga con Yape",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "En caja, di el código YAP1ZENE27 y paga con Yape",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-tambo-1-papa-chifles-inkachips-130-135-gr-sabores-varios"
+   }
+  ],
+  [
+   "Tambo",
+   "Yape",
+   "precio",
+   7.9,
+   10.8,
+   "",
+   "2027-01-03",
+   "2 Tortas",
+   "Elige entre tres leches, chocolate, torta helada, pie de limón, red velvet o selva negra",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "En caja, di el código YAP1UENE27 y paga con Yape",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-tambo-2-tortas",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Tambo",
+   "Yape",
+   "precio",
+   8.9,
+   11.9,
+   "",
+   "2027-01-03",
+   "2 Cuchareables (alfajor/pistacho/pistacho con frambuesa)",
+   "Sabores sujetos a disponibilidad del establecimiento",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "En caja, di el código YAP1SENE27 y paga con Yape",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-tambo-2-cuchareables-alfajor-pistacho-pistacho-con-frambuesa",
+    "ciudad": "Lima"
    }
   ]
  ]
