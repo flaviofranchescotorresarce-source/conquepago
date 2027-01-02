@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T07:46",
+ "actualizado": "2027-01-02T01:02",
  "filas": [
   [
    "Rappi",
@@ -3211,6 +3211,24 @@
    }
   ],
   [
+   "Posho",
+   "Tarjeta Caja Arequipa",
+   "porcentaje",
+   20,
+   0,
+   "2026-07-30",
+   "2027-07-30",
+   "20% de descuento en toda la carta",
+   "Válido para un descuento máximo de S/100 por mesa y/o pedido · Promoción vigente los lunes a sábado: 12:30 pm a 10:00 pm y domingos: 12:00 pm a 10:00 pm",
+   "Tarjeta Caja Arequipa",
+   {
+    "conf": "of",
+    "ciudad": "AQP",
+    "url": "https://www.cajaarequipa.pe/programa-de-beneficios/restaurantes/posho-2/",
+    "tope": 100.0
+   }
+  ],
+  [
    "Puerto 92",
    "Tarjeta Caja Arequipa",
    "variable",
@@ -3479,6 +3497,30 @@
     "cat": "Otros",
     "ciudad": "Lima",
     "url": "https://www.bancofalabella.pe/promociones/detalle/balance-studio"
+   }
+  ],
+  [
+   "Belove",
+   "Tarjeta CMR Falabella",
+   "porcentaje",
+   20,
+   0,
+   "2027-01-02",
+   "2027-12-30",
+   "20% en peluquería y spa · Válido a nivel nacional",
+   "Con tarjeta CMR o débito de Banco Falabella",
+   "Tarjeta CMR Falabella",
+   {
+    "conf": "of",
+    "cat": "Belleza y bienestar",
+    "ciudad": "Lima",
+    "dias": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "url": "https://www.bancofalabella.pe/promociones/detalle/belove"
    }
   ],
   [
@@ -8335,6 +8377,24 @@
    }
   ],
   [
+   "Avalon Ecofriendly",
+   "Cuponatic",
+   "precio",
+   35.9,
+   120.0,
+   "",
+   "",
+   "Lavado y Desinfección de Muebles a Domicilio",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Hogar y regalos",
+    "url": "https://www.cuponatic.com.pe/descuento/lavado-y-desinfeccion-de-muebles-a-domicilio?id_descuento=101796",
+    "ciudad": "Lima"
+   }
+  ],
+  [
    "Aventura Extrema Peru",
    "Cuponatic",
    "precio",
@@ -8460,42 +8520,6 @@
    }
   ],
   [
-   "Bamboo Salud y Belleza",
-   "Cuponatic",
-   "precio",
-   299.99,
-   400.0,
-   "",
-   "",
-   "Morena Iluminada: Lleva Corte y Ritual Capilar Gratis",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "cat": "Botica y medicinas",
-    "url": "https://www.cuponatic.com.pe/descuento/morena-iluminada-lleva-corte-y-ritual-capilar-gratis?id_descuento=120672",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Bamboo Salud y Belleza",
-   "Cuponatic",
-   "precio",
-   59.99,
-   80.0,
-   "",
-   "",
-   "Cabello Listo: Tratamiento Express, Lavado y Cepillado",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "cat": "Botica y medicinas",
-    "url": "https://www.cuponatic.com.pe/descuento/cabello-listo-tratamiento-express-lavado-y-cepillado?id_descuento=120673",
-    "ciudad": "Lima"
-   }
-  ],
-  [
    "Bavaria Yacht",
    "Cuponatic",
    "precio",
@@ -8510,24 +8534,6 @@
     "conf": "of",
     "cat": "Buffet",
     "url": "https://www.cuponatic.com.pe/descuento/desayuno-buffet-en-altamar-en-yate-paseo-con-bavaria-yacht?m=gastronomia&id_descuento=120670",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Bella Siluet Estética & Salón",
-   "Cuponatic",
-   "precio",
-   47.9,
-   70.0,
-   "",
-   "",
-   "¡Luce bella en Año Nuevo! Manicure + Pedicure Con Opi",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "cat": "Belleza y bienestar",
-    "url": "https://www.cuponatic.com.pe/descuento/luce-bella-en-ano-nuevo-manicure-pedicure-con-opi?id_descuento=114940",
     "ciudad": "Lima"
    }
   ],
@@ -8637,6 +8643,24 @@
     "cat": "Hospedaje",
     "dest": "Pasco",
     "url": "https://www.cuponatic.com.pe/descuento/noche-para-2-desayuno-jacuzzi-en-oxapampa?m=viajes-y-turismo&id_descuento=119729"
+   }
+  ],
+  [
+   "Ceddive",
+   "Cuponatic",
+   "precio",
+   49.99,
+   70.0,
+   "",
+   "",
+   "¡Revisión Técnica para Auto Particular! Sede Callao",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Auto",
+    "url": "https://www.cuponatic.com.pe/descuento/revision-tecnica-para-auto-particular-sede-callao?id_descuento=117781",
+    "ciudad": "Lima"
    }
   ],
   [
@@ -9908,6 +9932,24 @@
    }
   ],
   [
+   "Essenza Massage",
+   "Cuponatic",
+   "precio",
+   130.0,
+   200.0,
+   "",
+   "",
+   "Para 2: Masaje Relajante + Reflexología + Copa Vino",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Belleza y bienestar",
+    "url": "https://www.cuponatic.com.pe/descuento/para-2-masaje-relajante-reflexologia-copa-vino?id_descuento=111517",
+    "ciudad": "Lima"
+   }
+  ],
+  [
    "Euro Karts",
    "Cuponatic",
    "precio",
@@ -10893,24 +10935,6 @@
    {
     "conf": "of",
     "url": "https://www.cuponatic.com.pe/descuento/barra-de-libre-de-makis-alitas-bebida-ilimitada?m=gastronomia&id_descuento=120485",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Joyería Marca",
-   "Cuponatic",
-   "precio",
-   89.9,
-   100.0,
-   "",
-   "",
-   "Micropigmentación o Delineado ¡Luce Labios Perfectos!",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "cat": "Joyas y accesorios",
-    "url": "https://www.cuponatic.com.pe/descuento/micropigmentacion-o-delineado-luce-labios-perfectos?id_descuento=120218",
     "ciudad": "Lima"
    }
   ],
@@ -12220,24 +12244,6 @@
    }
   ],
   [
-   "Podologos Delgado",
-   "Cuponatic",
-   "precio",
-   39.9,
-   100.0,
-   "",
-   "",
-   "Podología Completa: Corte, Exfoliación y Hidratación",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "cat": "Belleza y bienestar",
-    "url": "https://www.cuponatic.com.pe/descuento/podologia-completa-corte-exfoliacion-y-hidratacion?id_descuento=119532",
-    "ciudad": "Lima"
-   }
-  ],
-  [
    "Qallwa Asia / Chincha / Casma",
    "Cuponatic",
    "precio",
@@ -12705,6 +12711,42 @@
    }
   ],
   [
+   "Stetik Laser Surco",
+   "Cuponatic",
+   "precio",
+   249.9,
+   1600.0,
+   "",
+   "",
+   "Láser CO2 Fraccionado Full Face + Consulta",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Belleza y bienestar",
+    "url": "https://www.cuponatic.com.pe/descuento/laser-co2-fraccionado-full-face-consulta?id_descuento=99568",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Stetik Laser Surco",
+   "Cuponatic",
+   "precio",
+   49.9,
+   100.0,
+   "",
+   "",
+   "Láser CO2 Fraccionado 5 Lunares o Verrugas",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Belleza y bienestar",
+    "url": "https://www.cuponatic.com.pe/descuento/laser-co2-fraccionado-5-lunares-o-verrugas?id_descuento=97495",
+    "ciudad": "Lima"
+   }
+  ],
+  [
    "TSS tubos surf school",
    "Cuponatic",
    "precio",
@@ -12849,6 +12891,24 @@
    }
   ],
   [
+   "Therapy Spa",
+   "Cuponatic",
+   "precio",
+   99.0,
+   189.0,
+   "",
+   "",
+   "¡Renuevate! Día de SPA para 02 - THERAPY SPA",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Belleza y bienestar",
+    "url": "https://www.cuponatic.com.pe/descuento/renuevate-dia-de-spa-para-02-therapy-spa?id_descuento=102387",
+    "ciudad": "Lima"
+   }
+  ],
+  [
    "Tour nocturno baquijano",
    "Cuponatic",
    "precio",
@@ -12899,6 +12959,24 @@
     "conf": "of",
     "cat": "Parques y juegos",
     "url": "https://www.cuponatic.com.pe/descuento/el-sueno-de-mickey-mouse-en-jazz-zone-miraflores?m=entretenimiento&id_descuento=120696",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Vicky Salón & Spa",
+   "Cuponatic",
+   "precio",
+   27.9,
+   150.0,
+   "",
+   "",
+   "Extensiones de Pestañas 3D Pelo a Pelo + Diseño y Depilación",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Belleza y bienestar",
+    "url": "https://www.cuponatic.com.pe/descuento/extensiones-de-pestanas-3d-pelo-a-pelo-diseno-y-depilacion?id_descuento=96763",
     "ciudad": "Lima"
    }
   ],
@@ -15524,7 +15602,7 @@
    "Cuponidad",
    "precio",
    47.9,
-   0,
+   104.0,
    "",
    "",
    "Cineplanet: 2 Entradas 2D + 2 Bebidas Grandes + Pop corn gigante. Lunes a Domingo",
@@ -19559,7 +19637,7 @@
    "Cuponidad",
    "precio",
    40.0,
-   74.0,
+   0,
    "",
    "",
    "Pulsera Full Pass de 60 minutos + 3 juegos interactivos + Garra humana. Válido para adulto o niño",
@@ -21397,20 +21475,12 @@
    70.0,
    "",
    "",
-   "PARAISO DEL SUR: Entrada general Full Day para Niño o Adulto. Elige tu fecha",
+   "Entrada general Full Day para Niño o Adulto de Lunes a Domingo. Elige tu fecha",
    "Compra el cupón en Cuponidad",
    "Cuponidad",
    {
     "conf": "of",
     "cat": "Parques y juegos",
-    "dias": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6
-    ],
     "url": "https://cuponidad.pe/paraiso-del-sur-entrada-general-full-day-para-nino-o-adulto-46394",
     "ciudad": "Lima"
    }
@@ -22798,27 +22868,6 @@
    }
   ],
   [
-   "Round Trip",
-   "Cuponidad",
-   "precio",
-   49.9,
-   0,
-   "",
-   "2027-12-31",
-   "Fiesta Pacífico Año Nuevo 2027: Incluye barra libre, 2 escenarios 31 de Diciembre, Casa Blanca Villa",
-   "Compra el cupón en Cuponidad",
-   "Cuponidad",
-   {
-    "conf": "of",
-    "cat": "Shows y circo",
-    "dias": [
-     4
-    ],
-    "url": "https://cuponidad.pe/fiesta-pacifico-ano-nuevo-2027-incluye-barra-libre-casa-blanca-villa-46397",
-    "ciudad": "Lima"
-   }
-  ],
-  [
    "Safari Ranch",
    "Cuponidad",
    "precio",
@@ -23730,7 +23779,7 @@
    "Cuponidad",
    "precio",
    34.9,
-   0,
+   50.0,
    "2027-01-01",
    "",
    "Vacilandia Park: Full Day para niños, adultos o pack familiar. Válida desde el 1 de ENERO",
@@ -25731,23 +25780,6 @@
    "China Wok",
    "Web/app de la marca",
    "precio",
-   14.9,
-   26.7,
-   "",
-   "",
-   "Dias Encájate Personal: 1 Encajate a Elección y 1 Gaseosa de 500ml. Imágenes referenciales.",
-   "Promo de la web y app de China Wok",
-   "Web/app de la marca",
-   {
-    "conf": "of",
-    "canal": "A",
-    "url": "https://www.chinawok.com.pe/dias-encajate-personal"
-   }
-  ],
-  [
-   "China Wok",
-   "Web/app de la marca",
-   "precio",
    15.9,
    21.9,
    "",
@@ -25793,23 +25825,6 @@
     "conf": "of",
     "canal": "A",
     "url": "https://www.chinawok.com.pe/sopa-promo-al-wok"
-   }
-  ],
-  [
-   "China Wok",
-   "Web/app de la marca",
-   "precio",
-   19.9,
-   33.8,
-   "",
-   "",
-   "Días Encájate Dúo: 2 Encajate a Elección . Imágenes referenciales.",
-   "Promo de la web y app de China Wok",
-   "Web/app de la marca",
-   {
-    "conf": "of",
-    "canal": "A",
-    "url": "https://www.chinawok.com.pe/dias-encajate-duo"
    }
   ],
   [
@@ -25901,23 +25916,6 @@
    "China Wok",
    "Web/app de la marca",
    "precio",
-   36.9,
-   60.6,
-   "",
-   "",
-   "Dias Encájate Trio: 3 Encájate a elección (honey, chijaukay, tipakay y mandarin) acompañado de 1 Gaseosa 1lt . Imágenes referenciales.",
-   "Promo de la web y app de China Wok",
-   "Web/app de la marca",
-   {
-    "conf": "of",
-    "canal": "A",
-    "url": "https://www.chinawok.com.pe/dias-encajate-trio"
-   }
-  ],
-  [
-   "China Wok",
-   "Web/app de la marca",
-   "precio",
    39.9,
    63.6,
    "",
@@ -25929,23 +25927,6 @@
     "conf": "of",
     "canal": "A",
     "url": "https://www.chinawok.com.pe/encajate-compartir"
-   }
-  ],
-  [
-   "China Wok",
-   "Web/app de la marca",
-   "precio",
-   44.9,
-   77.5,
-   "",
-   "",
-   "Dias Encájate Familiar: 4 Encajate a Elección y 8 wantanes. Imágenes referenciales.",
-   "Promo de la web y app de China Wok",
-   "Web/app de la marca",
-   {
-    "conf": "of",
-    "canal": "A",
-    "url": "https://www.chinawok.com.pe/dias-encajate-familiar"
    }
   ],
   [
@@ -26076,6 +26057,26 @@
    "Bembos",
    "Yape",
    "precio",
+   10.9,
+   21.8,
+   "",
+   "2027-01-01",
+   "Viernes de Bembos: queso tocino + papa regular",
+   "",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "Cómprala en la sección Promos de la app Yape y muestra el código en el local",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-bembos-viernes-de-bembos-queso-tocino-papa-regular",
+    "dias": [
+     5
+    ]
+   }
+  ],
+  [
+   "Bembos",
+   "Yape",
+   "precio",
    12.9,
    17.8,
    "",
@@ -26088,6 +26089,40 @@
     "como": "Pídela en caja y paga con Yape",
     "url": "https://eldaterocuponero.com/promos/comida/yape-bembos-2-sundaes-kitkat",
     "max": 3
+   }
+  ],
+  [
+   "Bembos",
+   "Yape",
+   "precio",
+   12.9,
+   20.7,
+   "",
+   "2027-01-03",
+   "3 sundae",
+   "Sujeta a disponibilidad de tienda · No aplica para ventas corporativas ni fiestas infantiles",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "Pídela en caja y paga con Yape",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-bembos-3-sundae"
+   }
+  ],
+  [
+   "Bembos",
+   "Yape",
+   "precio",
+   14.9,
+   19.8,
+   "",
+   "2027-01-03",
+   "1 Queso Tocino + 1 Papa Regular",
+   "Algunas tiendas podrían suspender temporalmente su atención debido a contingencias asociadas al Fenómeno El Niño (FEN)",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "Cómprala en la sección Promos de la app Yape y muestra el código en el local",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-bembos-1-queso-tocino-1-papa-regular"
    }
   ],
   [
@@ -26108,45 +26143,71 @@
    }
   ],
   [
-   "Burger King",
-   "Yape",
-   "precio",
-   14.9,
-   24.8,
-   "",
-   "2027-01-03",
-   "1 Doble Cheeseburger Jr. + 1 Gaseosa 12oz",
-   "Combo de 1 Doble Cheeseburger Jr · y 1 Gaseosa 12oz · No aplica para delivery ni pick up telefónico",
-   "Yape",
-   {
-    "conf": "rep",
-    "como": "Pídela en caja y paga con Yape",
-    "url": "https://eldaterocuponero.com/promos/comida/yape-burger-king-1-doble-cheeseburger-jr-1-gaseosa-12oz"
-   }
-  ],
-  [
-   "Chili’s",
+   "China Wok",
    "Yape",
    "precio",
    9.9,
-   26.0,
+   12.9,
    "",
    "2027-01-03",
-   "½ Tostada Chips + 2 Gaseosas",
-   "Válida en locales Chilis a nivel nacional para consumo en salón · No aplica los domingos ni feriados y está sujeta a disponibilidad de cada establecimiento",
+   "1 encajate (chijaukay, tipakay, honey, mandarin)",
+   "Válida en locales de Chinawok, excepto Jesús María y el Aeropuerto Jorge Chávez · Exclusiva para consumo en salón · Máximo 2 promociones por usuario",
    "Yape",
    {
     "conf": "rep",
     "como": "Pídela en caja y paga con Yape",
-    "url": "https://eldaterocuponero.com/promos/comida/yape-chilis-12-tostada-chips-2-gaseosas",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-chinawok-1-encajate-chijaukay-tipakay-honey-mandarin",
+    "max": 2
+   }
+  ],
+  [
+   "Don Belisario",
+   "Yape",
+   "precio",
+   19.9,
+   31.8,
+   "",
+   "2027-01-01",
+   "1/4 de pollo a la brasa + papa frita (+S/3 agregas 1 vaso de gaseosa - solo de l",
+   "No aplica en feriados ni días festivos · Disponible de lunes a viernes · Exclusiva para salón o para llevar por S/2 adicionales · Por S/3 adicionales, agrega 1 vaso de gaseosa · Máximo 2 promociones…",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "Pídela en caja y paga con Yape",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-don-belisario-1-4-de-pollo-a-la-brasa-papa-frita-s-3-agregas-1-vaso-de-gaseosa-solo-d",
     "dias": [
      1,
      2,
      3,
      4,
-     5,
-     6
-    ]
+     5
+    ],
+    "max": 2
+   }
+  ],
+  [
+   "Don Belisario",
+   "Yape",
+   "precio",
+   22.9,
+   33.9,
+   "",
+   "2027-01-01",
+   "1/4 de mostrito + salsas (+S/3 agrega 1 vaso de gaseosa - solo de lunes a vierne",
+   "No aplica en feriados ni días festivos · Disponible de lunes a viernes · Exclusiva para salón o para llevar por S/2 adicionales · Por S/3 adicionales, agrega 1 vaso de gaseosa · Máximo 2 promociones…",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "Pídela en caja y paga con Yape",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-don-belisario-1-4-de-mostrito-salsas-s-3-agrega-1-vaso-de-gaseosa-solo-de-lunes-a-vie",
+    "dias": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "max": 2
    }
   ],
   [
@@ -26227,6 +26288,41 @@
    }
   ],
   [
+   "McDonald’s",
+   "Yape",
+   "precio",
+   12.9,
+   16.8,
+   "",
+   "2027-01-03",
+   "Helado Mcflurry Mini M&M + Mcflurry Oreo",
+   "Helados con base de vainilla salvo solicitud distinta, sujeto a disponibilidad · Válido desde las 11 a · hasta el cierre del local, sujeto a disponibilidad, en Lima Metropolitana, Arequipa, Cusco…",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "Pídela en caja y paga con Yape",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-mcdonalds-helado-mcflurry-mini-m-m-mcflurry-oreo"
+   }
+  ],
+  [
+   "Norky’s",
+   "Yape",
+   "precio",
+   19.9,
+   25.9,
+   "",
+   "2027-01-03",
+   "1/4 Pollo + Papas",
+   "No válido en el local de Tumbes · Máximo 2 promociones por usuario · Indica que utilizarás la promoción de Yape antes de realizar tu pedido; de lo contrario, se cobrará el precio regular y no podrá…",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "Pídela en caja y paga con Yape",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-norkys-1-4-pollo-papas",
+    "max": 2
+   }
+  ],
+  [
    "Pikalo",
    "Yape",
    "precio",
@@ -26297,20 +26393,77 @@
    }
   ],
   [
-   "Taco Bell",
+   "Popeyes",
    "Yape",
    "precio",
    10.9,
-   17.8,
+   69.9,
    "",
    "2027-01-03",
-   "Yape Pack Pollo Crispy",
-   "Incluye 1 Soft Taco de Pollo Crispy + 1 Bebida Jr · Máximo 2 promociones por yapero",
+   "2 piezas de pollo + 1 papa cajún regular + 1 gaseosa jr (pucallpa, chimbote, huá",
+   "Válida exclusivamente en Pucallpa, Chimbote, Huánuco, Cajamarca, Tacna, Juliaca y Arequipa · Máximo 2 promociones por usuario",
    "Yape",
    {
     "conf": "rep",
-    "como": "Cómprala en la sección Promos de la app Yape y muestra el código en el local",
-    "url": "https://eldaterocuponero.com/promos/comida/yape-taco-bell-yape-pack-pollo-crispy",
+    "como": "Pídela en caja y paga con Yape",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-popeyes-2-piezas-de-pollo-1-papa-cajun-regular-1-gaseosa-jr-pucallpa-chimbote-huanuco",
+    "max": 2
+   }
+  ],
+  [
+   "Popeyes",
+   "Yape",
+   "precio",
+   14.9,
+   69.9,
+   "",
+   "2027-01-01",
+   "Max Chicken Wrap Original o BBQ o Sweet Chili + 1 papa cajún regular (solo los v",
+   "Válida solo los viernes · Máximo 2 promociones por usuario",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "Pídela en caja y paga con Yape",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-popeyes-max-chicken-wrap-original-o-bbq-o-sweet-chili-1-papa-cajun-regular-solo-los-v",
+    "dias": [
+     5
+    ],
+    "max": 2
+   }
+  ],
+  [
+   "Popeyes",
+   "Yape",
+   "precio",
+   5.9,
+   11.8,
+   "",
+   "2027-01-03",
+   "2x1 Splashie (Frutos Rojos / Frambuesa Azul) 12 oz",
+   "¡Disfruta 2 Splashies de 12 oz en tus sabores favoritos: Frutos Rojos o Frambuesa Azul! · Máximo 2 promociones por usuario",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "Pídela en caja y paga con Yape",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-popeyes-2x1-splashie-frutos-rojos-frambuesa-azul-12-oz",
+    "max": 2
+   }
+  ],
+  [
+   "Popeyes",
+   "Yape",
+   "precio",
+   7.9,
+   15.8,
+   "",
+   "2027-01-03",
+   "2x1 Splashie (Frutos Rojos / Frambuesa Azul) 16 oz",
+   "¡Disfruta 2 Splashies de 16 oz en tus sabores favoritos: Frutos Rojos o Frambuesa Azul! · Máximo 2 promociones por usuario",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "Pídela en caja y paga con Yape",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-popeyes-2x1-splashie-frutos-rojos-frambuesa-azul-16-oz",
     "max": 2
    }
   ],
@@ -26348,6 +26501,195 @@
     "como": "Cómprala en la sección Promos de la app Yape y muestra el código en el local",
     "url": "https://eldaterocuponero.com/promos/comida/yape-taco-bell-taco-pack",
     "max": 2
+   }
+  ],
+  [
+   "Tambo",
+   "Yape",
+   "precio",
+   10.9,
+   14.9,
+   "",
+   "2027-01-03",
+   "3 Yogurt Danlac 160Gr 10.90",
+   "",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "En caja, di el código YAP1TENE27 y paga con Yape",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-tambo-3-yogurt-danlac-160gr-10-90"
+   }
+  ],
+  [
+   "Tambo",
+   "Yape",
+   "precio",
+   10.99,
+   13.99,
+   "",
+   "2027-01-03",
+   "1 Hamburguesa Prime",
+   "Presenta el cupón YAP1AENE27 en un establecimiento físico participante de Tambo y paga con Yape",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "En caja, di el código YAP1AENE27 y paga con Yape",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-tambo-1-hamburguesa-prime"
+   }
+  ],
+  [
+   "Tambo",
+   "Yape",
+   "precio",
+   12.49,
+   17.97,
+   "",
+   "2027-01-03",
+   "3 Sandwiches Clasicos (carne, pollo o choriburger)",
+   "Presenta el cupón YAP1KENE27 en un establecimiento físico participante de Tambo y paga con Yape",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "En caja, di el código YAP1KENE27 y paga con Yape",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-tambo-3-sandwiches-clasicos-carne-pollo-o-choriburger"
+   }
+  ],
+  [
+   "Tambo",
+   "Yape",
+   "precio",
+   13.49,
+   17.8,
+   "",
+   "2027-01-03",
+   "2 Sandwiches Especiales",
+   "Presenta el cupón YAP1NENE27 en un establecimiento físico participante de Tambo y paga con Yape",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "En caja, di el código YAP1NENE27 y paga con Yape",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-tambo-2-sandwiches-especiales"
+   }
+  ],
+  [
+   "Tambo",
+   "Yape",
+   "precio",
+   14.99,
+   23.76,
+   "",
+   "2027-01-03",
+   "3 Sandwiches Clasicos (carne, pollo o choriburger) + 1 gaseosa Inca Kola o Coca-",
+   "Presenta el cupón YAP1MENE27 en un establecimiento físico participante de Tambo y paga con Yape",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "En caja, di el código YAP1MENE27 y paga con Yape",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-tambo-3-sandwiches-clasicos-carne-pollo-o-choriburger-1-gaseosa-inca-kola-o-coca-cola"
+   }
+  ],
+  [
+   "Tambo",
+   "Yape",
+   "precio",
+   15.99,
+   18.99,
+   "",
+   "2027-01-03",
+   "2 Sandw Espec+1 Gase 1Lt 15.99",
+   "",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "En caja, di el código YAP1OENE27 y paga con Yape",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-tambo-2-sandw-espec-1-gase-1lt-15-99"
+   }
+  ],
+  [
+   "Tambo",
+   "Yape",
+   "precio",
+   4.99,
+   5.99,
+   "",
+   "2027-01-03",
+   "1 Triple de Jamon Queso y Pollo TAMBO",
+   "Presenta el cupón YAP1QENE27 en un establecimiento físico participante de Tambo y paga con Yape",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "En caja, di el código YAP1QENE27 y paga con Yape",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-tambo-1-triple-de-jamon-queso-y-pollo-tambo"
+   }
+  ],
+  [
+   "Tambo",
+   "Yape",
+   "precio",
+   5.9,
+   6.9,
+   "",
+   "2027-01-03",
+   "1 Café Coolife Sabores Varios",
+   "Presenta el cupón YAP1VENE27 en un establecimiento físico participante de Tambo y paga con Yape",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "En caja, di el código YAP1VENE27 y paga con Yape",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-tambo-1-cafe-coolife-sabores-varios"
+   }
+  ],
+  [
+   "Tambo",
+   "Yape",
+   "precio",
+   6.9,
+   8.99,
+   "",
+   "2027-01-03",
+   "1 Papa/Chifles Inkachips 130/135 GR Sabores Varios",
+   "Presenta el cupón YAP1ZENE27 en un establecimiento físico participante de Tambo y paga con Yape",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "En caja, di el código YAP1ZENE27 y paga con Yape",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-tambo-1-papa-chifles-inkachips-130-135-gr-sabores-varios"
+   }
+  ],
+  [
+   "Tambo",
+   "Yape",
+   "precio",
+   7.9,
+   10.8,
+   "",
+   "2027-01-03",
+   "2 Tortas",
+   "Elige entre tres leches, chocolate, torta helada, pie de limón, red velvet o selva negra",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "En caja, di el código YAP1UENE27 y paga con Yape",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-tambo-2-tortas",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Tambo",
+   "Yape",
+   "precio",
+   8.9,
+   11.9,
+   "",
+   "2027-01-03",
+   "2 Cuchareables (alfajor/pistacho/pistacho con frambuesa)",
+   "Sabores sujetos a disponibilidad del establecimiento",
+   "Yape",
+   {
+    "conf": "rep",
+    "como": "En caja, di el código YAP1SENE27 y paga con Yape",
+    "url": "https://eldaterocuponero.com/promos/comida/yape-tambo-2-cuchareables-alfajor-pistacho-pistacho-con-frambuesa",
+    "ciudad": "Lima"
    }
   ],
   [
@@ -26506,17 +26848,17 @@
    "Falabella",
    "Promo del local",
    "precio",
-   115.0,
-   299.9,
+   118.9,
+   139.9,
    "",
    "",
-   "Dorian Yates · Creatina 1 kg",
-   "Lo vende Selltech Nutrition dentro de falabella.com, que pone el precio de antes",
+   "Bruno Kids · Botín Caminante Niño de Cuero Toffee",
+   "Lo vende Odad dentro de falabella.com, que pone el precio de antes",
    "Tienda online",
    {
     "conf": "of",
-    "cat": "Proteínas y creatina",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/124385258/Creatina-Monohidratada-Dorian-Yates-1Kg",
+    "cat": "Calzado",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/155425840/botin-caminante-nino-bruno-kids-de-cuero-toffee",
     "canal": "WEB",
     "prod": 1
    }
@@ -26555,6 +26897,25 @@
     "conf": "of",
     "cat": "Calzado",
     "url": "https://www.falabella.com.pe/falabella-pe/product/158982187/zapatillas-franding-ultraflex-unisex",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Falabella",
+   "Promo del local",
+   "precio",
+   119.9,
+   210.0,
+   "",
+   "",
+   "Bashira · Zapatilla para dama Dallas Black",
+   "Lo vende Bashira dentro de falabella.com, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Calzado",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/115515063/Zapatilla-para-dama-Dallas-Black",
     "canal": "WEB",
     "prod": 1
    }
@@ -26659,25 +27020,6 @@
    "Promo del local",
    "precio",
    139.9,
-   199.9,
-   "",
-   "",
-   "New Balance · Zapatillas Running Mujer 430",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Calzado",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/80084731/zapatillas-running-mujer-new-balance-430",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Falabella",
-   "Promo del local",
-   "precio",
-   139.9,
    299.9,
    "",
    "",
@@ -26726,6 +27068,25 @@
     "conf": "of",
     "cat": "Calzado",
     "url": "https://www.falabella.com.pe/falabella-pe/product/21303147/zapatos-de-vestir-mujer-aldo",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Falabella",
+   "Promo del local",
+   "precio",
+   152.0,
+   189.0,
+   "",
+   "",
+   "Puma · Zapatillas Carina 3.0 V Inf Infante 401480 11",
+   "Lo vende Sport Life Peru dentro de falabella.com, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Calzado",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/152338266/zapatillas-puma-carina-3-0-v-inf-infante-401480-11",
     "canal": "WEB",
     "prod": 1
    }
@@ -26783,25 +27144,6 @@
     "conf": "of",
     "cat": "Calzado",
     "url": "https://www.falabella.com.pe/falabella-pe/product/20774884/zapatillas-urbanas-mujer-puma-carina-3-0",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Falabella",
-   "Promo del local",
-   "precio",
-   159.9,
-   229.0,
-   "",
-   "",
-   "Zapatillas Urbanas Unisex Adulto Puma Club II",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Calzado",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/80118655/zap-puma-club-ii-sd",
     "canal": "WEB",
     "prod": 1
    }
@@ -26943,25 +27285,6 @@
    "Falabella",
    "Promo del local",
    "precio",
-   191.96,
-   479.9,
-   "",
-   "",
-   "Aldo · Zapatos de Vestir Hombre",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Calzado",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/80053490/zap-hom-for-gilberto001",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Falabella",
-   "Promo del local",
-   "precio",
    199.0,
    308.45,
    "",
@@ -27011,6 +27334,25 @@
     "conf": "of",
     "cat": "Calzado",
     "url": "https://www.falabella.com.pe/falabella-pe/product/159681976/zapatero-integral-9-compartimentos-44-8x35x167cm-pp-pet-abs-con-ruedas-pequenas",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Falabella",
+   "Promo del local",
+   "precio",
+   209.0,
+   519.0,
+   "",
+   "",
+   "Ultimate Nutrition · Creatina Monohidratada Micronizada 1 kg 200 serv Scoop",
+   "Lo vende Luc Nutrition dentro de falabella.com, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Proteínas y creatina",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/139528209/Creatina-Ultimate-Nutrition-1-kg-Creatina-Monohidratada-y-Micronizada-200-Serv-+-scoop",
     "canal": "WEB",
     "prod": 1
    }
@@ -27095,6 +27437,25 @@
    "Falabella",
    "Promo del local",
    "precio",
+   225.0,
+   285.0,
+   "",
+   "",
+   "Wella · Fusion Trío Shampoo 250 ml + Conditioner 200 ml + Mask 150 ml",
+   "Lo vende Segale dentro de falabella.com, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/148484980/WELLA-FUSION-%E2%80%93-Trio-Shampoo-250-ml-+-Conditioner-200-ml-+-Mask-150-ml",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Falabella",
+   "Promo del local",
+   "precio",
    23.96,
    59.9,
    "",
@@ -27144,6 +27505,25 @@
     "conf": "of",
     "cat": "Calzado",
     "url": "https://www.falabella.com.pe/falabella-pe/product/156257150/zapatilla-nike-running-defy-hm9594-002-hombre",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Falabella",
+   "Promo del local",
+   "precio",
+   239.94,
+   399.9,
+   "",
+   "",
+   "Aldo · Zapatos de Vestir Hombre",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Calzado",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/21048435/zapatos-de-vestir-hombre-aldo",
     "canal": "WEB",
     "prod": 1
    }
@@ -27247,6 +27627,25 @@
    "Falabella",
    "Promo del local",
    "precio",
+   27.0,
+   70.0,
+   "",
+   "",
+   "Applied Nutrition · Creatina Monohidratada 150 g",
+   "Lo vende Colosal Shop dentro de falabella.com, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Proteínas y creatina",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/153463947/creatina-monohidratada-applied-nutrition-150gr",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Falabella",
+   "Promo del local",
+   "precio",
    28.0,
    99.0,
    "",
@@ -27258,44 +27657,6 @@
     "conf": "of",
     "cat": "Proteínas y creatina",
     "url": "https://www.falabella.com.pe/falabella-pe/product/157669379/creatina-monohidratada-applied-150gr",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Falabella",
-   "Promo del local",
-   "precio",
-   309.0,
-   424.0,
-   "",
-   "",
-   "Wella · Shampoo + Conditioner + Mascarilla + Spray Invigo Brilliance",
-   "Lo vende Emphase dentro de falabella.com, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Shampoo y cabello",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/119909860/Shampoo-+-Conditioner-+-Mascarilla-+-Spray-Wella-Invigo-Brilliance",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Falabella",
-   "Promo del local",
-   "precio",
-   35.0,
-   54.25,
-   "",
-   "",
-   "La Brasiliana · Shampoo Antiresiduo Limpieza Profunda 1Lt",
-   "Lo vende Beauty Zone dentro de falabella.com, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Shampoo y cabello",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/131522252/Shampoo-Antiresiduo-Limpieza-Profunda-La-Brasiliana-1Lt",
     "canal": "WEB",
     "prod": 1
    }
@@ -27342,17 +27703,17 @@
    "Falabella",
    "Promo del local",
    "precio",
-   39.9,
-   60.0,
+   36.0,
+   89.0,
    "",
    "",
-   "Disney Clasicos · Sandalia Capellada Minnie Mariposa, Color Fucsia, Talla 24-29",
-   "Lo vende Kaelha Store dentro de falabella.com, que pone el precio de antes",
+   "Universe Nutrition · Creatina Monohidratada 150 g",
+   "Lo vende Luc Nutrition dentro de falabella.com, que pone el precio de antes",
    "Tienda online",
    {
     "conf": "of",
-    "cat": "Calzado",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/159256736/sandalia-capellada-minnie-mariposa-color-fucsia-talla-24-29",
+    "cat": "Proteínas y creatina",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/148588270/Creatina-Universe-nutrition-150-g-Creatina-Monohidratada-y-Micronizada",
     "canal": "WEB",
     "prod": 1
    }
@@ -27380,25 +27741,6 @@
    "Falabella",
    "Promo del local",
    "precio",
-   42.0,
-   150.0,
-   "",
-   "",
-   "Applied Nutrition · Creatina Monohidratada 250 g",
-   "Lo vende Colosal Shop dentro de falabella.com, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Proteínas y creatina",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/142085545/creatina-monohidratada-applied-250gr",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Falabella",
-   "Promo del local",
-   "precio",
    44.95,
    89.9,
    "",
@@ -27410,25 +27752,6 @@
     "conf": "of",
     "cat": "Calzado",
     "url": "https://www.falabella.com.pe/falabella-pe/product/883810614/zapatillas-inf-zp-basic-b-white-23",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Falabella",
-   "Promo del local",
-   "precio",
-   45.0,
-   129.0,
-   "",
-   "",
-   "Supreme Nutrition · Creatina 250 gr",
-   "Lo vende Planeta Fitness dentro de falabella.com, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Proteínas y creatina",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/157673617/creatina-supreme-nutrition-250-gramos",
     "canal": "WEB",
     "prod": 1
    }
@@ -27513,25 +27836,6 @@
    "Falabella",
    "Promo del local",
    "precio",
-   499.0,
-   680.0,
-   "",
-   "",
-   "Wella · Shampoo 1000ml + Acondicionador + Bálsamo Invigo Nutri Enrich",
-   "Lo vende Emphase dentro de falabella.com, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Shampoo y cabello",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/119909922/Shampoo-1000ml-+-Acondicionador-+-Balsamo-Wella-Invigo-Nutri-Enrich",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Falabella",
-   "Promo del local",
-   "precio",
    51.96,
    129.9,
    "",
@@ -27543,6 +27847,25 @@
     "conf": "of",
     "cat": "Calzado",
     "url": "https://www.falabella.com.pe/falabella-pe/product/883809952/zapato-casual-burdeo-39",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Falabella",
+   "Promo del local",
+   "precio",
+   52.0,
+   150.0,
+   "",
+   "",
+   "Applied Nutrition · Creatina Monohidratada 250 g",
+   "Lo vende Colosal Shop dentro de falabella.com, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Proteínas y creatina",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/142085545/creatina-monohidratada-applied-250gr",
     "canal": "WEB",
     "prod": 1
    }
@@ -27760,6 +28083,44 @@
    "Falabella",
    "Promo del local",
    "precio",
+   62.0,
+   96.0,
+   "",
+   "",
+   "La Brasiliana · Shampoo Tre Pos 500Gr 2 Unidades",
+   "Lo vende Dermo Sumak dentro de falabella.com, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Shampoo y cabello",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/132521545/Shampoo-Tre-Pos-La-Brasiliana-500Gr-2-Unidades",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Falabella",
+   "Promo del local",
+   "precio",
+   64.95,
+   129.9,
+   "",
+   "",
+   "Newport · Zapatos Casuales Hombre",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Calzado",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/883472725/zapatos-casuales-hombre-newport",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Falabella",
+   "Promo del local",
+   "precio",
    65.0,
    209.0,
    "",
@@ -27969,6 +28330,25 @@
    "Falabella",
    "Promo del local",
    "precio",
+   75.0,
+   149.0,
+   "",
+   "",
+   "Zapatillas Mujer Textil Sin Pasadores Livianas con Bordado Floral",
+   "Lo vende Dianistore dentro de falabella.com, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Calzado",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/156525281/zapatillas-mujer-textil-sin-pasadores-livianas-con-bordado-floral",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Falabella",
+   "Promo del local",
+   "precio",
    75.9,
    199.0,
    "",
@@ -28017,7 +28397,7 @@
    {
     "conf": "of",
     "cat": "Calzado",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/80082796/sandalias-casuales-mujer-vizzano",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/80082797/sandalias-casuales-mujer-vizzano",
     "canal": "WEB",
     "prod": 1
    }
@@ -28064,36 +28444,17 @@
    "Falabella",
    "Promo del local",
    "precio",
-   83.93,
-   109.9,
-   "",
-   "",
-   "Newport · Zapatos Casuales Hombre",
-   "",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Calzado",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/883301344/zapatos-casuales-hombre-newport",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Falabella",
-   "Promo del local",
-   "precio",
    85.0,
-   139.0,
+   129.0,
    "",
    "",
-   "Zapatillas urbanas antitranspirantes con suela antideslizantes livianas para mujer",
+   "Zapatillas Mujer Antideslizantes Antitranspirantes Malla Textil Urbana",
    "Lo vende Dianistore dentro de falabella.com, que pone el precio de antes",
    "Tienda online",
    {
     "conf": "of",
     "cat": "Calzado",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/159640424/zapatillas-urbanas-antitranspirantes-con-suela-antideslizantes-livianas-para-mujer",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/146341059/Zapatillas-Mujer-Antideslizantes-Antitranspirantes-Malla-Textil-Urbana",
     "canal": "WEB",
     "prod": 1
    }
@@ -28113,25 +28474,6 @@
     "conf": "of",
     "cat": "Vitaminas",
     "url": "https://www.falabella.com.pe/falabella-pe/product/143990625/Omega-3-Herbalmax-1400-mg-100-capsulas",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Falabella",
-   "Promo del local",
-   "precio",
-   89.4,
-   149.0,
-   "",
-   "",
-   "Colloky · Sandalia Casual Kid Niño Verde",
-   "Lo vende Colloky Perú dentro de falabella.com, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Calzado",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/150452291/sandalia-colloky-nino-53550292v25-verde",
     "canal": "WEB",
     "prod": 1
    }
@@ -28233,57 +28575,19 @@
   ],
   [
    "Falabella",
-   "Promo del local",
+   "Tarjeta CMR Falabella",
    "precio",
-   96.0,
-   249.0,
+   112.9,
+   139.9,
    "",
    "",
-   "Optimum Nutrition · Creatina 300 G - Creatina Monohidratada y Micronizada ON",
-   "Lo vende Luc Nutrition dentro de falabella.com, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Proteínas y creatina",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/139316954/Creatina-Optimum-Nutrition-300-g-Creatina-Monohidratada-y-micronizada-ON-+-Scoop",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Falabella",
-   "Promo del local",
-   "precio",
-   99.0,
-   149.0,
-   "",
-   "",
-   "Zapatillas Urbanas de plataforma ligeros transpirables para mujer",
-   "Lo vende Dianistore dentro de falabella.com, que pone el precio de antes",
-   "Tienda online",
+   "Bruno Kids · Botín Caminante Niño de Cuero Toffee",
+   "Con otro medio de pago: S/118.9 · Lo vende Odad dentro de falabella.com, que pone el precio de antes",
+   "Tarjeta CMR Falabella",
    {
     "conf": "of",
     "cat": "Calzado",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/159655035/zapatillas-urbanas-de-plataforma-ligeros-transpirables-para-mujer",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Falabella",
-   "Promo del local",
-   "precio",
-   99.9,
-   149.0,
-   "",
-   "",
-   "Bashira · Sandalias para dama AISHA DORADO BRILLO",
-   "Lo vende Bashira dentro de falabella.com, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Calzado",
-    "url": "https://www.falabella.com.pe/falabella-pe/product/159282865/sandalias-para-dama-aisha-dorado-brillo",
+    "url": "https://www.falabella.com.pe/falabella-pe/product/155425840/botin-caminante-nino-bruno-kids-de-cuero-toffee",
     "canal": "WEB",
     "prod": 1
    }
@@ -28387,17 +28691,17 @@
    "Oechsle",
    "Promo del local",
    "precio",
-   103.3,
-   169.9,
+   102.1,
+   129.9,
    "",
    "",
-   "Botines Urbanas Niños Ocean Pacific ESHA-N25Q4 BLANCO · ['32', '32.5']",
-   "Lo vende Grupo Conway dentro de oechsle.pe, que pone el precio de antes",
+   "FotoUltra 100 Isdin Active Unify Fusion Fluid Sin color - Frasco 50 ML",
+   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
    "Tienda online",
    {
     "conf": "of",
-    "cat": "Calzado",
-    "url": "https://www.oechsle.pe/botines-urbanas-ninos-ocean-pacific-esha-n25q4-blanco-1001594295/p",
+    "cat": "Protector solar",
+    "url": "https://www.oechsle.pe/fotoultra-100-isdin-active-unify-fusion-fluid-sin-color-frasco-50-ml-1000207917/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -28463,6 +28767,25 @@
    "Oechsle",
    "Promo del local",
    "precio",
+   104.9,
+   129.9,
+   "",
+   "",
+   "Fotoprotector Isdin Fusión Water Alcaraz SPF50",
+   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Protector solar",
+    "url": "https://www.oechsle.pe/fotoprotector-isdin-fusion-water-alcaraz-spf50-1000958804/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
    109.0,
    129.0,
    "",
@@ -28501,6 +28824,63 @@
    "Oechsle",
    "Promo del local",
    "precio",
+   109.9,
+   139.9,
+   "",
+   "",
+   "FotoUltra Spot Prevent Fusión Fluid SPF 100+ Isdin - Frasco 50 ML",
+   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Protector solar",
+    "url": "https://www.oechsle.pe/fotoultra-spot-prevent-fusion-fluid-spf-100-isdin-frasco-50-ml-1000207875/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
+   109.9,
+   139.9,
+   "",
+   "",
+   "Fotoultra Isdin Redness SPF50",
+   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Protector solar",
+    "url": "https://www.oechsle.pe/fotoultra-isdin-redness-spf50-1000958489/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
+   109.9,
+   139.9,
+   "",
+   "",
+   "Fotoultra100 Isdin Previene Manchas Solares SPF50",
+   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Protector solar",
+    "url": "https://www.oechsle.pe/fotoultra100-isdin-previene-manchas-solares-spf50-1000958454/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
    116.0,
    309.0,
    "",
@@ -28531,6 +28911,44 @@
     "conf": "of",
     "cat": "Proteínas y creatina",
     "url": "https://www.oechsle.pe/proteina-whey-pro-1-kg---chocolate---creatina-evogen-300-g-1002068418/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
+   129.9,
+   159.9,
+   "",
+   "",
+   "Crema Isdinceutics Hyaluronic Moisture Normal",
+   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Piel y belleza",
+    "url": "https://www.oechsle.pe/crema-isdinceutics-hyaluronic-moisture-normal-1000850774/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
+   129.9,
+   159.9,
+   "",
+   "",
+   "Crema Isdinceutics Oily & Combination",
+   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Piel y belleza",
+    "url": "https://www.oechsle.pe/crema-isdinceutics-oily-combination-1000850777/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -28862,6 +29280,25 @@
    "Oechsle",
    "Promo del local",
    "precio",
+   249.9,
+   299.9,
+   "",
+   "",
+   "Serum Isdinceutics Retinal Intense",
+   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Piel y belleza",
+    "url": "https://www.oechsle.pe/serum-isdinceutics-retinal-intense-1000850776/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
    254.0,
    509.0,
    "",
@@ -29166,6 +29603,25 @@
    "Oechsle",
    "Promo del local",
    "precio",
+   47.9,
+   59.9,
+   "",
+   "",
+   "Gel Shampoo ISDIN Baby Natural - Frasco 200 ML",
+   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Piel y belleza",
+    "url": "https://www.oechsle.pe/gel-shampoo-isdin-baby-natural-frasco-200-ml-1000228199/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
    49.9,
    70.0,
    "",
@@ -29261,6 +29717,25 @@
    "Oechsle",
    "Promo del local",
    "precio",
+   67.9,
+   84.9,
+   "",
+   "",
+   "Gel Shampoo ISDIN Baby Naturals - Frasco 400 ML",
+   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Piel y belleza",
+    "url": "https://www.oechsle.pe/gel-shampoo-isdin-baby-naturals-frasco-400-ml-1000207001/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
    70.0,
    150.0,
    "",
@@ -29303,13 +29778,13 @@
    109.0,
    "",
    "",
-   "Zapatos De Vestir Hombre Camel Madison Pepsu",
+   "Zapatos De Vestir Hombre Negro Madison Borde",
    "",
    "Tienda online",
    {
     "conf": "of",
     "cat": "Calzado",
-    "url": "https://www.oechsle.pe/zapatos-de-vestir-hombre-camel-madison-pepsu-3054014/p",
+    "url": "https://www.oechsle.pe/zapatos-de-vestir-hombre-negro-madison-borde-3054046/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -29322,13 +29797,13 @@
    109.0,
    "",
    "",
-   "Zapatos De Vestir Hombre Negro Madison Borde",
+   "Zapatos De Vestir Marron Hombre Patch Madison",
    "",
    "Tienda online",
    {
     "conf": "of",
     "cat": "Calzado",
-    "url": "https://www.oechsle.pe/zapatos-de-vestir-hombre-negro-madison-borde-3054046/p",
+    "url": "https://www.oechsle.pe/zapatos-de-vestir-marron-hombre-patch-madison-3044288/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -29375,6 +29850,25 @@
    "Oechsle",
    "Promo del local",
    "precio",
+   79.9,
+   99.9,
+   "",
+   "",
+   "Crema Antiestrías ISDIN Woman",
+   "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Piel y belleza",
+    "url": "https://www.oechsle.pe/crema-antiestrias-isdin-woman-1000850779/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
    84.0,
    149.9,
    "",
@@ -29386,25 +29880,6 @@
     "conf": "of",
     "cat": "Proteínas y creatina",
     "url": "https://www.oechsle.pe/creatina-applied-nutrition-500-g---creatina-monohidratada-y-micronizada---2-sachet-diabolus-1002008398/p",
-    "canal": "WEB",
-    "prod": 1
-   }
-  ],
-  [
-   "Oechsle",
-   "Promo del local",
-   "precio",
-   87.9,
-   159.9,
-   "",
-   "",
-   "Botines Urbanas Niños Ocean Pacific NADIR-G25Q4 BLANCO · ['23', '27', '22', '25', '28', '29']",
-   "Lo vende Grupo Conway dentro de oechsle.pe, que pone el precio de antes",
-   "Tienda online",
-   {
-    "conf": "of",
-    "cat": "Calzado",
-    "url": "https://www.oechsle.pe/botines-urbanas-ninos-ocean-pacific-nadir-g25q4-blanco-1001594097/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -29432,17 +29907,36 @@
    "Oechsle",
    "Promo del local",
    "precio",
-   93.9,
+   91.9,
    114.9,
    "",
    "",
-   "Fotoprotector ISDIN Fusion Water Magic SPF50",
+   "Fotoprotector Isdin Extrem Fusion Fluido Ultraligero SPF 50+ Piel Normal a Seca - Tubo 50 ML",
    "Lo vende MiFarma dentro de oechsle.pe, que pone el precio de antes",
    "Tienda online",
    {
     "conf": "of",
     "cat": "Protector solar",
-    "url": "https://www.oechsle.pe/fotoprotector-isdin-fusion-water-magic-spf50-1000818706/p",
+    "url": "https://www.oechsle.pe/fotoprotector-isdin-extrem-fusion-fluido-ultraligero-spf-50-piel-normal-a-seca-tubo-50-ml-1000207668/p",
+    "canal": "WEB",
+    "prod": 1
+   }
+  ],
+  [
+   "Oechsle",
+   "Promo del local",
+   "precio",
+   97.3,
+   139.0,
+   "",
+   "",
+   "Zapatos De Vestir Beige Mujer Malabar Twink",
+   "",
+   "Tienda online",
+   {
+    "conf": "of",
+    "cat": "Calzado",
+    "url": "https://www.oechsle.pe/zapatos-de-vestir-beige-mujer-malabar-twink-3068628/p",
     "canal": "WEB",
     "prod": 1
    }
@@ -33345,24 +33839,6 @@
    "NutriPoint",
    "Promo del local",
    "precio",
-   118.94,
-   134.0,
-   "",
-   "",
-   "Pack creatina 300g nutrex + bebible proteico carnivor",
-   "Precio de la tienda web de NutriPoint",
-   "Promo del local",
-   {
-    "conf": "of",
-    "canal": "A",
-    "prod": 1,
-    "url": "https://www.nutripoint.com.pe/pack-creatina-300g-nutrex-bebible-carnivor/p"
-   }
-  ],
-  [
-   "NutriPoint",
-   "Promo del local",
-   "precio",
    129.0,
    178.0,
    "",
@@ -33720,65 +34196,41 @@
    }
   ],
   [
-   "JetSMART",
+   "NutriPoint",
    "Promo del local",
    "precio",
-   130.0,
-   0,
+   79.0,
+   134.0,
    "",
-   "2027-03-02",
-   "Cusco → Arequipa · solo ida",
-   "Sale el 2 mar 2027 · no incluye tasas ni impuestos: el total sube al pagar",
-   "JetSMART",
+   "",
+   "Pack creatina 300g nutrex + bebible proteico carnivor",
+   "Precio de la tienda web de NutriPoint",
+   "Promo del local",
    {
     "conf": "of",
-    "cat": "Vuelos",
-    "canal": "WEB",
-    "ciudad": "Cusco",
-    "dest": "Arequipa",
-    "tc": 3.508,
-    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-cusco"
+    "canal": "A",
+    "prod": 1,
+    "url": "https://www.nutripoint.com.pe/pack-creatina-300g-nutrex-bebible-carnivor/p"
    }
   ],
   [
    "JetSMART",
    "Promo del local",
    "precio",
-   130.0,
+   1109.0,
    0,
    "",
-   "2027-03-26",
-   "Arequipa → Cusco · solo ida",
-   "Sale el 26 mar 2027 · no incluye tasas ni impuestos: el total sube al pagar",
-   "JetSMART",
-   {
-    "conf": "of",
-    "cat": "Vuelos",
-    "canal": "WEB",
-    "ciudad": "AQP",
-    "dest": "Cusco",
-    "tc": 3.508,
-    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-arequipa"
-   }
-  ],
-  [
-   "JetSMART",
-   "Promo del local",
-   "precio",
-   141.0,
-   0,
-   "",
-   "2027-01-21",
-   "Lima → Chiclayo · solo ida",
-   "Sale el 18 y 21 ene 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "2027-02-28",
+   "Lima → Antofagasta · solo ida",
+   "Sale el 28 feb 2027 · no incluye tasas ni impuestos: el total sube al pagar",
    "JetSMART",
    {
     "conf": "of",
     "cat": "Vuelos",
     "canal": "WEB",
     "ciudad": "Lima",
-    "dest": "Lambayeque",
-    "tc": 3.513,
+    "dest": "Extranjero",
+    "tc": 3.503,
     "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima"
    }
   ],
@@ -33789,9 +34241,9 @@
    141.0,
    0,
    "",
-   "2027-02-23",
+   "2027-01-17",
    "Lima → Cajamarca · solo ida",
-   "Sale el 19 ene, 19, 21 y 23 feb 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "Sale el 9, 10, 13 y 17 ene 2027 · no incluye tasas ni impuestos: el total sube al pagar",
    "JetSMART",
    {
     "conf": "of",
@@ -33799,7 +34251,28 @@
     "canal": "WEB",
     "ciudad": "Lima",
     "dest": "Cajamarca",
-    "tc": 3.513,
+    "tc": 3.503,
+    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima"
+   }
+  ],
+  [
+   "JetSMART",
+   "Promo del local",
+   "precio",
+   141.0,
+   0,
+   "",
+   "2027-02-26",
+   "Lima → Chiclayo · solo ida",
+   "Sale el 13 y 17 ene, 26 feb 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "JetSMART",
+   {
+    "conf": "of",
+    "cat": "Vuelos",
+    "canal": "WEB",
+    "ciudad": "Lima",
+    "dest": "Lambayeque",
+    "tc": 3.503,
     "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima"
    }
   ],
@@ -33810,9 +34283,9 @@
    144.0,
    0,
    "",
-   "2027-01-13",
+   "2027-01-05",
    "Lima → Piura · solo ida",
-   "Sale el 13 ene 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "Sale el 5 ene 2027 · no incluye tasas ni impuestos: el total sube al pagar",
    "JetSMART",
    {
     "conf": "of",
@@ -33820,28 +34293,7 @@
     "canal": "WEB",
     "ciudad": "Lima",
     "dest": "Piura",
-    "tc": 3.513,
-    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima"
-   }
-  ],
-  [
-   "JetSMART",
-   "Promo del local",
-   "precio",
-   148.0,
-   0,
-   "",
-   "2027-02-16",
-   "Lima → Tarapoto · solo ida",
-   "Sale el 9, 12 y 16 feb 2027 · no incluye tasas ni impuestos: el total sube al pagar",
-   "JetSMART",
-   {
-    "conf": "of",
-    "cat": "Vuelos",
-    "canal": "WEB",
-    "ciudad": "Lima",
-    "dest": "San Martín",
-    "tc": 3.513,
+    "tc": 3.503,
     "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima"
    }
   ],
@@ -33852,30 +34304,9 @@
    151.0,
    0,
    "",
-   "2027-01-25",
-   "Lima → Cusco · solo ida",
-   "Sale el 16, 19, 23 y 25 ene 2027 · no incluye tasas ni impuestos: el total sube al pagar",
-   "JetSMART",
-   {
-    "conf": "of",
-    "cat": "Vuelos",
-    "canal": "WEB",
-    "ciudad": "Lima",
-    "dest": "Cusco",
-    "tc": 3.513,
-    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima"
-   }
-  ],
-  [
-   "JetSMART",
-   "Promo del local",
-   "precio",
-   151.0,
-   0,
-   "",
-   "2027-02-13",
+   "2027-03-17",
    "Cusco → Lima · solo ida",
-   "Sale el 22 ene, 3, 8 y 13 feb 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "Sale el 21 ene, 3 y 9 feb, 17 mar 2027 · no incluye tasas ni impuestos: el total sube al pagar",
    "JetSMART",
    {
     "conf": "of",
@@ -33883,8 +34314,29 @@
     "canal": "WEB",
     "ciudad": "Cusco",
     "dest": "Lima",
-    "tc": 3.513,
+    "tc": 3.503,
     "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-cusco"
+   }
+  ],
+  [
+   "JetSMART",
+   "Promo del local",
+   "precio",
+   151.0,
+   0,
+   "",
+   "2027-06-15",
+   "Lima → Cusco · solo ida",
+   "Sale el 13, 22 y 26 ene, 15 jun 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "JetSMART",
+   {
+    "conf": "of",
+    "cat": "Vuelos",
+    "canal": "WEB",
+    "ciudad": "Lima",
+    "dest": "Cusco",
+    "tc": 3.503,
+    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima"
    }
   ],
   [
@@ -33894,9 +34346,9 @@
    162.0,
    0,
    "",
-   "2027-02-18",
+   "2027-01-30",
    "Arequipa → Lima · solo ida",
-   "Sale el 6, 7, 9 y 18 feb 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "Sale el 27, 28 y 30 ene 2027 · no incluye tasas ni impuestos: el total sube al pagar",
    "JetSMART",
    {
     "conf": "of",
@@ -33904,7 +34356,7 @@
     "canal": "WEB",
     "ciudad": "AQP",
     "dest": "Lima",
-    "tc": 3.513,
+    "tc": 3.503,
     "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-arequipa"
    }
   ],
@@ -33915,9 +34367,9 @@
    162.0,
    0,
    "",
-   "2027-02-23",
+   "2027-02-14",
    "Lima → Arequipa · solo ida",
-   "Sale el 26, 27 y 28 ene, 23 feb 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "Sale el 21, 27 y 29 ene, 14 feb 2027 · no incluye tasas ni impuestos: el total sube al pagar",
    "JetSMART",
    {
     "conf": "of",
@@ -33925,8 +34377,29 @@
     "canal": "WEB",
     "ciudad": "Lima",
     "dest": "Arequipa",
-    "tc": 3.513,
+    "tc": 3.503,
     "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima"
+   }
+  ],
+  [
+   "JetSMART",
+   "Promo del local",
+   "precio",
+   172.0,
+   0,
+   "",
+   "2027-01-19",
+   "Arequipa → Cusco · solo ida",
+   "Sale el 19 ene 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "JetSMART",
+   {
+    "conf": "of",
+    "cat": "Vuelos",
+    "canal": "WEB",
+    "ciudad": "AQP",
+    "dest": "Cusco",
+    "tc": 3.503,
+    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-arequipa"
    }
   ],
   [
@@ -33936,9 +34409,9 @@
    228.0,
    0,
    "",
-   "2027-02-17",
+   "2027-03-03",
    "Lima → Quito · solo ida",
-   "Sale el 17 feb 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "Sale el 3 mar 2027 · no incluye tasas ni impuestos: el total sube al pagar",
    "JetSMART",
    {
     "conf": "of",
@@ -33946,7 +34419,7 @@
     "canal": "WEB",
     "ciudad": "Lima",
     "dest": "Extranjero",
-    "tc": 3.513,
+    "tc": 3.503,
     "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima"
    }
   ],
@@ -33957,9 +34430,9 @@
    270.0,
    0,
    "",
-   "2027-02-28",
+   "2027-03-15",
    "Lima → Medellín · solo ida",
-   "Sale el 28 feb 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "Sale el 15 mar 2027 · no incluye tasas ni impuestos: el total sube al pagar",
    "JetSMART",
    {
     "conf": "of",
@@ -33967,7 +34440,7 @@
     "canal": "WEB",
     "ciudad": "Lima",
     "dest": "Extranjero",
-    "tc": 3.513,
+    "tc": 3.503,
     "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima"
    }
   ],
@@ -33975,54 +34448,12 @@
    "JetSMART",
    "Promo del local",
    "precio",
-   291.0,
-   0,
-   "",
-   "2027-03-04",
-   "Cusco → Cajamarca · solo ida",
-   "Sale el 4 mar 2027 · no incluye tasas ni impuestos: el total sube al pagar",
-   "JetSMART",
-   {
-    "conf": "of",
-    "cat": "Vuelos",
-    "canal": "WEB",
-    "ciudad": "Cusco",
-    "dest": "Cajamarca",
-    "tc": 3.508,
-    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-cusco"
-   }
-  ],
-  [
-   "JetSMART",
-   "Promo del local",
-   "precio",
    298.0,
    0,
    "",
-   "2027-01-19",
-   "Cusco → Chiclayo · solo ida",
-   "Sale el 19 ene 2027 · no incluye tasas ni impuestos: el total sube al pagar",
-   "JetSMART",
-   {
-    "conf": "of",
-    "cat": "Vuelos",
-    "canal": "WEB",
-    "ciudad": "Cusco",
-    "dest": "Lambayeque",
-    "tc": 3.513,
-    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-cusco"
-   }
-  ],
-  [
-   "JetSMART",
-   "Promo del local",
-   "precio",
-   298.0,
-   0,
-   "",
-   "2027-04-25",
+   "2027-03-31",
    "Lima → Cartagena · solo ida",
-   "Sale el 25 abr 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "Sale el 31 mar 2027 · no incluye tasas ni impuestos: el total sube al pagar",
    "JetSMART",
    {
     "conf": "of",
@@ -34030,7 +34461,7 @@
     "canal": "WEB",
     "ciudad": "Lima",
     "dest": "Extranjero",
-    "tc": 3.513,
+    "tc": 3.503,
     "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima"
    }
   ],
@@ -34041,9 +34472,9 @@
    312.0,
    0,
    "",
-   "2027-03-22",
+   "2027-05-04",
    "Lima → Santiago · solo ida",
-   "Sale el 22 mar 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "Sale el 4 may 2027 · no incluye tasas ni impuestos: el total sube al pagar",
    "JetSMART",
    {
     "conf": "of",
@@ -34051,7 +34482,28 @@
     "canal": "WEB",
     "ciudad": "Lima",
     "dest": "Extranjero",
-    "tc": 3.513,
+    "tc": 3.503,
+    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima"
+   }
+  ],
+  [
+   "JetSMART",
+   "Promo del local",
+   "precio",
+   314.0,
+   0,
+   "",
+   "2027-03-09",
+   "Lima → Bogotá · solo ida",
+   "Sale el 9 mar 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "JetSMART",
+   {
+    "conf": "of",
+    "cat": "Vuelos",
+    "canal": "WEB",
+    "ciudad": "Lima",
+    "dest": "Extranjero",
+    "tc": 3.503,
     "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima"
    }
   ],
@@ -34083,30 +34535,9 @@
    379.0,
    0,
    "",
-   "2027-04-23",
-   "Cusco → Quito · solo ida",
-   "Sale el 23 abr 2027 · no incluye tasas ni impuestos: el total sube al pagar",
-   "JetSMART",
-   {
-    "conf": "of",
-    "cat": "Vuelos",
-    "canal": "WEB",
-    "ciudad": "Cusco",
-    "dest": "Extranjero",
-    "tc": 3.513,
-    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-cusco"
-   }
-  ],
-  [
-   "JetSMART",
-   "Promo del local",
-   "precio",
-   379.0,
-   0,
-   "",
-   "2027-08-03",
+   "2027-04-29",
    "Lima → Buenos Aires · solo ida",
-   "Sale el 20 abr, 3 ago 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "Sale el 20 y 29 abr 2027 · no incluye tasas ni impuestos: el total sube al pagar",
    "JetSMART",
    {
     "conf": "of",
@@ -34114,7 +34545,28 @@
     "canal": "WEB",
     "ciudad": "Lima",
     "dest": "Extranjero",
-    "tc": 3.513,
+    "tc": 3.503,
+    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima"
+   }
+  ],
+  [
+   "JetSMART",
+   "Promo del local",
+   "precio",
+   42.0,
+   0,
+   "",
+   "2027-01-30",
+   "Lima → Tarapoto · solo ida",
+   "Sale el 30 ene 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "JetSMART",
+   {
+    "conf": "of",
+    "cat": "Vuelos",
+    "canal": "WEB",
+    "ciudad": "Lima",
+    "dest": "San Martín",
+    "tc": 3.503,
     "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima"
    }
   ],
@@ -34125,9 +34577,9 @@
    421.0,
    0,
    "",
-   "2027-06-16",
+   "2027-07-26",
    "Cusco → Medellín · solo ida",
-   "Sale el 16 jun 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "Sale el 26 jul 2027 · no incluye tasas ni impuestos: el total sube al pagar",
    "JetSMART",
    {
     "conf": "of",
@@ -34135,7 +34587,7 @@
     "canal": "WEB",
     "ciudad": "Cusco",
     "dest": "Extranjero",
-    "tc": 3.508,
+    "tc": 3.503,
     "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-cusco"
    }
   ],
@@ -34164,75 +34616,12 @@
    "JetSMART",
    "Promo del local",
    "precio",
-   474.0,
-   0,
-   "",
-   "2027-01-24",
-   "Lima → Puerto Montt · solo ida",
-   "Sale el 24 ene 2027 · no incluye tasas ni impuestos: el total sube al pagar",
-   "JetSMART",
-   {
-    "conf": "of",
-    "cat": "Vuelos",
-    "canal": "WEB",
-    "ciudad": "Lima",
-    "dest": "Extranjero",
-    "tc": 3.508,
-    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima"
-   }
-  ],
-  [
-   "JetSMART",
-   "Promo del local",
-   "precio",
-   477.0,
-   0,
-   "",
-   "2027-01-27",
-   "Arequipa → Medellín · solo ida",
-   "Sale el 27 ene 2027 · no incluye tasas ni impuestos: el total sube al pagar",
-   "JetSMART",
-   {
-    "conf": "of",
-    "cat": "Vuelos",
-    "canal": "WEB",
-    "ciudad": "AQP",
-    "dest": "Extranjero",
-    "tc": 3.513,
-    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-arequipa"
-   }
-  ],
-  [
-   "JetSMART",
-   "Promo del local",
-   "precio",
-   505.0,
-   0,
-   "",
-   "2027-04-06",
-   "Lima → Puerto Iguazú · solo ida",
-   "Sale el 6 abr 2027 · no incluye tasas ni impuestos: el total sube al pagar",
-   "JetSMART",
-   {
-    "conf": "of",
-    "cat": "Vuelos",
-    "canal": "WEB",
-    "ciudad": "Lima",
-    "dest": "Extranjero",
-    "tc": 3.508,
-    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima"
-   }
-  ],
-  [
-   "JetSMART",
-   "Promo del local",
-   "precio",
    614.0,
    0,
    "",
-   "2027-02-20",
+   "2027-02-24",
    "Lima → Córdoba · solo ida",
-   "Sale el 20 feb 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "Sale el 24 feb 2027 · no incluye tasas ni impuestos: el total sube al pagar",
    "JetSMART",
    {
     "conf": "of",
@@ -34240,7 +34629,7 @@
     "canal": "WEB",
     "ciudad": "Lima",
     "dest": "Extranjero",
-    "tc": 3.508,
+    "tc": 3.503,
     "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima"
    }
   ],
@@ -34248,42 +34637,21 @@
    "JetSMART",
    "Promo del local",
    "precio",
-   638.0,
+   67.0,
    0,
    "",
-   "2027-01-17",
-   "Lima → Bogotá · solo ida",
-   "Sale el 17 ene 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "2027-08-18",
+   "Cusco → Arequipa · solo ida",
+   "Sale el 18 ago 2027 · no incluye tasas ni impuestos: el total sube al pagar",
    "JetSMART",
    {
     "conf": "of",
     "cat": "Vuelos",
     "canal": "WEB",
-    "ciudad": "Lima",
-    "dest": "Extranjero",
-    "tc": 3.513,
-    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima"
-   }
-  ],
-  [
-   "JetSMART",
-   "Promo del local",
-   "precio",
-   778.0,
-   0,
-   "",
-   "2027-01-21",
-   "Lima → Florianópolis · solo ida",
-   "Sale el 21 ene 2027 · no incluye tasas ni impuestos: el total sube al pagar",
-   "JetSMART",
-   {
-    "conf": "of",
-    "cat": "Vuelos",
-    "canal": "WEB",
-    "ciudad": "Lima",
-    "dest": "Extranjero",
-    "tc": 3.508,
-    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima"
+    "ciudad": "Cusco",
+    "dest": "Arequipa",
+    "tc": 3.503,
+    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-cusco"
    }
   ],
   [
@@ -34293,9 +34661,30 @@
    817.0,
    0,
    "",
-   "2027-08-19",
+   "2027-06-05",
    "Lima → Río de Janeiro · solo ida",
-   "Sale el 19 ago 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "Sale el 5 jun 2027 · no incluye tasas ni impuestos: el total sube al pagar",
+   "JetSMART",
+   {
+    "conf": "of",
+    "cat": "Vuelos",
+    "canal": "WEB",
+    "ciudad": "Lima",
+    "dest": "Extranjero",
+    "tc": 3.503,
+    "url": "https://jetsmart.com/ofertas/es-pe/vuelos-desde-lima"
+   }
+  ],
+  [
+   "JetSMART",
+   "Promo del local",
+   "precio",
+   879.0,
+   0,
+   "",
+   "2027-01-06",
+   "Lima → Puerto Montt · solo ida",
+   "Sale el 6 ene 2027 · no incluye tasas ni impuestos: el total sube al pagar",
    "JetSMART",
    {
     "conf": "of",
@@ -34314,9 +34703,9 @@
    100.0,
    0,
    "",
-   "2027-04-22",
+   "2027-02-08",
    "Arequipa → Trujillo · solo ida",
-   "Sale el 4 feb, 22 abr 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 8 feb 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -34335,30 +34724,9 @@
    101.0,
    0,
    "",
-   "2027-02-15",
-   "Cusco → Iquitos · solo ida",
-   "Sale el 15 feb 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
-   "SKY Airline",
-   {
-    "conf": "of",
-    "cat": "Vuelos",
-    "canal": "WEB",
-    "ciudad": "Cusco",
-    "dest": "Loreto",
-    "mon": "USD",
-    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-cusco"
-   }
-  ],
-  [
-   "SKY Airline",
-   "Promo del local",
-   "precio",
-   101.0,
-   0,
-   "",
-   "2027-02-24",
+   "2027-02-06",
    "Cusco → Piura · solo ida",
-   "Sale el 24 feb 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 6 feb 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -34377,9 +34745,9 @@
    102.0,
    0,
    "",
-   "2027-01-22",
+   "2027-01-13",
    "Cusco → Tumbes · solo ida",
-   "Sale el 22 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 13 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -34398,9 +34766,9 @@
    105.0,
    0,
    "",
-   "2027-01-23",
+   "2027-01-19",
    "Arequipa → Piura · solo ida",
-   "Sale el 23 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 19 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -34419,9 +34787,9 @@
    105.0,
    0,
    "",
-   "2027-01-31",
+   "2027-02-21",
    "Arequipa → Iquitos · solo ida",
-   "Sale el 31 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 21 feb 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -34440,9 +34808,9 @@
    109.0,
    0,
    "",
-   "2027-04-14",
+   "2027-04-16",
    "Cusco → Trujillo · solo ida",
-   "Sale el 28 ene, 14 abr 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 5 feb, 16 abr 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -34461,9 +34829,9 @@
    110.0,
    0,
    "",
-   "2027-01-29",
+   "2027-01-23",
    "Cusco → Ayacucho · solo ida",
-   "Sale el 29 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 23 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -34503,9 +34871,9 @@
    113.0,
    0,
    "",
-   "2027-01-21",
+   "2027-01-09",
    "Cusco → Chiclayo · solo ida",
-   "Sale el 21 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 9 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -34524,9 +34892,9 @@
    113.0,
    0,
    "",
-   "2027-01-26",
+   "2027-01-19",
    "Cusco → Pucallpa · solo ida",
-   "Sale el 26 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 19 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -34545,9 +34913,9 @@
    114.0,
    0,
    "",
-   "2027-02-25",
+   "2027-01-13",
    "Cusco → Tarapoto · solo ida",
-   "Sale el 25 feb 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 13 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -34557,6 +34925,27 @@
     "dest": "San Martín",
     "mon": "USD",
     "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-cusco"
+   }
+  ],
+  [
+   "SKY Airline",
+   "Promo del local",
+   "precio",
+   118.0,
+   0,
+   "",
+   "2027-01-30",
+   "Arequipa → Ayacucho · solo ida",
+   "Sale el 30 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "SKY Airline",
+   {
+    "conf": "of",
+    "cat": "Vuelos",
+    "canal": "WEB",
+    "ciudad": "AQP",
+    "dest": "Ayacucho",
+    "mon": "USD",
+    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-arequipa"
    }
   ],
   [
@@ -34587,30 +34976,9 @@
    120.0,
    0,
    "",
-   "2027-01-25",
-   "Arequipa → Pucallpa · solo ida",
-   "Sale el 25 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
-   "SKY Airline",
-   {
-    "conf": "of",
-    "cat": "Vuelos",
-    "canal": "WEB",
-    "ciudad": "AQP",
-    "dest": "Ucayali",
-    "mon": "USD",
-    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-arequipa"
-   }
-  ],
-  [
-   "SKY Airline",
-   "Promo del local",
-   "precio",
-   120.0,
-   0,
-   "",
-   "2027-02-08",
+   "2027-01-14",
    "Arequipa → Chiclayo · solo ida",
-   "Sale el 8 feb 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 14 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -34626,12 +34994,33 @@
    "SKY Airline",
    "Promo del local",
    "precio",
+   120.0,
+   0,
+   "",
+   "2027-01-17",
+   "Arequipa → Pucallpa · solo ida",
+   "Sale el 17 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "SKY Airline",
+   {
+    "conf": "of",
+    "cat": "Vuelos",
+    "canal": "WEB",
+    "ciudad": "AQP",
+    "dest": "Ucayali",
+    "mon": "USD",
+    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-arequipa"
+   }
+  ],
+  [
+   "SKY Airline",
+   "Promo del local",
+   "precio",
    121.0,
    0,
    "",
-   "2027-03-19",
+   "2027-06-06",
    "Arequipa → Tarapoto · solo ida",
-   "Sale el 19 mar 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 3 mar, 6 jun 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -34650,9 +35039,9 @@
    125.0,
    0,
    "",
-   "2027-01-12",
+   "2027-01-14",
    "Cusco → Tacna · solo ida",
-   "Sale el 12 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 14 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -34671,9 +35060,9 @@
    127.0,
    0,
    "",
-   "2027-01-18",
+   "2027-01-23",
    "Arequipa → Tumbes · solo ida",
-   "Sale el 18 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 23 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -34692,9 +35081,9 @@
    129.0,
    0,
    "",
-   "2027-01-29",
+   "2027-01-28",
    "Cusco → Juliaca · solo ida",
-   "Sale el 29 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 28 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -34710,33 +35099,12 @@
    "SKY Airline",
    "Promo del local",
    "precio",
-   130.0,
-   0,
-   "",
-   "2027-01-22",
-   "Arequipa → Ayacucho · solo ida",
-   "Sale el 22 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
-   "SKY Airline",
-   {
-    "conf": "of",
-    "cat": "Vuelos",
-    "canal": "WEB",
-    "ciudad": "AQP",
-    "dest": "Ayacucho",
-    "mon": "USD",
-    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-arequipa"
-   }
-  ],
-  [
-   "SKY Airline",
-   "Promo del local",
-   "precio",
    133.0,
    0,
    "",
-   "2027-01-25",
+   "2027-02-12",
    "Arequipa → Tacna · solo ida",
-   "Sale el 25 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 12 feb 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -34755,9 +35123,9 @@
    137.0,
    0,
    "",
-   "2027-01-31",
+   "2027-01-19",
    "Arequipa → Juliaca · solo ida",
-   "Sale el 31 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 19 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -34773,7 +35141,7 @@
    "SKY Airline",
    "Promo del local",
    "precio",
-   232.0,
+   259.0,
    0,
    "",
    "2027-01-04",
@@ -34794,33 +35162,12 @@
    "SKY Airline",
    "Promo del local",
    "precio",
-   368.0,
-   0,
-   "",
-   "2027-01-21",
-   "Cusco → Santiago · ida y vuelta",
-   "Sale el 21 ene 2027, vuelve el 25 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
-   "SKY Airline",
-   {
-    "conf": "of",
-    "cat": "Vuelos",
-    "canal": "WEB",
-    "ciudad": "Cusco",
-    "dest": "Extranjero",
-    "mon": "USD",
-    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-cusco"
-   }
-  ],
-  [
-   "SKY Airline",
-   "Promo del local",
-   "precio",
    378.0,
    0,
    "",
-   "2027-01-20",
+   "2027-02-02",
    "Lima → Santiago · ida y vuelta",
-   "Sale el 20 ene 2027, vuelve el 21 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 2 feb 2027, vuelve el 16 feb 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -34836,12 +35183,33 @@
    "SKY Airline",
    "Promo del local",
    "precio",
+   388.0,
+   0,
+   "",
+   "2027-01-14",
+   "Cusco → Santiago · ida y vuelta",
+   "Sale el 14 ene 2027, vuelve el 18 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "SKY Airline",
+   {
+    "conf": "of",
+    "cat": "Vuelos",
+    "canal": "WEB",
+    "ciudad": "Cusco",
+    "dest": "Extranjero",
+    "mon": "USD",
+    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-cusco"
+   }
+  ],
+  [
+   "SKY Airline",
+   "Promo del local",
+   "precio",
    39.0,
    0,
    "",
-   "2027-03-17",
+   "2027-03-02",
    "Cusco → Arequipa · solo ida",
-   "Sale el 17 mar 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 2 mar 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -34860,9 +35228,9 @@
    41.0,
    0,
    "",
-   "2027-06-14",
+   "2027-03-07",
    "Arequipa → Cusco · solo ida",
-   "Sale el 5 mar, 14 jun 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 7 mar 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -34920,6 +35288,27 @@
    "SKY Airline",
    "Promo del local",
    "precio",
+   460.0,
+   0,
+   "",
+   "2027-04-01",
+   "Cusco → Buenos Aires · ida y vuelta",
+   "Sale el 1 abr 2027, vuelve el 5 abr 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "SKY Airline",
+   {
+    "conf": "of",
+    "cat": "Vuelos",
+    "canal": "WEB",
+    "ciudad": "Cusco",
+    "dest": "Extranjero",
+    "mon": "USD",
+    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-cusco"
+   }
+  ],
+  [
+   "SKY Airline",
+   "Promo del local",
+   "precio",
    462.0,
    0,
    "",
@@ -34941,33 +35330,12 @@
    "SKY Airline",
    "Promo del local",
    "precio",
-   47.0,
-   0,
-   "",
-   "2027-01-25",
-   "Lima → Jauja · solo ida",
-   "Sale el 25 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
-   "SKY Airline",
-   {
-    "conf": "of",
-    "cat": "Vuelos",
-    "canal": "WEB",
-    "ciudad": "Lima",
-    "dest": "Junín",
-    "mon": "USD",
-    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-lima"
-   }
-  ],
-  [
-   "SKY Airline",
-   "Promo del local",
-   "precio",
    51.0,
    0,
    "",
-   "2027-05-12",
+   "2027-03-30",
    "Cusco → Puerto Maldonado · solo ida",
-   "Sale el 22 mar, 12 may 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 30 mar 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -34983,33 +35351,12 @@
    "SKY Airline",
    "Promo del local",
    "precio",
-   513.0,
-   0,
-   "",
-   "2027-01-21",
-   "Cusco → Sao Paulo · ida y vuelta",
-   "Sale el 21 ene 2027, vuelve el 23 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
-   "SKY Airline",
-   {
-    "conf": "of",
-    "cat": "Vuelos",
-    "canal": "WEB",
-    "ciudad": "Cusco",
-    "dest": "Extranjero",
-    "mon": "USD",
-    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-cusco"
-   }
-  ],
-  [
-   "SKY Airline",
-   "Promo del local",
-   "precio",
    518.0,
    0,
    "",
-   "2027-01-13",
+   "2027-01-26",
    "Lima → Sao Paulo · ida y vuelta",
-   "Sale el 13 ene 2027, vuelve el 19 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 26 ene 2027, vuelve el 1 feb 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -35025,54 +35372,12 @@
    "SKY Airline",
    "Promo del local",
    "precio",
-   527.0,
-   0,
-   "",
-   "2027-01-19",
-   "Arequipa → Iquique · ida y vuelta",
-   "Sale el 19 ene 2027, vuelve el 26 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
-   "SKY Airline",
-   {
-    "conf": "of",
-    "cat": "Vuelos",
-    "canal": "WEB",
-    "ciudad": "AQP",
-    "dest": "Extranjero",
-    "mon": "USD",
-    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-arequipa"
-   }
-  ],
-  [
-   "SKY Airline",
-   "Promo del local",
-   "precio",
-   531.0,
-   0,
-   "",
-   "2027-02-09",
-   "Cusco → Buenos Aires · ida y vuelta",
-   "Sale el 9 feb 2027, vuelve el 1 mar 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
-   "SKY Airline",
-   {
-    "conf": "of",
-    "cat": "Vuelos",
-    "canal": "WEB",
-    "ciudad": "Cusco",
-    "dest": "Extranjero",
-    "mon": "USD",
-    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-cusco"
-   }
-  ],
-  [
-   "SKY Airline",
-   "Promo del local",
-   "precio",
    538.0,
    0,
    "",
-   "2027-01-21",
+   "2027-02-03",
    "Arequipa → Sao Paulo · ida y vuelta",
-   "Sale el 21 ene 2027, vuelve el 25 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 3 feb 2027, vuelve el 10 feb 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -35133,9 +35438,9 @@
    605.0,
    0,
    "",
-   "2027-03-05",
+   "2027-03-20",
    "Lima → Miami · ida y vuelta",
-   "Sale el 5 mar 2027, vuelve el 7 mar 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 20 mar 2027, vuelve el 3 abr 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -35154,9 +35459,30 @@
    61.0,
    0,
    "",
-   "2027-04-14",
+   "2027-06-05",
+   "Lima → Trujillo · solo ida",
+   "Sale el 6 y 24 mar, 1 abr, 5 jun 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "SKY Airline",
+   {
+    "conf": "of",
+    "cat": "Vuelos",
+    "canal": "WEB",
+    "ciudad": "Lima",
+    "dest": "La Libertad",
+    "mon": "USD",
+    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-lima"
+   }
+  ],
+  [
+   "SKY Airline",
+   "Promo del local",
+   "precio",
+   61.0,
+   0,
+   "",
+   "2027-06-21",
    "Cusco → Lima · solo ida",
-   "Sale el 26 feb, 3 y 14 abr 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 18 mar, 3 abr, 21 jun 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -35172,19 +35498,19 @@
    "SKY Airline",
    "Promo del local",
    "precio",
-   61.0,
+   63.0,
    0,
    "",
-   "2027-06-05",
-   "Lima → Trujillo · solo ida",
-   "Sale el 6 y 30 mar, 29 abr, 5 jun 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "2027-05-22",
+   "Lima → Ayacucho · solo ida",
+   "Sale el 9 mar, 9 y 12 abr, 22 may 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
     "cat": "Vuelos",
     "canal": "WEB",
     "ciudad": "Lima",
-    "dest": "La Libertad",
+    "dest": "Ayacucho",
     "mon": "USD",
     "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-lima"
    }
@@ -35214,54 +35540,12 @@
    "SKY Airline",
    "Promo del local",
    "precio",
-   63.0,
-   0,
-   "",
-   "2027-06-17",
-   "Lima → Ayacucho · solo ida",
-   "Sale el 9 mar, 9 y 12 abr, 17 jun 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
-   "SKY Airline",
-   {
-    "conf": "of",
-    "cat": "Vuelos",
-    "canal": "WEB",
-    "ciudad": "Lima",
-    "dest": "Ayacucho",
-    "mon": "USD",
-    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-lima"
-   }
-  ],
-  [
-   "SKY Airline",
-   "Promo del local",
-   "precio",
-   634.0,
-   0,
-   "",
-   "2027-03-01",
-   "Arequipa → Punta Cana · ida y vuelta",
-   "Sale el 1 mar 2027, vuelve el 8 mar 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
-   "SKY Airline",
-   {
-    "conf": "of",
-    "cat": "Vuelos",
-    "canal": "WEB",
-    "ciudad": "AQP",
-    "dest": "Extranjero",
-    "mon": "USD",
-    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-arequipa"
-   }
-  ],
-  [
-   "SKY Airline",
-   "Promo del local",
-   "precio",
    64.0,
    0,
    "",
-   "2027-06-10",
+   "2027-04-18",
    "Lima → Cajamarca · solo ida",
-   "Sale el 29 mar, 10 jun 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 24 feb, 18 abr 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -35280,9 +35564,9 @@
    647.0,
    0,
    "",
-   "2027-03-16",
+   "2027-02-02",
    "Lima → Río de Janeiro · ida y vuelta",
-   "Sale el 16 mar 2027, vuelve el 22 mar 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 2 feb 2027, vuelve el 10 feb 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -35301,16 +35585,16 @@
    65.0,
    0,
    "",
-   "2027-03-04",
-   "Lima → Pucallpa · solo ida",
-   "Sale el 4 mar 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "2027-06-06",
+   "Lima → Chiclayo · solo ida",
+   "Sale el 27 feb, 24 abr, 5 y 6 jun 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
     "cat": "Vuelos",
     "canal": "WEB",
     "ciudad": "Lima",
-    "dest": "Ucayali",
+    "dest": "Lambayeque",
     "mon": "USD",
     "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-lima"
    }
@@ -35322,16 +35606,16 @@
    65.0,
    0,
    "",
-   "2027-06-06",
-   "Lima → Chiclayo · solo ida",
-   "Sale el 20 mar, 1 may, 5 y 6 jun 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "2027-06-14",
+   "Lima → Pucallpa · solo ida",
+   "Sale el 26 mar, 14 jun 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
     "cat": "Vuelos",
     "canal": "WEB",
     "ciudad": "Lima",
-    "dest": "Lambayeque",
+    "dest": "Ucayali",
     "mon": "USD",
     "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-lima"
    }
@@ -35364,9 +35648,9 @@
    66.0,
    0,
    "",
-   "2027-05-24",
+   "2027-06-04",
    "Lima → Tarapoto · solo ida",
-   "Sale el 17 mar, 11 abr, 22 y 24 may 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 5 mar, 22 y 24 may, 4 jun 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -35385,9 +35669,9 @@
    667.0,
    0,
    "",
-   "2027-02-17",
+   "2027-03-24",
    "Arequipa → Río de Janeiro · ida y vuelta",
-   "Sale el 17 feb 2027, vuelve el 24 feb 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 24 mar 2027, vuelve el 28 mar 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -35408,7 +35692,7 @@
    "",
    "2027-06-27",
    "Lima → Cusco · solo ida",
-   "Sale el 30 mar, 7 may, 23 y 27 jun 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 15 mar, 25 may, 23 y 27 jun 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -35448,9 +35732,9 @@
    68.0,
    0,
    "",
-   "2027-05-31",
+   "2027-06-23",
    "Arequipa → Lima · solo ida",
-   "Sale el 26 mar, 31 may 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 17 mar, 31 may, 23 jun 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -35471,7 +35755,7 @@
    "",
    "2027-06-15",
    "Lima → Piura · solo ida",
-   "Sale el 22 feb, 10 may, 9 y 15 jun 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 10 mar, 24 abr, 9 y 15 jun 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -35487,12 +35771,33 @@
    "SKY Airline",
    "Promo del local",
    "precio",
+   69.0,
+   0,
+   "",
+   "2027-06-26",
+   "Lima → Jauja · solo ida",
+   "Sale el 8 mar, 26 jun 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "SKY Airline",
+   {
+    "conf": "of",
+    "cat": "Vuelos",
+    "canal": "WEB",
+    "ciudad": "Lima",
+    "dest": "Junín",
+    "mon": "USD",
+    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-lima"
+   }
+  ],
+  [
+   "SKY Airline",
+   "Promo del local",
+   "precio",
    72.0,
    0,
    "",
    "2027-06-05",
    "Lima → Tumbes · solo ida",
-   "Sale el 31 mar, 16 abr, 31 may, 5 jun 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 28 feb, 10 abr, 31 may, 5 jun 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -35508,12 +35813,33 @@
    "SKY Airline",
    "Promo del local",
    "precio",
+   729.0,
+   0,
+   "",
+   "2027-02-17",
+   "Arequipa → Punta Cana · ida y vuelta",
+   "Sale el 17 feb 2027, vuelve el 24 feb 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "SKY Airline",
+   {
+    "conf": "of",
+    "cat": "Vuelos",
+    "canal": "WEB",
+    "ciudad": "AQP",
+    "dest": "Extranjero",
+    "mon": "USD",
+    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-arequipa"
+   }
+  ],
+  [
+   "SKY Airline",
+   "Promo del local",
+   "precio",
    73.0,
    0,
    "",
-   "2027-06-29",
+   "2027-06-14",
    "Lima → Arequipa · solo ida",
-   "Sale el 10 mar, 17 may, 11 y 29 jun 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 15 mar, 17 may, 11 y 14 jun 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -35532,9 +35858,9 @@
    76.0,
    0,
    "",
-   "2027-03-02",
+   "2027-03-25",
    "Lima → Puerto Maldonado · solo ida",
-   "Sale el 2 mar 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 25 mar 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -35553,9 +35879,9 @@
    77.0,
    0,
    "",
-   "2027-03-14",
+   "2027-04-16",
    "Lima → Iquitos · solo ida",
-   "Sale el 11 feb, 8 y 14 mar 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 8, 14 y 15 mar, 16 abr 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -35592,12 +35918,54 @@
    "SKY Airline",
    "Promo del local",
    "precio",
+   774.0,
+   0,
+   "",
+   "2027-02-10",
+   "Cusco → Río de Janeiro · ida y vuelta",
+   "Sale el 10 feb 2027, vuelve el 16 feb 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "SKY Airline",
+   {
+    "conf": "of",
+    "cat": "Vuelos",
+    "canal": "WEB",
+    "ciudad": "Cusco",
+    "dest": "Extranjero",
+    "mon": "USD",
+    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-cusco"
+   }
+  ],
+  [
+   "SKY Airline",
+   "Promo del local",
+   "precio",
+   80.0,
+   0,
+   "",
+   "2027-01-18",
+   "Cusco → Iquitos · solo ida",
+   "Sale el 18 ene 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "SKY Airline",
+   {
+    "conf": "of",
+    "cat": "Vuelos",
+    "canal": "WEB",
+    "ciudad": "Cusco",
+    "dest": "Loreto",
+    "mon": "USD",
+    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-cusco"
+   }
+  ],
+  [
+   "SKY Airline",
+   "Promo del local",
+   "precio",
    81.0,
    0,
    "",
    "2027-04-30",
    "Lima → Juliaca · solo ida",
-   "Sale el 13 mar, 14, 29 y 30 abr 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "Sale el 14 feb, 29 y 30 abr 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
    "SKY Airline",
    {
     "conf": "of",
@@ -35607,6 +35975,27 @@
     "dest": "Puno",
     "mon": "USD",
     "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-lima"
+   }
+  ],
+  [
+   "SKY Airline",
+   "Promo del local",
+   "precio",
+   86.0,
+   0,
+   "",
+   "2027-03-27",
+   "Arequipa → Puerto Maldonado · solo ida",
+   "Sale el 27 mar 2027 · tarifa Basic, solo con bolso de mano · la web no aclara si incluye tasas: mira el total antes de pagar",
+   "SKY Airline",
+   {
+    "conf": "of",
+    "cat": "Vuelos",
+    "canal": "WEB",
+    "ciudad": "AQP",
+    "dest": "Madre de Dios",
+    "mon": "USD",
+    "url": "https://www.skyairline.com/flights/es-pe/vuelos-desde-arequipa"
    }
   ],
   [
@@ -40337,17 +40726,17 @@
  "relampago": [],
  "ver": {
   "Plin Interbank": "2026-12-27",
-  "Tarjeta Caja Arequipa": "2027-01-01",
-  "Tarjeta CMR Falabella": "2027-01-01",
-  "Cuenta sueldo Falabella": "2027-01-01",
+  "Tarjeta Caja Arequipa": "2027-01-02",
+  "Tarjeta CMR Falabella": "2027-01-02",
+  "Cuenta sueldo Falabella": "2027-01-02",
   "Tarjeta Cencosud": "2026-12-31",
-  "Cuponatic": "2027-01-01",
-  "Cuponidad": "2027-01-01",
-  "Web/app de la marca": "2027-01-01",
+  "Cuponatic": "2027-01-02",
+  "Cuponidad": "2027-01-02",
+  "Web/app de la marca": "2027-01-02",
   "Yape": "2027-01-01",
-  "Tienda online": "2027-01-01",
-  "JetSMART": "2027-01-01",
-  "SKY Airline": "2027-01-01",
+  "Tienda online": "2027-01-02",
+  "JetSMART": "2027-01-02",
+  "SKY Airline": "2027-01-02",
   "Y tú qué planes": "2026-12-31",
   "Diners Club": "2026-12-31"
  },
@@ -40356,7 +40745,7 @@
    "ok": false,
    "filas": 89,
    "leido": "2026-12-27T15:38",
-   "intento": "2027-01-01T07:44",
+   "intento": "2027-01-02T01:00",
    "error": "interbank.pe no deja entrar a programas automáticos (403)",
    "historial": [],
    "bloqueada": true
@@ -40364,7 +40753,7 @@
   "telegram": {
    "ok": true,
    "filas": 0,
-   "leido": "2027-01-01T07:44",
+   "leido": "2027-01-02T01:00",
    "error": "",
    "historial": [
     0,
@@ -40379,22 +40768,22 @@
    "ok": false,
    "filas": 0,
    "leido": "",
-   "intento": "2027-01-01T07:44",
+   "intento": "2027-01-02T01:00",
    "error": "www.bbva.pe no deja entrar a programas automáticos (403)",
    "historial": [],
    "bloqueada": true
   },
   "caja_arequipa": {
    "ok": true,
-   "filas": 24,
-   "leido": "2027-01-01T07:44",
+   "filas": 25,
+   "leido": "2027-01-02T01:00",
    "error": "",
    "historial": [
     26,
     26,
-    26,
     25,
-    24
+    25,
+    25
    ],
    "fuera": {
     "vencida": 20
@@ -40402,15 +40791,15 @@
   },
   "falabella": {
    "ok": true,
-   "filas": 150,
-   "leido": "2027-01-01T07:44",
+   "filas": 151,
+   "leido": "2027-01-02T01:00",
    "error": "",
    "historial": [
     235,
     235,
-    235,
     230,
-    150
+    150,
+    151
    ],
    "fuera": {}
   },
@@ -40418,28 +40807,28 @@
    "ok": false,
    "filas": 109,
    "leido": "2026-12-31T11:22",
-   "intento": "2027-01-01T07:44",
-   "error": "solo 35 filas (mínimo 40)",
+   "intento": "2027-01-02T01:00",
+   "error": "solo 39 filas (mínimo 40)",
    "historial": [
     115,
     115,
-    115,
     20,
-    35
+    39,
+    39
    ],
    "bloqueada": false
   },
   "cuponatic": {
    "ok": true,
-   "filas": 268,
-   "leido": "2027-01-01T07:44",
+   "filas": 270,
+   "leido": "2027-01-02T01:00",
    "error": "",
    "historial": [
-    270,
     285,
     286,
     283,
-    268
+    269,
+    270
    ],
    "fuera": {
     "repetida": 1
@@ -40447,15 +40836,15 @@
   },
   "cuponidad": {
    "ok": true,
-   "filas": 498,
-   "leido": "2027-01-01T07:44",
+   "filas": 497,
+   "leido": "2027-01-02T01:00",
    "error": "",
    "historial": [
-    518,
     524,
     513,
     502,
-    498
+    497,
+    497
    ],
    "fuera": {
     "repetida": 1
@@ -40464,13 +40853,13 @@
   "papajohns": {
    "ok": true,
    "filas": 26,
-   "leido": "2027-01-01T07:44",
+   "leido": "2027-01-02T01:00",
    "error": "",
    "historial": [
-    29,
     27,
     29,
     33,
+    26,
     26
    ],
    "fuera": {}
@@ -40478,13 +40867,13 @@
   "bembos": {
    "ok": true,
    "filas": 25,
-   "leido": "2027-01-01T07:44",
+   "leido": "2027-01-02T01:00",
    "error": "",
    "historial": [
-    22,
     23,
     22,
     23,
+    25,
     25
    ],
    "fuera": {}
@@ -40492,12 +40881,12 @@
   "popeyes": {
    "ok": true,
    "filas": 20,
-   "leido": "2027-01-01T07:44",
+   "leido": "2027-01-02T01:00",
    "error": "",
    "historial": [
-    25,
     18,
     25,
+    20,
     20,
     20
    ],
@@ -40508,11 +40897,11 @@
   "donbelisario": {
    "ok": true,
    "filas": 13,
-   "leido": "2027-01-01T07:44",
+   "leido": "2027-01-02T01:00",
    "error": "",
    "historial": [
-    12,
     14,
+    13,
     13,
     13,
     13
@@ -40521,59 +40910,60 @@
   },
   "chinawok": {
    "ok": true,
-   "filas": 22,
-   "leido": "2027-01-01T07:44",
+   "filas": 18,
+   "leido": "2027-01-02T01:00",
    "error": "",
    "historial": [
-    18,
     22,
     23,
     22,
-    22
+    22,
+    18
    ],
    "fuera": {}
   },
   "yape": {
-   "ok": true,
-   "filas": 15,
-   "leido": "2027-01-01T07:44",
-   "error": "",
+   "ok": false,
+   "filas": 35,
+   "leido": "2027-01-01T17:14",
+   "intento": "2027-01-02T01:00",
+   "error": "solo 0 filas (mínimo 15)",
    "historial": [
-    52,
     2,
     2,
     54,
-    15
+    35,
+    0
    ],
-   "fuera": {}
+   "bloqueada": false
   },
   "saga": {
    "ok": true,
-   "filas": 107,
-   "leido": "2027-01-01T07:44",
+   "filas": 105,
+   "leido": "2027-01-02T01:00",
    "error": "",
    "historial": [
-    115,
     111,
     109,
     109,
-    107
+    108,
+    105
    ],
    "fuera": {
-    "repetida": 3
+    "repetida": 6
    }
   },
   "oechsle": {
    "ok": true,
-   "filas": 60,
-   "leido": "2027-01-01T07:44",
+   "filas": 70,
+   "leido": "2027-01-02T01:00",
    "error": "",
    "historial": [
-    76,
     63,
     73,
     73,
-    60
+    60,
+    70
    ],
    "fuera": {
     "repetida": 1
@@ -40583,41 +40973,40 @@
    "ok": false,
    "filas": 82,
    "leido": "2026-12-31T20:22",
-   "intento": "2027-01-01T07:44",
-   "error": "bajó de 82 a 16 filas: probablemente cambió la página",
+   "intento": "2027-01-02T01:00",
+   "error": "bajó de 82 a 26 filas: probablemente cambió la página",
    "historial": [
-    81,
     80,
     97,
     82,
-    16
+    34,
+    26
    ],
    "bloqueada": false
   },
   "mifarma": {
-   "ok": true,
+   "ok": false,
    "filas": 79,
    "leido": "2027-01-01T07:44",
-   "error": "",
+   "intento": "2027-01-02T01:00",
+   "error": "bajó de 79 a 28 filas: probablemente cambió la página",
    "historial": [
-    68,
     67,
     67,
     79,
-    79
+    28,
+    28
    ],
-   "fuera": {
-    "repetida": 2
-   }
+   "bloqueada": false
   },
   "footloose": {
    "ok": true,
    "filas": 15,
-   "leido": "2027-01-01T07:44",
+   "leido": "2027-01-02T01:00",
    "error": "",
    "historial": [
     16,
-    16,
+    15,
     15,
     15,
     15
@@ -40627,7 +41016,7 @@
   "hushpuppies": {
    "ok": true,
    "filas": 24,
-   "leido": "2027-01-01T07:44",
+   "leido": "2027-01-02T01:00",
    "error": "",
    "historial": [
     24,
@@ -40641,41 +41030,41 @@
   "nutripoint": {
    "ok": true,
    "filas": 22,
-   "leido": "2027-01-01T07:44",
+   "leido": "2027-01-02T01:00",
    "error": "",
    "historial": [
-    18,
     17,
     16,
     16,
+    22,
     22
    ],
    "fuera": {}
   },
   "jetsmart": {
    "ok": true,
-   "filas": 28,
-   "leido": "2027-01-01T07:44",
+   "filas": 23,
+   "leido": "2027-01-02T01:00",
    "error": "",
    "historial": [
-    39,
     35,
     30,
     27,
-    28
+    23,
+    23
    ],
    "fuera": {}
   },
   "sky": {
    "ok": true,
    "filas": 62,
-   "leido": "2027-01-01T07:44",
+   "leido": "2027-01-02T01:00",
    "error": "",
    "historial": [
     64,
-    64,
     63,
     63,
+    62,
     62
    ],
    "fuera": {}
@@ -40684,13 +41073,13 @@
    "ok": false,
    "filas": 233,
    "leido": "2026-12-31T20:22",
-   "intento": "2027-01-01T07:44",
+   "intento": "2027-01-02T01:00",
    "error": "solo 60 filas (mínimo 80)",
    "historial": [
-    376,
     374,
     358,
     233,
+    60,
     60
    ],
    "bloqueada": false
@@ -40699,17 +41088,16 @@
    "ok": false,
    "filas": 16,
    "leido": "2026-12-31T11:22",
-   "intento": "2027-01-01T07:44",
+   "intento": "2027-01-02T01:00",
    "error": "No se pudo descargar https://establecimientos.dinersclub.pe/modotravel: 404 Client Error: Not Found for url: https://establecimientos.dinersclub.pe/modotravel",
    "historial": [
     20,
     20,
-    17,
-    16
+    17
    ],
    "bloqueada": false
   }
  },
- "tc": 3.51,
+ "tc": 3.5,
  "afiliados": {}
 }

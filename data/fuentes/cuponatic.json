@@ -1,6 +1,6 @@
 {
  "id": "cuponatic",
- "leido": "2027-01-01T17:14",
+ "leido": "2027-01-02T01:00",
  "filas": [
   [
    "A Mar Cevichería",
@@ -183,6 +183,24 @@
    }
   ],
   [
+   "Avalon Ecofriendly",
+   "Cuponatic",
+   "precio",
+   35.9,
+   120.0,
+   "",
+   "",
+   "Lavado y Desinfección de Muebles a Domicilio",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Hogar y regalos",
+    "url": "https://www.cuponatic.com.pe/descuento/lavado-y-desinfeccion-de-muebles-a-domicilio?id_descuento=101796",
+    "ciudad": "Lima"
+   }
+  ],
+  [
    "Aventura Extrema Peru",
    "Cuponatic",
    "precio",
@@ -308,42 +326,6 @@
    }
   ],
   [
-   "Bamboo Salud y Belleza",
-   "Cuponatic",
-   "precio",
-   299.99,
-   400.0,
-   "",
-   "",
-   "Morena Iluminada: Lleva Corte y Ritual Capilar Gratis",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "cat": "Botica y medicinas",
-    "url": "https://www.cuponatic.com.pe/descuento/morena-iluminada-lleva-corte-y-ritual-capilar-gratis?id_descuento=120672",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Bamboo Salud y Belleza",
-   "Cuponatic",
-   "precio",
-   59.99,
-   80.0,
-   "",
-   "",
-   "Cabello Listo: Tratamiento Express, Lavado y Cepillado",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "cat": "Botica y medicinas",
-    "url": "https://www.cuponatic.com.pe/descuento/cabello-listo-tratamiento-express-lavado-y-cepillado?id_descuento=120673",
-    "ciudad": "Lima"
-   }
-  ],
-  [
    "Bavaria Yacht",
    "Cuponatic",
    "precio",
@@ -358,24 +340,6 @@
     "conf": "of",
     "cat": "Buffet",
     "url": "https://www.cuponatic.com.pe/descuento/desayuno-buffet-en-altamar-en-yate-paseo-con-bavaria-yacht?m=gastronomia&id_descuento=120670",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Bella Siluet Estética & Salón",
-   "Cuponatic",
-   "precio",
-   47.9,
-   70.0,
-   "",
-   "",
-   "¡Luce bella en Año Nuevo! Manicure + Pedicure Con Opi",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "cat": "Belleza y bienestar",
-    "url": "https://www.cuponatic.com.pe/descuento/luce-bella-en-ano-nuevo-manicure-pedicure-con-opi?id_descuento=114940",
     "ciudad": "Lima"
    }
   ],
@@ -412,24 +376,6 @@
     "conf": "of",
     "cat": "Pollo frito",
     "url": "https://www.cuponatic.com.pe/descuento/10-alitas-1-litro-de-cerveza-sin-reserva?m=gastronomia&id_descuento=119542",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Blunt Spa",
-   "Cuponatic",
-   "precio",
-   79.0,
-   119.0,
-   "",
-   "",
-   "Limpieza Facial Profunda con Extracción en Blunt Spa",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "cat": "Belleza y bienestar",
-    "url": "https://www.cuponatic.com.pe/descuento/limpieza-facial-profunda-con-extraccion-en-blunt-spa?id_descuento=118365",
     "ciudad": "Lima"
    }
   ],
@@ -503,6 +449,24 @@
     "cat": "Hospedaje",
     "dest": "Pasco",
     "url": "https://www.cuponatic.com.pe/descuento/noche-para-2-desayuno-jacuzzi-en-oxapampa?m=viajes-y-turismo&id_descuento=119729"
+   }
+  ],
+  [
+   "Ceddive",
+   "Cuponatic",
+   "precio",
+   49.99,
+   70.0,
+   "",
+   "",
+   "¡Revisión Técnica para Auto Particular! Sede Callao",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Auto",
+    "url": "https://www.cuponatic.com.pe/descuento/revision-tecnica-para-auto-particular-sede-callao?id_descuento=117781",
+    "ciudad": "Lima"
    }
   ],
   [
@@ -1774,6 +1738,24 @@
    }
   ],
   [
+   "Essenza Massage",
+   "Cuponatic",
+   "precio",
+   130.0,
+   200.0,
+   "",
+   "",
+   "Para 2: Masaje Relajante + Reflexología + Copa Vino",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Belleza y bienestar",
+    "url": "https://www.cuponatic.com.pe/descuento/para-2-masaje-relajante-reflexologia-copa-vino?id_descuento=111517",
+    "ciudad": "Lima"
+   }
+  ],
+  [
    "Euro Karts",
    "Cuponatic",
    "precio",
@@ -2759,24 +2741,6 @@
    {
     "conf": "of",
     "url": "https://www.cuponatic.com.pe/descuento/barra-de-libre-de-makis-alitas-bebida-ilimitada?m=gastronomia&id_descuento=120485",
-    "ciudad": "Lima"
-   }
-  ],
-  [
-   "Joyería Marca",
-   "Cuponatic",
-   "precio",
-   89.9,
-   100.0,
-   "",
-   "",
-   "Micropigmentación o Delineado ¡Luce Labios Perfectos!",
-   "Compra el cupón en Cuponatic",
-   "Cuponatic",
-   {
-    "conf": "of",
-    "cat": "Joyas y accesorios",
-    "url": "https://www.cuponatic.com.pe/descuento/micropigmentacion-o-delineado-luce-labios-perfectos?id_descuento=120218",
     "ciudad": "Lima"
    }
   ],
@@ -4553,6 +4517,42 @@
    }
   ],
   [
+   "Stetik Laser Surco",
+   "Cuponatic",
+   "precio",
+   249.9,
+   1600.0,
+   "",
+   "",
+   "Láser CO2 Fraccionado Full Face + Consulta",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Belleza y bienestar",
+    "url": "https://www.cuponatic.com.pe/descuento/laser-co2-fraccionado-full-face-consulta?id_descuento=99568",
+    "ciudad": "Lima"
+   }
+  ],
+  [
+   "Stetik Laser Surco",
+   "Cuponatic",
+   "precio",
+   49.9,
+   100.0,
+   "",
+   "",
+   "Láser CO2 Fraccionado 5 Lunares o Verrugas",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Belleza y bienestar",
+    "url": "https://www.cuponatic.com.pe/descuento/laser-co2-fraccionado-5-lunares-o-verrugas?id_descuento=97495",
+    "ciudad": "Lima"
+   }
+  ],
+  [
    "TSS tubos surf school",
    "Cuponatic",
    "precio",
@@ -4697,6 +4697,24 @@
    }
   ],
   [
+   "Therapy Spa",
+   "Cuponatic",
+   "precio",
+   99.0,
+   189.0,
+   "",
+   "",
+   "¡Renuevate! Día de SPA para 02 - THERAPY SPA",
+   "Compra el cupón en Cuponatic",
+   "Cuponatic",
+   {
+    "conf": "of",
+    "cat": "Belleza y bienestar",
+    "url": "https://www.cuponatic.com.pe/descuento/renuevate-dia-de-spa-para-02-therapy-spa?id_descuento=102387",
+    "ciudad": "Lima"
+   }
+  ],
+  [
    "Tour nocturno baquijano",
    "Cuponatic",
    "precio",
@@ -4751,20 +4769,20 @@
    }
   ],
   [
-   "Wine Spa Centro",
+   "Vicky Salón & Spa",
    "Cuponatic",
    "precio",
-   49.9,
-   129.0,
+   27.9,
+   150.0,
    "",
    "",
-   "Manicure con Efecto Aurora + Vino y Collarín Relax",
+   "Extensiones de Pestañas 3D Pelo a Pelo + Diseño y Depilación",
    "Compra el cupón en Cuponatic",
    "Cuponatic",
    {
     "conf": "of",
     "cat": "Belleza y bienestar",
-    "url": "https://www.cuponatic.com.pe/descuento/manicure-con-efecto-aurora-vino-y-collarin-relax?id_descuento=117695",
+    "url": "https://www.cuponatic.com.pe/descuento/extensiones-de-pestanas-3d-pelo-a-pelo-diseno-y-depilacion?id_descuento=96763",
     "ciudad": "Lima"
    }
   ],
